@@ -57,13 +57,56 @@ export function t(text){if(language!=='en'||!text)return text;const clean=String
 const originals=new WeakMap();
 const attrOriginals=new WeakMap();
 const attrs=['aria-label','title','placeholder','alt','label'];
+let observer=null;
+let observing=false;
+const skipTag=/^(SCRIPT|STYLE|CODE|TEXTAREA)$/;
 function translateNode(node){
- if(node.nodeType===3){if(node.parentElement?.closest('script,style,code,textarea,[data-no-i18n]'))return;let record=originals.get(node);if(!record||node.nodeValue!==record.output)record={source:node.nodeValue};const value=t(record.source);if(node.nodeValue!==value)node.nodeValue=value;record.output=value;originals.set(node,record);return;}
+ if(node.nodeType===3){
+  if(language==='zh'&&!originals.has(node))return;
+  if(node.parentElement?.closest('script,style,code,textarea,[data-no-i18n]'))return;
+  let record=originals.get(node);
+  if(!record||node.nodeValue!==record.output)record={source:node.nodeValue};
+  const value=t(record.source);
+  if(node.nodeValue!==value)node.nodeValue=value;
+  record.output=value;
+  originals.set(node,record);
+  return;
+ }
  if(node.nodeType!==1&&node.nodeType!==9)return;
- if(node.nodeType===1){let records=attrOriginals.get(node)||{};for(const key of attrs){const current=node.getAttribute(key);if(current==null)continue;let record=records[key];if(!record||current!==record.output)record={source:current};const value=t(record.source);if(value!==current)node.setAttribute(key,value);records[key]={...record,output:value};}attrOriginals.set(node,records);}
+ if(node.nodeType===1){
+  if(skipTag.test(node.tagName)||node.hasAttribute('data-no-i18n'))return;
+  if(language==='en'||attrOriginals.has(node)){
+   let records=attrOriginals.get(node)||null;
+   for(const key of attrs){
+    const current=node.getAttribute(key);
+    if(current==null)continue;
+    if(!records)records={};
+    let record=records[key];
+    if(!record||current!==record.output)record={source:current};
+    const value=t(record.source);
+    if(value!==current)node.setAttribute(key,value);
+    records[key]={...record,output:value};
+   }
+   if(records)attrOriginals.set(node,records);
+  }
+ }
  for(const child of node.childNodes)translateNode(child);
 }
-export function localizeUI(root=document.body){translateNode(root);}
-export function setLanguage(next){language=next==='en'?'en':'zh';document.documentElement.lang=language==='en'?'en':'zh-CN';try{localStorage.setItem('os-atlas-language',language);}catch{}const url=new URL(location.href);url.searchParams.set('lang',language);history.replaceState(null,'',url.pathname+url.search+url.hash);document.dispatchEvent(new CustomEvent('atlas:languagechange',{detail:{language}}));localizeUI();updateButton();}
+function observeBody(){
+ if(!observer||observing||language!=='en')return;
+ observer.observe(document.body,{childList:true,subtree:true,characterData:true,attributes:true,attributeFilter:attrs});
+ observing=true;
+}
+function pauseObserver(){
+ if(!observer||!observing)return;
+ observer.disconnect();
+ observing=false;
+}
+export function localizeUI(root=document.body){
+ const wasObserving=observing;
+ if(wasObserving)pauseObserver();
+ try{translateNode(root);}finally{if(wasObserving)observeBody();}
+}
+export function setLanguage(next){language=next==='en'?'en':'zh';document.documentElement.lang=language==='en'?'en':'zh-CN';try{localStorage.setItem('os-atlas-language',language);}catch{}const url=new URL(location.href);url.searchParams.set('lang',language);history.replaceState(null,'',url.pathname+url.search+url.hash);pauseObserver();document.dispatchEvent(new CustomEvent('atlas:languagechange',{detail:{language}}));localizeUI();updateButton();observeBody();}
 function updateButton(){const button=document.querySelector('#language-toggle');if(button){button.textContent=language==='en'?'中文':'EN';button.setAttribute('aria-label',language==='en'?'切换到中文':'Switch to English');button.setAttribute('lang',language==='en'?'zh-CN':'en');}document.title=language==='en'?'OS ATLAS · Operating System Atlas':'OS ATLAS · 操作系统谱系';const meta=document.querySelector('meta[name="description"]');if(meta)meta.content=language==='en'?'Explore operating system origins, branches and defining historical events.':'探索操作系统的起源、分支与改变计算历史的重要事件。';}
-export function startLocalization(){const url=new URL(location.href);url.searchParams.set('lang',language);history.replaceState(null,'',url.pathname+url.search+url.hash);document.documentElement.lang=language==='en'?'en':'zh-CN';localizeUI();updateButton();document.querySelector('#language-toggle')?.addEventListener('click',()=>setLanguage(language==='en'?'zh':'en'));const observer=new MutationObserver(records=>{observer.disconnect();for(const record of records){if(record.type==='childList')record.addedNodes.forEach(translateNode);else translateNode(record.target);}observer.observe(document.body,{childList:true,subtree:true,characterData:true,attributes:true,attributeFilter:attrs});});observer.observe(document.body,{childList:true,subtree:true,characterData:true,attributes:true,attributeFilter:attrs});}
+export function startLocalization(){const url=new URL(location.href);url.searchParams.set('lang',language);history.replaceState(null,'',url.pathname+url.search+url.hash);document.documentElement.lang=language==='en'?'en':'zh-CN';localizeUI();updateButton();document.querySelector('#language-toggle')?.addEventListener('click',()=>setLanguage(language==='en'?'zh':'en'));observer=new MutationObserver(records=>{if(language!=='en')return;pauseObserver();try{for(const record of records){if(record.type==='childList')record.addedNodes.forEach(translateNode);else translateNode(record.target);}}finally{observeBody();}});observeBody();}

@@ -33,12 +33,12 @@ export function createChronicle({root,systems,events,families,logoHTML,esc,match
   let active = true, focused = typeof document.hasFocus!=='function'||document.hasFocus(), drag = null, inertia = null, motionFrame = 0, rangeFrame = 0;
   let searchTimer = 0, searchPending = false, suppressClick = false, clickTimer = 0;
   let overviewDrag = null, overviewFrame = 0, overviewSuppressClick = false, overviewClickTimer = 0;
-  let metricsDirty = true, lastRange = '', lastRangeLeft = '', lastRangeWidth = '';
-  let lastRangeValue = '', lastRangeMax = '';
+  let metricsDirty = true, lastRange = '', lastRangeLeft = '', lastRangeX = '', lastRangeWidth = '';
+  let lastRangeValue = '', lastRangeMax = '', wheelZoomDelta = 0, wheelZoomTimer = 0;
   let savedPosition = null, deferredRefresh = null;
   let cardNodes = [];
   const animations = new Set();
-  const metrics = {width:0,height:0,label:LABEL,maxX:0,maxY:0};
+  const metrics = {width:0,height:0,label:LABEL,maxX:0,maxY:0,overviewWidth:0};
   const motion = () => reducedMotion.matches ? 'auto' : 'smooth';
   const clamp = (value,min,max) => Math.max(min,Math.min(max,value));
   const canAnimate = () => active && focused && !document.hidden && !reducedMotion.matches;
@@ -71,7 +71,7 @@ export function createChronicle({root,systems,events,families,logoHTML,esc,match
     rangeWindow=overview.querySelector('.chron-range-window');
     const heading=$('.chron-heading p');
     if(heading)heading.textContent=t(`${START}—${END} · 同一条时间轴，读懂系统演进与历史变革。`);
-    lastRange=lastRangeLeft=lastRangeWidth=lastRangeValue=lastRangeMax='';
+    lastRange=lastRangeLeft=lastRangeX=lastRangeWidth=lastRangeValue=lastRangeMax='';
     metricsDirty=true;
   }
 
@@ -82,6 +82,7 @@ export function createChronicle({root,systems,events,families,logoHTML,esc,match
     metrics.label=parseFloat(getComputedStyle(board).getPropertyValue('--chron-label-width'))||LABEL;
     metrics.maxX=Math.max(0,viewport.scrollWidth-metrics.width);
     metrics.maxY=Math.max(0,viewport.scrollHeight-metrics.height);
+    metrics.overviewWidth=overview.clientWidth||0;
     metricsDirty=false;
   }
   function updateRange(){
@@ -97,8 +98,10 @@ export function createChronicle({root,systems,events,families,logoHTML,esc,match
     if(rangeValue!==lastRangeValue){rangeWindow.setAttribute('aria-valuenow',rangeValue);lastRangeValue=rangeValue;}
     if(rangeMax!==lastRangeMax){rangeWindow.setAttribute('aria-valuemax',rangeMax);lastRangeMax=rangeMax;}
     const rangeLeft=((first-START)/years.length*100).toFixed(3)+'%';
+    const rangeX=((first-START)/years.length*metrics.overviewWidth).toFixed(2)+'px';
     const rangeWidth=((Math.min(END+1,last+1)-first)/years.length*100).toFixed(3)+'%';
-    if(rangeLeft!==lastRangeLeft){rangeWindow.style.setProperty('--range-left',rangeLeft);lastRangeLeft=rangeLeft;}
+    lastRangeLeft=rangeLeft;
+    if(rangeX!==lastRangeX){rangeWindow.style.setProperty('--range-x',rangeX);lastRangeX=rangeX;}
     if(rangeWidth!==lastRangeWidth){rangeWindow.style.setProperty('--range-width',rangeWidth);lastRangeWidth=rangeWidth;}
   }
   function scheduleRange(){if(active&&!document.hidden&&!rangeFrame)rangeFrame=requestAnimationFrame(updateRange);}
@@ -315,7 +318,18 @@ export function createChronicle({root,systems,events,families,logoHTML,esc,match
     viewport.scrollTo({left,top:viewport.scrollTop,behavior:motion()});scheduleRange();
   });
   viewport.addEventListener('scroll',scheduleRange,{passive:true});
-  viewport.addEventListener('wheel',e=>{stopMotion();if(e.shiftKey&&!e.deltaX){e.preventDefault();viewport.scrollLeft+=e.deltaY;scheduleRange();}},{passive:false});
+  viewport.addEventListener('wheel',e=>{
+    stopMotion();
+    if(e.ctrlKey||e.metaKey){
+      e.preventDefault();
+      wheelZoomDelta+=e.deltaY;
+      clearTimeout(wheelZoomTimer);
+      wheelZoomTimer=setTimeout(()=>{wheelZoomDelta=0;},220);
+      if(Math.abs(wheelZoomDelta)>=24){const step=wheelZoomDelta<0?18:-18;wheelZoomDelta=0;zoom(step);}
+      return;
+    }
+    if(e.shiftKey&&!e.deltaX){e.preventDefault();viewport.scrollLeft+=e.deltaY;scheduleRange();}
+  },{passive:false});
   viewport.addEventListener('keydown',e=>{
     stopMotion(true);
     if(e.target!==viewport)return;
@@ -325,17 +339,20 @@ export function createChronicle({root,systems,events,families,logoHTML,esc,match
   });
   viewport.addEventListener('pointerdown',e=>{
     stopMotion(true);
-    if(e.pointerType==='touch'||e.button!==0||e.isPrimary===false||e.target.closest('button'))return;
+    if(e.pointerType==='touch'||e.button!==0||e.isPrimary===false)return;
     cancelAnimations();if(metricsDirty)measure();
     const left=viewport.scrollLeft,top=viewport.scrollTop;
-    drag={pointerId:e.pointerId,x:e.clientX,y:e.clientY,startLeft:left,startTop:top,left,top,vx:0,vy:0,time:performance.now(),moved:false};
-    viewport.setPointerCapture(e.pointerId);viewport.classList.add('dragging');
+    drag={pointerId:e.pointerId,x:e.clientX,y:e.clientY,startLeft:left,startTop:top,left,top,vx:0,vy:0,time:performance.now(),moved:false,captured:false};
   });
   viewport.addEventListener('pointermove',e=>{
     if(!drag||drag.pointerId!==e.pointerId)return;
     const dx=e.clientX-drag.x,dy=e.clientY-drag.y;
-    if(Math.hypot(dx,dy)>5)drag.moved=true;
-    if(!drag.moved)return;
+    if(!drag.moved&&Math.hypot(dx,dy)<=5)return;
+    if(!drag.moved){
+      drag.moved=true;
+      viewport.classList.add('dragging');
+      try{viewport.setPointerCapture(e.pointerId);drag.captured=true;}catch{}
+    }
     const time=performance.now(),dt=Math.max(8,time-drag.time);
     const left=clamp(drag.startLeft-dx,0,metrics.maxX),top=clamp(drag.startTop-dy,0,metrics.maxY);
     drag.vx=clamp(drag.vx*0.25+(left-drag.left)/dt*0.75,-2.4,2.4);
@@ -348,7 +365,8 @@ export function createChronicle({root,systems,events,families,logoHTML,esc,match
     const finished=drag,time=performance.now();
     drag=null;
     if(motionFrame)cancelAnimationFrame(motionFrame);motionFrame=0;
-    viewport.classList.remove('dragging');releasePointer(finished.pointerId);
+    viewport.classList.remove('dragging');
+    if(finished.captured)releasePointer(finished.pointerId);
     if(cancelled){clearClickSuppression();return;}
     if(!finished.moved)return;
     writeScroll(finished.left,finished.top);

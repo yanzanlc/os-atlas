@@ -156,14 +156,16 @@
   z-index: 0;
   top: 0;
   bottom: 17px;
-  left: var(--range-left, 0%);
+  left: 0;
   width: var(--range-width, 0%);
   min-width: 2px;
   border: 1px solid color-mix(in srgb, var(--ch-mint) 26%, transparent);
   border-radius: 5px;
   background: color-mix(in srgb, var(--ch-mint) 7%, transparent);
   pointer-events: none;
-  transition: left 90ms linear, width 100ms ease-out;
+  transform: translate3d(var(--range-x, 0px), 0, 0);
+  will-change: transform;
+  transition: transform 90ms linear, width 100ms ease-out;
 }
 .chron-range-window:focus-visible { z-index: 2; outline: 2px solid var(--ch-mint); outline-offset: 2px; background: color-mix(in srgb, var(--ch-mint) 12%, transparent); }
 .chron-range-window::before, .chron-range-window::after { content: ""; position: absolute; top: 9px; bottom: 9px; width: 1px; background: var(--ch-mint); opacity: .65; }

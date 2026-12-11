@@ -113,10 +113,10 @@ html[data-theme="light"] .node-initial { fill: color-mix(in srgb, var(--node-col
 html[data-theme="light"] .node > circle { fill: color-mix(in srgb, var(--node-color) 40%, #2d4935); }
 html[data-theme="light"] .node-logo-plate { fill: #f8faf5; stroke: #dbe4d7; }
 html[data-theme="light"] .ancestor-node { opacity: .88; }
-html[data-theme="light"] .edge { filter: brightness(.66) saturate(.9); opacity: .66; }
-html[data-theme="light"] .edge.influence { opacity: .46; }
-html[data-theme="light"] .edge.muted-edge { opacity: .13; }
-html[data-theme="light"] .edge.traced { opacity: 1; }
+html[data-theme="light"] .edge { stroke: color-mix(in srgb, var(--edge-color, #4a6b54) 58%, #284231); opacity: .72; }
+html[data-theme="light"] .edge.influence { opacity: .48; }
+html[data-theme="light"] .edge.muted-edge, html[data-theme="light"] .edges.has-trace .edge:not(.traced) { opacity: .13; }
+html[data-theme="light"] .edge.traced, html[data-theme="light"] .edges.has-trace .edge.traced { opacity: 1; }
 html[data-theme="light"] .era-grid { stroke: #577961; opacity: .15; }
 html[data-theme="light"] :is(.era-text, .generation-label) { fill: #56705c; }
 html[data-theme="light"] .bridge-label { fill: #46664f; stroke: #f8faf7; }

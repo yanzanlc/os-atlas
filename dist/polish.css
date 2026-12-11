@@ -74,7 +74,8 @@ html[data-theme] .brand-symbol { width: 40px; height: 40px; border: 0; border-ra
 html[data-theme] .main-nav button:hover { color: var(--p-text); }
 .main-nav button.active { color: var(--p-text); font-weight: 600; }
 .main-nav button.active:after { display: none; }
-.main-nav .nav-indicator { position: absolute; z-index: 0; left: 0; top: 5px; height: 36px; border-radius: 10px; background: var(--p-nav-selected); box-shadow: 0 2px 6px #00000009; pointer-events: none; transition: transform 440ms var(--p-ease), opacity 180ms ease; }
+.main-nav .nav-indicator { position: absolute; z-index: 0; left: 0; top: 5px; height: 36px; border-radius: 10px; background: var(--p-nav-selected); box-shadow: 0 2px 6px #00000009; pointer-events: none; transition: none; }
+.main-nav.nav-ready .nav-indicator { transition: transform 360ms var(--p-ease), width 360ms var(--p-ease), opacity 180ms ease; }
 .topbar-actions { gap: 10px; }
 html[data-theme] .search-trigger,
 html[data-theme] #theme-toggle { height: 42px; border: 0; border-radius: 12px; background: var(--p-subtle); color: var(--p-secondary); }
@@ -135,7 +136,11 @@ html[data-theme] :is(.node-expand:hover, .node-expand:focus-visible) circle { st
 html[data-theme] .generation-label { fill: var(--p-muted); font-size: 12px; letter-spacing: .6px; }
 html[data-theme] .bridge-label { fill: var(--p-muted); stroke: var(--p-canvas); font-size: 10.5px; }
 html[data-theme] .bridge-label:hover { fill: var(--accent); }
-.edge { transition: opacity 220ms ease; }
+.edge { transition: opacity 200ms ease; }
+.edges.has-trace .edge:not(.traced) { opacity: .12; }
+.edges.has-trace .edge.traced { opacity: 1; stroke-width: 2.4; }
+#world .node-cluster { transition: opacity 180ms ease; }
+#world.has-node-trace .node-cluster:not(.traced-node) { opacity: .48; }
 html[data-theme] .zoom-controls { padding: 4px; border: 1px solid var(--p-border); border-radius: 11px; background: var(--p-raised); box-shadow: 0 4px 18px #00000010; }
 .zoom-controls button { width: 33px; height: 33px; font-size: 21px; border-radius: 7px; }
 html[data-theme] .zoom-controls button:hover { border-radius: 7px; background: var(--p-hover); }
@@ -180,7 +185,8 @@ html[data-theme] .system-card p { color: var(--p-muted); font-size: 14px; line-h
 html[data-theme] .card-foot { width: 100%; margin-top: auto; padding-top: 15px; color: var(--p-dim); border-color: var(--p-border); font-size: 12px; line-height: 1.7; }
 
 /* Drawer and dialogs are restrained reading surfaces, not a second visual system. */
-html[data-theme] .detail { width: min(560px, 100%); background: var(--p-surface); border-left: 1px solid var(--p-border); border-radius: 19px 0 0 19px; box-shadow: var(--p-drawer-shadow); transition: transform 420ms var(--p-ease); overscroll-behavior: contain; }
+html[data-theme] .detail { width: min(560px, 100%); background: var(--p-surface); border-left: 1px solid var(--p-border); border-radius: 19px 0 0 19px; box-shadow: var(--p-drawer-shadow); transition: transform 280ms var(--p-ease); overscroll-behavior: contain; }
+html[data-theme] .detail.open { transition-duration: 400ms; }
 .drawer-backdrop { animation: none; backdrop-filter: blur(3px); }
 #detail-content { padding: 54px 40px 42px; }
 html[data-theme] .icon-button { width: 38px; height: 38px; border: 0; background: var(--p-subtle); color: var(--p-muted); }
@@ -212,15 +218,19 @@ html[data-theme] .detail-branch-count small { color: var(--p-muted); font-size: 
 .source-list li { font-size: 13px; padding: 7px 0; }
 .source-list a { border-bottom-width: 1px; }
 html[data-theme] .logo-credit { color: var(--p-dim); font-size: 12px; line-height: 1.9; }
-html[data-theme] dialog { background: var(--p-surface); border: 1px solid var(--p-border); border-radius: 20px; box-shadow: var(--p-dialog-shadow); }
-dialog::backdrop { backdrop-filter: blur(4px); }
+html[data-theme] dialog { background: var(--p-surface); border: 1px solid var(--p-border); border-radius: 20px; box-shadow: var(--p-dialog-shadow); opacity: 0; transform: translateY(10px) scale(.985); transition: opacity 190ms ease, transform 220ms var(--p-ease), overlay 220ms allow-discrete, display 220ms allow-discrete; }
+html[data-theme] dialog[open] { opacity: 1; transform: translateY(0) scale(1); }
+@starting-style { html[data-theme] dialog[open] { opacity: 0; transform: translateY(10px) scale(.985); } }
+dialog::backdrop { backdrop-filter: blur(4px); opacity: 0; transition: opacity 200ms ease, overlay 200ms allow-discrete, display 200ms allow-discrete; }
+dialog[open]::backdrop { opacity: 1; }
+@starting-style { dialog[open]::backdrop { opacity: 0; } }
 .search-dialog { width: min(690px, calc(100% - 32px)); margin-top: 13vh; }
 html[data-theme] .search-input-wrap { min-height: 81px; padding: 24px; gap: 16px; border-color: var(--p-border); }
 html[data-theme] .search-input-wrap input { color: var(--p-text); font-size: 16px; }
 html[data-theme] .search-input-wrap button { min-width: 35px; min-height: 29px; background: var(--p-subtle); color: var(--p-muted); border: 0; border-radius: 6px; }
 .search-results { padding: 12px; }
 html[data-theme] .search-result { padding: 15px 16px; border-radius: 11px; color: var(--p-text); }
-html[data-theme] .search-result:hover { background: var(--p-hover); color: var(--p-text); }
+html[data-theme] .search-result:hover, html[data-theme] .search-result.active { background: var(--p-hover); color: var(--p-text); }
 .search-result strong { font-size: 15px; font-weight: 550; }
 html[data-theme] .search-result p { color: var(--p-muted); font-size: 13px; line-height: 1.7; margin-top: 6px; }
 html[data-theme] .search-result > span { color: var(--p-dim); font-size: 12px; font-variant-numeric: tabular-nums; }
@@ -332,7 +342,8 @@ html[data-theme] .about-dialog p { color: var(--p-muted); font-size: 15px; line-
   html[data-theme] :is(.system-card:hover, .story-button:hover, .relation-button:hover, .primary-button:hover) { transform: none; }
 }
 @media (prefers-reduced-motion: reduce) {
-  .main-nav .nav-indicator, button, .detail, .node-bg, .node-expand circle, .edge, #toast { transition: none !important; }
+  .main-nav .nav-indicator, button, .detail, .node-bg, .node-expand circle, .edge, #world .node-cluster, #toast, dialog, dialog::backdrop { transition: none !important; }
+  html[data-theme] dialog[open] { transform: none !important; }
   html[data-theme] :is(.system-card:hover, .story-button:hover, .relation-button:hover, .primary-button:hover) { transform: none; }
   .view.active, .drawer-backdrop { animation: none !important; }
   ::view-transition-group(root), ::view-transition-old(root), ::view-transition-new(root) { animation: none !important; }

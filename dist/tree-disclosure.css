@@ -1,5 +1,5 @@
 .node-cluster { transform-box: view-box; }
-.node-logo-hit { cursor: help; pointer-events: all; }
+.node-logo-hit { cursor: pointer; pointer-events: all; }
 .node-logo-hit > rect:first-child { transition: fill 180ms ease; }
 .node-logo-hit:hover > rect:first-child { fill: #ffffff0b; }
 html[data-theme="light"] .node-logo-hit:hover > rect:first-child { fill: #245a340d; }
