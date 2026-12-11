@@ -2,7 +2,7 @@
 .node-logo-hit { cursor: pointer; pointer-events: all; }
 .node-logo-hit > rect:first-child { transition: fill 180ms ease; }
 .node-logo-hit:hover > rect:first-child { fill: #ffffff0b; }
-html[data-theme="light"] .node-logo-hit:hover > rect:first-child { fill: #245a340d; }
+html[data-theme="light"] .node-logo-hit:hover > rect:first-child { fill: rgba(24, 26, 31, 0.055); }
 html[data-theme] .node-collapse circle { fill: var(--p-raised); stroke: var(--p-muted); stroke-opacity: .5; }
 html[data-theme] .node-collapse text { fill: var(--p-secondary); }
 html[data-theme] .node-expand:hover circle, html[data-theme] .node-expand:focus-visible circle { stroke: var(--accent); stroke-width: 1.6; }

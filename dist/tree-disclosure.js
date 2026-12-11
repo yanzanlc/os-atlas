@@ -62,9 +62,9 @@ function descendants(id, graph) {
  * the input systems' order. Unknown IDs, future nodes and self-edges are ignored.
  */
 export function applyDisclosure(systems, baseNodes, {
-  expanded = new Set(), collapsed = new Set(), year = 2026, influence = false, scopeIds
+  expanded = new Set(), collapsed = new Set(), year = 2026, influence = false, scopeIds, index: prebuiltIndex
 } = {}) {
-  const index = createIndex(systems), graph = activeGraph(index, { year, influence, scopeIds });
+  const index = prebuiltIndex || createIndex(systems), graph = activeGraph(index, { year, influence, scopeIds });
   const hidden = new Set();
   for (const id of collapsed) for (const childId of descendants(id, graph)) hidden.add(childId);
 

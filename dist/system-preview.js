@@ -66,6 +66,7 @@ export function createSystemPreview({
     originalDescription = null;
   }
   function hide() {
+    if (card.hidden && !showTimer && !dismissTimer && !pending && !describedNode) return;
     win.clearTimeout(showTimer);
     cancelDismiss();
     showTimer = null;

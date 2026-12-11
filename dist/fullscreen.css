@@ -17,7 +17,7 @@ html[data-atlas-fullscreen] main { width: 100%; max-width: none; height: 100dvh;
 html[data-atlas-fullscreen] .view.active { height: 100%; animation: none; }
 html[data-atlas-fullscreen] :is(.map-shell, .chron-shell) { height: 100%; min-height: 0; border: 0; border-radius: 0; box-shadow: none; }
 html[data-atlas-fullscreen] .map-main { display: flex; flex-direction: column; min-width: 0; min-height: 0; }
-html[data-atlas-fullscreen] :is(.map-toolbar, .branch-toolbar, .branch-context, .era-bar) { flex-shrink: 0; }
+html[data-atlas-fullscreen] :is(.map-toolbar, .branch-toolbar, .branch-context) { flex-shrink: 0; }
 html[data-atlas-fullscreen] .map-main .graph-viewport { flex: 1 1 0; height: auto; min-height: 0; }
 html[data-atlas-fullscreen] .family-sidebar { overflow-y: auto; min-height: 0; }
 html[data-atlas-fullscreen] .chron-heading { display: none; }
@@ -39,7 +39,6 @@ html[data-atlas-fullscreen] .chron-viewport { flex: 1 1 0; height: auto; min-hei
   html[data-atlas-fullscreen] .map-main { flex: 1; }
   html[data-atlas-fullscreen] .branch-toolbar { padding-top: 7px; padding-bottom: 7px; }
   html[data-atlas-fullscreen] .map-toolbar { min-height: 52px; height: 52px; }
-  html[data-atlas-fullscreen] .era-bar { height: 48px; }
 }
 @media(max-height:520px) and (min-width:761px) {
   html[data-atlas-fullscreen] .connection-key { display: none; }

@@ -21,7 +21,7 @@
       meta.name = 'theme-color';
       document.head.appendChild(meta);
     }
-    if (meta) meta.setAttribute('content', current === 'light' ? '#f4f6f3' : '#101315');
+    if (meta) meta.setAttribute('content', current === 'light' ? '#f2f0eb' : '#0a0b0e');
     if (button) {
       var next = current === 'dark' ? 'light' : 'dark';
       var english = root.lang === 'en';
