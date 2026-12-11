@@ -1,0 +1,101 @@
+/* Load after polish.css. The tile stays 24px in both themes and all layouts. */
+.family-icon {
+  --p-family-ink: #a9caba;
+  display: block;
+  flex: 0 0 24px;
+  width: 24px;
+  height: 24px;
+  min-width: 24px;
+  padding: 0;
+  overflow: hidden;
+  box-sizing: border-box;
+  border: 1px solid color-mix(in srgb, var(--p-family-ink) 15%, transparent);
+  border-radius: 7px;
+  background: color-mix(in srgb, var(--p-family-ink) 7%, var(--p-sidebar, #141c1e));
+  color: var(--p-family-ink);
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.35;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  pointer-events: none;
+}
+.family-icon-wash { fill: currentColor; fill-opacity: .09; }
+.family-icon-fill { fill: currentColor; fill-opacity: .18; stroke: none; }
+.family-icon image { stroke: none; }
+.family-icon--all { --p-family-ink: #a6cdb6; }
+.family-icon--early { --p-family-ink: #a8bcc9; }
+.family-icon--unix { --p-family-ink: #d4b88e; }
+.family-icon--bsd { --p-family-ink: #dfa08c; }
+.family-icon--linux { --p-family-ink: #d9b85b; }
+.family-icon--apple { --p-family-ink: #b5a8d7; }
+.family-icon--windows { --p-family-ink: #6ba8d9; }
+.family-icon--mobile { --p-family-ink: #7fbfab; }
+.family-icon--embedded { --p-family-ink: #ceb27e; }
+.family-icon--independent { --p-family-ink: #cba0c0; }
+.family-icon--china { --p-family-ink: #d5a18c; }
+.family-icon--linux,
+.family-icon--apple {
+  background: var(--p-family-logo-plate, #f1f4f1);
+  border-color: #ffffff12;
+}
+
+/* Readable names and counts fit the 240px / 220px family shelf. */
+html[data-theme] .map-shell { grid-template-columns: 240px minmax(0, 1fr); }
+html[data-theme] .family-button[data-family] {
+  display: grid;
+  grid-template-columns: 24px minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 7px;
+  min-width: 0;
+  padding: 8px;
+}
+.family-button .family-name {
+  min-width: 0;
+  overflow: visible;
+  font-size: 14px;
+  line-height: 1.5;
+  text-overflow: clip;
+  white-space: nowrap;
+}
+html[data-theme] .family-button[data-family] small {
+  flex-shrink: 0;
+  margin-left: 0;
+  color: var(--p-dim, #95a79c);
+  font-size: 12px;
+  line-height: 1.5;
+  font-variant-numeric: tabular-nums;
+}
+.family-button.active .family-icon:not(.family-icon--linux):not(.family-icon--apple) {
+  border-color: color-mix(in srgb, var(--p-family-ink) 30%, transparent);
+  background: color-mix(in srgb, var(--p-family-ink) 12%, var(--p-selected, #273b31));
+}
+
+html[data-theme="light"] .family-icon--all { --p-family-ink: #497b60; }
+html[data-theme="light"] .family-icon--early { --p-family-ink: #5c768b; }
+html[data-theme="light"] .family-icon--unix { --p-family-ink: #94703c; }
+html[data-theme="light"] .family-icon--bsd { --p-family-ink: #b36e58; }
+html[data-theme="light"] .family-icon--linux { --p-family-ink: #9d7a23; }
+html[data-theme="light"] .family-icon--apple { --p-family-ink: #8773a8; }
+html[data-theme="light"] .family-icon--windows { --p-family-ink: #3978a8; }
+html[data-theme="light"] .family-icon--mobile { --p-family-ink: #3e8873; }
+html[data-theme="light"] .family-icon--embedded { --p-family-ink: #8f733d; }
+html[data-theme="light"] .family-icon--independent { --p-family-ink: #9e6c94; }
+html[data-theme="light"] .family-icon--china { --p-family-ink: #ad6e57; }
+html[data-theme="light"] :is(.family-icon--linux, .family-icon--apple) { border-color: var(--p-border, #254a3412); }
+
+@media (min-width: 761px) and (max-width: 1250px) {
+  html[data-theme] .map-shell { grid-template-columns: 220px minmax(0, 1fr); }
+}
+
+@media (max-width: 760px) {
+  html[data-theme] .map-shell { display: block; }
+  html[data-theme] .family-button[data-family] {
+    grid-template-columns: 24px auto auto;
+    flex-shrink: 0;
+    gap: 7px;
+    padding: 7px 9px;
+  }
+  .family-button .family-name { font-size: 13px; overflow: visible; text-overflow: clip; }
+  html[data-theme] .family-button[data-family] small { display: none; }
+}

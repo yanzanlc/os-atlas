@@ -1,0 +1,12 @@
+.node-cluster { transform-box: view-box; }
+.node-logo-hit { cursor: help; pointer-events: all; }
+.node-logo-hit > rect:first-child { transition: fill 180ms ease; }
+.node-logo-hit:hover > rect:first-child { fill: #ffffff0b; }
+html[data-theme="light"] .node-logo-hit:hover > rect:first-child { fill: #245a340d; }
+html[data-theme] .node-collapse circle { fill: var(--p-raised); stroke: var(--p-muted); stroke-opacity: .5; }
+html[data-theme] .node-collapse text { fill: var(--p-secondary); }
+html[data-theme] .node-expand:hover circle, html[data-theme] .node-expand:focus-visible circle { stroke: var(--accent); stroke-width: 1.6; }
+.node-expand .disclosure-hit { stroke: none; }
+.edge-ghost, .edge-ghost * { pointer-events: none !important; }
+.node-cluster:has(.node-expand:focus-visible) .node-bg { stroke-opacity: .85; }
+@media (prefers-reduced-motion: reduce) { .node-logo-hit > rect:first-child { transition: none; } }

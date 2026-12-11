@@ -1,0 +1,56 @@
+.system-preview {
+  position: fixed;
+  z-index: 18;
+  width: min(360px, calc(100vw - 24px));
+  max-height: calc(100dvh - 24px);
+  overflow: auto;
+  overscroll-behavior: contain;
+  padding: 20px;
+  color: var(--p-text, #eaf0ed);
+  background: var(--p-raised, #1d2729);
+  border: 1px solid var(--p-border, #ffffff12);
+  border-radius: 17px;
+  box-shadow: 0 15px 55px #00000035, 0 2px 8px #00000012;
+  font-family: var(--sans);
+  line-height: 1.55;
+  text-align: left;
+  pointer-events: auto;
+  scrollbar-width: thin;
+  scrollbar-color: var(--p-muted) transparent;
+}
+.system-preview[hidden] { display: none; }
+html[data-theme="light"] .system-preview { box-shadow: 0 15px 55px #23452c1c, 0 2px 8px #23452c0b; }
+.system-preview-head { display: flex; align-items: flex-start; gap: 13px; padding-right: 17px; }
+.system-preview-logo { display: grid; place-items: center; flex: 0 0 48px; width: 48px; height: 48px; border-radius: 13px; background: var(--p-subtle, #1c2527); color: var(--preview-family-color, var(--accent)); font: 600 19px monospace; }
+.system-preview-logo.logo-light-plate { background: #f1f4ed; }
+.system-preview-logo img { display: block; width: 30px; height: 30px; object-fit: contain; }
+.system-preview-heading { min-width: 0; flex: 1; }
+.system-preview-family { display: block; color: var(--p-muted, #97aaa0); font-size: 10px; letter-spacing: .9px; line-height: 1.6; margin: -2px 0 3px; }
+.system-preview h2 { margin: 0; font-size: 20px; font-weight: 550; line-height: 1.3; letter-spacing: -.4px; overflow-wrap: anywhere; }
+.system-preview-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin: 6px 0 0; color: var(--p-muted, #97aaa0); font-size: 11px; font-variant-numeric: tabular-nums; }
+.system-preview .system-preview-close { position: absolute; right: 11px; top: 11px; display: grid; place-items: center; width: 28px; height: 28px; padding: 0; color: var(--p-muted); border: 0; border-radius: 8px; background: transparent; }
+.system-preview .system-preview-close:hover { color: var(--p-text); background: var(--p-hover); }
+.system-preview-close svg { width: 16px; height: 16px; }
+.system-preview-summary { color: var(--p-secondary, #c0ccc5); font-size: 14px; line-height: 1.8; margin: 17px 0 16px; }
+.system-preview-facts { display: grid; gap: 9px; margin: 0; padding: 14px 0 16px; border-top: 1px solid var(--p-border); }
+.system-preview-facts > div { display: grid; grid-template-columns: 46px minmax(0, 1fr); gap: 10px; align-items: baseline; }
+.system-preview-facts dt { margin: 0; color: var(--p-muted); font-size: 11px; }
+.system-preview-facts dd { margin: 0; color: var(--p-secondary); font-size: 12px; line-height: 1.7; overflow-wrap: anywhere; }
+.system-preview-actions { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 9px; padding-top: 2px; }
+.system-preview-official { display: inline-flex; align-items: center; gap: 4px; min-height: 34px; font-size: 12px; color: var(--accent); border-radius: 7px; }
+.system-preview-official svg { width: 15px; height: 15px; }
+.system-preview-official:hover { color: var(--p-text); }
+.system-preview .system-preview-details { display: inline-flex; align-items: center; justify-content: center; gap: 12px; min-height: 36px; padding: 8px 12px; border: 0; border-radius: 9px; background: var(--p-selected); color: var(--accent); font-size: 12px; font-weight: 500; }
+.system-preview .system-preview-details:hover { background: var(--p-hover); color: var(--p-text); }
+.system-preview-details span { font-size: 15px; }
+.system-preview-unavailable { color: var(--p-muted); font-size: 11px; }
+.system-preview-key-hint { margin: 13px 0 0; color: var(--p-dim); font-size: 10px; line-height: 1.6; }
+html[data-theme="light"] .system-preview-logo:not(.logo-light-plate) { color: color-mix(in srgb, var(--preview-family-color, #39775a) 25%, #23442d); }
+.system-preview :is(button, a):focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+@media (max-width: 480px) {
+  .system-preview { padding: 18px; }
+  .system-preview h2 { font-size: 19px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .system-preview, .system-preview * { animation: none !important; transition: none !important; }
+}
