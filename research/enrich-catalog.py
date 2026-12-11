@@ -240,6 +240,29 @@ correct_name('cat-cmb-dos-commodore-38e3978','CBM DOS [Commodore]','Typo in upst
 correct_name('cat-ms-8-dec-52dd364','MS/8 [DEC]','Duplicate closing bracket in upstream CSV')
 correct_name('cat-cpix-ibm-c03976e','CPIX [IBM]','Malformed bracket spacing in upstream CSV')
 
+# Merge verified external reading sources (Wikipedia EN/ZH, DistroWatch, official docs)
+# and verified live official websites instead of raw upstream CSV line links.
+sources_file=ROOT/'research/catalog-sources.json'
+if sources_file.is_file():
+    ext_sources=json.loads(sources_file.read_text())
+    for sid,entry in ext_sources.items():
+        s=by.get(sid)
+        if not s:continue
+        if entry.get('website') and not s.get('website'):
+            s['website']=entry['website']
+            if entry.get('websiteKind')=='repo':
+                s['websiteLabel']='项目源码仓库';s['en']['websiteLabel']='Project source repository'
+            else:
+                s['websiteLabel']='访问官方网站';s['en']['websiteLabel']='Visit official website'
+        existing_zh={x['url'] for x in s['sources']}
+        existing_en={x['url'] for x in s['en']['sources']}
+        for item in entry.get('zh',[]):
+            if item['url'] not in existing_zh:
+                s['sources'].append(item);existing_zh.add(item['url'])
+        for item in entry.get('en',[]):
+            if item['url'] not in existing_en:
+                s['en']['sources'].append(item);existing_en.add(item['url'])
+
 # A label belonging to a different canonical node is not an ordinary alias.
 base=json.loads((ROOT/'dist/data.json').read_text())['systems']
 def normalize(name):return re.sub(r'[^a-z0-9]','',unicodedata.normalize('NFKD',re.sub(r'\[[^\]]*\]','',name)).lower())

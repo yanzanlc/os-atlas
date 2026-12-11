@@ -1,0 +1,5218 @@
+{
+  "cat-cb-unix-99f4fa4": {
+    "name": "CB UNIX",
+    "year": 1977,
+    "matchedTitle": "CB UNIX",
+    "desc": "Unix variant developed by the Columbus, Ohio branch of Bell Labs",
+    "zh": [
+      {
+        "title": "Wikipedia · CB UNIX",
+        "url": "https://en.wikipedia.org/wiki/CB_UNIX"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · CB UNIX",
+        "url": "https://en.wikipedia.org/wiki/CB_UNIX"
+      }
+    ]
+  },
+  "cat-dmert-4481e5b": {
+    "name": "DMERT",
+    "year": 1978,
+    "matchedTitle": "Multi-Environment Real-Time",
+    "desc": "Unix variant with real-time operating system capabilities",
+    "zh": [
+      {
+        "title": "Wikipedia · Multi-Environment Real-Time",
+        "url": "https://en.wikipedia.org/wiki/Multi-Environment_Real-Time"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · Multi-Environment Real-Time",
+        "url": "https://en.wikipedia.org/wiki/Multi-Environment_Real-Time"
+      }
+    ]
+  },
+  "cat-idris-whitesmiths-5829975": {
+    "name": "Idris [Whitesmiths]",
+    "year": 1979,
+    "matchedTitle": "Idris (operating system)",
+    "desc": "Operating system",
+    "zh": [
+      {
+        "title": "Wikipedia · Idris (operating system)",
+        "url": "https://en.wikipedia.org/wiki/Idris_(operating_system)"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · Idris (operating system)",
+        "url": "https://en.wikipedia.org/wiki/Idris_(operating_system)"
+      }
+    ]
+  },
+  "cat-venix-venturcom-0c9813c": {
+    "name": "Venix [VenturCom]",
+    "year": 1982,
+    "matchedTitle": "Venix",
+    "desc": "Unix operating system for low-end computers",
+    "zh": [
+      {
+        "title": "Wikipedia · Venix",
+        "url": "https://en.wikipedia.org/wiki/Venix"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · Venix",
+        "url": "https://en.wikipedia.org/wiki/Venix"
+      }
+    ]
+  },
+  "cat-amiga-unix-amiga-f219e08": {
+    "name": "Amiga Unix [Amiga]",
+    "year": 1990,
+    "matchedTitle": "Amiga Unix",
+    "desc": "Operating system",
+    "zh": [
+      {
+        "title": "Wikipedia · Amiga Unix",
+        "url": "https://en.wikipedia.org/wiki/Amiga_Unix"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · Amiga Unix",
+        "url": "https://en.wikipedia.org/wiki/Amiga_Unix"
+      }
+    ],
+    "website": "https://amigaux.org/",
+    "websiteKind": "website"
+  },
+  "cat-cosix-cs-s-fd8650c": {
+    "name": "COSIX [CS&S]",
+    "year": 1989,
+    "matchedTitle": "COSIX",
+    "desc": "Operating system",
+    "zh": [
+      {
+        "title": "维基百科 · COSIX",
+        "url": "https://zh.wikipedia.org/wiki/COSIX"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · COSIX",
+        "url": "https://en.wikipedia.org/wiki/COSIX"
+      }
+    ]
+  },
+  "cat-dc-osx-pyramid-acf3cfa": {
+    "name": "DC/OSx [Pyramid]",
+    "year": 1983,
+    "matchedTitle": "DC/OSx",
+    "desc": "Operating system",
+    "zh": [
+      {
+        "title": "Wikipedia · DC/OSx",
+        "url": "https://en.wikipedia.org/wiki/DC/OSx"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · DC/OSx",
+        "url": "https://en.wikipedia.org/wiki/DC/OSx"
+      }
+    ]
+  },
+  "cat-dg-ux-data-general-7643a37": {
+    "name": "DG/UX [Data General]",
+    "year": 1985,
+    "matchedTitle": "DG/UX",
+    "desc": "Operating system",
+    "zh": [
+      {
+        "title": "Wikipedia · DG/UX",
+        "url": "https://en.wikipedia.org/wiki/DG/UX"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · DG/UX",
+        "url": "https://en.wikipedia.org/wiki/DG/UX"
+      }
+    ]
+  },
+  "cat-mosix-f7e795a": {
+    "name": "MOSIX",
+    "year": 1987,
+    "matchedTitle": "MOSIX",
+    "desc": "Distributed operating system",
+    "zh": [
+      {
+        "title": "Wikipedia · MOSIX",
+        "url": "https://en.wikipedia.org/wiki/MOSIX"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · MOSIX",
+        "url": "https://en.wikipedia.org/wiki/MOSIX"
+      }
+    ],
+    "website": "https://mosix.cs.huji.ac.il/index.html",
+    "websiteKind": "website"
+  },
+  "cat-super-ux-nec-7831175": {
+    "name": "SUPER-UX [NEC]",
+    "year": 1989,
+    "matchedTitle": "SUPER-UX",
+    "desc": "Operating system",
+    "zh": [
+      {
+        "title": "Wikipedia · SUPER-UX",
+        "url": "https://en.wikipedia.org/wiki/SUPER-UX"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · SUPER-UX",
+        "url": "https://en.wikipedia.org/wiki/SUPER-UX"
+      }
+    ]
+  },
+  "cat-unix-ns-ncr-d1a1bee": {
+    "name": "Unix/NS [NCR]",
+    "year": 1992,
+    "matchedTitle": "Unix/NS",
+    "desc": "Operating system",
+    "zh": [
+      {
+        "title": "Wikipedia · Unix/NS",
+        "url": "https://en.wikipedia.org/wiki/Unix/NS"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · Unix/NS",
+        "url": "https://en.wikipedia.org/wiki/Unix/NS"
+      }
+    ]
+  },
+  "cat-uts-amdahl-bf6c42d": {
+    "name": "UTS [Amdahl]",
+    "year": 1981,
+    "matchedTitle": "Amdahl UTS",
+    "desc": "Operating system",
+    "zh": [
+      {
+        "title": "Wikipedia · Amdahl UTS",
+        "url": "https://en.wikipedia.org/wiki/Amdahl_UTS"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · Amdahl UTS",
+        "url": "https://en.wikipedia.org/wiki/Amdahl_UTS"
+      }
+    ]
+  },
+  "cat-uxp-ds-fujitsu-e60962b": {
+    "name": "UXP/DS [Fujitsu]",
+    "year": 1991,
+    "matchedTitle": "UXP/DS",
+    "desc": "Operating system",
+    "zh": [
+      {
+        "title": "Wikipedia · UXP/DS",
+        "url": "https://en.wikipedia.org/wiki/UXP/DS"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · UXP/DS",
+        "url": "https://en.wikipedia.org/wiki/UXP/DS"
+      }
+    ]
+  },
+  "cat-belenix-9e94a30": {
+    "name": "BeleniX",
+    "year": 2005,
+    "matchedTitle": "BeleniX",
+    "desc": "Operating system",
+    "zh": [
+      {
+        "title": "Wikipedia · BeleniX",
+        "url": "https://en.wikipedia.org/wiki/BeleniX"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · BeleniX",
+        "url": "https://en.wikipedia.org/wiki/BeleniX"
+      }
+    ]
+  },
+  "cat-illumian-b901b84": {
+    "name": "Illumian",
+    "year": 2012,
+    "matchedTitle": "Nexenta OS",
+    "desc": "Discontinued computer operating system",
+    "zh": [
+      {
+        "title": "维基百科 · Nexenta OS",
+        "url": "https://zh.wikipedia.org/wiki/Nexenta_OS"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · Nexenta OS",
+        "url": "https://en.wikipedia.org/wiki/Nexenta_OS"
+      }
+    ]
+  },
+  "cat-nexenta-os-f6e38e2": {
+    "name": "Nexenta OS",
+    "year": 2005,
+    "matchedTitle": "Nexenta OS",
+    "desc": "Discontinued computer operating system",
+    "zh": [
+      {
+        "title": "维基百科 · Nexenta OS",
+        "url": "https://zh.wikipedia.org/wiki/Nexenta_OS"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · Nexenta OS",
+        "url": "https://en.wikipedia.org/wiki/Nexenta_OS"
+      }
+    ]
+  },
+  "cat-nexentastor-820c6ee": {
+    "name": "NexentaStor",
+    "year": 2007,
+    "matchedTitle": "NexentaStor",
+    "desc": "Operating system",
+    "zh": [
+      {
+        "title": "Wikipedia · NexentaStor",
+        "url": "https://en.wikipedia.org/wiki/NexentaStor"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · NexentaStor",
+        "url": "https://en.wikipedia.org/wiki/NexentaStor"
+      }
+    ],
+    "website": "https://nexenta.com/",
+    "websiteKind": "website"
+  },
+  "cat-smartos-50c3d43": {
+    "name": "SmartOS",
+    "year": 2010,
+    "matchedTitle": "SmartOS",
+    "desc": "Operating system",
+    "zh": [
+      {
+        "title": "维基百科 · SmartOS",
+        "url": "https://zh.wikipedia.org/wiki/SmartOS"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · SmartOS",
+        "url": "https://en.wikipedia.org/wiki/SmartOS"
+      }
+    ],
+    "website": "https://tritoncloud.io/smartos",
+    "websiteKind": "website"
+  },
+  "cat-trusted-solaris-sun-2fb7467": {
+    "name": "Trusted Solaris [Sun]",
+    "year": 1995,
+    "matchedTitle": "Trusted Solaris",
+    "desc": "Security-evaluated version of Solaris operating systems",
+    "zh": [
+      {
+        "title": "Wikipedia · Trusted Solaris",
+        "url": "https://en.wikipedia.org/wiki/Trusted_Solaris"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · Trusted Solaris",
+        "url": "https://en.wikipedia.org/wiki/Trusted_Solaris"
+      }
+    ]
+  },
+  "cat-bitrig-2eb12cd": {
+    "name": "Bitrig",
+    "year": 2014,
+    "matchedTitle": "Bitrig",
+    "desc": "Operating system",
+    "zh": [
+      {
+        "title": "Wikipedia · Bitrig",
+        "url": "https://en.wikipedia.org/wiki/Bitrig"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · Bitrig",
+        "url": "https://en.wikipedia.org/wiki/Bitrig"
+      }
+    ]
+  },
+  "cat-bsd-os-27af3fd": {
+    "name": "BSD/OS",
+    "year": 1995,
+    "matchedTitle": "BSD/OS",
+    "desc": "Unix-like operating system",
+    "zh": [
+      {
+        "title": "Wikipedia · BSD/OS",
+        "url": "https://en.wikipedia.org/wiki/BSD/OS"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · BSD/OS",
+        "url": "https://en.wikipedia.org/wiki/BSD/OS"
+      }
+    ]
+  },
+  "cat-demos-9ccb360": {
+    "name": "DEMOS",
+    "year": 1982,
+    "matchedTitle": "DEMOS",
+    "desc": "Unix-like operating system from the Soviet era",
+    "zh": [
+      {
+        "title": "Wikipedia · DEMOS",
+        "url": "https://en.wikipedia.org/wiki/DEMOS"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · DEMOS",
+        "url": "https://en.wikipedia.org/wiki/DEMOS"
+      }
+    ]
+  },
+  "cat-desktopbsd-a66e47c": {
+    "name": "DesktopBSD",
+    "year": 2003,
+    "matchedTitle": "DesktopBSD",
+    "desc": "Unix-derived operating system",
+    "zh": [
+      {
+        "title": "维基百科 · DesktopBSD",
+        "url": "https://zh.wikipedia.org/wiki/DesktopBSD"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · DesktopBSD",
+        "url": "https://en.wikipedia.org/wiki/DesktopBSD"
+      }
+    ]
+  },
+  "cat-dynix-sequent-computer-systems-7080b8a": {
+    "name": "Dynix [Sequent Computer Systems]",
+    "year": 1984,
+    "matchedTitle": "DYNIX",
+    "desc": "Operating system",
+    "zh": [
+      {
+        "title": "Wikipedia · DYNIX",
+        "url": "https://en.wikipedia.org/wiki/DYNIX"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · DYNIX",
+        "url": "https://en.wikipedia.org/wiki/DYNIX"
+      }
+    ]
+  },
+  "cat-dynix-ptx-ac3a0e4": {
+    "name": "Dynix/ptx",
+    "year": 1993,
+    "matchedTitle": "DYNIX",
+    "desc": "Operating system",
+    "zh": [
+      {
+        "title": "Wikipedia · DYNIX",
+        "url": "https://en.wikipedia.org/wiki/DYNIX"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · DYNIX",
+        "url": "https://en.wikipedia.org/wiki/DYNIX"
+      }
+    ]
+  },
+  "cat-junos-juniper-bf9e396": {
+    "name": "JunOS [Juniper]",
+    "year": 1998,
+    "matchedTitle": "Junos OS",
+    "desc": "Real-time operating system (RTOS) software",
+    "zh": [
+      {
+        "title": "Wikipedia · Junos OS",
+        "url": "https://en.wikipedia.org/wiki/Junos_OS"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · Junos OS",
+        "url": "https://en.wikipedia.org/wiki/Junos_OS"
+      }
+    ]
+  },
+  "cat-kylin-cd856a6": {
+    "name": "Kylin",
+    "year": 2001,
+    "matchedTitle": "Kylin (operating system)",
+    "desc": "Chinese computer operating system",
+    "zh": [
+      {
+        "title": "维基百科 · 银河麒麟",
+        "url": "https://zh.wikipedia.org/wiki/%E9%93%B6%E6%B2%B3%E9%BA%92%E9%BA%9F"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · Kylin (operating system)",
+        "url": "https://en.wikipedia.org/wiki/Kylin_(operating_system)"
+      }
+    ],
+    "website": "https://www.kylinos.cn",
+    "websiteKind": "website"
+  },
+  "cat-midnightbsd-c8d6d4f": {
+    "name": "MidnightBSD",
+    "year": 2007,
+    "matchedTitle": "MidnightBSD",
+    "desc": "Operating system",
+    "zh": [
+      {
+        "title": "维基百科 · MidnightBSD",
+        "url": "https://zh.wikipedia.org/wiki/MidnightBSD"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · MidnightBSD",
+        "url": "https://en.wikipedia.org/wiki/MidnightBSD"
+      }
+    ],
+    "website": "http://www.midnightbsd.org/",
+    "websiteKind": "website"
+  },
+  "cat-miros-22ca105": {
+    "name": "MirOS",
+    "year": 2002,
+    "matchedTitle": "MirOS BSD",
+    "desc": "Operating system",
+    "zh": [
+      {
+        "title": "Wikipedia · MirOS BSD",
+        "url": "https://en.wikipedia.org/wiki/MirOS_BSD"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · MirOS BSD",
+        "url": "https://en.wikipedia.org/wiki/MirOS_BSD"
+      }
+    ],
+    "website": "http://www.mirbsd.org/",
+    "websiteKind": "website"
+  },
+  "cat-more-bsd-mt-xinu-2d533b7": {
+    "name": "more/BSD [mt Xinu]",
+    "year": 1983,
+    "matchedTitle": "Mt Xinu",
+    "desc": "Software company founded in 1983",
+    "zh": [
+      {
+        "title": "Wikipedia · Mt Xinu",
+        "url": "https://en.wikipedia.org/wiki/Mt_Xinu"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · Mt Xinu",
+        "url": "https://en.wikipedia.org/wiki/Mt_Xinu"
+      }
+    ]
+  },
+  "cat-picobsd-c4d1069": {
+    "name": "PicoBSD",
+    "year": 1998,
+    "matchedTitle": "PicoBSD",
+    "desc": "Operative system",
+    "zh": [
+      {
+        "title": "Wikipedia · PicoBSD",
+        "url": "https://en.wikipedia.org/wiki/PicoBSD"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · PicoBSD",
+        "url": "https://en.wikipedia.org/wiki/PicoBSD"
+      }
+    ]
+  },
+  "cat-lites-044fe43": {
+    "name": "Lites",
+    "year": 1994,
+    "matchedTitle": "Lites",
+    "desc": "Discontinued Unix-like operating system",
+    "zh": [
+      {
+        "title": "Wikipedia · Lites",
+        "url": "https://en.wikipedia.org/wiki/Lites"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · Lites",
+        "url": "https://en.wikipedia.org/wiki/Lites"
+      }
+    ]
+  },
+  "cat-mach386-mt-xinu-1abd9a3": {
+    "name": "Mach386 [mt Xinu]",
+    "year": 1992,
+    "matchedTitle": "Mt Xinu",
+    "desc": "Software company founded in 1983",
+    "zh": [
+      {
+        "title": "Wikipedia · Mt Xinu",
+        "url": "https://en.wikipedia.org/wiki/Mt_Xinu"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · Mt Xinu",
+        "url": "https://en.wikipedia.org/wiki/Mt_Xinu"
+      }
+    ]
+  },
+  "cat-machten-tenon-59d768d": {
+    "name": "MachTen [Tenon]",
+    "year": 1991,
+    "matchedTitle": "MachTen",
+    "desc": "Unix-like operating system",
+    "zh": [
+      {
+        "title": "Wikipedia · MachTen",
+        "url": "https://en.wikipedia.org/wiki/MachTen"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · MachTen",
+        "url": "https://en.wikipedia.org/wiki/MachTen"
+      }
+    ],
+    "website": "http://www.tenon.com/products/machten",
+    "websiteKind": "website"
+  },
+  "cat-macmach-bc48dd6": {
+    "name": "MacMach",
+    "year": 1992,
+    "matchedTitle": "MacMach",
+    "desc": "Computer operating system",
+    "zh": [
+      {
+        "title": "Wikipedia · MacMach",
+        "url": "https://en.wikipedia.org/wiki/MacMach"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · MacMach",
+        "url": "https://en.wikipedia.org/wiki/MacMach"
+      }
+    ]
+  },
+  "cat-workplace-os-6c6093b": {
+    "name": "Workplace OS",
+    "year": 1991,
+    "matchedTitle": "Workplace OS",
+    "desc": "Defunct 1990s operating system",
+    "zh": [
+      {
+        "title": "Wikipedia · Workplace OS",
+        "url": "https://en.wikipedia.org/wiki/Workplace_OS"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · Workplace OS",
+        "url": "https://en.wikipedia.org/wiki/Workplace_OS"
+      }
+    ]
+  },
+  "cat-mklinux-cceae3a": {
+    "name": "MkLinux",
+    "year": 1996,
+    "matchedTitle": "MkLinux",
+    "desc": "Computer operating system",
+    "zh": [
+      {
+        "title": "Wikipedia · MkLinux",
+        "url": "https://en.wikipedia.org/wiki/MkLinux"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · MkLinux",
+        "url": "https://en.wikipedia.org/wiki/MkLinux"
+      }
+    ],
+    "website": "http://mklinux.org/",
+    "websiteKind": "website"
+  },
+  "cat-bridgeos-apple-4dad9fc": {
+    "name": "bridgeOS [Apple]",
+    "year": 2016,
+    "matchedTitle": "BridgeOS",
+    "desc": "Embedded operating system by Apple",
+    "zh": [
+      {
+        "title": "维基百科 · BridgeOS",
+        "url": "https://zh.wikipedia.org/wiki/BridgeOS"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · BridgeOS",
+        "url": "https://en.wikipedia.org/wiki/BridgeOS"
+      }
+    ]
+  },
+  "cat-ews-ux-nec-7697f45": {
+    "name": "EWS-UX [NEC]",
+    "year": 1986,
+    "matchedTitle": "EWS-UX",
+    "desc": "Unix operating system",
+    "zh": [
+      {
+        "title": "Wikipedia · EWS-UX",
+        "url": "https://en.wikipedia.org/wiki/EWS-UX"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · EWS-UX",
+        "url": "https://en.wikipedia.org/wiki/EWS-UX"
+      }
+    ]
+  },
+  "cat-blackberry-10-blackberry-d3b86f2": {
+    "name": "BlackBerry 10 [BlackBerry]",
+    "year": 2013,
+    "matchedTitle": "BlackBerry 10",
+    "desc": "Proprietary mobile operating system",
+    "zh": [
+      {
+        "title": "维基百科 · BlackBerry 10",
+        "url": "https://zh.wikipedia.org/wiki/BlackBerry_10"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · BlackBerry 10",
+        "url": "https://en.wikipedia.org/wiki/BlackBerry_10"
+      }
+    ]
+  },
+  "cat-ios-xr-cisco-9025191": {
+    "name": "IOS-XR [Cisco]",
+    "year": 2004,
+    "matchedTitle": "Cisco IOS XR",
+    "desc": "Operating system",
+    "zh": [
+      {
+        "title": "Wikipedia · Cisco IOS XR",
+        "url": "https://en.wikipedia.org/wiki/Cisco_IOS_XR"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · Cisco IOS XR",
+        "url": "https://en.wikipedia.org/wiki/Cisco_IOS_XR"
+      }
+    ]
+  },
+  "cat-coherent-mwc-fa9eee7": {
+    "name": "Coherent [MWC]",
+    "year": 1980,
+    "matchedTitle": "Coherent (operating system)",
+    "desc": "Unix operating system clone",
+    "zh": [
+      {
+        "title": "Wikipedia · Coherent (operating system)",
+        "url": "https://en.wikipedia.org/wiki/Coherent_(operating_system)"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · Coherent (operating system)",
+        "url": "https://en.wikipedia.org/wiki/Coherent_(operating_system)"
+      }
+    ]
+  },
+  "cat-data-ontap-netapp-835fa51": {
+    "name": "Data ONTAP [NetApp]",
+    "year": 1992,
+    "matchedTitle": "ONTAP",
+    "desc": "Storage operating system",
+    "zh": [
+      {
+        "title": "Wikipedia · ONTAP",
+        "url": "https://en.wikipedia.org/wiki/ONTAP"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · ONTAP",
+        "url": "https://en.wikipedia.org/wiki/ONTAP"
+      }
+    ]
+  },
+  "cat-dnix-dataindustrier-69dbeb2": {
+    "name": "DNIX [Dataindustrier]",
+    "year": 1983,
+    "matchedTitle": "DNIX",
+    "desc": "Real-time operating system",
+    "zh": [
+      {
+        "title": "Wikipedia · DNIX",
+        "url": "https://en.wikipedia.org/wiki/DNIX"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · DNIX",
+        "url": "https://en.wikipedia.org/wiki/DNIX"
+      }
+    ]
+  },
+  "cat-fiwixos-c9b76a8": {
+    "name": "FiwixOS",
+    "year": 2018,
+    "matchedTitle": "Fiwix",
+    "desc": "Operating system",
+    "zh": [
+      {
+        "title": "维基百科 · Fiwix",
+        "url": "https://zh.wikipedia.org/wiki/Fiwix"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · Fiwix",
+        "url": "https://en.wikipedia.org/wiki/Fiwix"
+      }
+    ],
+    "website": "https://www.fiwix.org/",
+    "websiteKind": "website"
+  },
+  "cat-gno-me-procyon-23bd089": {
+    "name": "GNO/ME [Procyon]",
+    "year": 1991,
+    "matchedTitle": "GNO/ME",
+    "desc": "Operating system",
+    "zh": [
+      {
+        "title": "Wikipedia · GNO/ME",
+        "url": "https://en.wikipedia.org/wiki/GNO/ME"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · GNO/ME",
+        "url": "https://en.wikipedia.org/wiki/GNO/ME"
+      }
+    ],
+    "website": "https://www.gno.org/gno/",
+    "websiteKind": "website"
+  },
+  "cat-helios-perihelion-f5088b2": {
+    "name": "HeliOS [Perihelion]",
+    "year": 1986,
+    "matchedTitle": "Helios (operating system)",
+    "desc": "Computer operating system",
+    "zh": [
+      {
+        "title": "Wikipedia · Helios (operating system)",
+        "url": "https://en.wikipedia.org/wiki/Helios_(operating_system)"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · Helios (operating system)",
+        "url": "https://en.wikipedia.org/wiki/Helios_(operating_system)"
+      }
+    ]
+  },
+  "cat-lynxos-8b9d347": {
+    "name": "LynxOS",
+    "year": 1986,
+    "matchedTitle": "LynxOS",
+    "desc": "Real-time operating system",
+    "zh": [
+      {
+        "title": "维基百科 · LynxOS",
+        "url": "https://zh.wikipedia.org/wiki/LynxOS"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · LynxOS",
+        "url": "https://en.wikipedia.org/wiki/LynxOS"
+      }
+    ],
+    "website": "https://www.lynx.com/products/lynxos-178-do-178c-certified-posix-rtos",
+    "websiteKind": "website"
+  },
+  "cat-pintos-2670bee": {
+    "name": "Pintos",
+    "year": 2004,
+    "matchedTitle": "Pintos (operating system)",
+    "desc": "Simple instructional operating system",
+    "zh": [
+      {
+        "title": "Wikipedia · Pintos (operating system)",
+        "url": "https://en.wikipedia.org/wiki/Pintos_(operating_system)"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · Pintos (operating system)",
+        "url": "https://en.wikipedia.org/wiki/Pintos_(operating_system)"
+      }
+    ]
+  },
+  "cat-plurix-229ff1c": {
+    "name": "Plurix",
+    "year": 1982,
+    "matchedTitle": "Plurix",
+    "desc": "Operating system",
+    "zh": [
+      {
+        "title": "Wikipedia · Plurix",
+        "url": "https://en.wikipedia.org/wiki/Plurix"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · Plurix",
+        "url": "https://en.wikipedia.org/wiki/Plurix"
+      }
+    ]
+  },
+  "cat-sox-cobra-tecnologia-646e81c": {
+    "name": "SOX [Cobra Tecnologia]",
+    "year": 1989,
+    "matchedTitle": "SOX (operating system)",
+    "desc": "Brazilian UNIX clone",
+    "zh": [
+      {
+        "title": "Wikipedia · SOX (operating system)",
+        "url": "https://en.wikipedia.org/wiki/SOX_(operating_system)"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · SOX (operating system)",
+        "url": "https://en.wikipedia.org/wiki/SOX_(operating_system)"
+      }
+    ]
+  },
+  "cat-sprite-9279cc6": {
+    "name": "Sprite",
+    "year": 1985,
+    "matchedTitle": "Sprite (operating system)",
+    "desc": "Operating system",
+    "zh": [
+      {
+        "title": "Wikipedia · Sprite (operating system)",
+        "url": "https://en.wikipedia.org/wiki/Sprite_(operating_system)"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · Sprite (operating system)",
+        "url": "https://en.wikipedia.org/wiki/Sprite_(operating_system)"
+      }
+    ]
+  },
+  "cat-tinix-6529a91": {
+    "name": "Tinix",
+    "year": 2006,
+    "matchedTitle": "Tinix",
+    "desc": "Operating system",
+    "zh": [
+      {
+        "title": "Wikipedia · Tinix",
+        "url": "https://en.wikipedia.org/wiki/Tinix"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · Tinix",
+        "url": "https://en.wikipedia.org/wiki/Tinix"
+      }
+    ]
+  },
+  "cat-toaruos-1556dbb": {
+    "name": "ToaruOS",
+    "year": 2011,
+    "matchedTitle": "ToaruOS",
+    "desc": "Independently-developed hobby operating system",
+    "zh": [
+      {
+        "title": "Wikipedia · ToaruOS",
+        "url": "https://en.wikipedia.org/wiki/ToaruOS"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · ToaruOS",
+        "url": "https://en.wikipedia.org/wiki/ToaruOS"
+      }
+    ],
+    "website": "https://toaruos.org/",
+    "websiteKind": "website"
+  },
+  "cat-tunis-575fce1": {
+    "name": "TUNIS",
+    "year": 1981,
+    "matchedTitle": "TUNIS",
+    "desc": "Unix-like operating system, developed at the University of Toronto in the early 1980s",
+    "zh": [
+      {
+        "title": "Wikipedia · TUNIS",
+        "url": "https://en.wikipedia.org/wiki/TUNIS"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · TUNIS",
+        "url": "https://en.wikipedia.org/wiki/TUNIS"
+      }
+    ]
+  },
+  "cat-unos-charles-river-data-systems-30a7e10": {
+    "name": "UNOS [Charles River Data Systems]",
+    "year": 1981,
+    "matchedTitle": "UNOS (operating system)",
+    "desc": "Real-time operating system",
+    "zh": [
+      {
+        "title": "Wikipedia · UNOS (operating system)",
+        "url": "https://en.wikipedia.org/wiki/UNOS_(operating_system)"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · UNOS (operating system)",
+        "url": "https://en.wikipedia.org/wiki/UNOS_(operating_system)"
+      }
+    ]
+  },
+  "cat-xv6-3696725": {
+    "name": "xv6",
+    "year": 2006,
+    "matchedTitle": "Xv6",
+    "desc": "Modern reimplementation of Sixth Edition Unix",
+    "zh": [
+      {
+        "title": "维基百科 · Xv6",
+        "url": "https://zh.wikipedia.org/wiki/Xv6"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · Xv6",
+        "url": "https://en.wikipedia.org/wiki/Xv6"
+      }
+    ],
+    "website": "https://pdos.csail.mit.edu/6.1810/2026/xv6.html",
+    "websiteKind": "website"
+  },
+  "cat-meikos-meiko-scientific-0f9662d": {
+    "name": "MeikOS [Meiko Scientific]",
+    "year": 1987,
+    "matchedTitle": "Meiko Scientific",
+    "desc": "Operating system",
+    "zh": [
+      {
+        "title": "Wikipedia · Meiko Scientific",
+        "url": "https://en.wikipedia.org/wiki/Meiko_Scientific"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · Meiko Scientific",
+        "url": "https://en.wikipedia.org/wiki/Meiko_Scientific"
+      }
+    ]
+  },
+  "cat-os-9000-microware-bcdb943": {
+    "name": "OS-9000 [Microware]",
+    "year": 1993,
+    "matchedTitle": "OS-9",
+    "desc": "Real-time operating system",
+    "zh": [
+      {
+        "title": "Wikipedia · OS-9",
+        "url": "https://en.wikipedia.org/wiki/OS-9"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · OS-9",
+        "url": "https://en.wikipedia.org/wiki/OS-9"
+      }
+    ],
+    "website": "https://www.microware.com",
+    "websiteKind": "website"
+  },
+  "cat-inferno-e8e4c17": {
+    "name": "Inferno",
+    "year": 1996,
+    "matchedTitle": "Inferno (operating system)",
+    "desc": "Distributed operating system",
+    "zh": [
+      {
+        "title": "维基百科 · Inferno (作業系統)",
+        "url": "https://zh.wikipedia.org/wiki/Inferno_%28%E4%BD%9C%E6%A5%AD%E7%B3%BB%E7%B5%B1%29"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · Inferno (operating system)",
+        "url": "https://en.wikipedia.org/wiki/Inferno_(operating_system)"
+      }
+    ]
+  },
+  "cat-googlebook-os-google-a8bc325": {
+    "name": "Googlebook OS [Google]",
+    "year": 2026,
+    "matchedTitle": "Googlebook OS",
+    "desc": "Android-based operating system developed by Google",
+    "zh": [
+      {
+        "title": "维基百科 · Googlebook OS",
+        "url": "https://zh.wikipedia.org/wiki/Googlebook_OS"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · Googlebook OS",
+        "url": "https://en.wikipedia.org/wiki/Googlebook_OS"
+      }
+    ],
+    "website": "https://googlebook.google/",
+    "websiteKind": "website"
+  },
+  "cat-caldera-openlinux-7bd830e": {
+    "name": "Caldera OpenLinux",
+    "year": 1997,
+    "matchedTitle": "Caldera OpenLinux",
+    "desc": "Linux distribution of the late 1990s and early 2000s",
+    "zh": [
+      {
+        "title": "Wikipedia · Caldera OpenLinux",
+        "url": "https://en.wikipedia.org/wiki/Caldera_OpenLinux"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · Caldera OpenLinux",
+        "url": "https://en.wikipedia.org/wiki/Caldera_OpenLinux"
+      }
+    ]
+  },
+  "cat-calyxos-ce9c169": {
+    "name": "CalyxOS",
+    "year": 2020,
+    "matchedTitle": "CalyxOS",
+    "desc": "Free and open-source privacy-focused operating system based on Android",
+    "zh": [
+      {
+        "title": "维基百科 · CalyxOS",
+        "url": "https://zh.wikipedia.org/wiki/CalyxOS"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · CalyxOS",
+        "url": "https://en.wikipedia.org/wiki/CalyxOS"
+      }
+    ],
+    "website": "https://calyxos.org/",
+    "websiteKind": "website"
+  },
+  "cat-clear-linux-intel-d0d85d3": {
+    "name": "Clear Linux [Intel]",
+    "year": 2015,
+    "matchedTitle": "Clear Linux OS",
+    "desc": "Linux distribution by Intel",
+    "zh": [
+      {
+        "title": "维基百科 · Clear Linux OS",
+        "url": "https://zh.wikipedia.org/wiki/Clear_Linux_OS"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · Clear Linux OS",
+        "url": "https://en.wikipedia.org/wiki/Clear_Linux_OS"
+      }
+    ]
+  },
+  "cat-copperheados-eb33bf4": {
+    "name": "CopperheadOS",
+    "year": 2015,
+    "matchedTitle": "CopperheadOS",
+    "desc": "Mobile operating system focused on privacy and security",
+    "zh": [
+      {
+        "title": "维基百科 · CopperheadOS",
+        "url": "https://zh.wikipedia.org/wiki/CopperheadOS"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · CopperheadOS",
+        "url": "https://en.wikipedia.org/wiki/CopperheadOS"
+      }
+    ],
+    "website": "https://copperhead.co/android",
+    "websiteKind": "website"
+  },
+  "cat-divestos-fc306c5": {
+    "name": "DivestOS",
+    "year": 2014,
+    "matchedTitle": "DivestOS",
+    "desc": "Discontinued, open source, Android operating system",
+    "zh": [
+      {
+        "title": "Wikipedia · DivestOS",
+        "url": "https://en.wikipedia.org/wiki/DivestOS"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · DivestOS",
+        "url": "https://en.wikipedia.org/wiki/DivestOS"
+      }
+    ]
+  },
+  "cat-euleros-huawei-d94d013": {
+    "name": "EulerOS [Huawei]",
+    "year": 2021,
+    "matchedTitle": "EulerOS",
+    "desc": "Commercial Linux distribution",
+    "zh": [
+      {
+        "title": "维基百科 · EulerOS",
+        "url": "https://zh.wikipedia.org/wiki/EulerOS"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · EulerOS",
+        "url": "https://en.wikipedia.org/wiki/EulerOS"
+      }
+    ],
+    "website": "https://developer.huaweicloud.com/intl/en-us/euleros/index.html",
+    "websiteKind": "website"
+  },
+  "cat-fabric-os-linux-based-brocade-00dacda": {
+    "name": "Fabric OS (Linux-based) [Brocade]",
+    "year": 2002,
+    "matchedTitle": "Fabric OS",
+    "desc": "Operating system",
+    "zh": [
+      {
+        "title": "Wikipedia · Fabric OS",
+        "url": "https://en.wikipedia.org/wiki/Fabric_OS"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · Fabric OS",
+        "url": "https://en.wikipedia.org/wiki/Fabric_OS"
+      }
+    ]
+  },
+  "cat-fire-os-amazon-77cd1e0": {
+    "name": "Fire OS [Amazon]",
+    "year": 2011,
+    "matchedTitle": "Fire OS",
+    "desc": "Android-based operating system for Amazon devices",
+    "zh": [
+      {
+        "title": "维基百科 · Fire OS",
+        "url": "https://zh.wikipedia.org/wiki/Fire_OS"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · Fire OS",
+        "url": "https://en.wikipedia.org/wiki/Fire_OS"
+      }
+    ],
+    "website": "https://developer.amazon.com/apps-and-games/devices",
+    "websiteKind": "website"
+  },
+  "cat-firefox-os-mozilla-e0c16b1": {
+    "name": "Firefox OS [Mozilla]",
+    "year": 2013,
+    "matchedTitle": "Firefox OS",
+    "desc": "Mobile operating system by Mozilla (2014–2018)",
+    "zh": [
+      {
+        "title": "维基百科 · Firefox OS",
+        "url": "https://zh.wikipedia.org/wiki/Firefox_OS"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · Firefox OS",
+        "url": "https://en.wikipedia.org/wiki/Firefox_OS"
+      }
+    ],
+    "website": "https://support.mozilla.org/products/firefox-os",
+    "websiteKind": "website"
+  },
+  "cat-goboliux-19596b3": {
+    "name": "GoboLinux",
+    "year": 2003,
+    "matchedTitle": "GoboLinux",
+    "desc": "Linux distribution",
+    "zh": [
+      {
+        "title": "维基百科 · GoboLinux",
+        "url": "https://zh.wikipedia.org/wiki/GoboLinux"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · GoboLinux",
+        "url": "https://en.wikipedia.org/wiki/GoboLinux"
+      }
+    ],
+    "website": "https://gobolinux.org/",
+    "websiteKind": "website"
+  },
+  "cat-kaios-kaios-technologies-51a745f": {
+    "name": "KaiOS [KaiOS Technologies]",
+    "year": 2017,
+    "matchedTitle": "KaiOS",
+    "desc": "Mobile operating system designed for feature phones",
+    "zh": [
+      {
+        "title": "维基百科 · KaiOS",
+        "url": "https://zh.wikipedia.org/wiki/KaiOS"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · KaiOS",
+        "url": "https://en.wikipedia.org/wiki/KaiOS"
+      }
+    ],
+    "website": "https://kaiostech.com/",
+    "websiteKind": "website"
+  },
+  "cat-linux-8086-47bb547": {
+    "name": "Linux-8086",
+    "year": 1995,
+    "matchedTitle": "Embeddable Linux Kernel Subset",
+    "desc": "Operating system",
+    "zh": [
+      {
+        "title": "Wikipedia · Embeddable Linux Kernel Subset",
+        "url": "https://en.wikipedia.org/wiki/Embeddable_Linux_Kernel_Subset"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · Embeddable Linux Kernel Subset",
+        "url": "https://en.wikipedia.org/wiki/Embeddable_Linux_Kernel_Subset"
+      }
+    ],
+    "website": "https://github.com/ghaerr/elks/wiki",
+    "websiteKind": "website"
+  },
+  "cat-linux-libre-0942273": {
+    "name": "Linux-libre",
+    "year": 2008,
+    "matchedTitle": "Linux-libre",
+    "desc": "Version of the Linux kernel without proprietary code",
+    "zh": [
+      {
+        "title": "维基百科 · Linux-libre",
+        "url": "https://zh.wikipedia.org/wiki/Linux-libre"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · Linux-libre",
+        "url": "https://en.wikipedia.org/wiki/Linux-libre"
+      }
+    ],
+    "website": "https://www.fsfla.org/ikiwiki/selibre/linux-libre/",
+    "websiteKind": "website"
+  },
+  "cat-openwrt-b43cd25": {
+    "name": "OpenWRT",
+    "year": 2004,
+    "matchedTitle": "OpenWrt",
+    "desc": "Linux distribution for wireless routers and embedded systems",
+    "zh": [
+      {
+        "title": "维基百科 · OpenWrt",
+        "url": "https://zh.wikipedia.org/wiki/OpenWrt"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · OpenWrt",
+        "url": "https://en.wikipedia.org/wiki/OpenWrt"
+      }
+    ],
+    "website": "https://openwrt.org/",
+    "websiteKind": "website"
+  },
+  "cat-rosa-linux-6e84ebf": {
+    "name": "ROSA Linux",
+    "year": 2010,
+    "matchedTitle": "ROSA Linux",
+    "desc": "Software distribution",
+    "zh": [
+      {
+        "title": "Wikipedia · ROSA Linux",
+        "url": "https://en.wikipedia.org/wiki/ROSA_Linux"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · ROSA Linux",
+        "url": "https://en.wikipedia.org/wiki/ROSA_Linux"
+      }
+    ],
+    "website": "https://rosa.ru/",
+    "websiteKind": "website"
+  },
+  "cat-suse-linux-enterprise-suse-10ec6e2": {
+    "name": "SUSE Linux Enterprise [SuSE]",
+    "year": 2000,
+    "matchedTitle": "SUSE Linux Enterprise",
+    "desc": "Linux distribution",
+    "zh": [
+      {
+        "title": "维基百科 · SUSE Linux Enterprise",
+        "url": "https://zh.wikipedia.org/wiki/SUSE_Linux_Enterprise"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · SUSE Linux Enterprise",
+        "url": "https://en.wikipedia.org/wiki/SUSE_Linux_Enterprise"
+      }
+    ],
+    "website": "https://www.suse.com/products/server/",
+    "websiteKind": "website"
+  },
+  "cat-wearos-google-30855cc": {
+    "name": "WearOS [Google]",
+    "year": 2014,
+    "matchedTitle": "Wear OS",
+    "desc": "Smartwatch operating system by Google",
+    "zh": [
+      {
+        "title": "维基百科 · Wear OS",
+        "url": "https://zh.wikipedia.org/wiki/Wear_OS"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · Wear OS",
+        "url": "https://en.wikipedia.org/wiki/Wear_OS"
+      }
+    ],
+    "website": "https://wearos.google.com/",
+    "websiteKind": "website"
+  },
+  "cat-uniflex-tsc-7ecdaff": {
+    "name": "UniFLEX [TSC]",
+    "year": 1977,
+    "matchedTitle": "UniFLEX",
+    "desc": "Operating System",
+    "zh": [
+      {
+        "title": "Wikipedia · UniFLEX",
+        "url": "https://en.wikipedia.org/wiki/UniFLEX"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · UniFLEX",
+        "url": "https://en.wikipedia.org/wiki/UniFLEX"
+      }
+    ]
+  },
+  "cat-blackberry-os-rim-a6650c8": {
+    "name": "BlackBerry OS [RIM]",
+    "year": 1999,
+    "matchedTitle": "BlackBerry OS",
+    "desc": "Operating system",
+    "zh": [
+      {
+        "title": "维基百科 · BlackBerry OS",
+        "url": "https://zh.wikipedia.org/wiki/BlackBerry_OS"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · BlackBerry OS",
+        "url": "https://en.wikipedia.org/wiki/BlackBerry_OS"
+      }
+    ]
+  },
+  "cat-dos-plus-digital-research-285dd5c": {
+    "name": "DOS Plus [Digital Research]",
+    "year": 1985,
+    "matchedTitle": "DOS Plus",
+    "desc": "Discontinued operating system for x86 processors",
+    "zh": [
+      {
+        "title": "Wikipedia · DOS Plus",
+        "url": "https://en.wikipedia.org/wiki/DOS_Plus"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · DOS Plus",
+        "url": "https://en.wikipedia.org/wiki/DOS_Plus"
+      }
+    ]
+  },
+  "cat-flexos-digital-research-7bceb93": {
+    "name": "FlexOS [Digital Research]",
+    "year": 1986,
+    "matchedTitle": "FlexOS",
+    "desc": "Discontinued modular real-time multiuser multitasking operating system",
+    "zh": [
+      {
+        "title": "Wikipedia · FlexOS",
+        "url": "https://en.wikipedia.org/wiki/FlexOS"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · FlexOS",
+        "url": "https://en.wikipedia.org/wiki/FlexOS"
+      }
+    ]
+  },
+  "cat-msx-dos-microsoft-02a3a29": {
+    "name": "MSX-DOS [Microsoft]",
+    "year": 1984,
+    "matchedTitle": "MSX-DOS",
+    "desc": "8-bit operating system by Microsoft",
+    "zh": [
+      {
+        "title": "Wikipedia · MSX-DOS",
+        "url": "https://en.wikipedia.org/wiki/MSX-DOS"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · MSX-DOS",
+        "url": "https://en.wikipedia.org/wiki/MSX-DOS"
+      }
+    ]
+  },
+  "cat-z-dos-microsoft-b482963": {
+    "name": "Z-DOS [Microsoft]",
+    "year": 1982,
+    "matchedTitle": "Z-DOS",
+    "desc": "Operating system",
+    "zh": [
+      {
+        "title": "维基百科 · Z-DOS",
+        "url": "https://zh.wikipedia.org/wiki/Z-DOS"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · Z-DOS",
+        "url": "https://en.wikipedia.org/wiki/Z-DOS"
+      }
+    ]
+  },
+  "cat-pc-mos-386-software-link-34a3db2": {
+    "name": "PC-MOS/386 [Software Link]",
+    "year": 1986,
+    "matchedTitle": "PC-MOS/386",
+    "desc": "Operating system",
+    "zh": [
+      {
+        "title": "Wikipedia · PC-MOS/386",
+        "url": "https://en.wikipedia.org/wiki/PC-MOS/386"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · PC-MOS/386",
+        "url": "https://en.wikipedia.org/wiki/PC-MOS/386"
+      }
+    ],
+    "website": "https://github.com/roelandjansen/pcmos386v501",
+    "websiteKind": "website"
+  },
+  "cat-pts-dos-phystechsoft-1c7bc68": {
+    "name": "PTS-DOS [PhysTechSoft]",
+    "year": 1994,
+    "matchedTitle": "PTS-DOS",
+    "desc": "Computer operating system for x86 processors",
+    "zh": [
+      {
+        "title": "Wikipedia · PTS-DOS",
+        "url": "https://en.wikipedia.org/wiki/PTS-DOS"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · PTS-DOS",
+        "url": "https://en.wikipedia.org/wiki/PTS-DOS"
+      }
+    ],
+    "website": "http://www.phystechsoft.ru/pts-dos",
+    "websiteKind": "website"
+  },
+  "cat-amsdos-amstrad-fc4efe8": {
+    "name": "AMSDOS [Amstrad]",
+    "year": 1984,
+    "matchedTitle": "AMSDOS",
+    "desc": "Operating system",
+    "zh": [
+      {
+        "title": "Wikipedia · AMSDOS",
+        "url": "https://en.wikipedia.org/wiki/AMSDOS"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · AMSDOS",
+        "url": "https://en.wikipedia.org/wiki/AMSDOS"
+      }
+    ]
+  },
+  "cat-andos-026b6aa": {
+    "name": "ANDOS",
+    "year": 1990,
+    "matchedTitle": "ANDOS",
+    "desc": "Russian operating system",
+    "zh": [
+      {
+        "title": "Wikipedia · ANDOS",
+        "url": "https://en.wikipedia.org/wiki/ANDOS"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · ANDOS",
+        "url": "https://en.wikipedia.org/wiki/ANDOS"
+      }
+    ]
+  },
+  "cat-apple-dos-apple-f2ebeda": {
+    "name": "Apple DOS [Apple]",
+    "year": 1977,
+    "matchedTitle": "Apple DOS",
+    "desc": "Family of disk operating systems",
+    "zh": [
+      {
+        "title": "维基百科 · Apple DOS",
+        "url": "https://zh.wikipedia.org/wiki/Apple_DOS"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · Apple DOS",
+        "url": "https://en.wikipedia.org/wiki/Apple_DOS"
+      }
+    ]
+  },
+  "cat-apple-sos-apple-d2cb8f6": {
+    "name": "Apple SOS [Apple]",
+    "year": 1980,
+    "matchedTitle": "Apple SOS",
+    "desc": "Apple III operating system",
+    "zh": [
+      {
+        "title": "维基百科 · Apple SOS",
+        "url": "https://zh.wikipedia.org/wiki/Apple_SOS"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · Apple SOS",
+        "url": "https://en.wikipedia.org/wiki/Apple_SOS"
+      }
+    ]
+  },
+  "cat-atari-dos-atari-1dafe88": {
+    "name": "Atari DOS [Atari]",
+    "year": 1979,
+    "matchedTitle": "Atari DOS",
+    "desc": "Operating system",
+    "zh": [
+      {
+        "title": "Wikipedia · Atari DOS",
+        "url": "https://en.wikipedia.org/wiki/Atari_DOS"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · Atari DOS",
+        "url": "https://en.wikipedia.org/wiki/Atari_DOS"
+      }
+    ]
+  },
+  "cat-batch-11-dos-11-dec-77ba03e": {
+    "name": "Batch-11/DOS-11 [DEC]",
+    "year": 1970,
+    "matchedTitle": "DEC BATCH-11/DOS-11",
+    "desc": "Operating system",
+    "zh": [
+      {
+        "title": "Wikipedia · DEC BATCH-11/DOS-11",
+        "url": "https://en.wikipedia.org/wiki/DEC_BATCH-11/DOS-11"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · DEC BATCH-11/DOS-11",
+        "url": "https://en.wikipedia.org/wiki/DEC_BATCH-11/DOS-11"
+      }
+    ]
+  },
+  "cat-cmb-dos-commodore-38e3978": {
+    "name": "CBM DOS [Commodore]",
+    "year": 1977,
+    "matchedTitle": "Commodore DOS",
+    "desc": "Operating system",
+    "zh": [
+      {
+        "title": "Wikipedia · Commodore DOS",
+        "url": "https://en.wikipedia.org/wiki/Commodore_DOS"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · Commodore DOS",
+        "url": "https://en.wikipedia.org/wiki/Commodore_DOS"
+      }
+    ]
+  },
+  "cat-csi-dos-ab4c5a8": {
+    "name": "CSI-DOS",
+    "year": 1984,
+    "matchedTitle": "CSI-DOS",
+    "desc": "Operating system",
+    "zh": [
+      {
+        "title": "Wikipedia · CSI-DOS",
+        "url": "https://en.wikipedia.org/wiki/CSI-DOS"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · CSI-DOS",
+        "url": "https://en.wikipedia.org/wiki/CSI-DOS"
+      }
+    ]
+  },
+  "cat-dos-xl-optimized-systems-188a5ff": {
+    "name": "DOS XL [Optimized Systems]",
+    "year": 1982,
+    "matchedTitle": "DOS XL",
+    "desc": "Disk operating system",
+    "zh": [
+      {
+        "title": "Wikipedia · DOS XL",
+        "url": "https://en.wikipedia.org/wiki/DOS_XL"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · DOS XL",
+        "url": "https://en.wikipedia.org/wiki/DOS_XL"
+      }
+    ]
+  },
+  "cat-embedded-dos-general-software-5aee717": {
+    "name": "Embedded DOS [General Software]",
+    "year": 1990,
+    "matchedTitle": "General Software",
+    "desc": "Defunct American software company (1989–2008)",
+    "zh": [
+      {
+        "title": "Wikipedia · General Software",
+        "url": "https://en.wikipedia.org/wiki/General_Software"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · General Software",
+        "url": "https://en.wikipedia.org/wiki/General_Software"
+      }
+    ]
+  },
+  "cat-gs-os-apple-6f2b732": {
+    "name": "GS/OS [Apple]",
+    "year": 1987,
+    "matchedTitle": "Apple GS/OS",
+    "desc": "Apple IIGS operating system",
+    "zh": [
+      {
+        "title": "Wikipedia · Apple GS/OS",
+        "url": "https://en.wikipedia.org/wiki/Apple_GS/OS"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · Apple GS/OS",
+        "url": "https://en.wikipedia.org/wiki/Apple_GS/OS"
+      }
+    ]
+  },
+  "cat-hdos-heath-company-7c064f6": {
+    "name": "HDOS [Heath Company]",
+    "year": 1978,
+    "matchedTitle": "HDOS",
+    "desc": "Computer operating system",
+    "zh": [
+      {
+        "title": "Wikipedia · HDOS",
+        "url": "https://en.wikipedia.org/wiki/HDOS"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · HDOS",
+        "url": "https://en.wikipedia.org/wiki/HDOS"
+      }
+    ]
+  },
+  "cat-is-dos-60d460e": {
+    "name": "IS-DOS",
+    "year": 1991,
+    "matchedTitle": "IS-DOS",
+    "desc": "Disk operating system for Soviet/Russian ZX Spectrum clones",
+    "zh": [
+      {
+        "title": "Wikipedia · IS-DOS",
+        "url": "https://en.wikipedia.org/wiki/IS-DOS"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · IS-DOS",
+        "url": "https://en.wikipedia.org/wiki/IS-DOS"
+      }
+    ]
+  },
+  "cat-mk-dos-60b1f52": {
+    "name": "MK-DOS",
+    "year": 1992,
+    "matchedTitle": "MK-DOS",
+    "desc": "Operating system",
+    "zh": [
+      {
+        "title": "Wikipedia · MK-DOS",
+        "url": "https://en.wikipedia.org/wiki/MK-DOS"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · MK-DOS",
+        "url": "https://en.wikipedia.org/wiki/MK-DOS"
+      }
+    ]
+  },
+  "cat-newdos-80-apparat-7819532": {
+    "name": "NewDOS/80 [Apparat]",
+    "year": 1980,
+    "matchedTitle": "NewDos/80",
+    "desc": "Operating system",
+    "zh": [
+      {
+        "title": "Wikipedia · NewDos/80",
+        "url": "https://en.wikipedia.org/wiki/NewDos/80"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · NewDos/80",
+        "url": "https://en.wikipedia.org/wiki/NewDos/80"
+      }
+    ]
+  },
+  "cat-prodos-apple-5643139": {
+    "name": "ProDOS [Apple]",
+    "year": 1983,
+    "matchedTitle": "Apple ProDOS",
+    "desc": "Apple II disk operating system",
+    "zh": [
+      {
+        "title": "维基百科 · ProDOS",
+        "url": "https://zh.wikipedia.org/wiki/ProDOS"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · Apple ProDOS",
+        "url": "https://en.wikipedia.org/wiki/Apple_ProDOS"
+      }
+    ]
+  },
+  "cat-sinclair-qdos-2e98e1b": {
+    "name": "Sinclair QDOS",
+    "year": 1985,
+    "matchedTitle": "Sinclair QDOS",
+    "desc": "Operating system",
+    "zh": [
+      {
+        "title": "Wikipedia · Sinclair QDOS",
+        "url": "https://en.wikipedia.org/wiki/Sinclair_QDOS"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · Sinclair QDOS",
+        "url": "https://en.wikipedia.org/wiki/Sinclair_QDOS"
+      }
+    ]
+  },
+  "cat-smsq-e-118dcb1": {
+    "name": "SMSQ/E",
+    "year": 1988,
+    "matchedTitle": "SMSQ/E",
+    "desc": "Operating system",
+    "zh": [
+      {
+        "title": "Wikipedia · SMSQ/E",
+        "url": "https://en.wikipedia.org/wiki/SMSQ/E"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · SMSQ/E",
+        "url": "https://en.wikipedia.org/wiki/SMSQ/E"
+      }
+    ]
+  },
+  "cat-spartados-x-icd-inc-3b490cd": {
+    "name": "SpartaDOS X [ICD Inc]",
+    "year": 1988,
+    "matchedTitle": "SpartaDOS X",
+    "desc": "Disk operating system",
+    "zh": [
+      {
+        "title": "Wikipedia · SpartaDOS X",
+        "url": "https://en.wikipedia.org/wiki/SpartaDOS_X"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · SpartaDOS X",
+        "url": "https://en.wikipedia.org/wiki/SpartaDOS_X"
+      }
+    ]
+  },
+  "cat-tr-dos-technology-research-7143795": {
+    "name": "TR-DOS [Technology Research]",
+    "year": 1984,
+    "matchedTitle": "TR-DOS",
+    "desc": "Disk operating system for the ZX Spectrum",
+    "zh": [
+      {
+        "title": "Wikipedia · TR-DOS",
+        "url": "https://en.wikipedia.org/wiki/TR-DOS"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · TR-DOS",
+        "url": "https://en.wikipedia.org/wiki/TR-DOS"
+      }
+    ]
+  },
+  "cat-trsdos-tandy-40de830": {
+    "name": "TRSDOS [Tandy]",
+    "year": 1970,
+    "matchedTitle": "TRSDOS",
+    "desc": "Operating system for Tandy TRS-80 computers",
+    "zh": [
+      {
+        "title": "Wikipedia · TRSDOS",
+        "url": "https://en.wikipedia.org/wiki/TRSDOS"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · TRSDOS",
+        "url": "https://en.wikipedia.org/wiki/TRSDOS"
+      }
+    ]
+  },
+  "cat-turbodos-software-2000-555835b": {
+    "name": "TurboDOS [Software 2000]",
+    "year": 1982,
+    "matchedTitle": "TurboDOS",
+    "desc": "1982 computer operating system",
+    "zh": [
+      {
+        "title": "Wikipedia · TurboDOS",
+        "url": "https://en.wikipedia.org/wiki/TurboDOS"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · TurboDOS",
+        "url": "https://en.wikipedia.org/wiki/TurboDOS"
+      }
+    ]
+  },
+  "cat-aos-data-general-0c91156": {
+    "name": "AOS [Data General]",
+    "year": 1976,
+    "matchedTitle": "Data General AOS",
+    "desc": "Operating system",
+    "zh": [
+      {
+        "title": "Wikipedia · Data General AOS",
+        "url": "https://en.wikipedia.org/wiki/Data_General_AOS"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · Data General AOS",
+        "url": "https://en.wikipedia.org/wiki/Data_General_AOS"
+      }
+    ]
+  },
+  "cat-aos-vs-data-general-455a476": {
+    "name": "AOS/VS [Data General]",
+    "year": 1980,
+    "matchedTitle": "Data General AOS",
+    "desc": "Operating system",
+    "zh": [
+      {
+        "title": "Wikipedia · Data General AOS",
+        "url": "https://en.wikipedia.org/wiki/Data_General_AOS"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · Data General AOS",
+        "url": "https://en.wikipedia.org/wiki/Data_General_AOS"
+      }
+    ]
+  },
+  "cat-aos-vs-ii-data-general-6674155": {
+    "name": "AOS/VS II [Data General]",
+    "year": 1989,
+    "matchedTitle": "AOS/VS II",
+    "desc": "Operating system",
+    "zh": [
+      {
+        "title": "Wikipedia · AOS/VS II",
+        "url": "https://en.wikipedia.org/wiki/AOS/VS_II"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · AOS/VS II",
+        "url": "https://en.wikipedia.org/wiki/AOS/VS_II"
+      }
+    ]
+  },
+  "cat-vaxeln-dec-564fbf7": {
+    "name": "VAXELN [DEC]",
+    "year": 1982,
+    "matchedTitle": "VAXELN",
+    "desc": "Real-time operating system",
+    "zh": [
+      {
+        "title": "Wikipedia · VAXELN",
+        "url": "https://en.wikipedia.org/wiki/VAXELN"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · VAXELN",
+        "url": "https://en.wikipedia.org/wiki/VAXELN"
+      }
+    ]
+  },
+  "cat-lan-manager-microsoft-3com-6f0feed": {
+    "name": "LAN Manager [Microsoft/3Com]",
+    "year": 1987,
+    "matchedTitle": "LAN Manager",
+    "desc": "Microsoft network operating system",
+    "zh": [
+      {
+        "title": "Wikipedia · LAN Manager",
+        "url": "https://en.wikipedia.org/wiki/LAN_Manager"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · LAN Manager",
+        "url": "https://en.wikipedia.org/wiki/LAN_Manager"
+      }
+    ]
+  },
+  "cat-windows-10-mobile-microsoft-b91f876": {
+    "name": "Windows 10 Mobile [Microsoft]",
+    "year": 2015,
+    "matchedTitle": "Windows 10 Mobile",
+    "desc": "Mobile operating system developed by Microsoft",
+    "zh": [
+      {
+        "title": "维基百科 · Windows 10 行動裝置版",
+        "url": "https://zh.wikipedia.org/wiki/Windows_10_%E8%A1%8C%E5%8B%95%E8%A3%9D%E7%BD%AE%E7%89%88"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · Windows 10 Mobile",
+        "url": "https://en.wikipedia.org/wiki/Windows_10_Mobile"
+      }
+    ],
+    "website": "https://support.microsoft.com/en-us/windows/deployment/updates-lifecycle/what-does-it-mean-if-windows-isn-t-supported",
+    "websiteKind": "website"
+  },
+  "cat-xbox-system-software-microsoft-e747d0b": {
+    "name": "Xbox system software [Microsoft]",
+    "year": 2001,
+    "matchedTitle": "Xbox system software",
+    "desc": "System software for the Xbox consoles",
+    "zh": [
+      {
+        "title": "Wikipedia · Xbox system software",
+        "url": "https://en.wikipedia.org/wiki/Xbox_system_software"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · Xbox system software",
+        "url": "https://en.wikipedia.org/wiki/Xbox_system_software"
+      }
+    ]
+  },
+  "cat-midori-microsoft-3eeea46": {
+    "name": "Midori [Microsoft]",
+    "year": 2010,
+    "matchedTitle": "Midori (operating system)",
+    "desc": "Microkernel-based operating system by Microsoft",
+    "zh": [
+      {
+        "title": "Wikipedia · Midori (operating system)",
+        "url": "https://en.wikipedia.org/wiki/Midori_(operating_system)"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · Midori (operating system)",
+        "url": "https://en.wikipedia.org/wiki/Midori_(operating_system)"
+      }
+    ]
+  },
+  "cat-pocket-pc-microsoft-fb27c4a": {
+    "name": "Pocket PC [Microsoft]",
+    "year": 2001,
+    "matchedTitle": "Pocket PC",
+    "desc": "Obsolete type of personal digital assistant running Windows Mobile",
+    "zh": [
+      {
+        "title": "维基百科 · Pocket PC",
+        "url": "https://zh.wikipedia.org/wiki/Pocket_PC"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · Pocket PC",
+        "url": "https://en.wikipedia.org/wiki/Pocket_PC"
+      }
+    ]
+  },
+  "cat-singularity-microsoft-1b9c3df": {
+    "name": "Singularity [Microsoft]",
+    "year": 2008,
+    "matchedTitle": "Singularity (operating system)",
+    "desc": "Experimental operating system from Microsoft Research",
+    "zh": [
+      {
+        "title": "维基百科 · Singularity",
+        "url": "https://zh.wikipedia.org/wiki/Singularity"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · Singularity (operating system)",
+        "url": "https://en.wikipedia.org/wiki/Singularity_(operating_system)"
+      }
+    ]
+  },
+  "cat-atheos-dadedba": {
+    "name": "AtheOS",
+    "year": 1995,
+    "matchedTitle": "Syllable Desktop",
+    "desc": "Operating system",
+    "zh": [
+      {
+        "title": "维基百科 · Syllable Desktop",
+        "url": "https://zh.wikipedia.org/wiki/Syllable_Desktop"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · Syllable Desktop",
+        "url": "https://en.wikipedia.org/wiki/Syllable_Desktop"
+      }
+    ],
+    "website": "http://www.syllable.org",
+    "websiteKind": "website"
+  },
+  "cat-syllable-5c35d1f": {
+    "name": "Syllable",
+    "year": 2002,
+    "matchedTitle": "Syllable Desktop",
+    "desc": "Operating system",
+    "zh": [
+      {
+        "title": "维基百科 · Syllable Desktop",
+        "url": "https://zh.wikipedia.org/wiki/Syllable_Desktop"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · Syllable Desktop",
+        "url": "https://en.wikipedia.org/wiki/Syllable_Desktop"
+      }
+    ],
+    "website": "http://www.syllable.org",
+    "websiteKind": "website"
+  },
+  "cat-cambridge-distributed-computing-system-57a6fc2": {
+    "name": "Cambridge Distributed Computing System",
+    "year": 1980,
+    "matchedTitle": "Cambridge Distributed Computing System",
+    "desc": "Operating system",
+    "zh": [
+      {
+        "title": "Wikipedia · Cambridge Distributed Computing System",
+        "url": "https://en.wikipedia.org/wiki/Cambridge_Distributed_Computing_System"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · Cambridge Distributed Computing System",
+        "url": "https://en.wikipedia.org/wiki/Cambridge_Distributed_Computing_System"
+      }
+    ]
+  },
+  "cat-tripos-6a445f3": {
+    "name": "TRIPOS",
+    "year": 1978,
+    "matchedTitle": "TRIPOS",
+    "desc": "Operating system",
+    "zh": [
+      {
+        "title": "Wikipedia · TRIPOS",
+        "url": "https://en.wikipedia.org/wiki/TRIPOS"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · TRIPOS",
+        "url": "https://en.wikipedia.org/wiki/TRIPOS"
+      }
+    ]
+  },
+  "cat-cp-cms-ibm-e1e8108": {
+    "name": "CP/CMS [IBM]",
+    "year": 1967,
+    "matchedTitle": "CP/CMS",
+    "desc": "IBM operating system specializing in virtualization",
+    "zh": [
+      {
+        "title": "Wikipedia · CP/CMS",
+        "url": "https://en.wikipedia.org/wiki/CP/CMS"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · CP/CMS",
+        "url": "https://en.wikipedia.org/wiki/CP/CMS"
+      }
+    ]
+  },
+  "cat-ibsys-ibm-4f6ad93": {
+    "name": "IBSYS [IBM]",
+    "year": 1962,
+    "matchedTitle": "IBM 7090/94 IBSYS",
+    "desc": "Early-to-mid 1960s operating system for the scientific line of IBM mainframes",
+    "zh": [
+      {
+        "title": "Wikipedia · IBM 7090/94 IBSYS",
+        "url": "https://en.wikipedia.org/wiki/IBM_7090/94_IBSYS"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · IBM 7090/94 IBSYS",
+        "url": "https://en.wikipedia.org/wiki/IBM_7090/94_IBSYS"
+      }
+    ]
+  },
+  "cat-srtos-ibm-dbcbd1d": {
+    "name": "SRTOS [IBM]",
+    "year": 1976,
+    "matchedTitle": "Special Real Time Operating System",
+    "desc": "Operating system",
+    "zh": [
+      {
+        "title": "Wikipedia · Special Real Time Operating System",
+        "url": "https://en.wikipedia.org/wiki/Special_Real_Time_Operating_System"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · Special Real Time Operating System",
+        "url": "https://en.wikipedia.org/wiki/Special_Real_Time_Operating_System"
+      }
+    ]
+  },
+  "cat-os-400-ibm-dba555e": {
+    "name": "OS/400 [IBM]",
+    "year": 1988,
+    "matchedTitle": "IBM i",
+    "desc": "Server operating system",
+    "zh": [
+      {
+        "title": "Wikipedia · IBM i",
+        "url": "https://en.wikipedia.org/wiki/IBM_i"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · IBM i",
+        "url": "https://en.wikipedia.org/wiki/IBM_i"
+      }
+    ],
+    "website": "https://www.ibm.com/products/ibm-i",
+    "websiteKind": "website"
+  },
+  "cat-bos-360-ibm-241be68": {
+    "name": "BOS/360 [IBM]",
+    "year": 1965,
+    "matchedTitle": "BOS/360",
+    "desc": "Early IBM System/360 operating system",
+    "zh": [
+      {
+        "title": "Wikipedia · BOS/360",
+        "url": "https://en.wikipedia.org/wiki/BOS/360"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · BOS/360",
+        "url": "https://en.wikipedia.org/wiki/BOS/360"
+      }
+    ]
+  },
+  "cat-tss-360-ibm-a1e9cb4": {
+    "name": "TSS/360 [IBM]",
+    "year": 1967,
+    "matchedTitle": "TSS (operating system)",
+    "desc": "1960s timesharing system for IBM mainframes",
+    "zh": [
+      {
+        "title": "Wikipedia · TSS (operating system)",
+        "url": "https://en.wikipedia.org/wiki/TSS_(operating_system)"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · TSS (operating system)",
+        "url": "https://en.wikipedia.org/wiki/TSS_(operating_system)"
+      }
+    ]
+  },
+  "cat-rex-os-0644421": {
+    "name": "REX OS",
+    "year": 2004,
+    "matchedTitle": "REX OS",
+    "desc": "Real-time operating system",
+    "zh": [
+      {
+        "title": "Wikipedia · REX OS",
+        "url": "https://en.wikipedia.org/wiki/REX_OS"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · REX OS",
+        "url": "https://en.wikipedia.org/wiki/REX_OS"
+      }
+    ]
+  },
+  "cat-erika-enterprise-3028bc1": {
+    "name": "ERIKA Enterprise",
+    "year": 2002,
+    "matchedTitle": "ERIKA Enterprise",
+    "desc": "Real-time operating system",
+    "zh": [
+      {
+        "title": "Wikipedia · ERIKA Enterprise",
+        "url": "https://en.wikipedia.org/wiki/ERIKA_Enterprise"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · ERIKA Enterprise",
+        "url": "https://en.wikipedia.org/wiki/ERIKA_Enterprise"
+      }
+    ],
+    "website": "http://erika.tuxfamily.org",
+    "websiteKind": "website"
+  },
+  "cat-bs2000-siemens-94c581b": {
+    "name": "BS2000 [Siemens]",
+    "year": 1975,
+    "matchedTitle": "BS2000",
+    "desc": "Computer operating system",
+    "zh": [
+      {
+        "title": "维基百科 · BS2000",
+        "url": "https://zh.wikipedia.org/wiki/BS2000"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · BS2000",
+        "url": "https://en.wikipedia.org/wiki/BS2000"
+      }
+    ]
+  },
+  "cat-fabric-os-brocade-f565a27": {
+    "name": "Fabric OS [Brocade]",
+    "year": 2000,
+    "matchedTitle": "Fabric OS",
+    "desc": "Operating system",
+    "zh": [
+      {
+        "title": "Wikipedia · Fabric OS",
+        "url": "https://en.wikipedia.org/wiki/Fabric_OS"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · Fabric OS",
+        "url": "https://en.wikipedia.org/wiki/Fabric_OS"
+      }
+    ]
+  },
+  "cat-rt-11-dec-5a54ee5": {
+    "name": "RT-11 [DEC]",
+    "year": 1973,
+    "matchedTitle": "RT-11",
+    "desc": "Real-time operating system",
+    "zh": [
+      {
+        "title": "Wikipedia · RT-11",
+        "url": "https://en.wikipedia.org/wiki/RT-11"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · RT-11",
+        "url": "https://en.wikipedia.org/wiki/RT-11"
+      }
+    ]
+  },
+  "cat-integrity-green-hills-software-63e1b25": {
+    "name": "INTEGRITY [Green Hills Software]",
+    "year": 1999,
+    "matchedTitle": "Integrity (operating system)",
+    "desc": "Real-time operating system",
+    "zh": [
+      {
+        "title": "维基百科 · INTEGRITY (操作系统)",
+        "url": "https://zh.wikipedia.org/wiki/INTEGRITY_%28%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F%29"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · Integrity (operating system)",
+        "url": "https://en.wikipedia.org/wiki/Integrity_(operating_system)"
+      }
+    ],
+    "website": "https://www.ghs.com/products/rtos/integrity.html",
+    "websiteKind": "website"
+  },
+  "cat-integrity-178b-green-hills-software-70599d5": {
+    "name": "INTEGRITY-178B [Green Hills Software]",
+    "year": 2001,
+    "matchedTitle": "Integrity (operating system)",
+    "desc": "Real-time operating system",
+    "zh": [
+      {
+        "title": "维基百科 · INTEGRITY (操作系统)",
+        "url": "https://zh.wikipedia.org/wiki/INTEGRITY_%28%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F%29"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · Integrity (operating system)",
+        "url": "https://en.wikipedia.org/wiki/Integrity_(operating_system)"
+      }
+    ],
+    "website": "https://www.ghs.com/products/rtos/integrity.html",
+    "websiteKind": "website"
+  },
+  "cat-ms-8-dec-52dd364": {
+    "name": "MS/8 [DEC]",
+    "year": 1966,
+    "matchedTitle": "MS/8",
+    "desc": "Operating system for the PDP-8",
+    "zh": [
+      {
+        "title": "Wikipedia · MS/8",
+        "url": "https://en.wikipedia.org/wiki/MS/8"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · MS/8",
+        "url": "https://en.wikipedia.org/wiki/MS/8"
+      }
+    ]
+  },
+  "cat-nos-control-data-f891ecf": {
+    "name": "NOS [Control Data]",
+    "year": 1978,
+    "matchedTitle": "NOS (operating system)",
+    "desc": "Operating system",
+    "zh": [
+      {
+        "title": "Wikipedia · NOS (operating system)",
+        "url": "https://en.wikipedia.org/wiki/NOS_(operating_system)"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · NOS (operating system)",
+        "url": "https://en.wikipedia.org/wiki/NOS_(operating_system)"
+      }
+    ]
+  },
+  "cat-k42-ibm-31f5c35": {
+    "name": "K42 [IBM]",
+    "year": 1996,
+    "matchedTitle": "K42",
+    "desc": "Operating system",
+    "zh": [
+      {
+        "title": "Wikipedia · K42",
+        "url": "https://en.wikipedia.org/wiki/K42"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · K42",
+        "url": "https://en.wikipedia.org/wiki/K42"
+      }
+    ]
+  },
+  "cat-share-operating-system-sos-7cc7831": {
+    "name": "SHARE Operating System (SOS)",
+    "year": 1959,
+    "matchedTitle": "SHARE Operating System",
+    "desc": "Operating system",
+    "zh": [
+      {
+        "title": "Wikipedia · SHARE Operating System",
+        "url": "https://en.wikipedia.org/wiki/SHARE_Operating_System"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · SHARE Operating System",
+        "url": "https://en.wikipedia.org/wiki/SHARE_Operating_System"
+      }
+    ]
+  },
+  "cat-harmonyos-next-huawei-64280a1": {
+    "name": "HarmonyOS NEXT [Huawei]",
+    "year": 2023,
+    "matchedTitle": "HarmonyOS 5",
+    "desc": "Distributed operating system",
+    "zh": [
+      {
+        "title": "维基百科 · 鸿蒙操作系统5",
+        "url": "https://zh.wikipedia.org/wiki/%E9%B8%BF%E8%92%99%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F5"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · HarmonyOS 5",
+        "url": "https://en.wikipedia.org/wiki/HarmonyOS_5"
+      }
+    ]
+  },
+  "cat-hongmeng-huawei-1996192": {
+    "name": "HongMeng Kernel",
+    "year": 2023,
+    "matchedTitle": "HongMeng Kernel",
+    "desc": "Operating system kernel developed by Huawei",
+    "zh": [
+      {
+        "title": "维基百科 · 鸿蒙内核",
+        "url": "https://zh.wikipedia.org/wiki/%E9%B8%BF%E8%92%99%E5%86%85%E6%A0%B8"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · HongMeng Kernel",
+        "url": "https://en.wikipedia.org/wiki/HongMeng_Kernel"
+      }
+    ]
+  },
+  "cat-3ds-system-software-nintendo-0c9035f": {
+    "name": "3DS system software [Nintendo]",
+    "year": 2011,
+    "matchedTitle": "Nintendo 3DS system software",
+    "desc": "Operating system for the Nintendo 3DS",
+    "zh": [
+      {
+        "title": "维基百科 · 任天堂3DS系统软件",
+        "url": "https://zh.wikipedia.org/wiki/%E4%BB%BB%E5%A4%A9%E5%A0%823DS%E7%B3%BB%E7%BB%9F%E8%BD%AF%E4%BB%B6"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · Nintendo 3DS system software",
+        "url": "https://en.wikipedia.org/wiki/Nintendo_3DS_system_software"
+      }
+    ]
+  },
+  "cat-a-rose-apple-3dd8128": {
+    "name": "A/ROSE [Apple]",
+    "year": 1988,
+    "matchedTitle": "A/ROSE",
+    "desc": "Embedded operating system",
+    "zh": [
+      {
+        "title": "Wikipedia · A/ROSE",
+        "url": "https://en.wikipedia.org/wiki/A/ROSE"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · A/ROSE",
+        "url": "https://en.wikipedia.org/wiki/A/ROSE"
+      }
+    ]
+  },
+  "cat-aegis-apollo-1f9aaa7": {
+    "name": "AEGIS [Apollo]",
+    "year": 1981,
+    "matchedTitle": "Domain/OS",
+    "desc": "Discontinued operating system",
+    "zh": [
+      {
+        "title": "Wikipedia · Domain/OS",
+        "url": "https://en.wikipedia.org/wiki/Domain/OS"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · Domain/OS",
+        "url": "https://en.wikipedia.org/wiki/Domain/OS"
+      }
+    ]
+  },
+  "cat-amoeba-e8470f9": {
+    "name": "Amoeba",
+    "year": 1981,
+    "matchedTitle": "Amoeba (operating system)",
+    "desc": "Distributed operating system",
+    "zh": [
+      {
+        "title": "Wikipedia · Amoeba (operating system)",
+        "url": "https://en.wikipedia.org/wiki/Amoeba_(operating_system)"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · Amoeba (operating system)",
+        "url": "https://en.wikipedia.org/wiki/Amoeba_(operating_system)"
+      }
+    ],
+    "website": "https://www.cs.vu.nl/pub/amoeba/",
+    "websiteKind": "website"
+  },
+  "cat-apache-mynewt-9d05d6e": {
+    "name": "Apache Mynewt",
+    "year": 2016,
+    "matchedTitle": "Apache Mynewt",
+    "desc": "Real-time operating system",
+    "zh": [
+      {
+        "title": "Wikipedia · Apache Mynewt",
+        "url": "https://en.wikipedia.org/wiki/Apache_Mynewt"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · Apache Mynewt",
+        "url": "https://en.wikipedia.org/wiki/Apache_Mynewt"
+      }
+    ],
+    "website": "https://mynewt.apache.org/",
+    "websiteKind": "website"
+  },
+  "cat-arx-acorn-baca26b": {
+    "name": "ARX [Acorn]",
+    "year": 1988,
+    "matchedTitle": "ARX (operating system)",
+    "desc": "Operating system developed by Acorn Computers Ltd",
+    "zh": [
+      {
+        "title": "Wikipedia · ARX (operating system)",
+        "url": "https://en.wikipedia.org/wiki/ARX_(operating_system)"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · ARX (operating system)",
+        "url": "https://en.wikipedia.org/wiki/ARX_(operating_system)"
+      }
+    ]
+  },
+  "cat-asha-platform-nokia-c53f82a": {
+    "name": "Asha platform [Nokia]",
+    "year": 2013,
+    "matchedTitle": "Nokia Asha platform",
+    "desc": "Mobile operating system",
+    "zh": [
+      {
+        "title": "维基百科 · 诺基亚Asha平台",
+        "url": "https://zh.wikipedia.org/wiki/%E8%AF%BA%E5%9F%BA%E4%BA%9AAsha%E5%B9%B3%E5%8F%B0"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · Nokia Asha platform",
+        "url": "https://en.wikipedia.org/wiki/Nokia_Asha_platform"
+      }
+    ]
+  },
+  "cat-bada-samsung-b7df109": {
+    "name": "Bada [Samsung]",
+    "year": 2010,
+    "matchedTitle": "Bada (operating system)",
+    "desc": "Discontinued mobile operating system",
+    "zh": [
+      {
+        "title": "维基百科 · Bada",
+        "url": "https://zh.wikipedia.org/wiki/Bada"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · Bada (operating system)",
+        "url": "https://en.wikipedia.org/wiki/Bada_(operating_system)"
+      }
+    ]
+  },
+  "cat-banyan-vines-banyan-systems-d83ea26": {
+    "name": "Banyan VINES [Banyan Systems]",
+    "year": 1984,
+    "matchedTitle": "Banyan VINES",
+    "desc": "Discontinued network operating system",
+    "zh": [
+      {
+        "title": "Wikipedia · Banyan VINES",
+        "url": "https://en.wikipedia.org/wiki/Banyan_VINES"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · Banyan VINES",
+        "url": "https://en.wikipedia.org/wiki/Banyan_VINES"
+      }
+    ]
+  },
+  "cat-baremetal-return-infinity-a88887c": {
+    "name": "BareMetal [Return Infinity]",
+    "year": 2008,
+    "matchedTitle": "BareMetal",
+    "desc": "Operating system",
+    "zh": [
+      {
+        "title": "Wikipedia · BareMetal",
+        "url": "https://en.wikipedia.org/wiki/BareMetal"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · BareMetal",
+        "url": "https://en.wikipedia.org/wiki/BareMetal"
+      }
+    ]
+  },
+  "cat-barrelfish-microsoft-8de19b7": {
+    "name": "Barrelfish [Microsoft]",
+    "year": 2007,
+    "matchedTitle": "Barrelfish (operating system)",
+    "desc": "Operating system",
+    "zh": [
+      {
+        "title": "Wikipedia · Barrelfish (operating system)",
+        "url": "https://en.wikipedia.org/wiki/Barrelfish_(operating_system)"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · Barrelfish (operating system)",
+        "url": "https://en.wikipedia.org/wiki/Barrelfish_(operating_system)"
+      }
+    ],
+    "website": "https://barrelfish.org/",
+    "websiteKind": "website"
+  },
+  "cat-berkeley-timesharing-system-b9fe952": {
+    "name": "Berkeley Timesharing System",
+    "year": 1964,
+    "matchedTitle": "Berkeley Timesharing System",
+    "desc": "Time-sharing computer operating system",
+    "zh": [
+      {
+        "title": "Wikipedia · Berkeley Timesharing System",
+        "url": "https://en.wikipedia.org/wiki/Berkeley_Timesharing_System"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · Berkeley Timesharing System",
+        "url": "https://en.wikipedia.org/wiki/Berkeley_Timesharing_System"
+      }
+    ]
+  },
+  "cat-bertos-cf794f1": {
+    "name": "BeRTOS",
+    "year": 2004,
+    "matchedTitle": "BeRTOS",
+    "desc": "Real-time operating system",
+    "zh": [
+      {
+        "title": "Wikipedia · BeRTOS",
+        "url": "https://en.wikipedia.org/wiki/BeRTOS"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · BeRTOS",
+        "url": "https://en.wikipedia.org/wiki/BeRTOS"
+      }
+    ]
+  },
+  "cat-besys-bell-labs-at-t-5412586": {
+    "name": "BESYS [Bell Labs/AT&T]",
+    "year": 1957,
+    "matchedTitle": "BESYS",
+    "desc": "Operating system",
+    "zh": [
+      {
+        "title": "Wikipedia · BESYS",
+        "url": "https://en.wikipedia.org/wiki/BESYS"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · BESYS",
+        "url": "https://en.wikipedia.org/wiki/BESYS"
+      }
+    ]
+  },
+  "cat-blis-cobol-information-processing-inc-4788358": {
+    "name": "BLIS/COBOL [Information Processing Inc]",
+    "year": 1970,
+    "matchedTitle": "BLIS/COBOL",
+    "desc": "Operating system",
+    "zh": [
+      {
+        "title": "Wikipedia · BLIS/COBOL",
+        "url": "https://en.wikipedia.org/wiki/BLIS/COBOL"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · BLIS/COBOL",
+        "url": "https://en.wikipedia.org/wiki/BLIS/COBOL"
+      }
+    ]
+  },
+  "cat-blueos-9371f0b": {
+    "name": "BlueOS",
+    "year": 2018,
+    "matchedTitle": "BlueOS",
+    "desc": "Distributed operating system developed by Vivo",
+    "zh": [
+      {
+        "title": "维基百科 · 蓝河操作系统",
+        "url": "https://zh.wikipedia.org/wiki/%E8%93%9D%E6%B2%B3%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · BlueOS",
+        "url": "https://en.wikipedia.org/wiki/BlueOS"
+      }
+    ]
+  },
+  "cat-brickos-9d565ce": {
+    "name": "brickOS",
+    "year": 2000,
+    "matchedTitle": "BrickOS",
+    "desc": "Operating system",
+    "zh": [
+      {
+        "title": "Wikipedia · BrickOS",
+        "url": "https://en.wikipedia.org/wiki/BrickOS"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · BrickOS",
+        "url": "https://en.wikipedia.org/wiki/BrickOS"
+      }
+    ],
+    "website": "https://brickos.sourceforge.net/",
+    "websiteKind": "website"
+  },
+  "cat-btron-a30b08d": {
+    "name": "BTRON",
+    "year": 1984,
+    "matchedTitle": "BTRON",
+    "desc": "Operating system",
+    "zh": [
+      {
+        "title": "Wikipedia · BTRON",
+        "url": "https://en.wikipedia.org/wiki/BTRON"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · BTRON",
+        "url": "https://en.wikipedia.org/wiki/BTRON"
+      }
+    ]
+  },
+  "cat-chibios-rt-9d200c0": {
+    "name": "ChibiOS/RT",
+    "year": 2007,
+    "matchedTitle": "ChibiOS/RT",
+    "desc": "Real-time operating system",
+    "zh": [
+      {
+        "title": "维基百科 · ChibiOS/RT",
+        "url": "https://zh.wikipedia.org/wiki/ChibiOS/RT"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · ChibiOS/RT",
+        "url": "https://en.wikipedia.org/wiki/ChibiOS/RT"
+      }
+    ],
+    "website": "http://www.chibios.org",
+    "websiteKind": "website"
+  },
+  "cat-chippewa-operating-system-cray-43a933a": {
+    "name": "Chippewa Operating System [Cray]",
+    "year": 1964,
+    "matchedTitle": "Chippewa Operating System",
+    "desc": "Computer operating system for 1960s-era mainframes",
+    "zh": [
+      {
+        "title": "Wikipedia · Chippewa Operating System",
+        "url": "https://en.wikipedia.org/wiki/Chippewa_Operating_System"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · Chippewa Operating System",
+        "url": "https://en.wikipedia.org/wiki/Chippewa_Operating_System"
+      }
+    ]
+  },
+  "cat-copland-apple-c33de77": {
+    "name": "Copland [Apple]",
+    "year": 1994,
+    "matchedTitle": "Copland (operating system)",
+    "desc": "Operating system by Apple",
+    "zh": [
+      {
+        "title": "维基百科 · Copland (操作系统)",
+        "url": "https://zh.wikipedia.org/wiki/Copland_%28%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F%29"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · Copland (operating system)",
+        "url": "https://en.wikipedia.org/wiki/Copland_(operating_system)"
+      }
+    ]
+  },
+  "cat-cp-6-honeywell-527ded7": {
+    "name": "CP-6 [Honeywell]",
+    "year": 1979,
+    "matchedTitle": "Honeywell CP-6",
+    "desc": "Operating system",
+    "zh": [
+      {
+        "title": "Wikipedia · Honeywell CP-6",
+        "url": "https://en.wikipedia.org/wiki/Honeywell_CP-6"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · Honeywell CP-6",
+        "url": "https://en.wikipedia.org/wiki/Honeywell_CP-6"
+      }
+    ]
+  },
+  "cat-cray-operating-system-cray-dea9d10": {
+    "name": "Cray Operating System [Cray]",
+    "year": 1975,
+    "matchedTitle": "Cray Operating System",
+    "desc": "System software for supercomputers",
+    "zh": [
+      {
+        "title": "Wikipedia · Cray Operating System",
+        "url": "https://en.wikipedia.org/wiki/Cray_Operating_System"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · Cray Operating System",
+        "url": "https://en.wikipedia.org/wiki/Cray_Operating_System"
+      }
+    ]
+  },
+  "cat-cray-time-sharing-system-ctss-35a1fea": {
+    "name": "Cray Time Sharing System (CTSS)",
+    "year": 1982,
+    "matchedTitle": "Cray Time Sharing System",
+    "desc": "Operating system",
+    "zh": [
+      {
+        "title": "Wikipedia · Cray Time Sharing System",
+        "url": "https://en.wikipedia.org/wiki/Cray_Time_Sharing_System"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · Cray Time Sharing System",
+        "url": "https://en.wikipedia.org/wiki/Cray_Time_Sharing_System"
+      }
+    ]
+  },
+  "cat-ctron-6730abe": {
+    "name": "CTRON",
+    "year": 1984,
+    "matchedTitle": "TRON project",
+    "desc": "Real-time operating system",
+    "zh": [
+      {
+        "title": "维基百科 · TRON",
+        "url": "https://zh.wikipedia.org/wiki/TRON"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · TRON project",
+        "url": "https://en.wikipedia.org/wiki/TRON_project"
+      }
+    ]
+  },
+  "cat-dartmouth-time-sharing-system-dtss-5d83b04": {
+    "name": "Dartmouth Time Sharing System (DTSS)",
+    "year": 1964,
+    "matchedTitle": "Dartmouth Time-Sharing System",
+    "desc": "Discontinued operating system",
+    "zh": [
+      {
+        "title": "Wikipedia · Dartmouth Time-Sharing System",
+        "url": "https://en.wikipedia.org/wiki/Dartmouth_Time-Sharing_System"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · Dartmouth Time-Sharing System",
+        "url": "https://en.wikipedia.org/wiki/Dartmouth_Time-Sharing_System"
+      }
+    ],
+    "website": "https://dtss.dartmouth.edu/",
+    "websiteKind": "website"
+  },
+  "cat-dpcx-ibm-8100-ibm-09105b5": {
+    "name": "DPCX (IBM 8100) [IBM]",
+    "year": 1978,
+    "matchedTitle": "IBM 8100 DPCX",
+    "desc": "Operating system",
+    "zh": [
+      {
+        "title": "Wikipedia · IBM 8100 DPCX",
+        "url": "https://en.wikipedia.org/wiki/IBM_8100_DPCX"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · IBM 8100 DPCX",
+        "url": "https://en.wikipedia.org/wiki/IBM_8100_DPCX"
+      }
+    ]
+  },
+  "cat-dppx-ibm-8100-ibm-66fc39e": {
+    "name": "DPPX (IBM 8100) [IBM]",
+    "year": 1978,
+    "matchedTitle": "IBM DPPX",
+    "desc": "Operating system",
+    "zh": [
+      {
+        "title": "Wikipedia · IBM DPPX",
+        "url": "https://en.wikipedia.org/wiki/IBM_DPPX"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · IBM DPPX",
+        "url": "https://en.wikipedia.org/wiki/IBM_DPPX"
+      }
+    ]
+  },
+  "cat-dryos-canon-da09d38": {
+    "name": "DRYOS [Canon]",
+    "year": 2007,
+    "matchedTitle": "DRYOS",
+    "desc": "Real-time operating system by Canon",
+    "zh": [
+      {
+        "title": "Wikipedia · DRYOS",
+        "url": "https://en.wikipedia.org/wiki/DRYOS"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · DRYOS",
+        "url": "https://en.wikipedia.org/wiki/DRYOS"
+      }
+    ]
+  },
+  "cat-dsi-system-software-nintendo-d27e3f4": {
+    "name": "DSi system software [Nintendo]",
+    "year": 2004,
+    "matchedTitle": "Nintendo DSi system software",
+    "desc": "Handheld game console operating system",
+    "zh": [
+      {
+        "title": "维基百科 · 任天堂DSi系统软件",
+        "url": "https://zh.wikipedia.org/wiki/%E4%BB%BB%E5%A4%A9%E5%A0%82DSi%E7%B3%BB%E7%BB%9F%E8%BD%AF%E4%BB%B6"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · Nintendo DSi system software",
+        "url": "https://en.wikipedia.org/wiki/Nintendo_DSi_system_software"
+      }
+    ]
+  },
+  "cat-dx10-texas-instruments-5748ef5": {
+    "name": "DX10 [Texas Instruments]",
+    "year": 1975,
+    "matchedTitle": "DX10",
+    "desc": "Operating system",
+    "zh": [
+      {
+        "title": "Wikipedia · DX10",
+        "url": "https://en.wikipedia.org/wiki/DX10"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · DX10",
+        "url": "https://en.wikipedia.org/wiki/DX10"
+      }
+    ]
+  },
+  "cat-esx-vmware-171711b": {
+    "name": "ESX [VMware]",
+    "year": 2001,
+    "matchedTitle": "VMware ESX",
+    "desc": "Enterprise-class, type-1 hypervisor for deploying and serving virtual computers",
+    "zh": [
+      {
+        "title": "维基百科 · VMware ESXi",
+        "url": "https://zh.wikipedia.org/wiki/VMware_ESXi"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · VMware ESX",
+        "url": "https://en.wikipedia.org/wiki/VMware_ESX"
+      }
+    ],
+    "website": "https://www.vmware.com/products/cloud-infrastructure/vsphere",
+    "websiteKind": "website"
+  },
+  "cat-flex-technical-systems-consultants-acf87f5": {
+    "name": "FLEX [Technical Systems Consultants]",
+    "year": 1976,
+    "matchedTitle": "FLEX (operating system)",
+    "desc": "Single-tasking operating system for the Motorola 6800",
+    "zh": [
+      {
+        "title": "Wikipedia · FLEX (operating system)",
+        "url": "https://en.wikipedia.org/wiki/FLEX_(operating_system)"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · FLEX (operating system)",
+        "url": "https://en.wikipedia.org/wiki/FLEX_(operating_system)"
+      }
+    ]
+  },
+  "cat-galileo-acorn-ecb9d23": {
+    "name": "Galileo [Acorn]",
+    "year": 1998,
+    "matchedTitle": "Galileo (operating system)",
+    "desc": "Operating system",
+    "zh": [
+      {
+        "title": "Wikipedia · Galileo (operating system)",
+        "url": "https://en.wikipedia.org/wiki/Galileo_(operating_system)"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · Galileo (operating system)",
+        "url": "https://en.wikipedia.org/wiki/Galileo_(operating_system)"
+      }
+    ]
+  },
+  "cat-geckos-204df1c": {
+    "name": "GeckOS",
+    "year": 1989,
+    "matchedTitle": "GeckOS",
+    "desc": "Unix type Operating System for 6502 processor",
+    "zh": [
+      {
+        "title": "Wikipedia · GeckOS",
+        "url": "https://en.wikipedia.org/wiki/GeckOS"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · GeckOS",
+        "url": "https://en.wikipedia.org/wiki/GeckOS"
+      }
+    ],
+    "website": "https://6502.org/users/andre/osa/index.html",
+    "websiteKind": "website"
+  },
+  "cat-genera-symbolics-d8f57ca": {
+    "name": "Genera [Symbolics]",
+    "year": 1982,
+    "matchedTitle": "Genera (software)",
+    "desc": "Symbolics operating system based on Lisp",
+    "zh": [
+      {
+        "title": "Wikipedia · Genera (software)",
+        "url": "https://en.wikipedia.org/wiki/Genera_(software)"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · Genera (software)",
+        "url": "https://en.wikipedia.org/wiki/Genera_(software)"
+      }
+    ]
+  },
+  "cat-genode-922aa32": {
+    "name": "Genode",
+    "year": 2008,
+    "matchedTitle": "Genode",
+    "desc": "Free and open-source software operating system",
+    "zh": [
+      {
+        "title": "Wikipedia · Genode",
+        "url": "https://en.wikipedia.org/wiki/Genode"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · Genode",
+        "url": "https://en.wikipedia.org/wiki/Genode"
+      }
+    ],
+    "website": "https://genode.org/",
+    "websiteKind": "website"
+  },
+  "cat-george-icl-4536202": {
+    "name": "GEORGE [ICL]",
+    "year": 1969,
+    "matchedTitle": "GEORGE (operating system)",
+    "desc": "Series of operating systems",
+    "zh": [
+      {
+        "title": "Wikipedia · GEORGE (operating system)",
+        "url": "https://en.wikipedia.org/wiki/GEORGE_(operating_system)"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · GEORGE (operating system)",
+        "url": "https://en.wikipedia.org/wiki/GEORGE_(operating_system)"
+      }
+    ]
+  },
+  "cat-includeos-e6c00a3": {
+    "name": "IncludeOS",
+    "year": 2014,
+    "matchedTitle": "IncludeOS",
+    "desc": "Operating system",
+    "zh": [
+      {
+        "title": "Wikipedia · IncludeOS",
+        "url": "https://en.wikipedia.org/wiki/IncludeOS"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · IncludeOS",
+        "url": "https://en.wikipedia.org/wiki/IncludeOS"
+      }
+    ]
+  },
+  "cat-ios-cisco-999f03d": {
+    "name": "IOS [Cisco]",
+    "year": 1984,
+    "matchedTitle": "Cisco IOS",
+    "desc": "Family of network operating systems by Cisco",
+    "zh": [
+      {
+        "title": "维基百科 · 思科IOS",
+        "url": "https://zh.wikipedia.org/wiki/%E6%80%9D%E7%A7%91IOS"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · Cisco IOS",
+        "url": "https://en.wikipedia.org/wiki/Cisco_IOS"
+      }
+    ]
+  },
+  "cat-isis-intel-f31d565": {
+    "name": "ISIS [Intel]",
+    "year": 1975,
+    "matchedTitle": "ISIS (operating system)",
+    "desc": "Operating system",
+    "zh": [
+      {
+        "title": "Wikipedia · ISIS (operating system)",
+        "url": "https://en.wikipedia.org/wiki/ISIS_(operating_system)"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · ISIS (operating system)",
+        "url": "https://en.wikipedia.org/wiki/ISIS_(operating_system)"
+      }
+    ]
+  },
+  "cat-j-operating-system-losethos-391e431": {
+    "name": "J Operating System/LoseThos",
+    "year": 2005,
+    "matchedTitle": "TempleOS",
+    "desc": "Biblically-themed operating system",
+    "zh": [
+      {
+        "title": "维基百科 · TempleOS",
+        "url": "https://zh.wikipedia.org/wiki/TempleOS"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · TempleOS",
+        "url": "https://en.wikipedia.org/wiki/TempleOS"
+      }
+    ],
+    "website": "https://templeos.org/",
+    "websiteKind": "website"
+  },
+  "cat-javaos-sun-microsystems-e11cde3": {
+    "name": "JavaOS [Sun Microsystems]",
+    "year": 1996,
+    "matchedTitle": "JavaOS",
+    "desc": "Operating system with Java virtual machine",
+    "zh": [
+      {
+        "title": "维基百科 · JavaOS",
+        "url": "https://zh.wikipedia.org/wiki/JavaOS"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · JavaOS",
+        "url": "https://en.wikipedia.org/wiki/JavaOS"
+      }
+    ]
+  },
+  "cat-joss-on-johnniac-5c5c97d": {
+    "name": "JOSS (on JOHNNIAC)",
+    "year": 1963,
+    "matchedTitle": "JOSS",
+    "desc": "Interactive programming language",
+    "zh": [
+      {
+        "title": "Wikipedia · JOSS",
+        "url": "https://en.wikipedia.org/wiki/JOSS"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · JOSS",
+        "url": "https://en.wikipedia.org/wiki/JOSS"
+      }
+    ]
+  },
+  "cat-kasperskyos-kaspersky-228ecdb": {
+    "name": "KasperskyOS [Kaspersky]",
+    "year": 2017,
+    "matchedTitle": "KasperskyOS",
+    "desc": "Operating system",
+    "zh": [
+      {
+        "title": "维基百科 · KasperskyOS",
+        "url": "https://zh.wikipedia.org/wiki/KasperskyOS"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · KasperskyOS",
+        "url": "https://en.wikipedia.org/wiki/KasperskyOS"
+      }
+    ],
+    "website": "https://os.kaspersky.com/",
+    "websiteKind": "website"
+  },
+  "cat-kernal-commodore-0ccb75c": {
+    "name": "KERNAL [Commodore]",
+    "year": 1977,
+    "matchedTitle": "KERNAL",
+    "desc": "Commodore operating system",
+    "zh": [
+      {
+        "title": "Wikipedia · KERNAL",
+        "url": "https://en.wikipedia.org/wiki/KERNAL"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · KERNAL",
+        "url": "https://en.wikipedia.org/wiki/KERNAL"
+      }
+    ]
+  },
+  "cat-lejos-321c1ff": {
+    "name": "leJOS",
+    "year": 2000,
+    "matchedTitle": "LeJOS",
+    "desc": "",
+    "zh": [
+      {
+        "title": "维基百科 · LeJOS",
+        "url": "https://zh.wikipedia.org/wiki/LeJOS"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · LeJOS",
+        "url": "https://en.wikipedia.org/wiki/LeJOS"
+      }
+    ],
+    "website": "https://lejos.sourceforge.io",
+    "websiteKind": "website"
+  },
+  "cat-livermore-time-sharing-system-ltss-2ca165c": {
+    "name": "Livermore Time Sharing System (LTSS)",
+    "year": 1967,
+    "matchedTitle": "Livermore Time Sharing System",
+    "desc": "Operating system",
+    "zh": [
+      {
+        "title": "Wikipedia · Livermore Time Sharing System",
+        "url": "https://en.wikipedia.org/wiki/Livermore_Time_Sharing_System"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · Livermore Time Sharing System",
+        "url": "https://en.wikipedia.org/wiki/Livermore_Time_Sharing_System"
+      }
+    ]
+  },
+  "cat-magic-cap-general-magic-b3d80a0": {
+    "name": "Magic Cap [General Magic]",
+    "year": 1994,
+    "matchedTitle": "Magic Cap",
+    "desc": "Operating system",
+    "zh": [
+      {
+        "title": "Wikipedia · Magic Cap",
+        "url": "https://en.wikipedia.org/wiki/Magic_Cap"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · Magic Cap",
+        "url": "https://en.wikipedia.org/wiki/Magic_Cap"
+      }
+    ]
+  },
+  "cat-mcp-burroughs-69e52ce": {
+    "name": "MCP [Burroughs]",
+    "year": 1962,
+    "matchedTitle": "Burroughs MCP",
+    "desc": "Mainframe computer operating system",
+    "zh": [
+      {
+        "title": "Wikipedia · Burroughs MCP",
+        "url": "https://en.wikipedia.org/wiki/Burroughs_MCP"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · Burroughs MCP",
+        "url": "https://en.wikipedia.org/wiki/Burroughs_MCP"
+      }
+    ]
+  },
+  "cat-mica-dec-1a781c4": {
+    "name": "MICA [DEC]",
+    "year": 1988,
+    "matchedTitle": "DEC MICA",
+    "desc": "Computer operating system",
+    "zh": [
+      {
+        "title": "Wikipedia · DEC MICA",
+        "url": "https://en.wikipedia.org/wiki/DEC_MICA"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · DEC MICA",
+        "url": "https://en.wikipedia.org/wiki/DEC_MICA"
+      }
+    ]
+  },
+  "cat-michigan-terminal-system-mts-b17cf10": {
+    "name": "Michigan Terminal System (MTS)",
+    "year": 1967,
+    "matchedTitle": "Michigan Terminal System",
+    "desc": "Mainframe operating system",
+    "zh": [
+      {
+        "title": "Wikipedia · Michigan Terminal System",
+        "url": "https://en.wikipedia.org/wiki/Michigan_Terminal_System"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · Michigan Terminal System",
+        "url": "https://en.wikipedia.org/wiki/Michigan_Terminal_System"
+      }
+    ]
+  },
+  "cat-music-sp-f4f8eb0": {
+    "name": "MUSIC/SP",
+    "year": 1972,
+    "matchedTitle": "MUSIC/SP",
+    "desc": "Defunct time-sharing system software",
+    "zh": [
+      {
+        "title": "Wikipedia · MUSIC/SP",
+        "url": "https://en.wikipedia.org/wiki/MUSIC/SP"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · MUSIC/SP",
+        "url": "https://en.wikipedia.org/wiki/MUSIC/SP"
+      }
+    ]
+  },
+  "cat-nemesis-6598162": {
+    "name": "Nemesis",
+    "year": 1997,
+    "matchedTitle": "Nemesis (operating system)",
+    "desc": "Operating system",
+    "zh": [
+      {
+        "title": "Wikipedia · Nemesis (operating system)",
+        "url": "https://en.wikipedia.org/wiki/Nemesis_(operating_system)"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · Nemesis (operating system)",
+        "url": "https://en.wikipedia.org/wiki/Nemesis_(operating_system)"
+      }
+    ]
+  },
+  "cat-netware-novell-adcc43e": {
+    "name": "Netware [Novell]",
+    "year": 1983,
+    "matchedTitle": "NetWare",
+    "desc": "Computer network operating system by Novell",
+    "zh": [
+      {
+        "title": "维基百科 · NetWare",
+        "url": "https://zh.wikipedia.org/wiki/NetWare"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · NetWare",
+        "url": "https://en.wikipedia.org/wiki/NetWare"
+      }
+    ]
+  },
+  "cat-newton-os-apple-4aff4f8": {
+    "name": "Newton OS [Apple]",
+    "year": 1993,
+    "matchedTitle": "Newton OS",
+    "desc": "Discontinued operating system by Apple Inc",
+    "zh": [
+      {
+        "title": "维基百科 · Newton OS",
+        "url": "https://zh.wikipedia.org/wiki/Newton_OS"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · Newton OS",
+        "url": "https://en.wikipedia.org/wiki/Newton_OS"
+      }
+    ]
+  },
+  "cat-oberon-8561fce": {
+    "name": "Oberon",
+    "year": 1987,
+    "matchedTitle": "Oberon (operating system)",
+    "desc": "Multitasking operating system written in Oberon",
+    "zh": [
+      {
+        "title": "维基百科 · Oberon系统",
+        "url": "https://zh.wikipedia.org/wiki/Oberon%E7%B3%BB%E7%BB%9F"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · Oberon (operating system)",
+        "url": "https://en.wikipedia.org/wiki/Oberon_(operating_system)"
+      }
+    ]
+  },
+  "cat-orvyl-a710148": {
+    "name": "ORVYL",
+    "year": 1967,
+    "matchedTitle": "ORVYL and WYLBUR",
+    "desc": "Time-sharing monitor for IBM computers",
+    "zh": [
+      {
+        "title": "Wikipedia · ORVYL and WYLBUR",
+        "url": "https://en.wikipedia.org/wiki/ORVYL_and_WYLBUR"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · ORVYL and WYLBUR",
+        "url": "https://en.wikipedia.org/wiki/ORVYL_and_WYLBUR"
+      }
+    ]
+  },
+  "cat-p-system-4bbd81b": {
+    "name": "p-System",
+    "year": 1977,
+    "matchedTitle": "UCSD Pascal",
+    "desc": "1977 programming language implementation",
+    "zh": [
+      {
+        "title": "维基百科 · UCSD Pascal",
+        "url": "https://zh.wikipedia.org/wiki/UCSD_Pascal"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · UCSD Pascal",
+        "url": "https://en.wikipedia.org/wiki/UCSD_Pascal"
+      }
+    ]
+  },
+  "cat-penpoint-os-go-corp-7c72b2f": {
+    "name": "PenPoint OS [GO Corp]",
+    "year": 1988,
+    "matchedTitle": "PenPoint OS",
+    "desc": "Discontinued operating system",
+    "zh": [
+      {
+        "title": "Wikipedia · PenPoint OS",
+        "url": "https://en.wikipedia.org/wiki/PenPoint_OS"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · PenPoint OS",
+        "url": "https://en.wikipedia.org/wiki/PenPoint_OS"
+      }
+    ]
+  },
+  "cat-phantom-os-3397652": {
+    "name": "Phantom OS",
+    "year": 2009,
+    "matchedTitle": "Phantom OS",
+    "desc": "Orthogonally persistent managed-code general purpose operating system",
+    "zh": [
+      {
+        "title": "Wikipedia · Phantom OS",
+        "url": "https://en.wikipedia.org/wiki/Phantom_OS"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · Phantom OS",
+        "url": "https://en.wikipedia.org/wiki/Phantom_OS"
+      }
+    ]
+  },
+  "cat-playstation-portable-system-software-sony-17e9fac": {
+    "name": "PlayStation Portable system software [Sony]",
+    "year": 2004,
+    "matchedTitle": "PlayStation Portable system software",
+    "desc": "System software for the PlayStation Portable",
+    "zh": [
+      {
+        "title": "维基百科 · PlayStation Portable系統軟體",
+        "url": "https://zh.wikipedia.org/wiki/PlayStation_Portable%E7%B3%BB%E7%B5%B1%E8%BB%9F%E9%AB%94"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · PlayStation Portable system software",
+        "url": "https://en.wikipedia.org/wiki/PlayStation_Portable_system_software"
+      }
+    ]
+  },
+  "cat-playstation-vita-system-software-sony-28b1bd8": {
+    "name": "PlayStation Vita system software [Sony]",
+    "year": 2011,
+    "matchedTitle": "PlayStation Vita system software",
+    "desc": "System software for the PlayStation Vita",
+    "zh": [
+      {
+        "title": "维基百科 · PlayStation Vita系统软件",
+        "url": "https://zh.wikipedia.org/wiki/PlayStation_Vita%E7%B3%BB%E7%BB%9F%E8%BD%AF%E4%BB%B6"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · PlayStation Vita system software",
+        "url": "https://en.wikipedia.org/wiki/PlayStation_Vita_system_software"
+      }
+    ]
+  },
+  "cat-qubes-os-f6a9299": {
+    "name": "Qubes OS",
+    "year": 2012,
+    "matchedTitle": "Qubes OS",
+    "desc": "Security-focused Linux-based operating system",
+    "zh": [
+      {
+        "title": "维基百科 · Qubes OS",
+        "url": "https://zh.wikipedia.org/wiki/Qubes_OS"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · Qubes OS",
+        "url": "https://en.wikipedia.org/wiki/Qubes_OS"
+      }
+    ]
+  },
+  "cat-rockbox-074976e": {
+    "name": "RockBox",
+    "year": 2002,
+    "matchedTitle": "Rockbox",
+    "desc": "Firmware replacement for various devices",
+    "zh": [
+      {
+        "title": "Wikipedia · Rockbox",
+        "url": "https://en.wikipedia.org/wiki/Rockbox"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · Rockbox",
+        "url": "https://en.wikipedia.org/wiki/Rockbox"
+      }
+    ],
+    "website": "https://www.rockbox.org/",
+    "websiteKind": "website"
+  },
+  "cat-rsts-11-dec-3548351": {
+    "name": "RSTS-11 [DEC]",
+    "year": 1971,
+    "matchedTitle": "RSTS/E",
+    "desc": "Computer operating system",
+    "zh": [
+      {
+        "title": "Wikipedia · RSTS/E",
+        "url": "https://en.wikipedia.org/wiki/RSTS/E"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · RSTS/E",
+        "url": "https://en.wikipedia.org/wiki/RSTS/E"
+      }
+    ]
+  },
+  "cat-rtxc-quadros-c89a3e1": {
+    "name": "RTXC Quadros",
+    "year": 1975,
+    "matchedTitle": "RTXC Quadros",
+    "desc": "",
+    "zh": [
+      {
+        "title": "Wikipedia · RTXC Quadros",
+        "url": "https://en.wikipedia.org/wiki/RTXC_Quadros"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · RTXC Quadros",
+        "url": "https://en.wikipedia.org/wiki/RTXC_Quadros"
+      }
+    ],
+    "website": "https://quadros.com/products/operating-systems/",
+    "websiteKind": "website"
+  },
+  "cat-s30-nokia-a4ddcef": {
+    "name": "S30+ [Nokia]",
+    "year": 2013,
+    "matchedTitle": "Series 30+",
+    "desc": "Software platform",
+    "zh": [
+      {
+        "title": "Wikipedia · Series 30+",
+        "url": "https://en.wikipedia.org/wiki/Series_30%2B"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · Series 30+",
+        "url": "https://en.wikipedia.org/wiki/Series_30%2B"
+      }
+    ]
+  },
+  "cat-scout-4079b07": {
+    "name": "Scout",
+    "year": 1994,
+    "matchedTitle": "Scout (operating system)",
+    "desc": "",
+    "zh": [
+      {
+        "title": "Wikipedia · Scout (operating system)",
+        "url": "https://en.wikipedia.org/wiki/Scout_(operating_system)"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · Scout (operating system)",
+        "url": "https://en.wikipedia.org/wiki/Scout_(operating_system)"
+      }
+    ]
+  },
+  "cat-screenos-juniper-d7a2dc0": {
+    "name": "ScreenOS [Juniper]",
+    "year": 2002,
+    "matchedTitle": "ScreenOS",
+    "desc": "Real-time operating system",
+    "zh": [
+      {
+        "title": "Wikipedia · ScreenOS",
+        "url": "https://en.wikipedia.org/wiki/ScreenOS"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · ScreenOS",
+        "url": "https://en.wikipedia.org/wiki/ScreenOS"
+      }
+    ]
+  },
+  "cat-sharpos-bc31bf8": {
+    "name": "SharpOS",
+    "year": 2008,
+    "matchedTitle": "SharpOS",
+    "desc": "Operating system written in C#",
+    "zh": [
+      {
+        "title": "Wikipedia · SharpOS",
+        "url": "https://en.wikipedia.org/wiki/SharpOS"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · SharpOS",
+        "url": "https://en.wikipedia.org/wiki/SharpOS"
+      }
+    ]
+  },
+  "cat-skyos-94fa865": {
+    "name": "SkyOS",
+    "year": 1996,
+    "matchedTitle": "SkyOS",
+    "desc": "Operating system",
+    "zh": [
+      {
+        "title": "维基百科 · SkyOS",
+        "url": "https://zh.wikipedia.org/wiki/SkyOS"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · SkyOS",
+        "url": "https://en.wikipedia.org/wiki/SkyOS"
+      }
+    ]
+  },
+  "cat-spring-sun-microsystems-f90bc82": {
+    "name": "Spring [Sun Microsystems]",
+    "year": 1993,
+    "matchedTitle": "Spring (operating system)",
+    "desc": "Microkernel operating system",
+    "zh": [
+      {
+        "title": "Wikipedia · Spring (operating system)",
+        "url": "https://en.wikipedia.org/wiki/Spring_(operating_system)"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · Spring (operating system)",
+        "url": "https://en.wikipedia.org/wiki/Spring_(operating_system)"
+      }
+    ]
+  },
+  "cat-sunmos-sandia-f3ee7b6": {
+    "name": "SUNMOS [Sandia]",
+    "year": 1991,
+    "matchedTitle": "SUNMOS",
+    "desc": "Computer operating system",
+    "zh": [
+      {
+        "title": "Wikipedia · SUNMOS",
+        "url": "https://en.wikipedia.org/wiki/SUNMOS"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · SUNMOS",
+        "url": "https://en.wikipedia.org/wiki/SUNMOS"
+      }
+    ]
+  },
+  "cat-switch-system-software-nintendo-bb6f514": {
+    "name": "Switch system software [Nintendo]",
+    "year": 2017,
+    "matchedTitle": "Nintendo Switch system software",
+    "desc": "Operating system for the Nintendo Switch and Nintendo Switch 2",
+    "zh": [
+      {
+        "title": "维基百科 · 任天堂Switch系统软件",
+        "url": "https://zh.wikipedia.org/wiki/%E4%BB%BB%E5%A4%A9%E5%A0%82Switch%E7%B3%BB%E7%BB%9F%E8%BD%AF%E4%BB%B6"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · Nintendo Switch system software",
+        "url": "https://en.wikipedia.org/wiki/Nintendo_Switch_system_software"
+      }
+    ]
+  },
+  "cat-symbos-d651264": {
+    "name": "SymbOS",
+    "year": 2006,
+    "matchedTitle": "SymbOS",
+    "desc": "Operating system",
+    "zh": [
+      {
+        "title": "Wikipedia · SymbOS",
+        "url": "https://en.wikipedia.org/wiki/SymbOS"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · SymbOS",
+        "url": "https://en.wikipedia.org/wiki/SymbOS"
+      }
+    ],
+    "website": "http://symbos.de/",
+    "websiteKind": "website"
+  },
+  "cat-symobi-miray-software-c374bce": {
+    "name": "Symobi [Miray Software]",
+    "year": 2006,
+    "matchedTitle": "Symobi",
+    "desc": "",
+    "zh": [
+      {
+        "title": "Wikipedia · Symobi",
+        "url": "https://en.wikipedia.org/wiki/Symobi"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · Symobi",
+        "url": "https://en.wikipedia.org/wiki/Symobi"
+      }
+    ]
+  },
+  "cat-taligent-apple-316bb3e": {
+    "name": "Taligent [Apple]",
+    "year": 1988,
+    "matchedTitle": "Taligent",
+    "desc": "Software company (1992–1998)",
+    "zh": [
+      {
+        "title": "Wikipedia · Taligent",
+        "url": "https://en.wikipedia.org/wiki/Taligent"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · Taligent",
+        "url": "https://en.wikipedia.org/wiki/Taligent"
+      }
+    ]
+  },
+  "cat-tenex-bbn-eb6f856": {
+    "name": "TENEX [BBN]",
+    "year": 1969,
+    "matchedTitle": "TENEX (operating system)",
+    "desc": "1969 operating system by BBN",
+    "zh": [
+      {
+        "title": "Wikipedia · TENEX (operating system)",
+        "url": "https://en.wikipedia.org/wiki/TENEX_(operating_system)"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · TENEX (operating system)",
+        "url": "https://en.wikipedia.org/wiki/TENEX_(operating_system)"
+      }
+    ]
+  },
+  "cat-the-multiprogramming-system-606bce1": {
+    "name": "THE multiprogramming system",
+    "year": 1965,
+    "matchedTitle": "THE multiprogramming system",
+    "desc": "First implementation of paged virtual memory",
+    "zh": [
+      {
+        "title": "维基百科 · THE 作業系統",
+        "url": "https://zh.wikipedia.org/wiki/THE_%E4%BD%9C%E6%A5%AD%E7%B3%BB%E7%B5%B1"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · THE multiprogramming system",
+        "url": "https://en.wikipedia.org/wiki/THE_multiprogramming_system"
+      }
+    ]
+  },
+  "cat-thoth-4afbfb8": {
+    "name": "Thoth",
+    "year": 1976,
+    "matchedTitle": "Thoth (operating system)",
+    "desc": "Research operating system",
+    "zh": [
+      {
+        "title": "Wikipedia · Thoth (operating system)",
+        "url": "https://en.wikipedia.org/wiki/Thoth_(operating_system)"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · Thoth (operating system)",
+        "url": "https://en.wikipedia.org/wiki/Thoth_(operating_system)"
+      }
+    ]
+  },
+  "cat-ti-rtos-texas-instruments-a2e5e87": {
+    "name": "TI-RTOS [Texas Instruments]",
+    "year": 1985,
+    "matchedTitle": "TI-RTOS",
+    "desc": "Real-time operating system",
+    "zh": [
+      {
+        "title": "Wikipedia · TI-RTOS",
+        "url": "https://en.wikipedia.org/wiki/TI-RTOS"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · TI-RTOS",
+        "url": "https://en.wikipedia.org/wiki/TI-RTOS"
+      }
+    ],
+    "website": "https://www.ti.com/tool/TI-RTOS-MCU",
+    "websiteKind": "website"
+  },
+  "cat-tinyos-eff2594": {
+    "name": "TinyOS",
+    "year": 2000,
+    "matchedTitle": "TinyOS",
+    "desc": "Operating system",
+    "zh": [
+      {
+        "title": "维基百科 · TinyOS",
+        "url": "https://zh.wikipedia.org/wiki/TinyOS"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · TinyOS",
+        "url": "https://en.wikipedia.org/wiki/TinyOS"
+      }
+    ]
+  },
+  "cat-tops-20-dec-9b2674c": {
+    "name": "TOPS-20 [DEC]",
+    "year": 1976,
+    "matchedTitle": "TOPS-20",
+    "desc": "Operating system by Digital Equipment Corporation",
+    "zh": [
+      {
+        "title": "Wikipedia · TOPS-20",
+        "url": "https://en.wikipedia.org/wiki/TOPS-20"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · TOPS-20",
+        "url": "https://en.wikipedia.org/wiki/TOPS-20"
+      }
+    ]
+  },
+  "cat-tss-8-dec-0eed894": {
+    "name": "TSS-8 [DEC]",
+    "year": 1967,
+    "matchedTitle": "TSS/8",
+    "desc": "1968 operating system for the PDP-8 computer",
+    "zh": [
+      {
+        "title": "Wikipedia · TSS/8",
+        "url": "https://en.wikipedia.org/wiki/TSS/8"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · TSS/8",
+        "url": "https://en.wikipedia.org/wiki/TSS/8"
+      }
+    ]
+  },
+  "cat-tsx-32-s-h-computer-systems-a23af65": {
+    "name": "TSX-32 [S&H Computer Systems]",
+    "year": 1989,
+    "matchedTitle": "TSX-32",
+    "desc": "Operating system",
+    "zh": [
+      {
+        "title": "Wikipedia · TSX-32",
+        "url": "https://en.wikipedia.org/wiki/TSX-32"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · TSX-32",
+        "url": "https://en.wikipedia.org/wiki/TSX-32"
+      }
+    ]
+  },
+  "cat-visopsys-51a8cd9": {
+    "name": "Visopsys",
+    "year": 1998,
+    "matchedTitle": "Visopsys",
+    "desc": "32-bit operating system for PC",
+    "zh": [
+      {
+        "title": "Wikipedia · Visopsys",
+        "url": "https://en.wikipedia.org/wiki/Visopsys"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · Visopsys",
+        "url": "https://en.wikipedia.org/wiki/Visopsys"
+      }
+    ],
+    "website": "https://visopsys.org/",
+    "websiteKind": "website"
+  },
+  "cat-vrx-ncr-2622478": {
+    "name": "VRX [NCR]",
+    "year": 1976,
+    "matchedTitle": "NCR VRX",
+    "desc": "",
+    "zh": [
+      {
+        "title": "Wikipedia · NCR VRX",
+        "url": "https://en.wikipedia.org/wiki/NCR_VRX"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · NCR VRX",
+        "url": "https://en.wikipedia.org/wiki/NCR_VRX"
+      }
+    ]
+  },
+  "cat-xos-2e439dd": {
+    "name": "xOS",
+    "year": 2017,
+    "matchedTitle": "XOS (operating system)",
+    "desc": "Android operating system by Infinix Mobility",
+    "zh": [
+      {
+        "title": "Wikipedia · XOS (operating system)",
+        "url": "https://en.wikipedia.org/wiki/XOS_(operating_system)"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · XOS (operating system)",
+        "url": "https://en.wikipedia.org/wiki/XOS_(operating_system)"
+      }
+    ],
+    "website": "https://www.infinixmobility.com/",
+    "websiteKind": "website"
+  },
+  "cat-z80-rio-zilog-e13bcb5": {
+    "name": "Z80-RIO [Zilog]",
+    "year": 1979,
+    "matchedTitle": "Z80-RIO",
+    "desc": "Operating system",
+    "zh": [
+      {
+        "title": "Wikipedia · Z80-RIO",
+        "url": "https://en.wikipedia.org/wiki/Z80-RIO"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · Z80-RIO",
+        "url": "https://en.wikipedia.org/wiki/Z80-RIO"
+      }
+    ]
+  },
+  "cat-lycoris-desktop-6fff4e4": {
+    "name": "Lycoris Desktop",
+    "year": 2002,
+    "matchedTitle": "Lycoris (company)",
+    "desc": "American software company",
+    "zh": [
+      {
+        "title": "Wikipedia · Lycoris (company)",
+        "url": "https://en.wikipedia.org/wiki/Lycoris_(company)"
+      },
+      {
+        "title": "DistroWatch · Lycoris Desktop/LX",
+        "url": "https://distrowatch.com/table.php?distribution=lycoris"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · Lycoris (company)",
+        "url": "https://en.wikipedia.org/wiki/Lycoris_(company)"
+      },
+      {
+        "title": "DistroWatch · Lycoris Desktop/LX",
+        "url": "https://distrowatch.com/table.php?distribution=lycoris"
+      }
+    ]
+  },
+  "cat-zepp-os-huawei-3c28ded": {
+    "name": "Zepp OS [Zepp Health]",
+    "year": 2021,
+    "matchedTitle": "",
+    "desc": "",
+    "zh": [
+      {
+        "title": "Zepp OS 官方文档",
+        "url": "https://docs.zepp.com/"
+      },
+      {
+        "title": "Zepp 官方网站",
+        "url": "https://www.zepp.com/"
+      }
+    ],
+    "en": [
+      {
+        "title": "Zepp OS official documentation",
+        "url": "https://docs.zepp.com/"
+      },
+      {
+        "title": "Zepp official website",
+        "url": "https://www.zepp.com/"
+      }
+    ],
+    "website": "https://docs.zepp.com/",
+    "websiteKind": "website"
+  },
+  "cat-amazfit-os-non-android-huawei-5db3eb8": {
+    "name": "Amazfit OS (non-Android) [Zepp Health]",
+    "year": 2018,
+    "matchedTitle": "",
+    "desc": "",
+    "zh": [
+      {
+        "title": "Amazfit / Zepp 官方网站",
+        "url": "https://www.zepp.com/"
+      }
+    ],
+    "en": [
+      {
+        "title": "Amazfit / Zepp official website",
+        "url": "https://www.zepp.com/"
+      }
+    ]
+  },
+  "cat-conectiva-linux-b87f39e": {
+    "name": "Conectiva Linux",
+    "year": 1997,
+    "matchedTitle": "Mandriva",
+    "desc": "Public software company",
+    "zh": [
+      {
+        "title": "维基百科 · Mandriva",
+        "url": "https://zh.wikipedia.org/wiki/Mandriva"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · Mandriva",
+        "url": "https://en.wikipedia.org/wiki/Mandriva"
+      }
+    ]
+  },
+  "cat-xerox-alto-os-xerpx-1363734": {
+    "name": "Xerox Alto OS [Xerox]",
+    "year": 1973,
+    "matchedTitle": "Xerox Alto",
+    "desc": "Computer made by Xerox",
+    "zh": [
+      {
+        "title": "维基百科 · Xerox Alto",
+        "url": "https://zh.wikipedia.org/wiki/Xerox_Alto"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · Xerox Alto",
+        "url": "https://en.wikipedia.org/wiki/Xerox_Alto"
+      }
+    ]
+  },
+  "cat-xbox-360-system-software-microsoft-f40b11a": {
+    "name": "Xbox 360 system software [Microsoft]",
+    "year": 2005,
+    "matchedTitle": "Xbox system software",
+    "desc": "System software for the Xbox consoles",
+    "zh": [
+      {
+        "title": "Wikipedia · Xbox system software",
+        "url": "https://en.wikipedia.org/wiki/Xbox_system_software"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · Xbox system software",
+        "url": "https://en.wikipedia.org/wiki/Xbox_system_software"
+      }
+    ]
+  },
+  "cat-xbox-one-x-s-system-software-microsoft-c924a47": {
+    "name": "Xbox One & X/S system software [Microsoft]",
+    "year": 2013,
+    "matchedTitle": "Xbox system software",
+    "desc": "System software for the Xbox consoles",
+    "zh": [
+      {
+        "title": "Wikipedia · Xbox system software",
+        "url": "https://en.wikipedia.org/wiki/Xbox_system_software"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · Xbox system software",
+        "url": "https://en.wikipedia.org/wiki/Xbox_system_software"
+      }
+    ]
+  },
+  "cat-cellos-sony-playstation-3-b4eb212": {
+    "name": "CellOS [Sony Playstation 3]",
+    "year": 2006,
+    "matchedTitle": "PlayStation 3 system software",
+    "desc": "System software for the PlayStation 3",
+    "zh": [
+      {
+        "title": "维基百科 · PlayStation 3系统软件",
+        "url": "https://zh.wikipedia.org/wiki/PlayStation_3%E7%B3%BB%E7%BB%9F%E8%BD%AF%E4%BB%B6"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · PlayStation 3 system software",
+        "url": "https://en.wikipedia.org/wiki/PlayStation_3_system_software"
+      }
+    ]
+  },
+  "cat-blackberry-playbook-os-rim-8838c1a": {
+    "name": "Blackberry PlayBook OS [RIM]",
+    "year": 2011,
+    "matchedTitle": "BlackBerry Tablet OS",
+    "desc": "Operating system",
+    "zh": [
+      {
+        "title": "维基百科 · BlackBerry PlayBook OS",
+        "url": "https://zh.wikipedia.org/wiki/BlackBerry_PlayBook_OS"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · BlackBerry Tablet OS",
+        "url": "https://en.wikipedia.org/wiki/BlackBerry_Tablet_OS"
+      }
+    ]
+  },
+  "cat-lisa-os-apple-4330c62": {
+    "name": "Lisa OS [Apple]",
+    "year": 1983,
+    "matchedTitle": "Apple Lisa",
+    "desc": "Personal computer by Apple Inc.",
+    "zh": [
+      {
+        "title": "维基百科 · Apple Lisa",
+        "url": "https://zh.wikipedia.org/wiki/Apple_Lisa"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · Apple Lisa",
+        "url": "https://en.wikipedia.org/wiki/Apple_Lisa"
+      }
+    ]
+  },
+  "cat-mac-os-x-server-10-apple-60f68eb": {
+    "name": "Mac OS X Server 10 [Apple]",
+    "year": 2001,
+    "matchedTitle": "Mac OS X Server",
+    "desc": "Server software for macOS",
+    "zh": [
+      {
+        "title": "维基百科 · MacOS Server",
+        "url": "https://zh.wikipedia.org/wiki/MacOS_Server"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · Mac OS X Server",
+        "url": "https://en.wikipedia.org/wiki/Mac_OS_X_Server"
+      }
+    ],
+    "website": "https://www.apple.com/os/macos/",
+    "websiteKind": "website"
+  },
+  "cat-windows-server-2000-microsoft-dba7dca": {
+    "name": "Windows Server 2000 [Microsoft]",
+    "year": 2000,
+    "matchedTitle": "Windows 2000",
+    "desc": "1999 Microsoft operating system version",
+    "zh": [
+      {
+        "title": "维基百科 · Windows 2000",
+        "url": "https://zh.wikipedia.org/wiki/Windows_2000"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · Windows 2000",
+        "url": "https://en.wikipedia.org/wiki/Windows_2000"
+      }
+    ]
+  },
+  "cat-opendarwin-cc56ccf": {
+    "name": "OpenDarwin",
+    "year": 2002,
+    "matchedTitle": "Darwin (operating system)",
+    "desc": "Computer operating system",
+    "zh": [
+      {
+        "title": "维基百科 · Darwin (操作系统)",
+        "url": "https://zh.wikipedia.org/wiki/Darwin_%28%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F%29"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · Darwin (operating system)",
+        "url": "https://en.wikipedia.org/wiki/Darwin_(operating_system)"
+      }
+    ]
+  },
+  "cat-puredarwin-d1591e8": {
+    "name": "PureDarwin",
+    "year": 2007,
+    "matchedTitle": "Darwin (operating system)",
+    "desc": "Computer operating system",
+    "zh": [
+      {
+        "title": "维基百科 · Darwin (操作系统)",
+        "url": "https://zh.wikipedia.org/wiki/Darwin_%28%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F%29"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · Darwin (operating system)",
+        "url": "https://en.wikipedia.org/wiki/Darwin_(operating_system)"
+      }
+    ]
+  },
+  "cat-gnu-darwin-5787823": {
+    "name": "GNU-Darwin",
+    "year": 2000,
+    "matchedTitle": "GNU variants",
+    "desc": "Operating systems based on GNU",
+    "zh": [
+      {
+        "title": "维基百科 · GNU variants",
+        "url": "https://zh.wikipedia.org/wiki/GNU_variants"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · GNU variants",
+        "url": "https://en.wikipedia.org/wiki/GNU_variants"
+      }
+    ]
+  },
+  "cat-os-9-rtos-microware-d7d12aa": {
+    "name": "OS-9 RTOS [Microware]",
+    "year": 1979,
+    "matchedTitle": "OS-9",
+    "desc": "Real-time operating system",
+    "zh": [
+      {
+        "title": "Wikipedia · OS-9",
+        "url": "https://en.wikipedia.org/wiki/OS-9"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · OS-9",
+        "url": "https://en.wikipedia.org/wiki/OS-9"
+      }
+    ],
+    "website": "https://www.microware.com",
+    "websiteKind": "website"
+  },
+  "cat-qnx-neutrino-qnx-software-a918b7a": {
+    "name": "QNX Neutrino [QNX Software]",
+    "year": 1996,
+    "matchedTitle": "QNX",
+    "desc": "Real-time operating system (RTOS) software",
+    "zh": [
+      {
+        "title": "维基百科 · QNX",
+        "url": "https://zh.wikipedia.org/wiki/QNX"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · QNX",
+        "url": "https://en.wikipedia.org/wiki/QNX"
+      }
+    ],
+    "website": "https://qnx.software/en",
+    "websiteKind": "website"
+  },
+  "cat-pebbleos-d5e43f9": {
+    "name": "PebbleOS",
+    "year": 2013,
+    "matchedTitle": "Pebble (watch)",
+    "desc": "Smartwatch",
+    "zh": [
+      {
+        "title": "Wikipedia · Pebble (watch)",
+        "url": "https://en.wikipedia.org/wiki/Pebble_(watch)"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · Pebble (watch)",
+        "url": "https://en.wikipedia.org/wiki/Pebble_(watch)"
+      }
+    ]
+  },
+  "cat-eelo-6e7703f": {
+    "name": "Eelo",
+    "year": 2017,
+    "matchedTitle": "/e/ (operating system)",
+    "desc": "Free and open-source mobile operating system based on LineageOS",
+    "zh": [
+      {
+        "title": "Wikipedia · /e/ (operating system)",
+        "url": "https://en.wikipedia.org/wiki//e/_(operating_system)"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · /e/ (operating system)",
+        "url": "https://en.wikipedia.org/wiki//e/_(operating_system)"
+      }
+    ],
+    "website": "https://e.foundation/",
+    "websiteKind": "website"
+  },
+  "cat-leo-i-os-j-lyons-and-co-2f150e0": {
+    "name": "LEO I OS [J. Lyons and Co.]",
+    "year": 1951,
+    "matchedTitle": "LEO (computer)",
+    "desc": "1951 British computer",
+    "zh": [
+      {
+        "title": "Wikipedia · LEO (computer)",
+        "url": "https://en.wikipedia.org/wiki/LEO_(computer)"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · LEO (computer)",
+        "url": "https://en.wikipedia.org/wiki/LEO_(computer)"
+      }
+    ]
+  },
+  "cat-atlas-i-supervisor-5a5386d": {
+    "name": "Atlas I Supervisor",
+    "year": 1964,
+    "matchedTitle": "Atlas Supervisor",
+    "desc": "First operating system",
+    "zh": [
+      {
+        "title": "Wikipedia · Atlas Supervisor",
+        "url": "https://en.wikipedia.org/wiki/Atlas_Supervisor"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · Atlas Supervisor",
+        "url": "https://en.wikipedia.org/wiki/Atlas_Supervisor"
+      }
+    ]
+  },
+  "cat-scope-control-data-83048d1": {
+    "name": "SCOPE [Control Data]",
+    "year": 1964,
+    "matchedTitle": "CDC SCOPE",
+    "desc": "1960s Control Data Corporation operating systems",
+    "zh": [
+      {
+        "title": "Wikipedia · CDC SCOPE",
+        "url": "https://en.wikipedia.org/wiki/CDC_SCOPE"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · CDC SCOPE",
+        "url": "https://en.wikipedia.org/wiki/CDC_SCOPE"
+      }
+    ]
+  },
+  "cat-kronos-control-data-41d71cf": {
+    "name": "KRONOS [Control Data]",
+    "year": 1970,
+    "matchedTitle": "CDC Kronos",
+    "desc": "Time-sharing operating system",
+    "zh": [
+      {
+        "title": "Wikipedia · CDC Kronos",
+        "url": "https://en.wikipedia.org/wiki/CDC_Kronos"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · CDC Kronos",
+        "url": "https://en.wikipedia.org/wiki/CDC_Kronos"
+      }
+    ]
+  },
+  "cat-mpe-a-hp-0ae6e5d": {
+    "name": "MPE-A [HP]",
+    "year": 1972,
+    "matchedTitle": "HP Multi-Programming Executive",
+    "desc": "Discontinued mainframe/minicomputer operating system",
+    "zh": [
+      {
+        "title": "Wikipedia · HP Multi-Programming Executive",
+        "url": "https://en.wikipedia.org/wiki/HP_Multi-Programming_Executive"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · HP Multi-Programming Executive",
+        "url": "https://en.wikipedia.org/wiki/HP_Multi-Programming_Executive"
+      }
+    ]
+  },
+  "cat-ps-8-dec-cccbde0": {
+    "name": "PS/8 [DEC]",
+    "year": 1971,
+    "matchedTitle": "OS/8",
+    "desc": "Primary operating system used in the DEC PDP-8 minicomputer",
+    "zh": [
+      {
+        "title": "Wikipedia · OS/8",
+        "url": "https://en.wikipedia.org/wiki/OS/8"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · OS/8",
+        "url": "https://en.wikipedia.org/wiki/OS/8"
+      }
+    ]
+  },
+  "cat-bsd-net-1-acorn-155ae32": {
+    "name": "BSD Net/1 [Acorn]",
+    "year": 1988,
+    "matchedTitle": "RISC iX",
+    "desc": "Discontinued Unix operating system",
+    "zh": [
+      {
+        "title": "Wikipedia · RISC iX",
+        "url": "https://en.wikipedia.org/wiki/RISC_iX"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · RISC iX",
+        "url": "https://en.wikipedia.org/wiki/RISC_iX"
+      }
+    ]
+  },
+  "cat-risc-os-5-castle-technology-risc-os-open-fa5c388": {
+    "name": "RISC OS 5 [Castle Technology]/ RISC OS Open",
+    "year": 2002,
+    "matchedTitle": "RISC OS",
+    "desc": "Computer operating system by Acorn Computers Ltd",
+    "zh": [
+      {
+        "title": "维基百科 · RISC OS",
+        "url": "https://zh.wikipedia.org/wiki/RISC_OS"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · RISC OS",
+        "url": "https://en.wikipedia.org/wiki/RISC_OS"
+      }
+    ],
+    "website": "https://www.riscosopen.org/content/",
+    "websiteKind": "website"
+  },
+  "cat-risc-os-mips-511760d": {
+    "name": "RISC/OS [MIPS]",
+    "year": 1985,
+    "matchedTitle": "MIPS RISC/os",
+    "desc": "Operating system",
+    "zh": [
+      {
+        "title": "Wikipedia · MIPS RISC/os",
+        "url": "https://en.wikipedia.org/wiki/MIPS_RISC/os"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · MIPS RISC/os",
+        "url": "https://en.wikipedia.org/wiki/MIPS_RISC/os"
+      }
+    ]
+  },
+  "cat-viewpoint-globalview-xerox-017cffb": {
+    "name": "Viewpoint/GlobalView [Xerox]",
+    "year": 1985,
+    "matchedTitle": "Xerox Star",
+    "desc": "Early GUI-based computer workstation from Xerox",
+    "zh": [
+      {
+        "title": "Wikipedia · Xerox Star",
+        "url": "https://en.wikipedia.org/wiki/Xerox_Star"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · Xerox Star",
+        "url": "https://en.wikipedia.org/wiki/Xerox_Star"
+      }
+    ]
+  },
+  "cat-sinix-siemens-0de7bec": {
+    "name": "Sinix [Siemens]",
+    "year": 1984,
+    "matchedTitle": "SINIX",
+    "desc": "Operating system",
+    "zh": [
+      {
+        "title": "维基百科 · SINIX",
+        "url": "https://zh.wikipedia.org/wiki/SINIX"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · SINIX",
+        "url": "https://en.wikipedia.org/wiki/SINIX"
+      }
+    ],
+    "website": "http://manuals.fujitsu-siemens.com/index.php?id=9301-9311",
+    "websiteKind": "website"
+  },
+  "cat-amigaos-3-5-haage-partner-9f165fa": {
+    "name": "AmigaOS 3.5 [Haage & Partner]",
+    "year": 1999,
+    "matchedTitle": "AmigaOS",
+    "desc": "Operating system for Amiga computers",
+    "zh": [
+      {
+        "title": "维基百科 · AmigaOS",
+        "url": "https://zh.wikipedia.org/wiki/AmigaOS"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · AmigaOS",
+        "url": "https://en.wikipedia.org/wiki/AmigaOS"
+      }
+    ],
+    "website": "https://www.amigaos.net",
+    "websiteKind": "website"
+  },
+  "cat-dr-dos-opendos-digital-research-98a33c3": {
+    "name": "DR-DOS/OpenDOS Enhancement Project",
+    "year": 2002,
+    "matchedTitle": "DR-DOS",
+    "desc": "MSDOS-like operating system",
+    "zh": [
+      {
+        "title": "维基百科 · DR-DOS",
+        "url": "https://zh.wikipedia.org/wiki/DR-DOS"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · DR-DOS",
+        "url": "https://en.wikipedia.org/wiki/DR-DOS"
+      }
+    ]
+  },
+  "cat-unicos-max-cray-f92b12a": {
+    "name": "Unicos MAX [Cray]",
+    "year": 1993,
+    "matchedTitle": "UNICOS",
+    "desc": "Linux distribution",
+    "zh": [
+      {
+        "title": "Wikipedia · UNICOS",
+        "url": "https://en.wikipedia.org/wiki/UNICOS"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · UNICOS",
+        "url": "https://en.wikipedia.org/wiki/UNICOS"
+      }
+    ]
+  },
+  "cat-exec-unisys-a541fa0": {
+    "name": "EXEC [Unisys]",
+    "year": 1960,
+    "matchedTitle": "OS 2200",
+    "desc": "Unisys operating system",
+    "zh": [
+      {
+        "title": "Wikipedia · OS 2200",
+        "url": "https://en.wikipedia.org/wiki/OS_2200"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · OS 2200",
+        "url": "https://en.wikipedia.org/wiki/OS_2200"
+      }
+    ]
+  },
+  "cat-exec-8-unisys-ef10105": {
+    "name": "Exec 8 [Unisys]",
+    "year": 1966,
+    "matchedTitle": "OS 2200",
+    "desc": "Unisys operating system",
+    "zh": [
+      {
+        "title": "Wikipedia · OS 2200",
+        "url": "https://en.wikipedia.org/wiki/OS_2200"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · OS 2200",
+        "url": "https://en.wikipedia.org/wiki/OS_2200"
+      }
+    ]
+  },
+  "cat-microvms-dec-031b82c": {
+    "name": "MicroVMS [DEC]",
+    "year": 1984,
+    "matchedTitle": "OpenVMS",
+    "desc": "Computer operating system",
+    "zh": [
+      {
+        "title": "维基百科 · OpenVMS",
+        "url": "https://zh.wikipedia.org/wiki/OpenVMS"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · OpenVMS",
+        "url": "https://en.wikipedia.org/wiki/OpenVMS"
+      }
+    ],
+    "website": "https://vmssoftware.com/",
+    "websiteKind": "website"
+  },
+  "cat-osfree-1e3d039": {
+    "name": "osFree",
+    "year": 2002,
+    "matchedTitle": "OS/2",
+    "desc": "Operating system from IBM",
+    "zh": [
+      {
+        "title": "维基百科 · OS/2",
+        "url": "https://zh.wikipedia.org/wiki/OS/2"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · OS/2",
+        "url": "https://en.wikipedia.org/wiki/OS/2"
+      }
+    ]
+  },
+  "cat-audioos-apple-89e42b4": {
+    "name": "audioOS [Apple]",
+    "year": 2018,
+    "matchedTitle": "HomePod",
+    "desc": "Smart speaker designed by Apple",
+    "zh": [
+      {
+        "title": "Wikipedia · HomePod",
+        "url": "https://en.wikipedia.org/wiki/HomePod"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · HomePod",
+        "url": "https://en.wikipedia.org/wiki/HomePod"
+      }
+    ]
+  },
+  "cat-embeddedos-apple-7ba7a7d": {
+    "name": "embeddedOS [Apple]",
+    "year": 2016,
+    "matchedTitle": "Darwin (operating system)",
+    "desc": "Computer operating system",
+    "zh": [
+      {
+        "title": "维基百科 · Darwin (操作系统)",
+        "url": "https://zh.wikipedia.org/wiki/Darwin_%28%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F%29"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · Darwin (operating system)",
+        "url": "https://en.wikipedia.org/wiki/Darwin_(operating_system)"
+      }
+    ]
+  },
+  "cat-sepos-secure-enclave-processor-apple-a7b7a1a": {
+    "name": "sepOS (Secure Enclave Processor) [Apple]",
+    "year": 2013,
+    "matchedTitle": "Apple silicon",
+    "desc": "System-on-chip processors designed by Apple Inc.",
+    "zh": [
+      {
+        "title": "Wikipedia · Apple silicon",
+        "url": "https://en.wikipedia.org/wiki/Apple_silicon"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · Apple silicon",
+        "url": "https://en.wikipedia.org/wiki/Apple_silicon"
+      }
+    ]
+  },
+  "cat-rmx-irmx-intel-5ef1c31": {
+    "name": "RMX/iRMX [Intel]",
+    "year": 1976,
+    "matchedTitle": "RMX (operating system)",
+    "desc": "Real-time operating system",
+    "zh": [
+      {
+        "title": "维基百科 · IRMX",
+        "url": "https://zh.wikipedia.org/wiki/IRMX"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · RMX (operating system)",
+        "url": "https://en.wikipedia.org/wiki/RMX_(operating_system)"
+      }
+    ]
+  },
+  "cat-hi-ux-hitachi-bf4492d": {
+    "name": "HI-UX [Hitachi]",
+    "year": 1986,
+    "matchedTitle": "OSF/1",
+    "desc": "Variant of Unix developed by the Open Software Foundation",
+    "zh": [
+      {
+        "title": "Wikipedia · OSF/1",
+        "url": "https://en.wikipedia.org/wiki/OSF/1"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · OSF/1",
+        "url": "https://en.wikipedia.org/wiki/OSF/1"
+      }
+    ]
+  },
+  "cat-hp-osf-1-hp-c23269e": {
+    "name": "HP OSF/1 [HP]",
+    "year": 1991,
+    "matchedTitle": "OSF/1",
+    "desc": "Variant of Unix developed by the Open Software Foundation",
+    "zh": [
+      {
+        "title": "Wikipedia · OSF/1",
+        "url": "https://en.wikipedia.org/wiki/OSF/1"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · OSF/1",
+        "url": "https://en.wikipedia.org/wiki/OSF/1"
+      }
+    ]
+  },
+  "cat-ksr-osf-1-kendall-square-research-c947fc1": {
+    "name": "KSR OSF/1 [Kendall Square Research]",
+    "year": 1991,
+    "matchedTitle": "OSF/1",
+    "desc": "Variant of Unix developed by the Open Software Foundation",
+    "zh": [
+      {
+        "title": "Wikipedia · OSF/1",
+        "url": "https://en.wikipedia.org/wiki/OSF/1"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · OSF/1",
+        "url": "https://en.wikipedia.org/wiki/OSF/1"
+      }
+    ]
+  },
+  "cat-paragon-osf-1-paragon-6eb4343": {
+    "name": "Paragon OSF/1 [Paragon]",
+    "year": 1992,
+    "matchedTitle": "Intel Paragon",
+    "desc": "Former world's most powerful supercomputer produced by Intel",
+    "zh": [
+      {
+        "title": "Wikipedia · Intel Paragon",
+        "url": "https://en.wikipedia.org/wiki/Intel_Paragon"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · Intel Paragon",
+        "url": "https://en.wikipedia.org/wiki/Intel_Paragon"
+      }
+    ]
+  },
+  "cat-nonstop-ux-hp-dcb15d1": {
+    "name": "NonStop-UX [HP]",
+    "year": 1987,
+    "matchedTitle": "NonStop (server computers)",
+    "desc": "Family of fault-tolerant servers",
+    "zh": [
+      {
+        "title": "Wikipedia · NonStop (server computers)",
+        "url": "https://en.wikipedia.org/wiki/NonStop_(server_computers)"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · NonStop (server computers)",
+        "url": "https://en.wikipedia.org/wiki/NonStop_(server_computers)"
+      }
+    ]
+  },
+  "cat-openserver-v10-xinuos-9cdbd2c": {
+    "name": "OpenServer v10 [Xinuos]",
+    "year": 2015,
+    "matchedTitle": "OpenServer",
+    "desc": "Closed source version of Unix developed by SCO",
+    "zh": [
+      {
+        "title": "维基百科 · OpenServer",
+        "url": "https://zh.wikipedia.org/wiki/OpenServer"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · OpenServer",
+        "url": "https://en.wikipedia.org/wiki/OpenServer"
+      }
+    ]
+  },
+  "cat-my-home-screen-panasonic-60a318f": {
+    "name": "My Home Screen [Panasonic]",
+    "year": 2017,
+    "matchedTitle": "Firefox OS",
+    "desc": "Mobile operating system by Mozilla (2014–2018)",
+    "zh": [
+      {
+        "title": "Wikipedia · Firefox OS",
+        "url": "https://en.wikipedia.org/wiki/Firefox_OS"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · Firefox OS",
+        "url": "https://en.wikipedia.org/wiki/Firefox_OS"
+      }
+    ]
+  },
+  "cat-cd-rtos-04b64f8": {
+    "name": "CD-RTOS",
+    "year": 1988,
+    "matchedTitle": "CD-i",
+    "desc": "Interactive multimedia and video gaming standard",
+    "zh": [
+      {
+        "title": "维基百科 · CD-i",
+        "url": "https://zh.wikipedia.org/wiki/CD-i"
+      }
+    ],
+    "en": [
+      {
+        "title": "Wikipedia · CD-i",
+        "url": "https://en.wikipedia.org/wiki/CD-i"
+      }
+    ]
+  },
+  "cat-helios-8dd5a8b": {
+    "name": "Helios",
+    "year": 2020,
+    "matchedTitle": "",
+    "desc": "",
+    "zh": [
+      {
+        "title": "Oxide Helios 项目仓库",
+        "url": "https://github.com/oxidecomputer/helios"
+      }
+    ],
+    "en": [
+      {
+        "title": "Oxide Helios repository",
+        "url": "https://github.com/oxidecomputer/helios"
+      }
+    ],
+    "website": "https://github.com/oxidecomputer/helios",
+    "websiteKind": "repo"
+  },
+  "cat-iodeos-7bdf347": {
+    "name": "IodeOS",
+    "year": 2020,
+    "matchedTitle": "",
+    "desc": "",
+    "zh": [],
+    "en": [],
+    "website": "https://iode.tech/",
+    "websiteKind": "website"
+  }
+}

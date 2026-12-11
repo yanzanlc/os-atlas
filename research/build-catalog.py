@@ -141,10 +141,10 @@ for r in rows:
     if re.search(r'hypervisor',r['name'],re.I):kind='虚拟机监控器';kind_en='Hypervisor'
     s={'id':r['id'],'name':r['name'],'year':r['year'],'family':f,'kind':kind,'origin':'','developer':'','license':'',
        'summary':'','description':'','features':[],'website':'','websiteLabel':'',
-       'sources':[{'title':f'Eylenburg 操作系统谱系 · 第 {r["line"]} 行','url':f'{SOURCE}#L{r["line"]}'}],
+       'sources':[],
        'parents':[],'logoSlug':'','startedAt':r['startedAt'],'aliases':aliases,'upstreamNameHistory':renames,'upstreamActive':active,'provenance':rawmeta,
        'en':{'name':r['name'],'kind':kind_en,'origin':'','developer':'','license':'','summary':'','description':'','features':[],'websiteLabel':'',
-             'sources':[{'title':f'Eylenburg Operating Systems Family Tree · line {r["line"]}','url':f'{SOURCE}#L{r["line"]}'}],'parents':[]}}
+             'sources':[],'parents':[]}}
     if r['endedAt'] and not active and int(r['endedAt'][:4])>=r['year']:
         s['upstreamEndedAt']=r['endedAt'];s['upstreamEndYear']=int(r['endedAt'][:4])
     elif r['endedAt'] and not active:issues.append({'node':r['name'],'issue':'end precedes displayed start; end not imported'})
