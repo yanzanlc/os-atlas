@@ -1,7 +1,8 @@
 (function () {
   'use strict';
 
-  var storageKey = 'os-atlas-theme';
+  var storageKey = 'os-folio-theme';
+  var legacyStorageKey = 'os-atlas-theme';
   var root = document.documentElement;
   var current = 'dark';
   var button;
@@ -36,7 +37,7 @@
     }
   }
 
-  try { current = localStorage.getItem(storageKey) === 'light' ? 'light' : 'dark'; } catch (_) {}
+  try { current = (localStorage.getItem(storageKey) || localStorage.getItem(legacyStorageKey)) === 'light' ? 'light' : 'dark'; } catch (_) {}
   // Runs in the document head so a saved light theme is applied before first paint.
   apply(current, false);
 

@@ -2,9 +2,9 @@
 
 ## English
 
-OS Atlas is a static site. All website assets are in `dist/`; no build step or Worker script is required.
+OS-Folio is a static site. All website assets are in `dist/`; no build step or Worker script is required.
 
-The existing [GitHub Actions workflow](.github/workflows/deploy.yml) deploys `main` to Cloudflare Workers Static Assets on every push. You can also run **Deploy OS ATLAS** manually from the Actions tab.
+The existing [GitHub Actions workflow](.github/workflows/deploy.yml) deploys `main` to Cloudflare Workers Static Assets on every push. You can also run **Deploy OS-Folio** manually from the Actions tab.
 
 Configure these repository **Actions secrets**:
 
@@ -17,9 +17,9 @@ Configure these repository **Actions secrets**:
 
 ## 中文
 
-OS Atlas 是纯静态网站，网页文件均在 `dist/`，无需构建步骤或 Worker 脚本。
+OS-Folio 是纯静态网站，网页文件均在 `dist/`，无需构建步骤或 Worker 脚本。
 
-现有 [GitHub Actions 工作流](.github/workflows/deploy.yml) 会在每次推送到 `main` 后自动部署至 Cloudflare Workers Static Assets；也可在 Actions 页面手动运行 **Deploy OS ATLAS**。
+现有 [GitHub Actions 工作流](.github/workflows/deploy.yml) 会在每次推送到 `main` 后自动部署至 Cloudflare Workers Static Assets；也可在 Actions 页面手动运行 **Deploy OS-Folio**。
 
 在仓库 **Settings → Secrets and variables → Actions** 中设置：
 

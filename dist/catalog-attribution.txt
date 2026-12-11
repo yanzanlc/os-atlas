@@ -1,5 +1,5 @@
-OS Atlas extended catalog — attribution and license
-OS Atlas 扩展目录 — 署名与许可
+OS-Folio extended catalog — attribution and license
+OS-Folio 扩展目录 — 署名与许可
 
 Adapted from Eylenburg and contributors, Operating Systems: Timeline and Family Tree.
 Original project: https://eylenburg.github.io/os_familytree.htm
@@ -13,7 +13,7 @@ License: Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0
 https://creativecommons.org/licenses/by-sa/4.0/
 https://creativecommons.org/licenses/by-sa/4.0/legalcode.en
 
-Changes made for OS Atlas, 2026-12-11:
+Changes made for OS-Folio, 2026-12-11:
 - Converted the pinned CSV into a structured, bilingual Chinese/English catalog.
 - Matched existing curated records, assigned stable IDs, and removed misleading aliases.
 - Added navigation families and provenance, and separated source endpoints from verified termination dates.
@@ -22,7 +22,7 @@ Changes made for OS Atlas, 2026-12-11:
 - Added two explicit historical systems, representative descriptions, and six sourced historical events.
 
 The catalog adaptation and original explanatory text are shared under CC BY-SA 4.0.
-The upstream authors do not endorse OS Atlas. No warranty is supplied.
+The upstream authors do not endorse OS-Folio. No warranty is supplied.
 This notice does not license operating-system software, trademarks, logos, linked websites, or unrelated application code.
 Each operating system's own license, where known, is recorded separately in its entry.
 

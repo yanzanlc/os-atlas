@@ -1,5 +1,5 @@
 # Cloudflare CI authentication: https://developers.cloudflare.com/workers/ci-cd/external-cicd/github-actions/
-name: Deploy OS ATLAS
+name: Deploy OS-Folio
 
 "on":
   push:

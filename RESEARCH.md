@@ -1,4 +1,4 @@
-# OS Atlas catalog research and adaptation
+# OS-Folio catalog research and adaptation
 
 Research snapshot: 2026-12-11. The catalogue was reviewed in a local preview before publication. The original `dist/data.json` was not edited.
 

@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#101315"><meta name="description" content="沿着一棵不断生长的树，探索全球操作系统的起源、分支与改变计算历史的思想。">
-<title>OS ATLAS · 操作系统谱系</title>
+<title>OS-Folio · 操作系统图志</title>
 <script src="theme.js"></script>
 <link rel="icon" type="image/svg+xml" href="favicon.svg"><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="chronicle.css"><link rel="stylesheet" href="theme.css"><link rel="stylesheet" href="polish.css"><link rel="stylesheet" href="family-icons.css"><link rel="stylesheet" href="system-preview.css"><link rel="stylesheet" href="tree-disclosure.css"><link rel="stylesheet" href="bilingual.css"><link rel="stylesheet" href="fullscreen.css">
 </head>
@@ -20,7 +20,7 @@
 <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7v1"/></symbol>
 </defs></svg>
 <header class="topbar">
- <a class="brand" href="#" aria-label="OS ATLAS 首页"><span class="brand-symbol"><svg><use href="#i-tree"/></svg></span><strong>OS ATLAS<span>操作系统谱系</span></strong></a>
+ <a class="brand" href="#" aria-label="OS-Folio 首页"><span class="brand-symbol"><svg><use href="#i-tree"/></svg></span><strong>OS-Folio<span>操作系统图志</span></strong></a>
  <nav class="main-nav" aria-label="主导航"><span class="nav-indicator" aria-hidden="true"></span><button class="active" data-view="tree">谱系地图</button><button data-view="timeline">历史现场</button><button data-view="directory">系统索引</button></nav>
  <div class="topbar-actions"><button id="language-toggle" class="language-toggle" type="button" aria-label="Switch to English">EN</button><button id="theme-toggle" class="theme-toggle" type="button" aria-label="切换为浅色主题"></button><button class="search-trigger" id="search-open" aria-label="搜索系统与事件"><svg><use href="#i-search"/></svg><span>寻找一个系统</span><kbd>/</kbd></button></div>
 </header>
@@ -64,7 +64,7 @@
 </main>
 <div id="drawer-backdrop" class="drawer-backdrop" hidden></div><aside id="detail" class="detail" role="dialog" aria-modal="true" aria-label="系统详情" inert><button id="detail-close" class="icon-button close-button" aria-label="关闭详情"><svg><use href="#i-cross"/></svg></button><div id="detail-content"></div></aside>
 <dialog id="search-dialog" class="search-dialog"><div class="search-input-wrap"><svg><use href="#i-search"/></svg><input id="global-search" placeholder="搜索系统、发行版、人物或历史事件…" autocomplete="off" aria-label="全站搜索"><button id="search-close">ESC</button></div><div id="search-results" class="search-results"></div><div class="search-footer">输入关键词探索 · 点击结果查看 · Esc 关闭</div></dialog>
-<dialog id="about-dialog" class="about-dialog"><button class="icon-button modal-close" aria-label="关闭说明"><svg><use href="#i-cross"/></svg></button><div class="eyebrow">A LIVING ATLAS</div><h2>这棵树，如何生长？</h2><p>操作系统并不是一棵严格的单根树，而是一张有多个起点、交叉继承与思想交流的网络。这里用树形语言，讲述这段仍在继续的历史。</p><h3>三种关系，三种故事</h3><p>实线表示代码、发行版或项目继承；虚线表示使用某个内核；点线表示设计影响、技术关联或兼容目标。关系详情会保留具体说明，连接不代表相同的许可证或全部代码共享。</p><h3>关于收录范围</h3><p id="scope-copy"></p><p>年份以项目首次公开、宣布或发布为起点。点击系统可阅读具体背景、来源与分支；时间轴将系统与历史事件按同一尺度排列。</p><h3>活跃状态</h3><p>状态表示资料核对时的维护情况，依据项目的发布、维护或停止公告。历史版本与仍在开发的项目系列分别判断；状态未确定的条目仍可在“全部状态”中浏览。</p><h3>资料与标识</h3><p>图谱结合项目原始资料与开放历史数据。系统名称、图标与商标属于各自权利人。</p><h3>开放数据与参考项目</h3><ul class="reference-projects"><li><a href="https://eylenburg.github.io/os_familytree.htm" target="_blank" rel="noopener">Eylenburg · Operating System Timeline</a><span>CC BY-SA 4.0 · <a href="catalog-attribution.txt" target="_blank" rel="noopener">Attribution</a></span></li><li><a href="https://github.com/FabioLolix/LinuxTimeline" target="_blank" rel="noopener">GNU/Linux Distributions Timeline</a></li></ul><div class="about-actions"><button class="primary-button" id="browse-all">浏览系统索引</button><a href="data.json" target="_blank" rel="noopener">查看开放格式资料</a></div></dialog>
+<dialog id="about-dialog" class="about-dialog"><button class="icon-button modal-close" aria-label="关闭说明"><svg><use href="#i-cross"/></svg></button><div class="eyebrow">A LIVING FOLIO</div><h2>这棵树，如何生长？</h2><p>操作系统并不是一棵严格的单根树，而是一张有多个起点、交叉继承与思想交流的网络。这里用树形语言，讲述这段仍在继续的历史。</p><h3>三种关系，三种故事</h3><p>实线表示代码、发行版或项目继承；虚线表示使用某个内核；点线表示设计影响、技术关联或兼容目标。关系详情会保留具体说明，连接不代表相同的许可证或全部代码共享。</p><h3>关于收录范围</h3><p id="scope-copy"></p><p>年份以项目首次公开、宣布或发布为起点。点击系统可阅读具体背景、来源与分支；时间轴将系统与历史事件按同一尺度排列。</p><h3>活跃状态</h3><p>状态表示资料核对时的维护情况，依据项目的发布、维护或停止公告。历史版本与仍在开发的项目系列分别判断；状态未确定的条目仍可在“全部状态”中浏览。</p><h3>资料与标识</h3><p>图谱结合项目原始资料与开放历史数据。系统名称、图标与商标属于各自权利人。</p><h3>开放数据与参考项目</h3><ul class="reference-projects"><li><a href="https://eylenburg.github.io/os_familytree.htm" target="_blank" rel="noopener">Eylenburg · Operating System Timeline</a><span>CC BY-SA 4.0 · <a href="catalog-attribution.txt" target="_blank" rel="noopener">Attribution</a></span></li><li><a href="https://github.com/FabioLolix/LinuxTimeline" target="_blank" rel="noopener">GNU/Linux Distributions Timeline</a></li></ul><div class="about-actions"><button class="primary-button" id="browse-all">浏览系统索引</button><a href="data.json" target="_blank" rel="noopener">查看开放格式资料</a></div></dialog>
 <div id="toast" role="status"></div><div id="graph-status" class="sr-only" role="status" aria-live="polite"></div>
 <script type="module" src="app.js?v=20261211-5"></script>
 </body></html>

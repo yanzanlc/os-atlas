@@ -1,4 +1,4 @@
-# OS ATLAS
+# OS-Folio
 
 **[English](https://os-atlas.yanzanlc.workers.dev/?lang=en) · [中文版](https://os-atlas.yanzanlc.workers.dev/?lang=zh)**
 
