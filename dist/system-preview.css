@@ -31,7 +31,16 @@ html[data-theme="light"] .system-preview { box-shadow: 0 15px 55px #23452c1c, 0 
 .system-preview .system-preview-close { position: absolute; right: 11px; top: 11px; display: grid; place-items: center; width: 28px; height: 28px; padding: 0; color: var(--p-muted); border: 0; border-radius: 8px; background: transparent; }
 .system-preview .system-preview-close:hover { color: var(--p-text); background: var(--p-hover); }
 .system-preview-close svg { width: 16px; height: 16px; }
-.system-preview-summary { color: var(--p-secondary, #c0ccc5); font-size: 14px; line-height: 1.8; margin: 17px 0 16px; }
+.system-preview-summary { color: var(--p-secondary, #c0ccc5); font-size: 14px; line-height: 1.75; margin: 15px 0 12px; }
+.system-preview-note { color: var(--p-muted, #97aaa0); font-size: 12.5px; line-height: 1.7; margin: 0 0 14px; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+.system-preview-event .system-preview-logo { color: #dfbb82; background: #dfbb8218; border: 1px solid #dfbb8230; }
+.system-preview-event .system-preview-logo svg { width: 22px; height: 22px; }
+.system-preview-event .system-preview-family { color: #dfbb82; }
+html[data-theme="light"] .system-preview-event .system-preview-logo { color: #946327; background: #fbf4e4; border-color: #e4d4b2; }
+html[data-theme="light"] .system-preview-event .system-preview-family { color: #946327; }
+.system-preview-related { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 14px; padding-top: 12px; border-top: 1px solid var(--p-border); }
+.system-preview-related-chip { display: inline-flex; align-items: center; padding: 3px 8px; border-radius: 6px; background: var(--p-subtle); color: var(--p-secondary); font-size: 11px; line-height: 1.4; }
+.system-preview-related-chip:hover { background: var(--p-hover); color: var(--p-text); }
 .system-preview-facts { display: grid; gap: 9px; margin: 0; padding: 14px 0 16px; border-top: 1px solid var(--p-border); }
 .system-preview-facts > div { display: grid; grid-template-columns: 46px minmax(0, 1fr); gap: 10px; align-items: baseline; }
 .system-preview-facts dt { margin: 0; color: var(--p-muted); font-size: 11px; }

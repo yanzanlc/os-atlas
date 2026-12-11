@@ -1,6 +1,6 @@
 import {t,localizeUI} from './i18n.js';
 
-const DEFAULT_START = 1956, END = 2026, LABEL = 170;
+const DEFAULT_START = 1951, END = 2026, LABEL = 170;
 const hasRecordedEnd = item => Number.isFinite(item.endYear) && item.endYear >= item.year;
 
 // Share one year scale across every lane; allocate rows by card bounds.
@@ -19,15 +19,17 @@ export function packTimeline(items, {scale = 76, width = 144, gap = 12, start = 
   return {cards,rows:ends.length};
 }
 
-export function createChronicle({root,systems,events,families,logoHTML,esc,matchesFamily}) {
+export function createChronicle({root,systems,events,families,logoHTML,esc,matchesFamily,onHidePreview}) {
   const $ = s => root.querySelector(s);
   const viewport = $('#chronicle-viewport');
   const board = $('#timeline');
   const overview = $('#chron-overview');
   const rangeOutput = $('#chron-range');
+  const eventsControl = $('#chron-events');
   const lifetimeControl = $('#chron-lifetimes');
   const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
   let scale = 76, query = '', family = 'all', category = 'all', resultYears = [];
+  let showEvents = eventsControl ? eventsControl.checked : true;
   let lifetimes = !!lifetimeControl?.checked;
   let START = DEFAULT_START, years = [], rangeWindow = null;
   let active = true, focused = typeof document.hasFocus!=='function'||document.hasFocus(), drag = null, inertia = null, motionFrame = 0, rangeFrame = 0;
@@ -43,6 +45,14 @@ export function createChronicle({root,systems,events,families,logoHTML,esc,match
   const clamp = (value,min,max) => Math.max(min,Math.min(max,value));
   const canAnimate = () => active && focused && !document.hidden && !reducedMotion.matches;
   const eventCategory = event => event.categoryKey ?? event.category;
+  function syncEventsUI(){
+    root.classList.toggle('chron-events-hidden', !showEvents);
+    const select = $('#chron-category');
+    if (select) {
+      select.disabled = !showEvents;
+      select.closest('.chron-filter')?.classList.toggle('is-disabled', !showEvents);
+    }
+  }
   function buildRelations(){
     relationMap = new Map();
     const link = (a, b) => {
@@ -93,8 +103,8 @@ export function createChronicle({root,systems,events,families,logoHTML,esc,match
     }).join('')+`<span class="chron-range-window" role="slider" tabindex="0" aria-orientation="horizontal" aria-label="${esc(t('可见年代范围'))}" aria-valuemin="${START}" aria-valuemax="${END}" aria-valuenow="${START}" title="${esc(t('拖动浏览；方向键移动一年，Shift + 方向键移动十年，Home / End 跳到首尾'))}"></span>`;
     rangeWindow=overview.querySelector('.chron-range-window');
     hoverTip=overview.querySelector('#chron-hover-tip');
-    const heading=$('.chron-heading p');
-    if(heading)heading.textContent=t(`${START}—${END} · 同一条时间轴，读懂系统演进与历史变革。`);
+    const heading=root.parentElement?.querySelector('.chron-heading p');
+    if(heading)heading.textContent=t(`${START}—${END} · 按时间尺度并列浏览操作系统与关键历史事件。`);
     lastRange=lastRangeLeft=lastRangeX=lastRangeWidth=lastRangeValue=lastRangeMax='';
     metricsDirty=true;
   }
@@ -205,7 +215,7 @@ export function createChronicle({root,systems,events,families,logoHTML,esc,match
     scheduleRange();
   }
   function render({centerYear,anchorOffset,resetTop=false,restoreTop,jumpToResults=false,jumpYear,animate=true}={}){
-    stopMotion(true);clearChronTrace();
+    stopMotion(true);clearChronTrace();onHidePreview?.();
     if(metricsDirty)measure();
     const previousLeft=viewport.scrollLeft,previousTop=viewport.scrollTop;
     const before=animate&&canAnimate()&&cardNodes.length?visibleCards():null;
@@ -213,7 +223,7 @@ export function createChronicle({root,systems,events,families,logoHTML,esc,match
     cancelAnimations();
     const q=query.trim().toLowerCase();
     const list=systems.filter(s=>(family==='all'||matchesFamily(s,family))&&(!q||String(s._search||[s.name,s.summary,s.description,s.kind,s.origin,s.developer,s.license,...(s.features||[]),s.year].join(' ')).toLowerCase().includes(q)));
-    const history=events.filter(e=>(category==='all'||eventCategory(e)===category)&&(!q||String(e._search||[e.title,e.summary,e.description,e.category,eventCategory(e),e.year].join(' ')).toLowerCase().includes(q)));
+    const history=showEvents?events.filter(e=>(category==='all'||eventCategory(e)===category)&&(!q||String(e._search||[e.title,e.summary,e.description,e.category,eventCategory(e),e.year].join(' ')).toLowerCase().includes(q))):[];
     resultYears=[...list,...history].map(item=>item.year);
     const lanes=[];
     if(history.length)lanes.push({id:'events',name:t('历史事件'),color:'var(--accent)',items:history,event:true});
@@ -245,19 +255,21 @@ export function createChronicle({root,systems,events,families,logoHTML,esc,match
       const {width,step,packed,height}=lane;
       const cards=packed.cards.map(item=>{
         const top=item.row*step+12;
-        if(lane.event)return `<button class="chron-card chron-event" data-event="${esc(item.id)}" style="left:${item.x}px;top:${top}px;width:${width}px" title="${esc(item.title)}" aria-label="${esc(t(`${item.year} 年，${item.title}，查看事件`))}"><span class="chron-event-meta"><b>${item.year}</b>${esc(t(item.category))}</span><strong>${esc(item.title)}</strong></button>`;
+        if(lane.event)return `<button class="chron-card chron-event" data-event="${esc(item.id)}" style="left:${item.x}px;top:${top}px;width:${width}px" aria-label="${esc(t(`${item.year} 年，${item.title}，查看事件`))}"><span class="chron-event-meta"><b>${item.year}</b>${esc(t(item.category))}</span><strong>${esc(item.title)}</strong></button>`;
         const period=item.lifetimeWidth?`${item.year}–${item.endYear}`:String(item.year);
         const lifetimeText=item.lifetimeWidth?`${t('存续时间')}: ${period}`:'';
         const label=t(`${item.year} 年，${item.name}，查看系统详情`)+(lifetimeText?` · ${lifetimeText}`:'');
         const line=item.lifetimeWidth?`<span class="chron-lifetime" aria-hidden="true" style="left:${item.x}px;top:${item.row*step+60}px;--lifetime-width:${item.lifetimeWidth}px;width:${item.lifetimeWidth}px"></span>`:'';
-        return `${line}<button class="chron-card chron-system" data-system="${esc(item.id)}" style="left:${item.x}px;top:${top}px;width:${width}px;--card-color:${lane.color}" title="${esc(item.name)} · ${period} · ${esc(item.summary)}${lifetimeText?' · '+esc(lifetimeText):''}" aria-label="${esc(label)}">${logoHTML(item,'chron-logo')}<span class="chron-card-copy"><strong>${esc(item.name)}</strong><small>${period} · ${esc(item.kind)}</small></span></button>`;
+        return `${line}<button class="chron-card chron-system" data-system="${esc(item.id)}" style="left:${item.x}px;top:${top}px;width:${width}px;--card-color:${lane.color}" aria-label="${esc(label)}">${logoHTML(item,'chron-logo')}<span class="chron-card-copy"><strong>${esc(item.name)}</strong><small>${period} · ${esc(item.kind)}</small></span></button>`;
       }).join('');
       const laneHeader=lane.event
         ?`<div class="chron-lane-label"><strong>${esc(t(lane.name))}</strong><span>${esc(t(`${lane.items.length} 个事件`))}</span></div>`
         :`<button type="button" class="chron-lane-label" data-lane-focus="${esc(lane.id)}" title="${esc(t(family===lane.id?'点击恢复全部家族':'点击聚焦此家族，再次点击显示全部'))}"><strong>${esc(t(lane.name))}</strong><span>${esc(t(`${lane.items.length} 个系统 / 版本`))}</span></button>`;
       return `<div class="chron-lane ${lane.event?'chron-event-lane':''}" style="height:${height}px;--lane-color:${lane.color}" data-chron-lane="${lane.id}">${laneHeader}<div class="chron-plot" style="width:${plotWidth}px">${cards}</div></div>`;
     }).join('')+(!lanes.length?`<div class="chron-empty">${esc(t('没有匹配的系统或事件。试试其他关键词或重置筛选。'))}</div>`:'');
-    $('#chron-count').innerHTML=`<b>${list.length}</b> ${esc(t('个系统 / 版本'))} <i>·</i> <b>${history.length}</b> ${esc(t('个事件'))}`;
+    $('#chron-count').innerHTML=showEvents
+      ?`<b>${list.length}</b> ${esc(t('个系统 / 版本'))} <i>·</i> <b>${history.length}</b> ${esc(t('个事件'))}`
+      :`<b>${list.length}</b> ${esc(t('个系统 / 版本'))}`;
     $('#chron-scale').textContent=t(scale<76?'紧凑':scale===76?'标准':'详细');
     $('#chron-out').disabled=scale<=40;$('#chron-in').disabled=scale>=120;
     localizeUI(root);
@@ -288,9 +300,10 @@ export function createChronicle({root,systems,events,families,logoHTML,esc,match
   });
   $('#chron-family').addEventListener('change',e=>{family=e.target.value;cancelSearch();searchPending=false;render({resetTop:true,jumpToResults:!!query.trim()});});
   $('#chron-category').addEventListener('change',e=>{category=e.target.value;cancelSearch();searchPending=false;render({resetTop:true,jumpToResults:!!query.trim()});});
+  eventsControl?.addEventListener('change',e=>{showEvents=e.target.checked;syncEventsUI();render();});
   lifetimeControl?.addEventListener('change',e=>{lifetimes=e.target.checked;render();});
   $('#chron-out').onclick=()=>zoom(-18);$('#chron-in').onclick=()=>zoom(18);
-  $('#chron-reset').onclick=()=>{cancelSearch();searchPending=false;scale=76;query='';family=category='all';lifetimes=false;if(lifetimeControl)lifetimeControl.checked=false;$('#chron-query').value='';$('#chron-family').value=$('#chron-category').value='all';render({resetTop:true,jumpYear:metrics.width<600?1983:1978});};
+  $('#chron-reset').onclick=()=>{cancelSearch();searchPending=false;scale=76;query='';family=category='all';showEvents=true;lifetimes=false;if(eventsControl)eventsControl.checked=true;if(lifetimeControl)lifetimeControl.checked=false;syncEventsUI();$('#chron-query').value='';$('#chron-family').value=$('#chron-category').value='all';render({resetTop:true,jumpYear:metrics.width<600?1983:1978});};
   function writeOverviewScroll(){
     overviewFrame=0;
     if(overviewDrag)writeScroll(overviewDrag.left,overviewDrag.top);
@@ -322,7 +335,9 @@ export function createChronicle({root,systems,events,families,logoHTML,esc,match
         const y=+btn.dataset.chronYear,n=yearCounts.get(y)||{systems:0,events:0};
         const rect=overview.getBoundingClientRect();
         hoverTip.style.setProperty('--hover-x',`${(e.clientX-rect.left).toFixed(1)}px`);
-        hoverTip.innerHTML=`<b>${y}</b>${n.systems} ${esc(t('系统'))} · ${n.events} ${esc(t('个事件'))}`;
+        hoverTip.innerHTML=showEvents
+          ?`<b>${y}</b>${n.systems} ${esc(t('系统'))} · ${n.events} ${esc(t('个事件'))}`
+          :`<b>${y}</b>${n.systems} ${esc(t('系统'))}`;
         hoverTip.classList.add('visible');
       }
     }
@@ -446,6 +461,7 @@ export function createChronicle({root,systems,events,families,logoHTML,esc,match
     if(!drag.moved&&Math.hypot(dx,dy)<=5)return;
     if(!drag.moved){
       drag.moved=true;
+      onHidePreview?.();
       viewport.classList.add('dragging');
       try{viewport.setPointerCapture(e.pointerId);drag.captured=true;}catch{}
     }
@@ -478,7 +494,7 @@ export function createChronicle({root,systems,events,families,logoHTML,esc,match
   viewport.addEventListener('lostpointercapture',e=>finishDrag(e,true));
   viewport.addEventListener('click',e=>{if(suppressClick&&e.detail!==0){e.preventDefault();e.stopPropagation();clearClickSuppression();}},true);
   root.addEventListener('focusin',e=>{if(!viewport.contains(e.target)&&!overview.contains(e.target))stopMotion(true);});
-  function pause(){stopMotion(true);cancelAnimations();if(rangeFrame)cancelAnimationFrame(rangeFrame);rangeFrame=0;}
+  function pause(){stopMotion(true);onHidePreview?.();cancelAnimations();if(rangeFrame)cancelAnimationFrame(rangeFrame);rangeFrame=0;}
   function refresh(){
     stopMotion(true);cancelSearch();searchPending=false;
     const visible=active&&viewport.clientWidth>0;
@@ -499,6 +515,6 @@ export function createChronicle({root,systems,events,families,logoHTML,esc,match
   document.addEventListener('visibilitychange',()=>{if(document.hidden)pause();else if(active)show();});
   reducedMotion.addEventListener('change',()=>{if(reducedMotion.matches)pause();scheduleRange();});
   new ResizeObserver(()=>{stopOverviewDrag();metricsDirty=true;scheduleRange();}).observe(viewport);
-  rebuildCatalogUI();measure();render({animate:false,jumpYear:metrics.width<600?1983:1978});
+  rebuildCatalogUI();syncEventsUI();measure();render({animate:false,jumpYear:metrics.width<600?1983:1978});
   return {show,hide,pause,refresh};
 }

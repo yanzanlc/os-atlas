@@ -1180,14 +1180,6 @@
     "fullColor": true,
     "needsLightPlate": true
   },
-  "cat-dec-osf-1-axp-51c1367": {
-    "file": "logos/exp-digital-ef84b715.svg",
-    "source": "https://commons.wikimedia.org/wiki/File:Digital_Equipment_Corporation_1987_logo.svg",
-    "assetSource": "https://upload.wikimedia.org/wikipedia/commons/0/09/Digital_Equipment_Corporation_1987_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
-    "credit": "Digital Equipment Corporation 1987 company brand. Wikimedia Commons marks it PD-textlogo; trademark rights remain. Used as the developer brand for DEC operating systems, not a version-specific system logo.",
-    "fullColor": true,
-    "needsLightPlate": true
-  },
   "cat-cpix-ibm-c03976e": {
     "file": "logos/exp-ibm-e8cf7528.svg",
     "source": "https://commons.wikimedia.org/wiki/File:IBM_logo.svg",
@@ -1808,12 +1800,6 @@
     "fullColor": true,
     "needsLightPlate": false
   },
-  "menuetos": {
-    "file": "logos/folio-rtos.svg",
-    "credit": "Compact assembly OS emblem (OS-Folio).",
-    "fullColor": true,
-    "needsLightPlate": false
-  },
   "contiki": {
     "file": "logos/folio-rtos.svg",
     "credit": "Embedded RTOS emblem (OS-Folio).",
@@ -2349,8 +2335,8 @@
     "needsLightPlate": false
   },
   "cat-risc-unix-acorn-d2ad177": {
-    "file": "logos/exp-riscos-062e5e16.png",
-    "credit": "Acorn / RISC OS brand mark.",
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical typographic emblem (OS-Folio).",
     "fullColor": true,
     "needsLightPlate": false
   },
@@ -2547,10 +2533,17 @@
     "needsLightPlate": false
   },
   "cat-bsd-net-1-acorn-155ae32": {
-    "file": "logos/exp-riscos-062e5e16.png",
-    "credit": "Acorn / RISC OS brand mark.",
+    "file": "logos/exp-bsd-daemon-1eff556a.png",
+    "source": "https://www.mckusick.com/beastie/mainpage/copyright.html",
+    "assetSource": "https://www.freebsd.org/gifs/daemon-phk.png",
+    "credit": "BSD Daemon Copyright 1988 by Marshall Kirk McKusick. All Rights Reserved. Rendering by Poul-Henning Kamp, under the Beer-Ware License. Used as the BSD family mascot in this personal educational preview, not as a version-specific release logo. Personal use is allowed by the rights holder; original license notice retained in the research attribution record.",
     "fullColor": true,
-    "needsLightPlate": false
+    "needsLightPlate": true,
+    "license": {
+      "type": "Beerware rendering; BSD Daemon personal-use permission",
+      "url": "https://www.mckusick.com/beastie/mainpage/copyright.html",
+      "notice": "----------------------------------------------------------------------------\n\"THE BEER-WARE LICENSE\" (Revision 42):\n<phk@FreeBSD.ORG> wrote this file.  As long as you retain this notice you\ncan do whatever you want with this stuff. If we meet some day, and you think\nthis stuff is worth it, you can buy me a beer in return.   Poul-Henning Kamp\n----------------------------------------------------------------------------"
+    }
   },
   "cat-bsd-os-27af3fd": {
     "file": "logos/exp-bsd-daemon-1eff556a.png",
@@ -4160,12 +4153,6 @@
     "fullColor": true,
     "needsLightPlate": false
   },
-  "cat-inferno-e8e4c17": {
-    "file": "logos/exp-plan9-41cfa388.jpg",
-    "credit": "Plan 9 / Bell Labs mark.",
-    "fullColor": true,
-    "needsLightPlate": false
-  },
   "cat-infernode-93ea0c3": {
     "file": "logos/folio-unix.svg",
     "credit": "UNIX historical emblem (OS-Folio).",
@@ -4245,8 +4232,8 @@
     "needsLightPlate": false
   },
   "cat-euleros-huawei-d94d013": {
-    "file": "logos/harmonyos.bc537ac8.svg",
-    "credit": "Huawei OS series mark.",
+    "file": "logos/linux.4bab2aad.svg",
+    "credit": "Linux lineage mark.",
     "fullColor": true,
     "needsLightPlate": false
   },
@@ -4317,8 +4304,8 @@
     "needsLightPlate": false
   },
   "cat-pcunix-pcnx-wendin-b8cad8a": {
-    "file": "logos/windows.31b93541.svg",
-    "credit": "Microsoft brand mark.",
+    "file": "logos/folio-dos.svg",
+    "credit": "DOS historical command emblem (OS-Folio).",
     "fullColor": true,
     "needsLightPlate": false
   },
@@ -4377,38 +4364,38 @@
     "needsLightPlate": false
   },
   "cat-fdpp-96822a3": {
-    "file": "logos/windows.31b93541.svg",
-    "credit": "Microsoft brand mark.",
+    "file": "logos/folio-dos.svg",
+    "credit": "DOS historical command emblem (OS-Folio).",
     "fullColor": true,
     "needsLightPlate": false
   },
   "cat-microos-dd0f251": {
-    "file": "logos/windows.31b93541.svg",
-    "credit": "Microsoft brand mark.",
+    "file": "logos/folio-dos.svg",
+    "credit": "DOS historical command emblem (OS-Folio).",
     "fullColor": true,
     "needsLightPlate": false
   },
   "cat-night-kernel-620d478": {
-    "file": "logos/windows.31b93541.svg",
-    "credit": "Microsoft brand mark.",
+    "file": "logos/folio-dos.svg",
+    "credit": "DOS historical command emblem (OS-Folio).",
     "fullColor": true,
     "needsLightPlate": false
   },
   "cat-svarog386-0846676": {
-    "file": "logos/windows.31b93541.svg",
-    "credit": "Microsoft brand mark.",
+    "file": "logos/folio-dos.svg",
+    "credit": "DOS historical command emblem (OS-Folio).",
     "fullColor": true,
     "needsLightPlate": false
   },
   "cat-streamos-64ac297": {
-    "file": "logos/windows.31b93541.svg",
-    "credit": "Microsoft brand mark.",
+    "file": "logos/folio-dos.svg",
+    "credit": "DOS historical command emblem (OS-Folio).",
     "fullColor": true,
     "needsLightPlate": false
   },
   "cat-compaq-dos-compaq-939fa37": {
-    "file": "logos/windows.31b93541.svg",
-    "credit": "Microsoft brand mark.",
+    "file": "logos/folio-dos.svg",
+    "credit": "DOS historical command emblem (OS-Folio).",
     "fullColor": true,
     "needsLightPlate": false
   },
@@ -4419,8 +4406,8 @@
     "needsLightPlate": false
   },
   "cat-msx-dos-microsoft-02a3a29": {
-    "file": "logos/windows.31b93541.svg",
-    "credit": "Microsoft brand mark.",
+    "file": "logos/folio-dos.svg",
+    "credit": "DOS historical command emblem (OS-Folio).",
     "fullColor": true,
     "needsLightPlate": false
   },
@@ -4431,14 +4418,14 @@
     "needsLightPlate": false
   },
   "cat-wendin-dos-wendin-a8b5e3e": {
-    "file": "logos/windows.31b93541.svg",
-    "credit": "Microsoft brand mark.",
+    "file": "logos/folio-dos.svg",
+    "credit": "DOS historical command emblem (OS-Folio).",
     "fullColor": true,
     "needsLightPlate": false
   },
   "cat-z-dos-microsoft-b482963": {
-    "file": "logos/windows.31b93541.svg",
-    "credit": "Microsoft brand mark.",
+    "file": "logos/folio-dos.svg",
+    "credit": "DOS historical command emblem (OS-Folio).",
     "fullColor": true,
     "needsLightPlate": false
   },
@@ -4611,8 +4598,8 @@
     "needsLightPlate": false
   },
   "cat-mdos-midas-microsoft-5939d83": {
-    "file": "logos/windows.31b93541.svg",
-    "credit": "Microsoft brand mark.",
+    "file": "logos/folio-dos.svg",
+    "credit": "DOS historical command emblem (OS-Folio).",
     "fullColor": true,
     "needsLightPlate": false
   },
@@ -4742,39 +4729,9 @@
     "fullColor": true,
     "needsLightPlate": false
   },
-  "cat-pcvms-wendin-effb637": {
-    "file": "logos/folio-mainframe.svg",
-    "credit": "Early computing & mainframe emblem (OS-Folio).",
-    "fullColor": true,
-    "needsLightPlate": false
-  },
-  "cat-freevms-7b80d37": {
-    "file": "logos/folio-mainframe.svg",
-    "credit": "Early computing & mainframe emblem (OS-Folio).",
-    "fullColor": true,
-    "needsLightPlate": false
-  },
   "cat-osfree-1e3d039": {
-    "file": "logos/folio-mainframe.svg",
-    "credit": "Early computing & mainframe emblem (OS-Folio).",
-    "fullColor": true,
-    "needsLightPlate": false
-  },
-  "cat-lan-manager-microsoft-3com-6f0feed": {
-    "file": "logos/folio-mainframe.svg",
-    "credit": "Early computing & mainframe emblem (OS-Folio).",
-    "fullColor": true,
-    "needsLightPlate": false
-  },
-  "cat-voyager-221ee5d": {
-    "file": "logos/folio-mainframe.svg",
-    "credit": "Early computing & mainframe emblem (OS-Folio).",
-    "fullColor": true,
-    "needsLightPlate": false
-  },
-  "cat-exectos-ff86561": {
-    "file": "logos/folio-mainframe.svg",
-    "credit": "Early computing & mainframe emblem (OS-Folio).",
+    "file": "logos/folio-os2.svg",
+    "credit": "OS/2 lineage emblem for eComStation (OS-Folio).",
     "fullColor": true,
     "needsLightPlate": false
   },
@@ -4796,37 +4753,7 @@
     "fullColor": true,
     "needsLightPlate": false
   },
-  "cat-libernt-f8376eb": {
-    "file": "logos/windows.31b93541.svg",
-    "credit": "Microsoft brand mark.",
-    "fullColor": true,
-    "needsLightPlate": false
-  },
-  "cat-ekush-os-c18cd81": {
-    "file": "logos/windows.31b93541.svg",
-    "credit": "Microsoft brand mark.",
-    "fullColor": true,
-    "needsLightPlate": false
-  },
-  "cat-free95-302b0d8": {
-    "file": "logos/windows.31b93541.svg",
-    "credit": "Microsoft brand mark.",
-    "fullColor": true,
-    "needsLightPlate": false
-  },
-  "cat-midori-microsoft-3eeea46": {
-    "file": "logos/windows.31b93541.svg",
-    "credit": "Microsoft brand mark.",
-    "fullColor": true,
-    "needsLightPlate": false
-  },
   "cat-pocket-pc-microsoft-fb27c4a": {
-    "file": "logos/windows.31b93541.svg",
-    "credit": "Microsoft brand mark.",
-    "fullColor": true,
-    "needsLightPlate": false
-  },
-  "cat-singularity-microsoft-1b9c3df": {
     "file": "logos/windows.31b93541.svg",
     "credit": "Microsoft brand mark.",
     "fullColor": true,
@@ -5498,12 +5425,6 @@
     "fullColor": true,
     "needsLightPlate": false
   },
-  "cat-zepp-os-huawei-3c28ded": {
-    "file": "logos/harmonyos.bc537ac8.svg",
-    "credit": "Huawei OS series mark.",
-    "fullColor": true,
-    "needsLightPlate": false
-  },
   "cat-gmos-general-motors-da97b09": {
     "file": "logos/folio-mainframe.svg",
     "credit": "Early computing & mainframe emblem (OS-Folio).",
@@ -5537,12 +5458,6 @@
   "cat-admiral-93c9806": {
     "file": "logos/folio-mainframe.svg",
     "credit": "Early computing & mainframe emblem (OS-Folio).",
-    "fullColor": true,
-    "needsLightPlate": false
-  },
-  "cat-amazfit-os-non-android-huawei-5db3eb8": {
-    "file": "logos/harmonyos.bc537ac8.svg",
-    "credit": "Huawei OS series mark.",
     "fullColor": true,
     "needsLightPlate": false
   },
@@ -5591,12 +5506,6 @@
   "cat-baget-rtos-os2000-46bfd42": {
     "file": "logos/folio-rtos.svg",
     "credit": "Real-time & embedded OS emblem (OS-Folio).",
-    "fullColor": true,
-    "needsLightPlate": false
-  },
-  "cat-barrelfish-microsoft-8de19b7": {
-    "file": "logos/windows.31b93541.svg",
-    "credit": "Microsoft brand mark.",
     "fullColor": true,
     "needsLightPlate": false
   },
@@ -5657,12 +5566,6 @@
   "cat-chippewa-operating-system-cray-43a933a": {
     "file": "logos/folio-cray.svg",
     "credit": "Cray emblem (OS-Folio).",
-    "fullColor": true,
-    "needsLightPlate": false
-  },
-  "cat-color-basic-microsoft-fc21035": {
-    "file": "logos/windows.31b93541.svg",
-    "credit": "Microsoft brand mark.",
     "fullColor": true,
     "needsLightPlate": false
   },
@@ -5792,12 +5695,6 @@
     "fullColor": true,
     "needsLightPlate": false
   },
-  "cat-honor-band-os-huawei-4b09b52": {
-    "file": "logos/harmonyos.bc537ac8.svg",
-    "credit": "Huawei OS series mark.",
-    "fullColor": true,
-    "needsLightPlate": false
-  },
   "cat-hp-1000-rte-hp-19c46c9": {
     "file": "logos/exp-hp-cbd2b75c.svg",
     "credit": "HP brand mark.",
@@ -5825,12 +5722,6 @@
   "cat-ios-u-nintendo-wii-u-a607117": {
     "file": "logos/folio-nintendo.svg",
     "credit": "Nintendo emblem (OS-Folio).",
-    "fullColor": true,
-    "needsLightPlate": false
-  },
-  "cat-itrustee-huawei-a20b533": {
-    "file": "logos/harmonyos.bc537ac8.svg",
-    "credit": "Huawei OS series mark.",
     "fullColor": true,
     "needsLightPlate": false
   },
@@ -5909,12 +5800,6 @@
   "cat-leo-i-os-j-lyons-and-co-2f150e0": {
     "file": "logos/folio-mainframe.svg",
     "credit": "Early computing & mainframe emblem (OS-Folio).",
-    "fullColor": true,
-    "needsLightPlate": false
-  },
-  "cat-litebox-microsoft-ce8aaa9": {
-    "file": "logos/windows.31b93541.svg",
-    "credit": "Microsoft brand mark.",
     "fullColor": true,
     "needsLightPlate": false
   },

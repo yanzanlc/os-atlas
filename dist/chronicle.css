@@ -1,36 +1,12 @@
 /* A quiet archival surface: brand artwork keeps its original colors. */
-.chron-heading {
-  align-items: center;
-  gap: 24px;
-  padding: 6px 0 20px;
-}
-.chron-heading h2 {
-  display: flex;
-  align-items: center;
-  gap: 18px;
-  margin-bottom: 8px;
-  font-size: 26px;
-  font-weight: 500;
-  line-height: 1.4;
-  letter-spacing: -.7px;
-}
-.chron-heading h2::after {
-  content: "FOLIO CHRONICLE";
-  padding: 3px 0 3px 15px;
-  border-left: 1px solid #8cb3a745;
-  color: #88a99d;
-  font: 9px/1.5 ui-monospace, SFMono-Regular, Menlo, monospace;
-  letter-spacing: 2px;
-}
-.chron-heading p { font-size: 13px; line-height: 1.8; }
-.chron-heading .eyebrow { margin-bottom: 11px; }
 .chron-key {
   display: flex;
   align-items: center;
-  gap: 22px;
-  color: #96aaa4;
+  gap: 20px;
+  color: var(--p-muted, #96aaa4);
   font-size: 12px;
   white-space: nowrap;
+  flex-shrink: 0;
 }
 .chron-key span { display: flex; align-items: center; gap: 8px; }
 .chron-key i { width: 8px; height: 8px; border: 1px solid currentColor; border-radius: 2px; }
@@ -105,8 +81,10 @@
 .chron-shell .chron-search input::placeholder { color: var(--ch-faint); opacity: 1; }
 .chron-search:focus-within { border-color: var(--ch-mint); box-shadow: 0 0 0 3px var(--ch-ring); }
 .chron-shell .chron-search input:focus-visible { outline: none; }
-.chron-filter { display: flex; align-items: center; gap: 9px; color: var(--ch-muted); font-size: 11px; }
+.chron-filter { display: flex; align-items: center; gap: 9px; color: var(--ch-muted); font-size: 11px; transition: opacity .16s ease; }
+.chron-filter.is-disabled { opacity: .45; }
 .chron-filter > span { white-space: nowrap; }
+.chron-shell .chron-filter select:disabled { cursor: not-allowed; }
 .chron-shell .chron-filter select {
   max-width: 180px;
   min-height: 36px;
@@ -209,7 +187,8 @@
 }
 .chron-shell .chron-decade:hover { background: color-mix(in srgb, var(--ch-mint) 10%, transparent); }
 .chron-density { position: relative; display: block; overflow: hidden; width: 100%; min-width: 1px; border-radius: 2px 2px 0 0; background: var(--ch-density); }
-.chron-density i { position: absolute; bottom: 0; left: 0; right: 0; background: var(--ch-amber); }
+.chron-density i { position: absolute; bottom: 0; left: 0; right: 0; background: var(--ch-amber); transition: opacity .16s ease; }
+.chron-shell.chron-events-hidden .chron-density i { opacity: 0; }
 .chron-decade small { position: absolute; bottom: 0; left: 50%; transform: translateX(-50%); color: var(--ch-faint); font: 9px/1.5 ui-monospace, SFMono-Regular, Menlo, monospace; pointer-events: none; }
 .chron-decade.major small { color: var(--ch-muted); }
 .chron-decade:first-child small { left: 0; transform: none; }
@@ -377,7 +356,6 @@ html[data-theme="light"] .chron-shell {
   --ch-ring: #689a8820;
   box-shadow: 0 1px 0 #fff inset, 0 16px 45px #28475209;
 }
-html[data-theme="light"] .chron-heading h2::after { color: #5f8578; border-left-color: #9ab9b155; }
 html[data-theme="light"] .chron-key { color: #657b7d; }
 html[data-theme="light"] .chron-system-key { color: #578c7b; background: #578c7b12; }
 html[data-theme="light"] .chron-event-key { color: #a47738; background: #a4773815; }
@@ -391,8 +369,6 @@ html[data-theme="light"] .chron-lane-label::before { background: color-mix(in sr
 html[data-theme="light"] .chron-event-lane .chron-lane-label::before { background: var(--ch-amber); }
 
 @media (max-width: 1100px) {
-  .chron-heading { align-items: flex-start; gap: 16px; }
-  .chron-heading h2::after { display: none; }
   .chron-toolbar { gap: 12px; }
   .chron-search { min-width: 180px; }
   .chron-search input { width: 160px; }
@@ -402,10 +378,7 @@ html[data-theme="light"] .chron-event-lane .chron-lane-label::before { backgroun
   .chron-nav-label { min-width: 95px; }
 }
 @media (max-width: 760px) {
-  .chron-heading { padding: 10px 0 17px; gap: 13px; }
-  .chron-heading h2 { margin-bottom: 6px; font-size: 23px; line-height: 1.45; letter-spacing: -.5px; }
-  .chron-heading p { font-size: 12px; line-height: 1.8; }
-  .chron-key { gap: 17px; font-size: 11px; }
+  .chron-key { gap: 16px; font-size: 11px; }
   .chron-shell { border-radius: 11px; }
   .chron-toolbar { padding: 12px; gap: 9px; }
   .chron-search { order: 0; flex: 1 1 100%; min-width: 0; }

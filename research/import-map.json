@@ -3106,8 +3106,8 @@
     "originalUnnamed": false
   },
   {
-    "id": "cat-dec-osf-1-axp-51c1367",
-    "matched": null,
+    "id": "tru64",
+    "matched": "tru64",
     "name": "DEC OSF/1 AXP",
     "rawName": "DEC OSF/1 AXP",
     "parent": "OSF/1",
@@ -8691,8 +8691,8 @@
     "originalUnnamed": false
   },
   {
-    "id": "cat-mer-05a63da",
-    "matched": null,
+    "id": "mer",
+    "matched": "mer",
     "name": "mer",
     "rawName": "mer",
     "parent": "MeeGo",

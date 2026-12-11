@@ -1,23 +1,23 @@
 {
-  "newSystems": 1375,
+  "newSystems": 1373,
   "newEvents": 6,
-  "enrichment": 138,
-  "combinedSystems": 1627,
+  "enrichment": 140,
+  "combinedSystems": 1625,
   "combinedEvents": 30,
   "yearRange": [
     1951,
     2026
   ],
   "families": {
-    "unix": 314,
+    "unix": 313,
     "bsd": 40,
     "apple": 10,
     "embedded": 94,
-    "mobile": 11,
+    "mobile": 10,
     "linux": 15,
     "windows": 21,
-    "independent": 736,
-    "early": 132,
+    "independent": 740,
+    "early": 128,
     "china": 2
   },
   "verifiedNewEndpoints": 1,

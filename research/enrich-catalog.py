@@ -184,6 +184,8 @@ for s in c['systems']:
     if s['name']=='SmartOS':s['family']='unix'
     if s['name'].startswith('TinyOS'):s['family']='embedded'
     if s['name'].startswith('Newton OS'):s['family']='apple'
+    if s['id'] in ('cat-lan-manager-microsoft-3com-6f0feed','cat-osfree-1e3d039','cat-voyager-221ee5d','cat-exectos-ff86561'):
+        s['family']='independent'
     if s['name']=='Qubes OS':
         url='https://blog.invisiblethings.org/2012/09/03/introducing-qubes-10.html'
         correct_date(s['id'],'2012-09-03','First stable release, Qubes 1.0; project development began earlier',url)
@@ -216,6 +218,27 @@ enrich(edr['id'],family='windows',developer='Udo Kuhnt',kind='系统分支',en_k
  en_description='Udo Kuhnt’s DR-DOS/OpenDOS Enhancement Project extends the OpenDOS 7.01 source. Its archive records patches from July 2002 and later improvements for extended partitions, LBA and FAT32. It is therefore listed as a later branch, separately from the original DR DOS product.',
  website=EDR,websiteLabel='原项目下载档案镜像',en_websiteLabel='Mirror of the original project archive',sources=[src('DR-DOS/OpenDOS Enhancement Project 补丁档案',EDR)],en_sources=[src('DR-DOS/OpenDOS Enhancement Project patch archive',EDR)])
 correct_date(edr['id'],'2002-07-06','First patch dated July 6, 2002 in the original project archive',EDR)
+
+def correct_name(id,new_name,reason,url=''):
+    s=by[id];old_name=s['name']
+    if old_name==new_name:return
+    corrections.append({'id':id,'field':'name','upstream':old_name,'value':new_name,'reason':reason,**({'source':url} if url else {})})
+    s['name']=new_name;s['en']['name']=new_name
+    s['description']=s['description'].replace(old_name,new_name)
+    s['en']['description']=s['en']['description'].replace(old_name,new_name)
+
+ZEPP='https://www.zepp.com/'
+correct_name('cat-zepp-os-huawei-3c28ded','Zepp OS [Zepp Health]','Zepp OS is developed by Zepp Health (formerly Huami), not Huawei',ZEPP)
+by['cat-zepp-os-huawei-3c28ded'].update(developer='Zepp Health',origin='中国')
+by['cat-zepp-os-huawei-3c28ded']['en'].update(developer='Zepp Health',origin='China')
+correct_name('cat-amazfit-os-non-android-huawei-5db3eb8','Amazfit OS (non-Android) [Zepp Health]','Amazfit is a Zepp Health (formerly Huami) brand, not Huawei',ZEPP)
+by['cat-amazfit-os-non-android-huawei-5db3eb8'].update(developer='Zepp Health（华米）',origin='中国')
+by['cat-amazfit-os-non-android-huawei-5db3eb8']['en'].update(developer='Zepp Health (Huami)',origin='China')
+correct_name('cat-xerox-alto-os-xerpx-1363734','Xerox Alto OS [Xerox]','Typo and missing closing bracket in upstream CSV')
+correct_name('cat-goboliux-19596b3','GoboLinux','Typo in upstream CSV (missing n)')
+correct_name('cat-cmb-dos-commodore-38e3978','CBM DOS [Commodore]','Typo in upstream CSV (Commodore Business Machines = CBM)')
+correct_name('cat-ms-8-dec-52dd364','MS/8 [DEC]','Duplicate closing bracket in upstream CSV')
+correct_name('cat-cpix-ibm-c03976e','CPIX [IBM]','Malformed bracket spacing in upstream CSV')
 
 # A label belonging to a different canonical node is not an ordinary alias.
 base=json.loads((ROOT/'dist/data.json').read_text())['systems']

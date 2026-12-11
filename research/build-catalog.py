@@ -28,6 +28,7 @@ manual={
  'QDOS/86-DOS [SCP]':'86dos','MiNT/MultiTOS':'freemint',
  'OpenBeOS':'haiku','Mageia Linux':'mageia','PostmarketOS':'postmarketos',
  'Harmony OS [Huawei] (Android-based)':'harmonyos',
+ 'mer':'mer','DEC OSF/1 AXP':'tru64',
  # These similar spellings refer to different systems or releases.
  'RISC/OS [MIPS]':None,'IOS [Cisco]':None,'System7':None,'IRIS GL2 [SGI]':None,
  'QNX Neutrino [QNX Software]':None,'Mac OS X Server 10 [Apple]':None,

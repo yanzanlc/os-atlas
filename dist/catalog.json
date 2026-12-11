@@ -9410,86 +9410,6 @@
       "upstreamEndYear": 2002
     },
     {
-      "id": "cat-dec-osf-1-axp-51c1367",
-      "name": "DEC OSF/1 AXP",
-      "year": 1992,
-      "family": "unix",
-      "kind": "操作系统",
-      "origin": "",
-      "developer": "",
-      "license": "",
-      "summary": "1992 年 · UNIX 与类 UNIX 系统",
-      "description": "Eylenburg 时间轴将 DEC OSF/1 AXP 的起点记在 1992 年。其主亲本记录为 OSF/1。资料中的时间线延伸至 2012 年。同一条时间线还标注了 Digital UNIX、Tru64 UNIX。",
-      "features": [],
-      "website": "",
-      "websiteLabel": "",
-      "sources": [
-        {
-          "title": "Eylenburg 操作系统谱系 · 第 185 行",
-          "url": "https://github.com/eylenburg/eylenburg.github.io/blob/091d3ad92215b0e8d50e4d5cddd131afdf006409/os-family-tree/Eylenburg_Operating_System_Timeline_Family_Tree.csv#L185"
-        }
-      ],
-      "parents": [
-        {
-          "id": "osf1",
-          "type": "lineage",
-          "note": "Eylenburg CSV 的主亲本记录；该项目将主亲本定义为代码派生关系"
-        }
-      ],
-      "logoSlug": "",
-      "startedAt": "1992-01",
-      "aliases": [],
-      "upstreamNameHistory": [
-        {
-          "name": "Digital UNIX",
-          "at": "1995-02"
-        },
-        {
-          "name": "Tru64 UNIX",
-          "at": "1999-04"
-        }
-      ],
-      "upstreamActive": false,
-      "provenance": {
-        "project": "Eylenburg OS Family Tree",
-        "commit": "091d3ad92215b0e8d50e4d5cddd131afdf006409",
-        "line": 185,
-        "name": "DEC OSF/1 AXP",
-        "parent": "OSF/1",
-        "start": "1992.1",
-        "stop": "2012.12.31",
-        "color": "#ff8585",
-        "group": "UNIX systems",
-        "dateBasis": "upstream-reported; some dates are estimates"
-      },
-      "en": {
-        "name": "DEC OSF/1 AXP",
-        "kind": "Operating system",
-        "origin": "",
-        "developer": "",
-        "license": "",
-        "summary": "1992 · UNIX and Unix-like systems",
-        "description": "The Eylenburg timeline records DEC OSF/1 AXP from 1992. Its recorded primary parent is OSF/1. The recorded timeline ends in 2012. Labels on the same source timeline also include Digital UNIX, Tru64 UNIX.",
-        "features": [],
-        "websiteLabel": "",
-        "sources": [
-          {
-            "title": "Eylenburg Operating Systems Family Tree · line 185",
-            "url": "https://github.com/eylenburg/eylenburg.github.io/blob/091d3ad92215b0e8d50e4d5cddd131afdf006409/os-family-tree/Eylenburg_Operating_System_Timeline_Family_Tree.csv#L185"
-          }
-        ],
-        "parents": [
-          {
-            "id": "osf1",
-            "type": "lineage",
-            "note": "Primary parent recorded by Eylenburg; the upstream project defines this field as a code-derived relationship"
-          }
-        ]
-      },
-      "upstreamEndedAt": "2012-12-31",
-      "upstreamEndYear": 2012
-    },
-    {
       "id": "cat-hi-osf-1-mj-hitachi-83388df",
       "name": "HI-OSF/1-MJ [Hitachi]",
       "year": 1992,
@@ -11116,7 +11036,7 @@
     },
     {
       "id": "cat-cpix-ibm-c03976e",
-      "name": "CPIX[ IBM]",
+      "name": "CPIX [IBM]",
       "year": 1982,
       "family": "unix",
       "kind": "操作系统",
@@ -11124,7 +11044,7 @@
       "developer": "",
       "license": "",
       "summary": "1982 年 · UNIX 与类 UNIX 系统",
-      "description": "Eylenburg 时间轴将 CPIX[ IBM] 的起点记在 1982 年。其主亲本记录为 UNIX。资料中的时间线延伸至 1986 年。",
+      "description": "Eylenburg 时间轴将 CPIX [IBM] 的起点记在 1982 年。其主亲本记录为 UNIX。资料中的时间线延伸至 1986 年。",
       "features": [],
       "website": "",
       "websiteLabel": "",
@@ -11159,13 +11079,13 @@
         "dateBasis": "upstream-reported; some dates are estimates"
       },
       "en": {
-        "name": "CPIX[ IBM]",
+        "name": "CPIX [IBM]",
         "kind": "Operating system",
         "origin": "",
         "developer": "",
         "license": "",
         "summary": "1982 · UNIX and Unix-like systems",
-        "description": "The Eylenburg timeline records CPIX[ IBM] from 1982. Its recorded primary parent is UNIX. The recorded timeline ends in 1986.",
+        "description": "The Eylenburg timeline records CPIX [IBM] from 1982. Its recorded primary parent is UNIX. The recorded timeline ends in 1986.",
         "features": [],
         "websiteLabel": "",
         "sources": [
@@ -25595,7 +25515,7 @@
     },
     {
       "id": "cat-goboliux-19596b3",
-      "name": "GoboLiux",
+      "name": "GoboLinux",
       "year": 2003,
       "family": "linux",
       "kind": "操作系统",
@@ -25603,7 +25523,7 @@
       "developer": "",
       "license": "",
       "summary": "2003 年 · GNU/Linux 生态",
-      "description": "Eylenburg 时间轴将 GoboLiux 的起点记在 2003 年。其主亲本记录为 Linux。",
+      "description": "Eylenburg 时间轴将 GoboLinux 的起点记在 2003 年。其主亲本记录为 Linux。",
       "features": [],
       "website": "",
       "websiteLabel": "",
@@ -25638,13 +25558,13 @@
         "dateBasis": "upstream-reported; some dates are estimates"
       },
       "en": {
-        "name": "GoboLiux",
+        "name": "GoboLinux",
         "kind": "Operating system",
         "origin": "",
         "developer": "",
         "license": "",
         "summary": "2003 · The GNU/Linux ecosystem",
-        "description": "The Eylenburg timeline records GoboLiux from 2003. Its recorded primary parent is Linux.",
+        "description": "The Eylenburg timeline records GoboLinux from 2003. Its recorded primary parent is Linux.",
         "features": [],
         "websiteLabel": "",
         "sources": [
@@ -26084,75 +26004,6 @@
       },
       "upstreamEndedAt": "2004-09",
       "upstreamEndYear": 2004
-    },
-    {
-      "id": "cat-mer-05a63da",
-      "name": "mer",
-      "year": 2011,
-      "family": "mobile",
-      "kind": "操作系统",
-      "origin": "",
-      "developer": "",
-      "license": "",
-      "summary": "2011 年 · 移动系统",
-      "description": "Eylenburg 时间轴将 mer 的起点记在 2011 年。其主亲本记录为 MeeGo。",
-      "features": [],
-      "website": "",
-      "websiteLabel": "",
-      "sources": [
-        {
-          "title": "Eylenburg 操作系统谱系 · 第 515 行",
-          "url": "https://github.com/eylenburg/eylenburg.github.io/blob/091d3ad92215b0e8d50e4d5cddd131afdf006409/os-family-tree/Eylenburg_Operating_System_Timeline_Family_Tree.csv#L515"
-        }
-      ],
-      "parents": [
-        {
-          "id": "meego",
-          "type": "lineage",
-          "note": "Eylenburg CSV 的主亲本记录；该项目将主亲本定义为代码派生关系"
-        }
-      ],
-      "logoSlug": "",
-      "startedAt": "2011-11",
-      "aliases": [],
-      "upstreamNameHistory": [],
-      "upstreamActive": true,
-      "provenance": {
-        "project": "Eylenburg OS Family Tree",
-        "commit": "091d3ad92215b0e8d50e4d5cddd131afdf006409",
-        "line": 515,
-        "name": "mer",
-        "parent": "MeeGo",
-        "start": "2011.11",
-        "stop": "",
-        "color": "#8b0000",
-        "group": "Unixoid but not genetic Unix",
-        "dateBasis": "upstream-reported; some dates are estimates"
-      },
-      "en": {
-        "name": "mer",
-        "kind": "Operating system",
-        "origin": "",
-        "developer": "",
-        "license": "",
-        "summary": "2011 · Mobile systems",
-        "description": "The Eylenburg timeline records mer from 2011. Its recorded primary parent is MeeGo.",
-        "features": [],
-        "websiteLabel": "",
-        "sources": [
-          {
-            "title": "Eylenburg Operating Systems Family Tree · line 515",
-            "url": "https://github.com/eylenburg/eylenburg.github.io/blob/091d3ad92215b0e8d50e4d5cddd131afdf006409/os-family-tree/Eylenburg_Operating_System_Timeline_Family_Tree.csv#L515"
-          }
-        ],
-        "parents": [
-          {
-            "id": "meego",
-            "type": "lineage",
-            "note": "Primary parent recorded by Eylenburg; the upstream project defines this field as a code-derived relationship"
-          }
-        ]
-      }
     },
     {
       "id": "cat-my-home-screen-panasonic-60a318f",
@@ -31151,7 +31002,7 @@
     },
     {
       "id": "cat-cmb-dos-commodore-38e3978",
-      "name": "CMB DOS [Commodore]",
+      "name": "CBM DOS [Commodore]",
       "year": 1977,
       "family": "independent",
       "kind": "操作系统",
@@ -31159,7 +31010,7 @@
       "developer": "",
       "license": "",
       "summary": "1977 年 · 独立与实验系统",
-      "description": "Eylenburg 时间轴将 CMB DOS [Commodore] 的起点记在 1977 年。资料中的时间线延伸至 1987 年。",
+      "description": "Eylenburg 时间轴将 CBM DOS [Commodore] 的起点记在 1977 年。资料中的时间线延伸至 1987 年。",
       "features": [],
       "website": "",
       "websiteLabel": "",
@@ -31188,13 +31039,13 @@
         "dateBasis": "upstream-reported; some dates are estimates"
       },
       "en": {
-        "name": "CMB DOS [Commodore]",
+        "name": "CBM DOS [Commodore]",
         "kind": "Operating system",
         "origin": "",
         "developer": "",
         "license": "",
         "summary": "1977 · Independent and experimental systems",
-        "description": "The Eylenburg timeline records CMB DOS [Commodore] from 1977. The recorded timeline ends in 1987.",
+        "description": "The Eylenburg timeline records CBM DOS [Commodore] from 1977. The recorded timeline ends in 1987.",
         "features": [],
         "websiteLabel": "",
         "sources": [
@@ -35106,12 +34957,12 @@
       "id": "cat-osfree-1e3d039",
       "name": "osFree",
       "year": 2002,
-      "family": "early",
+      "family": "independent",
       "kind": "操作系统",
       "origin": "",
       "developer": "",
       "license": "",
-      "summary": "2002 年 · 大型机与早期计算",
+      "summary": "2002 年 · 独立与实验系统",
       "description": "Eylenburg 时间轴将 osFree 的起点记在 2002 年。",
       "features": [],
       "website": "",
@@ -35146,7 +34997,7 @@
         "origin": "",
         "developer": "",
         "license": "",
-        "summary": "2002 · Mainframe and early computing",
+        "summary": "2002 · Independent and experimental systems",
         "description": "The Eylenburg timeline records osFree from 2002.",
         "features": [],
         "websiteLabel": "",
@@ -35163,12 +35014,12 @@
       "id": "cat-lan-manager-microsoft-3com-6f0feed",
       "name": "LAN Manager [Microsoft/3Com]",
       "year": 1987,
-      "family": "early",
+      "family": "independent",
       "kind": "操作系统",
       "origin": "",
       "developer": "",
       "license": "",
-      "summary": "1987 年 · 大型机与早期计算",
+      "summary": "1987 年 · 独立与实验系统",
       "description": "Eylenburg 时间轴将 LAN Manager [Microsoft/3Com] 的起点记在 1987 年。其主亲本记录为 OS/2。资料中的时间线延伸至 1994 年。",
       "features": [],
       "website": "",
@@ -35209,7 +35060,7 @@
         "origin": "",
         "developer": "",
         "license": "",
-        "summary": "1987 · Mainframe and early computing",
+        "summary": "1987 · Independent and experimental systems",
         "description": "The Eylenburg timeline records LAN Manager [Microsoft/3Com] from 1987. Its recorded primary parent is OS/2. The recorded timeline ends in 1994.",
         "features": [],
         "websiteLabel": "",
@@ -35234,12 +35085,12 @@
       "id": "cat-voyager-221ee5d",
       "name": "Voyager",
       "year": 2005,
-      "family": "early",
+      "family": "independent",
       "kind": "操作系统",
       "origin": "",
       "developer": "",
       "license": "",
-      "summary": "2005 年 · 大型机与早期计算",
+      "summary": "2005 年 · 独立与实验系统",
       "description": "Eylenburg 时间轴将 Voyager 的起点记在 2005 年。",
       "features": [],
       "website": "",
@@ -35274,7 +35125,7 @@
         "origin": "",
         "developer": "",
         "license": "",
-        "summary": "2005 · Mainframe and early computing",
+        "summary": "2005 · Independent and experimental systems",
         "description": "The Eylenburg timeline records Voyager from 2005.",
         "features": [],
         "websiteLabel": "",
@@ -35291,12 +35142,12 @@
       "id": "cat-exectos-ff86561",
       "name": "ExectOS",
       "year": 2017,
-      "family": "early",
+      "family": "independent",
       "kind": "操作系统",
       "origin": "",
       "developer": "",
       "license": "",
-      "summary": "2017 年 · 大型机与早期计算",
+      "summary": "2017 年 · 独立与实验系统",
       "description": "Eylenburg 时间轴将 ExectOS 的起点记在 2017 年。",
       "features": [],
       "website": "",
@@ -35331,7 +35182,7 @@
         "origin": "",
         "developer": "",
         "license": "",
-        "summary": "2017 · Mainframe and early computing",
+        "summary": "2017 · Independent and experimental systems",
         "description": "The Eylenburg timeline records ExectOS from 2017.",
         "features": [],
         "websiteLabel": "",
@@ -46186,7 +46037,7 @@
     },
     {
       "id": "cat-ms-8-dec-52dd364",
-      "name": "MS/8 [DEC]]",
+      "name": "MS/8 [DEC]",
       "year": 1966,
       "family": "independent",
       "kind": "操作系统",
@@ -46194,7 +46045,7 @@
       "developer": "",
       "license": "",
       "summary": "1966 年 · 独立与实验系统",
-      "description": "Eylenburg 时间轴将 MS/8 [DEC]] 的起点记在 1966 年。资料中的时间线延伸至 1972 年。",
+      "description": "Eylenburg 时间轴将 MS/8 [DEC] 的起点记在 1966 年。资料中的时间线延伸至 1972 年。",
       "features": [],
       "website": "",
       "websiteLabel": "",
@@ -46223,13 +46074,13 @@
         "dateBasis": "upstream-reported; some dates are estimates"
       },
       "en": {
-        "name": "MS/8 [DEC]]",
+        "name": "MS/8 [DEC]",
         "kind": "Operating system",
         "origin": "",
         "developer": "",
         "license": "",
         "summary": "1966 · Independent and experimental systems",
-        "description": "The Eylenburg timeline records MS/8 [DEC]] from 1966. The recorded timeline ends in 1972.",
+        "description": "The Eylenburg timeline records MS/8 [DEC] from 1966. The recorded timeline ends in 1972.",
         "features": [],
         "websiteLabel": "",
         "sources": [
@@ -48420,15 +48271,15 @@
     },
     {
       "id": "cat-zepp-os-huawei-3c28ded",
-      "name": "Zepp OS [Huawei]",
+      "name": "Zepp OS [Zepp Health]",
       "year": 2021,
       "family": "embedded",
       "kind": "操作系统",
-      "origin": "",
-      "developer": "",
+      "origin": "中国",
+      "developer": "Zepp Health",
       "license": "",
       "summary": "2021 年 · 嵌入式与微内核系统",
-      "description": "Eylenburg 时间轴将 Zepp OS [Huawei] 的起点记在 2021 年。其主亲本记录为 FreeRTOS。",
+      "description": "Eylenburg 时间轴将 Zepp OS [Zepp Health] 的起点记在 2021 年。其主亲本记录为 FreeRTOS。",
       "features": [],
       "website": "",
       "websiteLabel": "",
@@ -48463,13 +48314,13 @@
         "dateBasis": "upstream-reported; some dates are estimates"
       },
       "en": {
-        "name": "Zepp OS [Huawei]",
+        "name": "Zepp OS [Zepp Health]",
         "kind": "Operating system",
-        "origin": "",
-        "developer": "",
+        "origin": "China",
+        "developer": "Zepp Health",
         "license": "",
         "summary": "2021 · Embedded and microkernel systems",
-        "description": "The Eylenburg timeline records Zepp OS [Huawei] from 2021. Its recorded primary parent is FreeRTOS.",
+        "description": "The Eylenburg timeline records Zepp OS [Zepp Health] from 2021. Its recorded primary parent is FreeRTOS.",
         "features": [],
         "websiteLabel": "",
         "sources": [
@@ -50231,15 +50082,15 @@
     },
     {
       "id": "cat-amazfit-os-non-android-huawei-5db3eb8",
-      "name": "Amazfit OS (non-Android) [Huawei]",
+      "name": "Amazfit OS (non-Android) [Zepp Health]",
       "year": 2018,
       "family": "independent",
       "kind": "操作系统",
-      "origin": "",
-      "developer": "",
+      "origin": "中国",
+      "developer": "Zepp Health（华米）",
       "license": "",
       "summary": "2018 年 · 独立与实验系统",
-      "description": "Eylenburg 时间轴将 Amazfit OS (non-Android) [Huawei] 的起点记在 2018 年。",
+      "description": "Eylenburg 时间轴将 Amazfit OS (non-Android) [Zepp Health] 的起点记在 2018 年。",
       "features": [],
       "website": "",
       "websiteLabel": "",
@@ -50268,13 +50119,13 @@
         "dateBasis": "upstream-reported; some dates are estimates"
       },
       "en": {
-        "name": "Amazfit OS (non-Android) [Huawei]",
+        "name": "Amazfit OS (non-Android) [Zepp Health]",
         "kind": "Operating system",
-        "origin": "",
-        "developer": "",
+        "origin": "China",
+        "developer": "Zepp Health (Huami)",
         "license": "",
         "summary": "2018 · Independent and experimental systems",
-        "description": "The Eylenburg timeline records Amazfit OS (non-Android) [Huawei] from 2018.",
+        "description": "The Eylenburg timeline records Amazfit OS (non-Android) [Zepp Health] from 2018.",
         "features": [],
         "websiteLabel": "",
         "sources": [
@@ -86937,7 +86788,7 @@
     },
     {
       "id": "cat-xerox-alto-os-xerpx-1363734",
-      "name": "Xerox Alto OS [Xerpx",
+      "name": "Xerox Alto OS [Xerox]",
       "year": 1973,
       "family": "independent",
       "kind": "操作系统",
@@ -86945,7 +86796,7 @@
       "developer": "",
       "license": "",
       "summary": "1973 年 · 独立与实验系统",
-      "description": "Eylenburg 时间轴将 Xerox Alto OS [Xerpx 的起点记在 1973 年。资料中的时间线延伸至 1985 年。同一条时间线还标注了 Xerox Star OS/Pilot。",
+      "description": "Eylenburg 时间轴将 Xerox Alto OS [Xerox] 的起点记在 1973 年。资料中的时间线延伸至 1985 年。同一条时间线还标注了 Xerox Star OS/Pilot。",
       "features": [],
       "website": "",
       "websiteLabel": "",
@@ -86979,13 +86830,13 @@
         "dateBasis": "upstream-reported; some dates are estimates"
       },
       "en": {
-        "name": "Xerox Alto OS [Xerpx",
+        "name": "Xerox Alto OS [Xerox]",
         "kind": "Operating system",
         "origin": "",
         "developer": "",
         "license": "",
         "summary": "1973 · Independent and experimental systems",
-        "description": "The Eylenburg timeline records Xerox Alto OS [Xerpx from 1973. The recorded timeline ends in 1985. Labels on the same source timeline also include Xerox Star OS/Pilot.",
+        "description": "The Eylenburg timeline records Xerox Alto OS [Xerox] from 1973. The recorded timeline ends in 1985. Labels on the same source timeline also include Xerox Star OS/Pilot.",
         "features": [],
         "websiteLabel": "",
         "sources": [
@@ -88569,6 +88420,38 @@
       "upstreamEndedAt": "1994",
       "upstreamEndYear": 1994
     },
+    "tru64": {
+      "aliases": [
+        "DEC OSF/1 AXP"
+      ],
+      "upstreamNameHistory": [
+        {
+          "name": "Digital UNIX",
+          "at": "1995-02"
+        },
+        {
+          "name": "Tru64 UNIX",
+          "at": "1999-04"
+        }
+      ],
+      "upstreamRecords": [
+        {
+          "project": "Eylenburg OS Family Tree",
+          "commit": "091d3ad92215b0e8d50e4d5cddd131afdf006409",
+          "line": 185,
+          "name": "DEC OSF/1 AXP",
+          "parent": "OSF/1",
+          "start": "1992.1",
+          "stop": "2012.12.31",
+          "color": "#ff8585",
+          "group": "UNIX systems",
+          "dateBasis": "upstream-reported; some dates are estimates"
+        }
+      ],
+      "upstreamActive": false,
+      "upstreamEndedAt": "2012-12-31",
+      "upstreamEndYear": 2012
+    },
     "hurd": {
       "aliases": [
         "GNU Hurd"
@@ -89523,6 +89406,27 @@
       "upstreamActive": false,
       "upstreamEndedAt": "2014",
       "upstreamEndYear": 2014
+    },
+    "mer": {
+      "aliases": [
+        "mer"
+      ],
+      "upstreamNameHistory": [],
+      "upstreamRecords": [
+        {
+          "project": "Eylenburg OS Family Tree",
+          "commit": "091d3ad92215b0e8d50e4d5cddd131afdf006409",
+          "line": 515,
+          "name": "mer",
+          "parent": "MeeGo",
+          "start": "2011.11",
+          "stop": "",
+          "color": "#8b0000",
+          "group": "Unixoid but not genetic Unix",
+          "dateBasis": "upstream-reported; some dates are estimates"
+        }
+      ],
+      "upstreamActive": true
     },
     "mxlinux": {
       "aliases": [
@@ -91296,11 +91200,11 @@
     "sourceCsvBlob": "eaa44d6bdd6ac245777a0cb8046a7b42f90732b5",
     "license": "CC-BY-SA-4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-    "attribution": "Adapted from Eylenburg and contributors, Operating Systems: Timeline and Family Tree. Modified for OS Atlas.",
+    "attribution": "Adapted from Eylenburg and contributors, Operating Systems: Timeline and Family Tree. Modified for OS-Folio.",
     "sourceNodeRows": 1512,
-    "importedSystems": 1375,
-    "matchedExistingRows": 139,
-    "matchedExistingIds": 138,
+    "importedSystems": 1373,
+    "matchedExistingRows": 141,
+    "matchedExistingIds": 140,
     "scope": "现有人工资料保留；扩展目录导入可用的上游 N 行，以名称和已核对的别名去重。",
     "scopeEn": "The existing curated records are retained; usable upstream N rows are imported with reviewed name and alias matching.",
     "dateNote": "上游部分日期根据网站出现或关闭估计；2100 为绘图占位，不作为结束年。upstreamActive 仅表示来源快照未给出有效结束日期。",
@@ -92263,16 +92167,6 @@
         "reason": "Unverified timeline label retained only in upstreamNameHistory"
       },
       {
-        "id": "cat-dec-osf-1-axp-51c1367",
-        "label": "Digital UNIX",
-        "reason": "Unverified timeline label retained only in upstreamNameHistory"
-      },
-      {
-        "id": "cat-dec-osf-1-axp-51c1367",
-        "label": "Tru64 UNIX",
-        "reason": "Unverified timeline label retained only in upstreamNameHistory"
-      },
-      {
         "id": "cat-ews-ux-nec-7697f45",
         "label": "UX/4800 [NEC]",
         "reason": "Unverified timeline label retained only in upstreamNameHistory"
@@ -93139,6 +93033,16 @@
         ]
       },
       {
+        "id": "tru64",
+        "label": "Digital UNIX",
+        "reason": "Unverified timeline label retained only in upstreamNameHistory"
+      },
+      {
+        "id": "tru64",
+        "label": "Tru64 UNIX",
+        "reason": "Unverified timeline label retained only in upstreamNameHistory"
+      },
+      {
         "id": "nextstep",
         "label": "OPENSTEP",
         "canonicalIds": [
@@ -93552,6 +93456,57 @@
         "value": "2002-07-06",
         "reason": "First patch dated July 6, 2002 in the original project archive",
         "source": "https://pushbx.org/ecm/download/edrdos/download.htm"
+      },
+      {
+        "id": "cat-zepp-os-huawei-3c28ded",
+        "field": "name",
+        "upstream": "Zepp OS [Huawei]",
+        "value": "Zepp OS [Zepp Health]",
+        "reason": "Zepp OS is developed by Zepp Health (formerly Huami), not Huawei",
+        "source": "https://www.zepp.com/"
+      },
+      {
+        "id": "cat-amazfit-os-non-android-huawei-5db3eb8",
+        "field": "name",
+        "upstream": "Amazfit OS (non-Android) [Huawei]",
+        "value": "Amazfit OS (non-Android) [Zepp Health]",
+        "reason": "Amazfit is a Zepp Health (formerly Huami) brand, not Huawei",
+        "source": "https://www.zepp.com/"
+      },
+      {
+        "id": "cat-xerox-alto-os-xerpx-1363734",
+        "field": "name",
+        "upstream": "Xerox Alto OS [Xerpx",
+        "value": "Xerox Alto OS [Xerox]",
+        "reason": "Typo and missing closing bracket in upstream CSV"
+      },
+      {
+        "id": "cat-goboliux-19596b3",
+        "field": "name",
+        "upstream": "GoboLiux",
+        "value": "GoboLinux",
+        "reason": "Typo in upstream CSV (missing n)"
+      },
+      {
+        "id": "cat-cmb-dos-commodore-38e3978",
+        "field": "name",
+        "upstream": "CMB DOS [Commodore]",
+        "value": "CBM DOS [Commodore]",
+        "reason": "Typo in upstream CSV (Commodore Business Machines = CBM)"
+      },
+      {
+        "id": "cat-ms-8-dec-52dd364",
+        "field": "name",
+        "upstream": "MS/8 [DEC]]",
+        "value": "MS/8 [DEC]",
+        "reason": "Duplicate closing bracket in upstream CSV"
+      },
+      {
+        "id": "cat-cpix-ibm-c03976e",
+        "field": "name",
+        "upstream": "CPIX[ IBM]",
+        "value": "CPIX [IBM]",
+        "reason": "Malformed bracket spacing in upstream CSV"
       }
     ],
     "attributionFile": "catalog-attribution.txt",

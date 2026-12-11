@@ -52,7 +52,7 @@ use('toaruos','cat-toaruos-1556dbb')
 for s in catalog['systems']:
     name=s['name']
     if re.search(r'\[IBM\]|\[ IBM\]',name) and not re.search(r'^(SAGE|SABRE|SABER|System/88)',name):use('ibm',s['id'])
-    if '[DEC]' in name or s['id'] in ['cat-dec-osf-1-axp-51c1367','cat-desktop-vms-2b212b5']:use('digital',s['id'])
+    if '[DEC]' in name or s['id']=='cat-desktop-vms-2b212b5':use('digital',s['id'])
     if '[Digital Research]' in name:use('digitalresearch',s['id'])
 
 # Only records with actual assets are emitted. No automatic parent/fork inheritance.
