@@ -1,6 +1,6 @@
 # OS ATLAS · 操作系统谱系
 
-线上网站：<https://os-atlas.qaq23215.workers.dev>
+线上网站：<https://os-atlas.yanzanlc.workers.dev>
 
 纯静态网站，使用 Cloudflare Workers Static Assets 部署。网页、样式、脚本、数据和 LOGO 均在 `dist/`；无需 Worker 脚本或前端编译。
 
