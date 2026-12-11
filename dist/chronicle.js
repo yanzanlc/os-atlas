@@ -34,15 +34,36 @@ export function createChronicle({root,systems,events,families,logoHTML,esc,match
   let searchTimer = 0, searchPending = false, suppressClick = false, clickTimer = 0;
   let overviewDrag = null, overviewFrame = 0, overviewSuppressClick = false, overviewClickTimer = 0;
   let metricsDirty = true, lastRange = '', lastRangeLeft = '', lastRangeX = '', lastRangeWidth = '';
-  let lastRangeValue = '', lastRangeMax = '', wheelZoomDelta = 0, wheelZoomTimer = 0;
+  let lastRangeValue = '', lastRangeMax = '', wheelZoomDelta = 0, wheelZoomTimer = 0, safariPinchScale = 1;
   let savedPosition = null, deferredRefresh = null;
-  let cardNodes = [];
+  let cardNodes = [], cardByKey = new Map(), activeTracedCards = [], yearCounts = new Map(), relationMap = new Map(), hoverTip = null;
   const animations = new Set();
   const metrics = {width:0,height:0,label:LABEL,maxX:0,maxY:0,overviewWidth:0};
   const motion = () => reducedMotion.matches ? 'auto' : 'smooth';
   const clamp = (value,min,max) => Math.max(min,Math.min(max,value));
   const canAnimate = () => active && focused && !document.hidden && !reducedMotion.matches;
   const eventCategory = event => event.categoryKey ?? event.category;
+  function buildRelations(){
+    relationMap = new Map();
+    const link = (a, b) => {
+      if (a === b) return;
+      if (!relationMap.has(a)) relationMap.set(a, new Set());
+      if (!relationMap.has(b)) relationMap.set(b, new Set());
+      relationMap.get(a).add(b);
+      relationMap.get(b).add(a);
+    };
+    for (const s of systems) {
+      for (const p of s.parents || []) link('system:' + s.id, 'system:' + p.id);
+    }
+    for (const e of events) {
+      for (const sid of e.related || []) link('event:' + e.id, 'system:' + sid);
+    }
+  }
+  function clearChronTrace(){
+    board.classList.remove('has-chron-trace');
+    for (const node of activeTracedCards) node.classList.remove('chron-traced');
+    activeTracedCards = [];
+  }
   function rebuildCatalogUI(){
     let earliest=Infinity;
     for(const system of systems)if(Number.isFinite(system.year))earliest=Math.min(earliest,system.year);
@@ -55,6 +76,8 @@ export function createChronicle({root,systems,events,families,logoHTML,esc,match
       const count=counts.get(event.year);if(count)count.events++;
       const key=eventCategory(event);if(!categories.has(key))categories.set(key,event.category);
     }
+    yearCounts=counts;
+    buildRelations();
     const maxCount=Math.max(1,...Array.from(counts.values(),count=>count.systems+count.events));
     if(!families[family])family='all';
     if(category!=='all'&&!categories.has(category))category='all';
@@ -62,13 +85,14 @@ export function createChronicle({root,systems,events,families,logoHTML,esc,match
     $('#chron-family').value=family;
     $('#chron-category').innerHTML=`<option value="all">${esc(t('全部事件'))}</option>`+Array.from(categories,([key,label])=>`<option value="${esc(key)}">${esc(t(label))}</option>`).join('');
     $('#chron-category').value=category;
-    overview.innerHTML=years.map(year=>{
+    overview.innerHTML=`<div class="chron-hover-tip" id="chron-hover-tip" aria-hidden="true"></div>`+years.map(year=>{
       const n=counts.get(year);
       const label=t(`跳到 ${year} 年：${n.systems} 个系统，${n.events} 个事件`);
       const title=t(`${year} · ${n.systems} 系统 / ${n.events} 事件`);
       return `<button class="chron-decade ${year%10===0?'major':''}" data-chron-year="${year}" aria-label="${esc(label)}" title="${esc(title)}"><span class="chron-density" style="height:${Math.max(2,(n.systems+n.events)/maxCount*24)}px"><i style="height:${n.events?Math.max(3,n.events/(n.events+n.systems)*100):0}%"></i></span>${year%10===0||year===START||year===END?`<small>${year}</small>`:''}</button>`;
     }).join('')+`<span class="chron-range-window" role="slider" tabindex="0" aria-orientation="horizontal" aria-label="${esc(t('可见年代范围'))}" aria-valuemin="${START}" aria-valuemax="${END}" aria-valuenow="${START}" title="${esc(t('拖动浏览；方向键移动一年，Shift + 方向键移动十年，Home / End 跳到首尾'))}"></span>`;
     rangeWindow=overview.querySelector('.chron-range-window');
+    hoverTip=overview.querySelector('#chron-hover-tip');
     const heading=$('.chron-heading p');
     if(heading)heading.textContent=t(`${START}—${END} · 同一条时间轴，读懂系统演进与历史变革。`);
     lastRange=lastRangeLeft=lastRangeX=lastRangeWidth=lastRangeValue=lastRangeMax='';
@@ -180,8 +204,8 @@ export function createChronicle({root,systems,events,families,logoHTML,esc,match
     viewport.scrollTo({left:Math.max(0,(year-START)*scale),behavior});
     scheduleRange();
   }
-  function render({centerYear,resetTop=false,restoreTop,jumpToResults=false,jumpYear,animate=true}={}){
-    stopMotion(true);
+  function render({centerYear,anchorOffset,resetTop=false,restoreTop,jumpToResults=false,jumpYear,animate=true}={}){
+    stopMotion(true);clearChronTrace();
     if(metricsDirty)measure();
     const previousLeft=viewport.scrollLeft,previousTop=viewport.scrollTop;
     const before=animate&&canAnimate()&&cardNodes.length?visibleCards():null;
@@ -210,7 +234,13 @@ export function createChronicle({root,systems,events,families,logoHTML,esc,match
     }
     board.style.setProperty('--chron-plot-width',plotWidth+'px');
     board.style.setProperty('--chron-year-step',scale+'px');
-    board.innerHTML=`<div class="chron-axis"><div class="chron-corner">${esc(t('年份 / 家族'))}</div><div class="chron-ruler" style="width:${plotWidth}px">${years.map(y=>`<span class="chron-tick ${y%10===0?'major':''}" style="left:${(y-START)*scale+16}px">${scale>=64||y%2===0||y===START?y:''}</span>`).join('')}</div></div>`+
+    const eraBands=[[START,1969,'早期计算与大型机'],[1970,1979,'UNIX 与分时时代'],[1980,1989,'个人计算机浪潮'],[1990,1999,'开源与桌面普及'],[2000,2009,'移动与虚拟化'],[2010,END,'云原生与万物互联']].filter(([a,b])=>b>=START&&a<=END);
+    const eraBandsHTML=eraBands.map(([from,to,label])=>{
+      const x1=(Math.max(START,from)-START)*scale+16;
+      const x2=(Math.min(END,to)-START+1)*scale+16;
+      return `<span class="chron-era-band" style="left:${x1}px;width:${Math.max(0,x2-x1)}px"><span class="chron-era-tag">${esc(t(label))}</span></span>`;
+    }).join('');
+    board.innerHTML=`<div class="chron-axis"><div class="chron-corner">${esc(t('年份 / 家族'))}</div><div class="chron-ruler" style="width:${plotWidth}px">${eraBandsHTML}${years.map(y=>`<span class="chron-tick ${y%10===0?'major':''}" style="left:${(y-START)*scale+16}px">${scale>=64||y%2===0||y===START?y:''}</span>`).join('')}</div></div>`+
     lanes.map(lane=>{
       const {width,step,packed,height}=lane;
       const cards=packed.cards.map(item=>{
@@ -222,25 +252,33 @@ export function createChronicle({root,systems,events,families,logoHTML,esc,match
         const line=item.lifetimeWidth?`<span class="chron-lifetime" aria-hidden="true" style="left:${item.x}px;top:${item.row*step+60}px;--lifetime-width:${item.lifetimeWidth}px;width:${item.lifetimeWidth}px"></span>`:'';
         return `${line}<button class="chron-card chron-system" data-system="${esc(item.id)}" style="left:${item.x}px;top:${top}px;width:${width}px;--card-color:${lane.color}" title="${esc(item.name)} · ${period} · ${esc(item.summary)}${lifetimeText?' · '+esc(lifetimeText):''}" aria-label="${esc(label)}">${logoHTML(item,'chron-logo')}<span class="chron-card-copy"><strong>${esc(item.name)}</strong><small>${period} · ${esc(item.kind)}</small></span></button>`;
       }).join('');
-      return `<div class="chron-lane ${lane.event?'chron-event-lane':''}" style="height:${height}px;--lane-color:${lane.color}" data-chron-lane="${lane.id}"><div class="chron-lane-label"><strong>${esc(t(lane.name))}</strong><span>${esc(t(`${lane.items.length} ${lane.event?'个事件':'个系统 / 版本'}`))}</span></div><div class="chron-plot" style="width:${plotWidth}px">${cards}</div></div>`;
+      const laneHeader=lane.event
+        ?`<div class="chron-lane-label"><strong>${esc(t(lane.name))}</strong><span>${esc(t(`${lane.items.length} 个事件`))}</span></div>`
+        :`<button type="button" class="chron-lane-label" data-lane-focus="${esc(lane.id)}" title="${esc(t(family===lane.id?'点击恢复全部家族':'点击聚焦此家族，再次点击显示全部'))}"><strong>${esc(t(lane.name))}</strong><span>${esc(t(`${lane.items.length} 个系统 / 版本`))}</span></button>`;
+      return `<div class="chron-lane ${lane.event?'chron-event-lane':''}" style="height:${height}px;--lane-color:${lane.color}" data-chron-lane="${lane.id}">${laneHeader}<div class="chron-plot" style="width:${plotWidth}px">${cards}</div></div>`;
     }).join('')+(!lanes.length?`<div class="chron-empty">${esc(t('没有匹配的系统或事件。试试其他关键词或重置筛选。'))}</div>`:'');
     $('#chron-count').innerHTML=`<b>${list.length}</b> ${esc(t('个系统 / 版本'))} <i>·</i> <b>${history.length}</b> ${esc(t('个事件'))}`;
     $('#chron-scale').textContent=t(scale<76?'紧凑':scale===76?'标准':'详细');
     $('#chron-out').disabled=scale<=40;$('#chron-in').disabled=scale>=120;
     localizeUI(root);
     cardNodes=Array.from(board.querySelectorAll('.chron-card'));
+    cardByKey=new Map(cardNodes.map(node=>[cardKey(node),node]));
     measure();
     if(jumpToResults&&resultYears.length)jumpYear=Math.max(START,Math.min(...resultYears)-1);
-    const left=jumpYear!=null?(jumpYear-START)*scale:centerYear==null?previousLeft:(centerYear-START)*scale-(metrics.width-metrics.label)/2;
+    const offset=anchorOffset??(metrics.width-metrics.label)/2;
+    const left=jumpYear!=null?(jumpYear-START)*scale:centerYear==null?previousLeft:(centerYear-START)*scale-offset;
     writeScroll(left,resetTop?0:restoreTop??previousTop);
     if(focusedKey)(cardNodes.find(node=>cardKey(node)===focusedKey)||viewport).focus({preventScroll:true});
     animateCards(before);
   }
-  function zoom(amount){
+  function zoom(amount,anchorOffset){
     if(metricsDirty)measure();
-    const center=START+(viewport.scrollLeft+(metrics.width-metrics.label)/2)/scale;
-    scale=clamp(scale+amount,40,120);
-    render({centerYear:center});
+    const offset=anchorOffset??(metrics.width-metrics.label)/2;
+    const anchor=START+(viewport.scrollLeft+offset)/scale;
+    const next=clamp(scale+amount,40,120);
+    if(next===scale)return;
+    scale=next;
+    render({centerYear:anchor,anchorOffset:offset});
   }
   function cancelSearch(){clearTimeout(searchTimer);searchTimer=0;}
   function applySearch(){cancelSearch();searchPending=false;render({resetTop:true,jumpToResults:!!query.trim()});}
@@ -278,6 +316,16 @@ export function createChronicle({root,systems,events,families,logoHTML,esc,match
     if(!button){rangeWindow.focus({preventScroll:true});e.preventDefault();}
   });
   overview.addEventListener('pointermove',e=>{
+    if(hoverTip&&!overviewDrag){
+      const btn=e.target.closest('[data-chron-year]');
+      if(btn){
+        const y=+btn.dataset.chronYear,n=yearCounts.get(y)||{systems:0,events:0};
+        const rect=overview.getBoundingClientRect();
+        hoverTip.style.setProperty('--hover-x',`${(e.clientX-rect.left).toFixed(1)}px`);
+        hoverTip.innerHTML=`<b>${y}</b>${n.systems} ${esc(t('系统'))} · ${n.events} ${esc(t('个事件'))}`;
+        hoverTip.classList.add('visible');
+      }
+    }
     if(!overviewDrag||overviewDrag.pointerId!==e.pointerId)return;
     const dx=e.clientX-overviewDrag.x;
     if(!overviewDrag.moved&&Math.abs(dx)<=4)return;
@@ -303,6 +351,7 @@ export function createChronicle({root,systems,events,families,logoHTML,esc,match
   overview.addEventListener('pointerup',e=>finishOverviewDrag(e,false));
   overview.addEventListener('pointercancel',e=>finishOverviewDrag(e,true));
   overview.addEventListener('lostpointercapture',e=>finishOverviewDrag(e,true));
+  overview.addEventListener('pointerleave',()=>{hoverTip?.classList.remove('visible');});
   overview.addEventListener('click',e=>{
     if(overviewSuppressClick&&e.detail!==0){e.preventDefault();e.stopPropagation();clearOverviewClickSuppression();return;}
     const button=e.target.closest('[data-chron-year]');if(button)jump(+button.dataset.chronYear);
@@ -325,11 +374,58 @@ export function createChronicle({root,systems,events,families,logoHTML,esc,match
       wheelZoomDelta+=e.deltaY;
       clearTimeout(wheelZoomTimer);
       wheelZoomTimer=setTimeout(()=>{wheelZoomDelta=0;},220);
-      if(Math.abs(wheelZoomDelta)>=24){const step=wheelZoomDelta<0?18:-18;wheelZoomDelta=0;zoom(step);}
+      if(Math.abs(wheelZoomDelta)>=20){
+        const rect=viewport.getBoundingClientRect();
+        const anchorOffset=clamp(e.clientX-rect.left-metrics.label,0,Math.max(100,metrics.width-metrics.label));
+        const step=wheelZoomDelta<0?18:-18;
+        wheelZoomDelta=0;
+        zoom(step,anchorOffset);
+      }
       return;
     }
     if(e.shiftKey&&!e.deltaX){e.preventDefault();viewport.scrollLeft+=e.deltaY;scheduleRange();}
   },{passive:false});
+  viewport.addEventListener('gesturestart',e=>{e.preventDefault();stopMotion();safariPinchScale=e.scale||1;},{passive:false});
+  viewport.addEventListener('gesturechange',e=>{
+    e.preventDefault();
+    const next=e.scale||1,ratio=next/safariPinchScale;
+    if(Math.abs(ratio-1)>=0.12){
+      safariPinchScale=next;
+      const rect=viewport.getBoundingClientRect();
+      const anchorOffset=clamp((e.clientX||rect.left+rect.width/2)-rect.left-metrics.label,0,Math.max(100,metrics.width-metrics.label));
+      zoom(ratio>1?18:-18,anchorOffset);
+    }
+  },{passive:false});
+  viewport.addEventListener('gestureend',e=>{e.preventDefault();safariPinchScale=1;},{passive:false});
+  board.addEventListener('click',e=>{
+    const laneBtn=e.target.closest('[data-lane-focus]');
+    if(!laneBtn)return;
+    const id=laneBtn.dataset.laneFocus;
+    family=family===id?'all':id;
+    $('#chron-family').value=family;
+    cancelSearch();searchPending=false;
+    render({resetTop:true});
+  });
+  board.addEventListener('pointerover',e=>{
+    if(drag?.moved)return;
+    const card=e.target.closest('.chron-card');
+    if(!card||(e.relatedTarget&&card.contains(e.relatedTarget)))return;
+    clearChronTrace();
+    const key=cardKey(card),rel=relationMap.get(key);
+    if(!rel||!rel.size)return;
+    const matched=[card];
+    for(const targetKey of rel){const node=cardByKey.get(targetKey);if(node)matched.push(node);}
+    if(matched.length>1){
+      board.classList.add('has-chron-trace');
+      for(const node of matched){node.classList.add('chron-traced');activeTracedCards.push(node);}
+    }
+  });
+  board.addEventListener('pointerout',e=>{
+    const card=e.target.closest('.chron-card');
+    if(!card||(e.relatedTarget&&card.contains(e.relatedTarget)))return;
+    clearChronTrace();
+  });
+  board.addEventListener('pointerleave',clearChronTrace);
   viewport.addEventListener('keydown',e=>{
     stopMotion(true);
     if(e.target!==viewport)return;

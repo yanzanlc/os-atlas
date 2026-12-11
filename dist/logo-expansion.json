@@ -1771,5 +1771,4433 @@
     "credit": "IBM company brand, designed by Paul Rand. Wikimedia Commons marks it PD-textlogo; trademark rights remain. Used as the developer brand for IBM operating-system series, not as a claim about the logo used by each historical release.",
     "fullColor": true,
     "needsLightPlate": true
+  },
+  "unix": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical typographic emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "systemv": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX System V emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "funtoo": {
+    "file": "logos/folio-funtoo.svg",
+    "credit": "Funtoo Linux emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "gmnaa": {
+    "file": "logos/folio-mainframe.svg",
+    "credit": "Early mainframe historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "ctss": {
+    "file": "logos/folio-mit.svg",
+    "credit": "MIT CTSS historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "86dos": {
+    "file": "logos/folio-dos.svg",
+    "credit": "DOS historical command emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "menuetos": {
+    "file": "logos/folio-rtos.svg",
+    "credit": "Compact assembly OS emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "contiki": {
+    "file": "logos/folio-rtos.svg",
+    "credit": "Embedded RTOS emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "epoc": {
+    "file": "logos/folio-symbian.svg",
+    "credit": "EPOC / Symbian lineage emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "symbian": {
+    "file": "logos/folio-symbian.svg",
+    "credit": "Symbian OS emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "palmos": {
+    "file": "logos/folio-palm.svg",
+    "credit": "Palm OS emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "uos": {
+    "file": "logos/folio-uos.svg",
+    "credit": "UOS brand emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "knoppix": {
+    "file": "logos/folio-knoppix.svg",
+    "credit": "KNOPPIX live-disc emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "mepis": {
+    "file": "logos/debian.a4772536.svg",
+    "credit": "Debian lineage mark for MEPIS.",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "backtrack": {
+    "file": "logos/kali.25236df8.svg",
+    "credit": "Kali / BackTrack security lineage mark.",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "ubuntustudio": {
+    "file": "logos/folio-ubuntustudio.svg",
+    "credit": "Ubuntu Studio emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "oraclelinux": {
+    "file": "logos/folio-oracle.svg",
+    "credit": "Oracle emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "amazonlinux": {
+    "file": "logos/folio-amazon.svg",
+    "credit": "AWS / Amazon Linux emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "sabayon": {
+    "file": "logos/gentoo.f3accfd5.svg",
+    "credit": "Gentoo lineage mark for Sabayon Linux.",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "mandrake": {
+    "file": "logos/folio-mandriva.svg",
+    "credit": "Mandrake / Mandriva star emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "mandriva": {
+    "file": "logos/folio-mandriva.svg",
+    "credit": "Mandriva star emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "pclinuxos": {
+    "file": "logos/folio-mandriva.svg",
+    "credit": "Mandriva / PCLinuxOS lineage emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "maemo": {
+    "file": "logos/folio-nokia.svg",
+    "credit": "Nokia Maemo emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "moblin": {
+    "file": "logos/folio-intel.svg",
+    "credit": "Intel Moblin emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "meego": {
+    "file": "logos/folio-nokia.svg",
+    "credit": "MeeGo / Nokia-Intel emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "mer": {
+    "file": "logos/sailfish.0d61663c.svg",
+    "credit": "Mer / Sailfish lineage mark.",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "unixv1": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical typographic emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "unixv6": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical typographic emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "unixv7": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical typographic emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "pwb": {
+    "file": "logos/folio-belllabs.svg",
+    "credit": "Bell Labs UNIX emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "unix32v": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical typographic emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "systemiii": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX System III emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "svr4": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX SVR4 emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "xenix": {
+    "file": "logos/folio-sco.svg",
+    "credit": "Xenix / SCO emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "unixware": {
+    "file": "logos/folio-sco.svg",
+    "credit": "UnixWare / SCO emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "scoopenserver": {
+    "file": "logos/folio-sco.svg",
+    "credit": "SCO OpenServer emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "mach": {
+    "file": "logos/folio-mach.svg",
+    "credit": "Mach microkernel emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "osf1": {
+    "file": "logos/folio-unix.svg",
+    "credit": "OSF/1 UNIX emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "m0n0wall": {
+    "file": "logos/freebsd.8e579ec1.svg",
+    "credit": "FreeBSD lineage mark for m0n0wall.",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "trueos": {
+    "file": "logos/freebsd.8e579ec1.svg",
+    "credit": "FreeBSD lineage mark for PC-BSD / TrueOS.",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "ecomstation": {
+    "file": "logos/folio-os2.svg",
+    "credit": "OS/2 lineage emblem for eComStation (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "arcaos": {
+    "file": "logos/folio-os2.svg",
+    "credit": "OS/2 lineage emblem for ArcaOS (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "tron": {
+    "file": "logos/folio-tron.svg",
+    "credit": "TRON architecture emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "itron": {
+    "file": "logos/folio-tron.svg",
+    "credit": "ITRON architecture emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "tkernel": {
+    "file": "logos/folio-tron.svg",
+    "credit": "T-Kernel / TRON emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "utkernel": {
+    "file": "logos/folio-tron.svg",
+    "credit": "μT-Kernel / TRON emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "nucleus": {
+    "file": "logos/folio-rtos.svg",
+    "credit": "Embedded RTOS emblem for Nucleus RTOS (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "ucos": {
+    "file": "logos/folio-rtos.svg",
+    "credit": "Embedded RTOS emblem for μC/OS (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "freemint": {
+    "file": "logos/exp-atari-d4cfe97c.svg",
+    "credit": "Atari emblem for MiNT / FreeMiNT.",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "acornmos": {
+    "file": "logos/exp-riscos-062e5e16.png",
+    "credit": "Acorn / RISC OS emblem for Acorn MOS.",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-ausam-e8b5ed3": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-bkunix-7d6fecc": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-brl-unix-5f1f17a": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-cb-unix-99f4fa4": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-cocanet-unix-85c3363": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-dmert-4481e5b": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-idris-whitesmiths-5829975": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-inmos-4f316be": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-is-1-interactive-a9bc7ee": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-lsx-2bf4781": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-mert-cd7c993": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-micronix-morrow-4c6fd34": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-mini-unix-b68d531": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-mnos-4cb59e5": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-mos-multicomputer-os-adb90fb": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-munix-generics-78281f6": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-pc-ix-interactive-systems-corp-4ac6000": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-sinix-siemens-0de7bec": {
+    "file": "logos/folio-siemens.svg",
+    "credit": "Siemens emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-sri-nosc-unix-95a6a72": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-tnix-tektronix-ad146b9": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-trusted-xenix-sco-ae4839c": {
+    "file": "logos/folio-sco.svg",
+    "credit": "SCO emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-ucla-locus-d51054a": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-ucla-secure-unix-98910dc": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-uniplus-system-v-unisoft-4aad4db": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-unix-ts-14f74c2": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-unsw-a86db0a": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-usg-bbb993d": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-v7-x86-5a3b612": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-wollongong-unix-674a0e8": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-venix-venturcom-0c9813c": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-amiga-unix-amiga-f219e08": {
+    "file": "logos/exp-amigaos-2c36c1a2.png",
+    "credit": "AmigaOS brand mark.",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-cosix-cs-s-fd8650c": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-ctix-convergent-548b022": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-cxos-cray-1742804": {
+    "file": "logos/folio-cray.svg",
+    "credit": "Cray emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-dc-osx-pyramid-acf3cfa": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-dell-unix-dell-1100333": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-dg-ux-data-general-7643a37": {
+    "file": "logos/folio-datageneral.svg",
+    "credit": "Data General emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-esos-nec-9c2153a": {
+    "file": "logos/folio-nec.svg",
+    "credit": "NEC emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-eurix-generics-unix-generics-92df3e3": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-hi-ux-hitachi-bf4492d": {
+    "file": "logos/folio-hitachi.svg",
+    "credit": "Hitachi emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-iris-gl2-sgi-66e904f": {
+    "file": "logos/exp-sgi-c0ad0566.svg",
+    "credit": "SGI brand mark.",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "cat-microport-unix-258f85c": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-monterey-22a7729": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-mosix-f7e795a": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-mp-ras-unix-ncr-4ffb908": {
+    "file": "logos/folio-ncr.svg",
+    "credit": "NCR emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-nonstop-ux-hp-dcb15d1": {
+    "file": "logos/exp-hp-cbd2b75c.svg",
+    "credit": "HP brand mark.",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-risc-unix-acorn-d2ad177": {
+    "file": "logos/exp-riscos-062e5e16.png",
+    "credit": "Acorn / RISC OS brand mark.",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-risc-os-mips-511760d": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-rx-v-4d143e8": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-spix-bull-computers-52c6024": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-super-ux-nec-7831175": {
+    "file": "logos/folio-nec.svg",
+    "credit": "NEC emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-plexus-system-plexus-7cf512a": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-ti-system-v-texas-instruments-aca5a47": {
+    "file": "logos/folio-ti.svg",
+    "credit": "Texas Instruments emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-trusted-irix-b-sgi-f743e00": {
+    "file": "logos/exp-sgi-c0ad0566.svg",
+    "credit": "SGI brand mark.",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "cat-unicos-max-cray-f92b12a": {
+    "file": "logos/folio-cray.svg",
+    "credit": "Cray emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-unicos-mk-cray-fe7ce67": {
+    "file": "logos/folio-cray.svg",
+    "credit": "Cray emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-unicos-mp-cray-981aed0": {
+    "file": "logos/folio-cray.svg",
+    "credit": "Cray emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-unix-ns-ncr-d1a1bee": {
+    "file": "logos/folio-ncr.svg",
+    "credit": "NCR emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-uts-amdahl-bf6c42d": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-uts-m-fujitsu-c221616": {
+    "file": "logos/folio-fujitsu.svg",
+    "credit": "Fujitsu emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-uxp-ds-fujitsu-e60962b": {
+    "file": "logos/folio-fujitsu.svg",
+    "credit": "Fujitsu emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-v-386-b466785": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-wega-east-germany-329ba77": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-belenix-9e94a30": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-dilos-4514c6c": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-dyson-3f19a87": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-helios-8dd5a8b": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-illumian-b901b84": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-martux-aac4283": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-milax-a9565c5": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-nexenta-os-f6e38e2": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-nexentastor-820c6ee": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-omnios-5cda199": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-schillix-9a3fc49": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-smartos-50c3d43": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-tribblix-ad6aaac": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-unleashed-4920490": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-airyxos-22aaa2e": {
+    "file": "logos/exp-bsd-daemon-1eff556a.png",
+    "credit": "BSD lineage mark.",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-bitrig-2eb12cd": {
+    "file": "logos/exp-bsd-daemon-1eff556a.png",
+    "credit": "BSD lineage mark.",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-bsd-net-1-acorn-155ae32": {
+    "file": "logos/exp-riscos-062e5e16.png",
+    "credit": "Acorn / RISC OS brand mark.",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-bsd-os-27af3fd": {
+    "file": "logos/exp-bsd-daemon-1eff556a.png",
+    "credit": "BSD lineage mark.",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-cellos-sony-playstation-3-b4eb212": {
+    "file": "logos/folio-playstation.svg",
+    "credit": "Sony PlayStation emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-concentrix-alliant-35929b3": {
+    "file": "logos/exp-bsd-daemon-1eff556a.png",
+    "credit": "BSD lineage mark.",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-convexos-convex-8cd8141": {
+    "file": "logos/exp-bsd-daemon-1eff556a.png",
+    "credit": "BSD lineage mark.",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-demos-9ccb360": {
+    "file": "logos/exp-bsd-daemon-1eff556a.png",
+    "credit": "BSD lineage mark.",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-desktopbsd-a66e47c": {
+    "file": "logos/exp-bsd-daemon-1eff556a.png",
+    "credit": "BSD lineage mark.",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-discobsd-edc488b": {
+    "file": "logos/exp-bsd-daemon-1eff556a.png",
+    "credit": "BSD lineage mark.",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-dynix-sequent-computer-systems-7080b8a": {
+    "file": "logos/exp-bsd-daemon-1eff556a.png",
+    "credit": "BSD lineage mark.",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-dynix-ptx-ac3a0e4": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-ekkobsd-e22466a": {
+    "file": "logos/exp-bsd-daemon-1eff556a.png",
+    "credit": "BSD lineage mark.",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-furybsd-2027616": {
+    "file": "logos/exp-bsd-daemon-1eff556a.png",
+    "credit": "BSD lineage mark.",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-genix-national-semiconductor-b27c13f": {
+    "file": "logos/exp-bsd-daemon-1eff556a.png",
+    "credit": "BSD lineage mark.",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-hardenedbsd-b80e448": {
+    "file": "logos/exp-bsd-daemon-1eff556a.png",
+    "credit": "BSD lineage mark.",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-hellosystem-858896a": {
+    "file": "logos/exp-bsd-daemon-1eff556a.png",
+    "credit": "BSD lineage mark.",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-hep-upx-denelcor-d157e16": {
+    "file": "logos/exp-bsd-daemon-1eff556a.png",
+    "credit": "BSD lineage mark.",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-hpbsd-hp-9c2ef8c": {
+    "file": "logos/exp-hp-cbd2b75c.svg",
+    "credit": "HP brand mark.",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-jibbed-b5dad06": {
+    "file": "logos/exp-bsd-daemon-1eff556a.png",
+    "credit": "BSD lineage mark.",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-junos-juniper-bf9e396": {
+    "file": "logos/folio-juniper.svg",
+    "credit": "Juniper Junos emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-kylin-cd856a6": {
+    "file": "logos/exp-bsd-daemon-1eff556a.png",
+    "credit": "BSD lineage mark.",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-maxion-os-concurrent-20bf523": {
+    "file": "logos/exp-bsd-daemon-1eff556a.png",
+    "credit": "BSD lineage mark.",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-midnightbsd-c8d6d4f": {
+    "file": "logos/exp-bsd-daemon-1eff556a.png",
+    "credit": "BSD lineage mark.",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-miros-22ca105": {
+    "file": "logos/exp-bsd-daemon-1eff556a.png",
+    "credit": "BSD lineage mark.",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-more-bsd-mt-xinu-2d533b7": {
+    "file": "logos/exp-bsd-daemon-1eff556a.png",
+    "credit": "BSD lineage mark.",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-ndix-norsk-data-9cd2e36": {
+    "file": "logos/exp-bsd-daemon-1eff556a.png",
+    "credit": "BSD lineage mark.",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-nextbsd-a390e66": {
+    "file": "logos/exp-bsd-daemon-1eff556a.png",
+    "credit": "BSD lineage mark.",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-news-os-sony-659011d": {
+    "file": "logos/folio-playstation.svg",
+    "credit": "Sony PlayStation emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-nixbsd-95c5d8d": {
+    "file": "logos/exp-bsd-daemon-1eff556a.png",
+    "credit": "BSD lineage mark.",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-openserver-v10-xinuos-9cdbd2c": {
+    "file": "logos/folio-sco.svg",
+    "credit": "SCO emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-os-mp-solbourne-5fad2b7": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-pacbsd-88e70a0": {
+    "file": "logos/exp-bsd-daemon-1eff556a.png",
+    "credit": "BSD lineage mark.",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-picobsd-c4d1069": {
+    "file": "logos/exp-bsd-daemon-1eff556a.png",
+    "credit": "BSD lineage mark.",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-real-time-unix-concurrent-5018902": {
+    "file": "logos/exp-bsd-daemon-1eff556a.png",
+    "credit": "BSD lineage mark.",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-retrobsd-1700ea9": {
+    "file": "logos/exp-bsd-daemon-1eff556a.png",
+    "credit": "BSD lineage mark.",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-starbsd-fe8032e": {
+    "file": "logos/exp-bsd-daemon-1eff556a.png",
+    "credit": "BSD lineage mark.",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-umax-4-3-encore-633c202": {
+    "file": "logos/exp-bsd-daemon-1eff556a.png",
+    "credit": "BSD lineage mark.",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-utek-tektronix-cc63ded": {
+    "file": "logos/exp-bsd-daemon-1eff556a.png",
+    "credit": "BSD lineage mark.",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-utx-32-s-gould-0d9010c": {
+    "file": "logos/exp-bsd-daemon-1eff556a.png",
+    "credit": "BSD lineage mark.",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-lites-044fe43": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-mach386-mt-xinu-1abd9a3": {
+    "file": "logos/exp-bsd-daemon-1eff556a.png",
+    "credit": "BSD lineage mark.",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-machten-tenon-59d768d": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-mach-us-46d0a65": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-macmach-bc48dd6": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-masix-d089c66": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-rt-mach-a994245": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-tmach-trusted-information-systems-985f4aa": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-workplace-os-6c6093b": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-xmach-c897b63": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-hi-osf-1-mj-hitachi-83388df": {
+    "file": "logos/folio-hitachi.svg",
+    "credit": "Hitachi emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-hp-osf-1-hp-c23269e": {
+    "file": "logos/exp-hp-cbd2b75c.svg",
+    "credit": "HP brand mark.",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-ksr-osf-1-kendall-square-research-c947fc1": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-mklinux-cceae3a": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-osf-1-ad-locus-computing-ffaf177": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-osf-mk-f667532": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-paragon-osf-1-paragon-6eb4343": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-spp-ux-convex-49b0741": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-uros-de538f5": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-darwinbsd-fc9be12": {
+    "file": "logos/apple.cbc36e6e.svg",
+    "credit": "Apple brand mark.",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "cat-darwin-on-arm-4b62f6d": {
+    "file": "logos/apple.cbc36e6e.svg",
+    "credit": "Apple brand mark.",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "cat-freedarwin-599f86a": {
+    "file": "logos/apple.cbc36e6e.svg",
+    "credit": "Apple brand mark.",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "cat-gnu-darwin-5787823": {
+    "file": "logos/apple.cbc36e6e.svg",
+    "credit": "Apple brand mark.",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "cat-opendarwin-cc56ccf": {
+    "file": "logos/apple.cbc36e6e.svg",
+    "credit": "Apple brand mark.",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "cat-puredarwin-d1591e8": {
+    "file": "logos/apple.cbc36e6e.svg",
+    "credit": "Apple brand mark.",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "cat-altos-system-v-altos-5ee7bfc": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-arix-unix-arix-corp-43bd54e": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-auros-auragen-cc42c7a": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-consensys-unix-aa70415": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-cx-rt-harris-9745e80": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-cx-sx-harris-9c5e982": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-cx-ux-harris-58ca992": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-distrix-convergent-technologies-b70de97": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-enix-everex-6558f50": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-ep-ix-control-data-275c5df": {
+    "file": "logos/folio-cdc.svg",
+    "credit": "Control Data Corporation emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-esix-unix-everex-77d5f8d": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-ews-ux-nec-7697f45": {
+    "file": "logos/folio-nec.svg",
+    "credit": "NEC emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-for-pro-fortune-systems-b7f3b72": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-ftx-stratus-technologies-d44dc02": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-hcr-unix-human-computing-resources-ef87a16": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-mst-unix-micro-station-technology-4882117": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-mutos-robotron-ed93f91": {
+    "file": "logos/folio-robotron.svg",
+    "credit": "Robotron historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-onix-onyx-corp-254a9a2": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-opus5-opus-systems-69ee7f8": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-pnx-perq-systems-7af84b3": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-qnix-spider-systems-78a794f": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-real-ix-aeg-4fe46a8": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-regulus-alcyon-8b397d2": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-rt-emt-human-computing-resources-61b4d3f": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-rtux-emerge-systems-3fe8f0a": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-serix-cmi-corp-7f23483": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-sorix-siemens-5e16270": {
+    "file": "logos/folio-siemens.svg",
+    "credit": "Siemens emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-sphinx-data-general-0312efa": {
+    "file": "logos/folio-datageneral.svg",
+    "credit": "Data General emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-stellix-stardent-3219f78": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-sunix-sgs-ates-147de4c": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-topix-sequioa-8971ded": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-uhc-unix-uhc-b7ddc18": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-umax-v-encore-b6a225c": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-uniq-uni-digital-technologies-5e14c78": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-unisis-codata-f0cbc5c": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-unisys-unix-unisys-471bdf3": {
+    "file": "logos/folio-unisys.svg",
+    "credit": "Unisys / Burroughs / Sperry emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-unity-human-computing-resources-d4c7154": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-up-ux-nec-5f11d19": {
+    "file": "logos/folio-nec.svg",
+    "credit": "NEC emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-zenith-unix-8a0e817": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-zeny-unix-8949e5e": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-zeus-zilog-97d0684": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-blackberry-10-blackberry-d3b86f2": {
+    "file": "logos/folio-blackberry.svg",
+    "credit": "BlackBerry emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-blackberry-playbook-os-rim-8838c1a": {
+    "file": "logos/folio-blackberry.svg",
+    "credit": "BlackBerry emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-ios-xr-cisco-9025191": {
+    "file": "logos/folio-cisco.svg",
+    "credit": "Cisco emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-mss-560c618": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-mr-8d3c44f": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-abcenix-luxor-18316d3": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-aero-6e6f59c": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-agnix-55d2c37": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-analix-aad2a9b": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-aquilaos-f5a4d96": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-arcrascent-os-4fa8ddf": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-asterinas-49e4a87": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-astral-83caa8a": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-beeos-5a75aad": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-banan-os-a58cf29": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-boxos-adec898": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-brutal-33095b9": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-bunnix-fba29b9": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-cavos-2cfd6f2": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-c-executive-jmi-software-b26edab": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-catk-98992bc": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-chorus-chorus-systemes-35fce1f": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-cinux-8619bf0": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-coherent-mwc-fa9eee7": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-core-os-risc-v-47a9c23": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-crocos-cdaf508": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-cromix-cromemco-dd0bee8": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-cute-81f410d": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-data-ontap-netapp-835fa51": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-dcc-ix-7833f77": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-dennix-b3f9b39": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-digix-digirede-5088a8c": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-dnix-dataindustrier-69dbeb2": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-drm-system-nv-philips-d063766": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-dsd-6589904": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-duckos-ee8dbcf": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-edix-7df49a8": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-embox-002c05e": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-escape-4411f85": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-ethereal-566ef38": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-fiwixos-c9b76a8": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-forthos-dae8784": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-fotix-a98ca19": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-fractal-c036062": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-freeunix-159fe6d": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-fuzixos-7739a1c": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-ginger-os-a2b6d51": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-gix-79de42f": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-gloire-2e0817c": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-gno-me-procyon-23bd089": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-gramado-d91463b": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-helios-perihelion-f5088b2": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-hp-rt-hp-991fc70": {
+    "file": "logos/exp-hp-cbd2b75c.svg",
+    "credit": "HP brand mark.",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-ironclad-c6de115": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-jimix-os-649bb64": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-js-os-3cdb8b4": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-kerla-b1d9fc8": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-lemonos-a57e273": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-little-kernel-66b7a27": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-lunix-c865b38": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-lynxos-8b9d347": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-maestro-389e4c8": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-managarm-7b30960": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-manrix-c64f1a0": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-mattise-1b0780c": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-mazzanetos-36996d1": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-menix-fa7addb": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-merlin-silicon-valley-software-f12c31d": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-meshix-13f954a": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-mimiker-7892358": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-minirighi-8df304e": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-mos-1e1fc5c": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-moss-2265cde": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-mulplix-8e2a7ce": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-multiplix-b528ab0": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-nachos-5652f1e": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-nexnix-5777413": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-nightingale-b9b7b77": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-novix-d253217": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-oasis-phase-one-systems-c84b15f": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-octox-32a741f": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-onyx-0d6c70a": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-os67-e7d0ac6": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-osv-clodius-systems-8c85cb5": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-pintos-2670bee": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-playbit-86ddd0c": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-uni-orion-os-d00b06f": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-plurix-229ff1c": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-ponyos-7bb9f00": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-powernex-089f5ba": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-punix-264d095": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-quantix-os-df4f68f": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-qword-ec73ab0": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-real-0e94d37": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-reenix-b272280": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-rtmk-3d8d4d5": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-rxv64-ebfbe33": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-seaos-750c05e": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-sidix-11be3ae": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-skiftos-83e6661": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-sortix-ab0a0d1": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-soso-26fd1bf": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-sox-cobra-tecnologia-646e81c": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-sprite-9279cc6": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-steinsos-97b5e91": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-sugar-ux-139f9af": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-synthesis-4eaeb3e": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-system-88-os-ibm-192d2f8": {
+    "file": "logos/exp-ibm-e8cf7528.svg",
+    "credit": "IBM brand mark.",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "cat-tacos-29f8d44": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-tc-ix-control-data-267fd54": {
+    "file": "logos/folio-cdc.svg",
+    "credit": "Control Data Corporation emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-thix-8921194": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-thoroughbred-os-omega-d6a8f28": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-tilck-a473a8f": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-tinix-6529a91": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-travoros-db64d36": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-trinix-7473f5a": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-trix-3355337": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-trustyos-google-e1548c3": {
+    "file": "logos/folio-google.svg",
+    "credit": "Google emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-tunis-575fce1": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-tupai-ed58ac1": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-ultra-029a914": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-unite-rtos-1683495": {
+    "file": "logos/folio-rtos.svg",
+    "credit": "Real-time & embedded OS emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-unos-charles-river-data-systems-30a7e10": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-usix-system-six-77891d8": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-uzix-0446b73": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-valkyrie-7210160": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-viengoos-077b704": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-vinix-48a8dbc": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-virtuallogix-c5-jaluna-4fea504": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-vmeexec-motorola-d6f85e6": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-vos-stratus-technologies-89b8ce4": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-vsta-f80dab7": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-wanix-ebace5f": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-wings-7173403": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-winix-d3d0353": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-x1-352e154": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-x15-b7bb39d": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-xdi-crescendo-communications-f7ead0b": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-xinu-f27bd39": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-xv6-3696725": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-xv7-165c898": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-yamit-ac944aa": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-zeldaos-c1cce31": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-zex-os-2bca25c": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-bcc-minix-3c32964": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-intel-me-firmware-intel-1a7ec28": {
+    "file": "logos/folio-intel.svg",
+    "credit": "Intel emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-macminix-1ddbba8": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-magic-1-minix-a42303d": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-meikos-meiko-scientific-0f9662d": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-minix-rpi-b-1a3e1b7": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-minix-vmd-f2397ac": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-minix4rt-447b2fb": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-preventa-2ba1228": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-reminix-os-bc55a7d": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-rt-minix-cfcdea1": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-os-9-rtos-microware-d7d12aa": {
+    "file": "logos/folio-rtos.svg",
+    "credit": "Real-time & embedded OS emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-cd-rtos-04b64f8": {
+    "file": "logos/folio-rtos.svg",
+    "credit": "Real-time & embedded OS emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-david-microware-407aae9": {
+    "file": "logos/folio-rtos.svg",
+    "credit": "Real-time & embedded OS emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-nitros-9-c49543a": {
+    "file": "logos/folio-rtos.svg",
+    "credit": "Real-time & embedded OS emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-os-9-68k-microware-93f42a0": {
+    "file": "logos/folio-rtos.svg",
+    "credit": "Real-time & embedded OS emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-os-9000-microware-bcdb943": {
+    "file": "logos/folio-rtos.svg",
+    "credit": "Real-time & embedded OS emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-9atom-cb0fa71": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-9ferno-cf46890": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-9front-a5267ab": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-harvey-os-ee999a5": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-inferno-e8e4c17": {
+    "file": "logos/exp-plan9-41cfa388.jpg",
+    "credit": "Plan 9 / Bell Labs mark.",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-infernode-93ea0c3": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-jehanne-bd8054c": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-mos-fa4b22e": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-nix-7344e4c": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-opuntiaos-4b08116": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-plan-b-8c5783a": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-pranaos-121f5f1": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-purgatorio-def1666": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-r9-8e9fbb3": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-googlebook-os-google-a8bc325": {
+    "file": "logos/folio-google.svg",
+    "credit": "Google emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-caldera-openlinux-7bd830e": {
+    "file": "logos/linux.4bab2aad.svg",
+    "credit": "Linux lineage mark.",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-clear-linux-intel-d0d85d3": {
+    "file": "logos/folio-intel.svg",
+    "credit": "Intel emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-conectiva-linux-b87f39e": {
+    "file": "logos/linux.4bab2aad.svg",
+    "credit": "Linux lineage mark.",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-euleros-huawei-d94d013": {
+    "file": "logos/harmonyos.bc537ac8.svg",
+    "credit": "Huawei OS series mark.",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-fabric-os-linux-based-brocade-00dacda": {
+    "file": "logos/linux.4bab2aad.svg",
+    "credit": "Linux lineage mark.",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-fire-os-amazon-77cd1e0": {
+    "file": "logos/folio-amazon.svg",
+    "credit": "Amazon emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-goboliux-19596b3": {
+    "file": "logos/linux.4bab2aad.svg",
+    "credit": "Linux lineage mark.",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-klinux-d8bd7e0": {
+    "file": "logos/linux.4bab2aad.svg",
+    "credit": "Linux lineage mark.",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-linux-8086-47bb547": {
+    "file": "logos/linux.4bab2aad.svg",
+    "credit": "Linux lineage mark.",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-linux-libre-0942273": {
+    "file": "logos/linux.4bab2aad.svg",
+    "credit": "Linux lineage mark.",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-lycoris-desktop-6fff4e4": {
+    "file": "logos/linux.4bab2aad.svg",
+    "credit": "Linux lineage mark.",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-my-home-screen-panasonic-60a318f": {
+    "file": "logos/linux.4bab2aad.svg",
+    "credit": "Linux lineage mark.",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-rosa-linux-6e84ebf": {
+    "file": "logos/linux.4bab2aad.svg",
+    "credit": "Linux lineage mark.",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-uniflex-tsc-7ecdaff": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-inos-introl-a044f3c": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-pcunix-pcnx-wendin-b8cad8a": {
+    "file": "logos/windows.31b93541.svg",
+    "credit": "Microsoft brand mark.",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-afros-1e0d9af": {
+    "file": "logos/folio-unix.svg",
+    "credit": "UNIX historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-blackberry-os-rim-a6650c8": {
+    "file": "logos/folio-blackberry.svg",
+    "credit": "BlackBerry emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-apple-cp-m-apple-4c316a1": {
+    "file": "logos/apple.cbc36e6e.svg",
+    "credit": "Apple brand mark.",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "cat-cci-multiuser-dos-concurrent-controls-525f6bb": {
+    "file": "logos/folio-dos.svg",
+    "credit": "DOS command emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-datapac-multiuser-dos-datapac-1524c42": {
+    "file": "logos/folio-dos.svg",
+    "credit": "DOS command emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-dr-dos-opendos-digital-research-98a33c3": {
+    "file": "logos/exp-digitalresearch-bde80640.svg",
+    "credit": "Digital Research brand mark.",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "cat-svardos-edr-dos-based-e9ed39b": {
+    "file": "logos/folio-dos.svg",
+    "credit": "DOS command emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-ims-multiuser-dos-a47c437": {
+    "file": "logos/folio-dos.svg",
+    "credit": "DOS command emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-s5-dos-mt-siemens-f092cf6": {
+    "file": "logos/folio-siemens.svg",
+    "credit": "Siemens emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-fdpp-96822a3": {
+    "file": "logos/windows.31b93541.svg",
+    "credit": "Microsoft brand mark.",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-microos-dd0f251": {
+    "file": "logos/windows.31b93541.svg",
+    "credit": "Microsoft brand mark.",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-night-kernel-620d478": {
+    "file": "logos/windows.31b93541.svg",
+    "credit": "Microsoft brand mark.",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-svarog386-0846676": {
+    "file": "logos/windows.31b93541.svg",
+    "credit": "Microsoft brand mark.",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-streamos-64ac297": {
+    "file": "logos/windows.31b93541.svg",
+    "credit": "Microsoft brand mark.",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-compaq-dos-compaq-939fa37": {
+    "file": "logos/windows.31b93541.svg",
+    "credit": "Microsoft brand mark.",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-dcp-robotron-2522575": {
+    "file": "logos/folio-robotron.svg",
+    "credit": "Robotron historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-msx-dos-microsoft-02a3a29": {
+    "file": "logos/windows.31b93541.svg",
+    "credit": "Microsoft brand mark.",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-towns-os-fujitsu-2ae7d59": {
+    "file": "logos/folio-fujitsu.svg",
+    "credit": "Fujitsu emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-wendin-dos-wendin-a8b5e3e": {
+    "file": "logos/windows.31b93541.svg",
+    "credit": "Microsoft brand mark.",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-z-dos-microsoft-b482963": {
+    "file": "logos/windows.31b93541.svg",
+    "credit": "Microsoft brand mark.",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-bcu880-robotron-c9d5157": {
+    "file": "logos/folio-robotron.svg",
+    "credit": "Robotron historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-cos-psa-robotron-ba6c47e": {
+    "file": "logos/folio-robotron.svg",
+    "credit": "Robotron historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-cp-a-robotron-c0b16c7": {
+    "file": "logos/folio-robotron.svg",
+    "credit": "Robotron historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-cp-k-robotron-b5296c6": {
+    "file": "logos/folio-robotron.svg",
+    "credit": "Robotron historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-cp-kc-robotron-4cd4f15": {
+    "file": "logos/folio-robotron.svg",
+    "credit": "Robotron historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-cp-l-robotron-9d6df41": {
+    "file": "logos/folio-robotron.svg",
+    "credit": "Robotron historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-cp-z-robotron-8b38289": {
+    "file": "logos/folio-robotron.svg",
+    "credit": "Robotron historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-cpm-fde-robotron-9e13b8f": {
+    "file": "logos/folio-robotron.svg",
+    "credit": "Robotron historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-csoc-robotron-80f0d28": {
+    "file": "logos/folio-robotron.svg",
+    "credit": "Robotron historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-csos-robotron-8d94f0b": {
+    "file": "logos/folio-robotron.svg",
+    "credit": "Robotron historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-dac-robotron-9fad72d": {
+    "file": "logos/folio-robotron.svg",
+    "credit": "Robotron historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-dos-psa-robotron-f632839": {
+    "file": "logos/folio-robotron.svg",
+    "credit": "Robotron historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-k8918-os-robotron-0ad2cfc": {
+    "file": "logos/folio-robotron.svg",
+    "credit": "Robotron historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-mfa-cpa-robotron-1cb9778": {
+    "file": "logos/folio-robotron.svg",
+    "credit": "Robotron historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-microdos-robotron-f377a10": {
+    "file": "logos/folio-robotron.svg",
+    "credit": "Robotron historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-os-m-robotron-7baac2d": {
+    "file": "logos/folio-robotron.svg",
+    "credit": "Robotron historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-scp-robotron-8391ab9": {
+    "file": "logos/folio-robotron.svg",
+    "credit": "Robotron historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-scp-m-robotron-3640cf6": {
+    "file": "logos/folio-robotron.svg",
+    "credit": "Robotron historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-scp-ibe-robotron-adb4f8c": {
+    "file": "logos/folio-robotron.svg",
+    "credit": "Robotron historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-tos-m-robotron-78603bb": {
+    "file": "logos/folio-robotron.svg",
+    "credit": "Robotron historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-paragon-dos-paragon-e613121": {
+    "file": "logos/folio-dos.svg",
+    "credit": "DOS command emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-pts-dos-phystechsoft-1c7bc68": {
+    "file": "logos/folio-dos.svg",
+    "credit": "DOS command emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-altair-dos-mits-628fea5": {
+    "file": "logos/folio-dos.svg",
+    "credit": "DOS command emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-cmb-dos-commodore-38e3978": {
+    "file": "logos/folio-commodore.svg",
+    "credit": "Commodore emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-csi-dos-ab4c5a8": {
+    "file": "logos/folio-dos.svg",
+    "credit": "DOS command emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-dos-xl-optimized-systems-188a5ff": {
+    "file": "logos/folio-dos.svg",
+    "credit": "DOS command emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-embedded-dos-general-software-5aee717": {
+    "file": "logos/folio-dos.svg",
+    "credit": "DOS command emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-is-dos-60d460e": {
+    "file": "logos/folio-dos.svg",
+    "credit": "DOS command emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-mdos-midas-microsoft-5939d83": {
+    "file": "logos/windows.31b93541.svg",
+    "credit": "Microsoft brand mark.",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-mk-dos-60b1f52": {
+    "file": "logos/folio-dos.svg",
+    "credit": "DOS command emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-oric-dos-tangerine-294d4ea": {
+    "file": "logos/folio-dos.svg",
+    "credit": "DOS command emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-rom-dos-datalight-a2b1140": {
+    "file": "logos/folio-dos.svg",
+    "credit": "DOS command emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-simpleos-dos-like-0e6fa91": {
+    "file": "logos/folio-dos.svg",
+    "credit": "DOS command emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-ssb-dos-smoke-signal-dos-tsc-16787f8": {
+    "file": "logos/folio-dos.svg",
+    "credit": "DOS command emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-st-dos-5f37ad3": {
+    "file": "logos/folio-dos.svg",
+    "credit": "DOS command emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-tr-dos-technology-research-7143795": {
+    "file": "logos/folio-dos.svg",
+    "credit": "DOS command emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-aos-data-general-0c91156": {
+    "file": "logos/folio-datageneral.svg",
+    "credit": "Data General emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-aos-rt32-data-general-24449ec": {
+    "file": "logos/folio-datageneral.svg",
+    "credit": "Data General emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-aos-vs-data-general-455a476": {
+    "file": "logos/folio-datageneral.svg",
+    "credit": "Data General emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-aos-vs-ii-data-general-6674155": {
+    "file": "logos/folio-datageneral.svg",
+    "credit": "Data General emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-dg-sos-data-general-c0eb284": {
+    "file": "logos/folio-datageneral.svg",
+    "credit": "Data General emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-mp-aos-data-general-9870762": {
+    "file": "logos/folio-datageneral.svg",
+    "credit": "Data General emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-mp-os-data-general-9c59864": {
+    "file": "logos/folio-datageneral.svg",
+    "credit": "Data General emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-dos-rv-ocpbm-soviet-union-f2351ff": {
+    "file": "logos/folio-dos.svg",
+    "credit": "DOS command emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-moos-robotron-499e38e": {
+    "file": "logos/folio-robotron.svg",
+    "credit": "Robotron historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-omos-robotron-d0b07a4": {
+    "file": "logos/folio-robotron.svg",
+    "credit": "Robotron historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-os-rw-soviet-union-50d6374": {
+    "file": "logos/folio-mainframe.svg",
+    "credit": "Early computing & mainframe emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-rsx180-7a7f00f": {
+    "file": "logos/folio-mainframe.svg",
+    "credit": "Early computing & mainframe emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-sm-evm-soviet-union-5d02929": {
+    "file": "logos/folio-mainframe.svg",
+    "credit": "Early computing & mainframe emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-mos-vp-182928a": {
+    "file": "logos/folio-mainframe.svg",
+    "credit": "Early computing & mainframe emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-pcvms-wendin-effb637": {
+    "file": "logos/folio-mainframe.svg",
+    "credit": "Early computing & mainframe emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-freevms-7b80d37": {
+    "file": "logos/folio-mainframe.svg",
+    "credit": "Early computing & mainframe emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-osfree-1e3d039": {
+    "file": "logos/folio-mainframe.svg",
+    "credit": "Early computing & mainframe emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-lan-manager-microsoft-3com-6f0feed": {
+    "file": "logos/folio-mainframe.svg",
+    "credit": "Early computing & mainframe emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-voyager-221ee5d": {
+    "file": "logos/folio-mainframe.svg",
+    "credit": "Early computing & mainframe emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-exectos-ff86561": {
+    "file": "logos/folio-mainframe.svg",
+    "credit": "Early computing & mainframe emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-xbox-system-software-microsoft-e747d0b": {
+    "file": "logos/folio-xbox.svg",
+    "credit": "Xbox emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-xbox-360-system-software-microsoft-f40b11a": {
+    "file": "logos/folio-xbox.svg",
+    "credit": "Xbox emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-xbox-one-x-s-system-software-microsoft-c924a47": {
+    "file": "logos/folio-xbox.svg",
+    "credit": "Xbox emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-libernt-f8376eb": {
+    "file": "logos/windows.31b93541.svg",
+    "credit": "Microsoft brand mark.",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-ekush-os-c18cd81": {
+    "file": "logos/windows.31b93541.svg",
+    "credit": "Microsoft brand mark.",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-free95-302b0d8": {
+    "file": "logos/windows.31b93541.svg",
+    "credit": "Microsoft brand mark.",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-midori-microsoft-3eeea46": {
+    "file": "logos/windows.31b93541.svg",
+    "credit": "Microsoft brand mark.",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-pocket-pc-microsoft-fb27c4a": {
+    "file": "logos/windows.31b93541.svg",
+    "credit": "Microsoft brand mark.",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-singularity-microsoft-1b9c3df": {
+    "file": "logos/windows.31b93541.svg",
+    "credit": "Microsoft brand mark.",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-amigaos-3-5-haage-partner-9f165fa": {
+    "file": "logos/exp-amigaos-2c36c1a2.png",
+    "credit": "AmigaOS brand mark.",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-amigaos-xl-haage-partner-65091ed": {
+    "file": "logos/exp-amigaos-2c36c1a2.png",
+    "credit": "AmigaOS brand mark.",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-amithlon-haage-partner-0eff1c6": {
+    "file": "logos/linux.4bab2aad.svg",
+    "credit": "Linux lineage mark.",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-risc-os-5-castle-technology-risc-os-open-fa5c388": {
+    "file": "logos/exp-riscos-062e5e16.png",
+    "credit": "Acorn / RISC OS brand mark.",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-vm-is-f195eaf": {
+    "file": "logos/folio-mainframe.svg",
+    "credit": "Early computing & mainframe emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-vm-ix-interactive-ibm-d069118": {
+    "file": "logos/folio-mainframe.svg",
+    "credit": "Early computing & mainframe emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-vp-css-ncss-4596d7f": {
+    "file": "logos/folio-mainframe.svg",
+    "credit": "Early computing & mainframe emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-sabre-ibm-ec6a1a0": {
+    "file": "logos/exp-ibm-e8cf7528.svg",
+    "credit": "IBM brand mark.",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "cat-saber-ibm-091e692": {
+    "file": "logos/exp-ibm-e8cf7528.svg",
+    "credit": "IBM brand mark.",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "cat-bos-fujitsu-1cc3708": {
+    "file": "logos/folio-fujitsu.svg",
+    "credit": "Fujitsu emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-osiv-f2-fujitsu-2a55fcc": {
+    "file": "logos/folio-fujitsu.svg",
+    "credit": "Fujitsu emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-bs3000-siemens-5d54b34": {
+    "file": "logos/folio-siemens.svg",
+    "credit": "Siemens emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-os-es-soviet-union-62f50d9": {
+    "file": "logos/folio-mainframe.svg",
+    "credit": "Early computing & mainframe emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-osiv-espiii-fujitsu-77c888a": {
+    "file": "logos/folio-fujitsu.svg",
+    "credit": "Fujitsu emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-osiv-f4-fujitsu-71d93d4": {
+    "file": "logos/folio-fujitsu.svg",
+    "credit": "Fujitsu emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-osiv-x8-fujitsu-bcf0288": {
+    "file": "logos/folio-fujitsu.svg",
+    "credit": "Fujitsu emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-osiv-xsp-fujitsu-48d9863": {
+    "file": "logos/folio-fujitsu.svg",
+    "credit": "Fujitsu emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-vos2-hitachi-841a1c9": {
+    "file": "logos/folio-hitachi.svg",
+    "credit": "Hitachi emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-avm-ef-fujitsu-fd98114": {
+    "file": "logos/folio-fujitsu.svg",
+    "credit": "Fujitsu emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-dos-es-robotron-7714d00": {
+    "file": "logos/folio-robotron.svg",
+    "credit": "Robotron historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-edos-tscs-782328a": {
+    "file": "logos/folio-mainframe.svg",
+    "credit": "Early computing & mainframe emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-mod-nec-f08b723": {
+    "file": "logos/folio-nec.svg",
+    "credit": "NEC emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-tops-toshiba-9c5ef93": {
+    "file": "logos/folio-toshiba.svg",
+    "credit": "Toshiba emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-cos-mt-toshiba-b36798d": {
+    "file": "logos/folio-toshiba.svg",
+    "credit": "Toshiba emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-mjcs-toshiba-1fb7515": {
+    "file": "logos/folio-toshiba.svg",
+    "credit": "Toshiba emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-pos-primary-os-hitachi-95fb8e1": {
+    "file": "logos/folio-hitachi.svg",
+    "credit": "Hitachi emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-tos-tape-os-hitachi-4d819a8": {
+    "file": "logos/folio-hitachi.svg",
+    "credit": "Hitachi emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-tdos-tape-disk-os-hitachi-4abb751": {
+    "file": "logos/folio-hitachi.svg",
+    "credit": "Hitachi emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-dos-hitachi-9c2114d": {
+    "file": "logos/folio-hitachi.svg",
+    "credit": "Hitachi emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-edos-hitachi-50b75ce": {
+    "file": "logos/folio-hitachi.svg",
+    "credit": "Hitachi emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-edos-mso-hitachi-e77c5f0": {
+    "file": "logos/folio-hitachi.svg",
+    "credit": "Hitachi emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-model-10t-os-mitsubishi-ae7470a": {
+    "file": "logos/folio-mitsubishi.svg",
+    "credit": "Mitsubishi emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-model-10pt-os-mitsubishi-903a50b": {
+    "file": "logos/folio-mitsubishi.svg",
+    "credit": "Mitsubishi emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-model-30t-os-mitsubishi-ba2ec7f": {
+    "file": "logos/folio-mitsubishi.svg",
+    "credit": "Mitsubishi emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-mark-series-mitsubishi-3d3d3f3": {
+    "file": "logos/folio-mitsubishi.svg",
+    "credit": "Mitsubishi emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-facom-mcp-fujitsu-9399412": {
+    "file": "logos/folio-fujitsu.svg",
+    "credit": "Fujitsu emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-facom-monitor-fujitsu-b720e40": {
+    "file": "logos/folio-fujitsu.svg",
+    "credit": "Fujitsu emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-ros-fujitsu-a68f025": {
+    "file": "logos/folio-fujitsu.svg",
+    "credit": "Fujitsu emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-dips-ntt-c6120ca": {
+    "file": "logos/folio-mainframe.svg",
+    "credit": "Early computing & mainframe emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-rbm-real-time-batch-monitor-mitsubishi-0ecddf5": {
+    "file": "logos/folio-mitsubishi.svg",
+    "credit": "Mitsubishi emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-bpm-batch-processing-monitor-mitsubishi-afc20cc": {
+    "file": "logos/folio-mitsubishi.svg",
+    "credit": "Mitsubishi emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-btm-batch-time-sharing-monitor-mitsubishi-9914927": {
+    "file": "logos/folio-mitsubishi.svg",
+    "credit": "Mitsubishi emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-utm-universal-time-sharing-monitor-mitsubishi-f1433c9": {
+    "file": "logos/folio-mitsubishi.svg",
+    "credit": "Mitsubishi emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-os8-hitachi-3d6a4d7": {
+    "file": "logos/folio-hitachi.svg",
+    "credit": "Hitachi emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-osii-hitachi-c960076": {
+    "file": "logos/folio-hitachi.svg",
+    "credit": "Hitachi emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-ndos-hitachi-5a46a0c": {
+    "file": "logos/folio-hitachi.svg",
+    "credit": "Hitachi emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-acos-nec-2ce3368": {
+    "file": "logos/folio-nec.svg",
+    "credit": "NEC emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-uts-vm-mitsubishi-77ed3c5": {
+    "file": "logos/folio-mitsubishi.svg",
+    "credit": "Mitsubishi emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-vms-hitachi-f24ff39": {
+    "file": "logos/folio-hitachi.svg",
+    "credit": "Hitachi emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-gos-vs-mitsubishi-60a4f27": {
+    "file": "logos/folio-mitsubishi.svg",
+    "credit": "Mitsubishi emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-mpe-a-hp-0ae6e5d": {
+    "file": "logos/exp-hp-cbd2b75c.svg",
+    "credit": "HP brand mark.",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-codezero-bb7c1c7": {
+    "file": "logos/folio-rtos.svg",
+    "credit": "Real-time & embedded OS emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-nova-c2bd8af": {
+    "file": "logos/folio-rtos.svg",
+    "credit": "Real-time & embedded OS emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-osker-abe7e83": {
+    "file": "logos/folio-rtos.svg",
+    "credit": "Real-time & embedded OS emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-p4-d62ea77": {
+    "file": "logos/folio-rtos.svg",
+    "credit": "Real-time & embedded OS emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-ux-rt-d9cffa4": {
+    "file": "logos/folio-rtos.svg",
+    "credit": "Real-time & embedded OS emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-kataos-google-d003c06": {
+    "file": "logos/folio-google.svg",
+    "credit": "Google emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-neptune-os-d1f45d5": {
+    "file": "logos/folio-rtos.svg",
+    "credit": "Real-time & embedded OS emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-lionsos-6fcaa26": {
+    "file": "logos/folio-rtos.svg",
+    "credit": "Real-time & embedded OS emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-skyos-nio-da4977e": {
+    "file": "logos/folio-rtos.svg",
+    "credit": "Real-time & embedded OS emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-fiasco-19d18bc": {
+    "file": "logos/folio-rtos.svg",
+    "credit": "Real-time & embedded OS emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-fiasco-oc-l4re-f3e914b": {
+    "file": "logos/folio-rtos.svg",
+    "credit": "Real-time & embedded OS emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-tud-os-7611f71": {
+    "file": "logos/folio-rtos.svg",
+    "credit": "Real-time & embedded OS emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-l2-eumel-9401da1": {
+    "file": "logos/folio-rtos.svg",
+    "credit": "Real-time & embedded OS emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-l4-alpha-0ddb2d7": {
+    "file": "logos/folio-rtos.svg",
+    "credit": "Real-time & embedded OS emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-l4-mips-bdf6973": {
+    "file": "logos/folio-rtos.svg",
+    "credit": "Real-time & embedded OS emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-e1-distributed-os-19633d1": {
+    "file": "logos/folio-rtos.svg",
+    "credit": "Real-time & embedded OS emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-gnuppix-gnu-hurd-l4-d21f156": {
+    "file": "logos/folio-rtos.svg",
+    "credit": "Real-time & embedded OS emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-darbat-dc71cb8": {
+    "file": "logos/folio-rtos.svg",
+    "credit": "Real-time & embedded OS emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-l4ka-pistachio-x-2-a8e6e16": {
+    "file": "logos/folio-rtos.svg",
+    "credit": "Real-time & embedded OS emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-wrmos-12f4599": {
+    "file": "logos/folio-rtos.svg",
+    "credit": "Real-time & embedded OS emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-nicta-l4-embedded-46a1b70": {
+    "file": "logos/folio-rtos.svg",
+    "credit": "Real-time & embedded OS emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-okl4-a33d7af": {
+    "file": "logos/folio-rtos.svg",
+    "credit": "Real-time & embedded OS emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-iguana-wombat-os-6017f7d": {
+    "file": "logos/folio-rtos.svg",
+    "credit": "Real-time & embedded OS emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-rex-os-0644421": {
+    "file": "logos/folio-rtos.svg",
+    "credit": "Real-time & embedded OS emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-erika-enterprise-3028bc1": {
+    "file": "logos/folio-rtos.svg",
+    "credit": "Real-time & embedded OS emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-ercos-etas-b25dea9": {
+    "file": "logos/folio-rtos.svg",
+    "credit": "Real-time & embedded OS emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-oscan-vector-informatik-4815f17": {
+    "file": "logos/folio-rtos.svg",
+    "credit": "Real-time & embedded OS emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-microsar-os-vector-informatik-afd3d57": {
+    "file": "logos/folio-rtos.svg",
+    "credit": "Real-time & embedded OS emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-proosek-3soft-elektrobit-b8af42b": {
+    "file": "logos/folio-rtos.svg",
+    "credit": "Real-time & embedded OS emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-proosek-time-3soft-elektrobit-971315b": {
+    "file": "logos/folio-rtos.svg",
+    "credit": "Real-time & embedded OS emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-rta-osek-etas-fe96d48": {
+    "file": "logos/folio-rtos.svg",
+    "credit": "Real-time & embedded OS emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-rta-os-etas-17921a2": {
+    "file": "logos/folio-rtos.svg",
+    "credit": "Real-time & embedded OS emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-tresos-3soft-elektrobit-b450067": {
+    "file": "logos/folio-rtos.svg",
+    "credit": "Real-time & embedded OS emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-ttp-os-tttech-5a6be66": {
+    "file": "logos/folio-rtos.svg",
+    "credit": "Real-time & embedded OS emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-arctic-core-476c273": {
+    "file": "logos/folio-rtos.svg",
+    "credit": "Real-time & embedded OS emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-freeosek-87050cd": {
+    "file": "logos/folio-rtos.svg",
+    "credit": "Real-time & embedded OS emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-nxtosek-1b746c7": {
+    "file": "logos/folio-rtos.svg",
+    "credit": "Real-time & embedded OS emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-ev3osek-b6f8f7e": {
+    "file": "logos/folio-rtos.svg",
+    "credit": "Real-time & embedded OS emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-openosek-ca3ccff": {
+    "file": "logos/folio-rtos.svg",
+    "credit": "Real-time & embedded OS emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-toppers-osek-74d91e6": {
+    "file": "logos/folio-rtos.svg",
+    "credit": "Real-time & embedded OS emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-trampoline-c5c9e87": {
+    "file": "logos/folio-rtos.svg",
+    "credit": "Real-time & embedded OS emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-osekturbo-metrowerks-2076717": {
+    "file": "logos/folio-rtos.svg",
+    "credit": "Real-time & embedded OS emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-trioz-osek-rtos-trioztech-04ffc9f": {
+    "file": "logos/folio-rtos.svg",
+    "credit": "Real-time & embedded OS emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-picos18-pragmatic-3810f84": {
+    "file": "logos/folio-rtos.svg",
+    "credit": "Real-time & embedded OS emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-mkernel-82a5810": {
+    "file": "logos/folio-rtos.svg",
+    "credit": "Real-time & embedded OS emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-bs2000-siemens-94c581b": {
+    "file": "logos/folio-siemens.svg",
+    "credit": "Siemens emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-osd-bc-fujitsu-ac8ddae": {
+    "file": "logos/folio-fujitsu.svg",
+    "credit": "Fujitsu emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-osd-xc-fujitsu-315856d": {
+    "file": "logos/folio-fujitsu.svg",
+    "credit": "Fujitsu emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-ht-11-heathkit-e04d445": {
+    "file": "logos/folio-rtos.svg",
+    "credit": "Real-time & embedded OS emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-mace-control-data-45f2a3d": {
+    "file": "logos/folio-cdc.svg",
+    "credit": "Control Data Corporation emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-kronos-control-data-41d71cf": {
+    "file": "logos/folio-cdc.svg",
+    "credit": "Control Data Corporation emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-nos-control-data-f891ecf": {
+    "file": "logos/folio-cdc.svg",
+    "credit": "Control Data Corporation emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-dl-dos-4a19249": {
+    "file": "logos/folio-dos.svg",
+    "credit": "DOS command emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-dnx-rtos-0d5cf07": {
+    "file": "logos/folio-rtos.svg",
+    "credit": "Real-time & embedded OS emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-frank-os-8577631": {
+    "file": "logos/folio-rtos.svg",
+    "credit": "Real-time & embedded OS emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-lua-rtos-339e4a9": {
+    "file": "logos/folio-rtos.svg",
+    "credit": "Real-time & embedded OS emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-muditaos-4ab66a6": {
+    "file": "logos/folio-rtos.svg",
+    "credit": "Real-time & embedded OS emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-openrtos-wittenstein-c4b293a": {
+    "file": "logos/folio-rtos.svg",
+    "credit": "Real-time & embedded OS emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-pebbleos-d5e43f9": {
+    "file": "logos/folio-rtos.svg",
+    "credit": "Real-time & embedded OS emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-safertos-wittenstein-cdfc7f2": {
+    "file": "logos/folio-rtos.svg",
+    "credit": "Real-time & embedded OS emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-zepp-os-huawei-3c28ded": {
+    "file": "logos/harmonyos.bc537ac8.svg",
+    "credit": "Huawei OS series mark.",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-gmos-general-motors-da97b09": {
+    "file": "logos/folio-mainframe.svg",
+    "credit": "Early computing & mainframe emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-share-operating-system-sos-7cc7831": {
+    "file": "logos/folio-mainframe.svg",
+    "credit": "Early computing & mainframe emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-umes-university-of-michigan-executive-system-8d1fe2b": {
+    "file": "logos/folio-mainframe.svg",
+    "credit": "Early computing & mainframe emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-hongmeng-huawei-1996192": {
+    "file": "logos/harmonyos.bc537ac8.svg",
+    "credit": "Huawei OS series mark.",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-3ds-system-software-nintendo-0c9035f": {
+    "file": "logos/folio-nintendo.svg",
+    "credit": "Nintendo emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-admiral-93c9806": {
+    "file": "logos/folio-mainframe.svg",
+    "credit": "Early computing & mainframe emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-amazfit-os-non-android-huawei-5db3eb8": {
+    "file": "logos/harmonyos.bc537ac8.svg",
+    "credit": "Huawei OS series mark.",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-amboss-siemens-a2f8340": {
+    "file": "logos/folio-siemens.svg",
+    "credit": "Siemens emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-an-fsq-32-510d737": {
+    "file": "logos/folio-mainframe.svg",
+    "credit": "Early computing & mainframe emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-aos-burroughs-6478b66": {
+    "file": "logos/folio-unisys.svg",
+    "credit": "Unisys / Burroughs / Sperry emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-arx-acorn-baca26b": {
+    "file": "logos/exp-riscos-062e5e16.png",
+    "credit": "Acorn / RISC OS brand mark.",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-asha-platform-nokia-c53f82a": {
+    "file": "logos/folio-nokia.svg",
+    "credit": "Nokia emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-atlas-i-supervisor-5a5386d": {
+    "file": "logos/folio-mainframe.svg",
+    "credit": "Early computing & mainframe emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-b1-b2-b3-b4-ncr-56fbcfe": {
+    "file": "logos/folio-ncr.svg",
+    "credit": "NCR emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-baget-rtos-os2000-46bfd42": {
+    "file": "logos/folio-rtos.svg",
+    "credit": "Real-time & embedded OS emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-barrelfish-microsoft-8de19b7": {
+    "file": "logos/windows.31b93541.svg",
+    "credit": "Microsoft brand mark.",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-basic-executive-system-408f255": {
+    "file": "logos/folio-mainframe.svg",
+    "credit": "Early computing & mainframe emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-berkeley-timesharing-system-b9fe952": {
+    "file": "logos/folio-mainframe.svg",
+    "credit": "Early computing & mainframe emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-besys-bell-labs-at-t-5412586": {
+    "file": "logos/folio-mainframe.svg",
+    "credit": "Early computing & mainframe emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-bos1810-robotron-c3718b6": {
+    "file": "logos/folio-robotron.svg",
+    "credit": "Robotron historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-bros-robotron-01f1a06": {
+    "file": "logos/folio-robotron.svg",
+    "credit": "Robotron historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-bs-m-siemens-0cc74ee": {
+    "file": "logos/folio-siemens.svg",
+    "credit": "Siemens emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-bs600-robotron-5385c69": {
+    "file": "logos/folio-robotron.svg",
+    "credit": "Robotron historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-btron-a30b08d": {
+    "file": "logos/folio-tron.svg",
+    "credit": "TRON architecture emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-caos-amiga-a8e5a00": {
+    "file": "logos/exp-amigaos-2c36c1a2.png",
+    "credit": "AmigaOS brand mark.",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-chippewa-operating-system-cray-43a933a": {
+    "file": "logos/folio-cray.svg",
+    "credit": "Cray emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-color-basic-microsoft-fc21035": {
+    "file": "logos/windows.31b93541.svg",
+    "credit": "Microsoft brand mark.",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-contiki-ng-70631af": {
+    "file": "logos/folio-rtos.svg",
+    "credit": "Real-time & embedded OS emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-cray-operating-system-cray-dea9d10": {
+    "file": "logos/folio-cray.svg",
+    "credit": "Cray emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-cray-time-sharing-system-ctss-35a1fea": {
+    "file": "logos/folio-cray.svg",
+    "credit": "Cray emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-csironet-dcff1cf": {
+    "file": "logos/folio-mainframe.svg",
+    "credit": "Early computing & mainframe emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-ctron-6730abe": {
+    "file": "logos/folio-tron.svg",
+    "credit": "TRON architecture emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-dartmouth-time-sharing-system-dtss-5d83b04": {
+    "file": "logos/folio-mainframe.svg",
+    "credit": "Early computing & mainframe emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-dnos-texas-instruments-2b417d6": {
+    "file": "logos/folio-ti.svg",
+    "credit": "Texas Instruments emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-dsi-system-software-nintendo-d27e3f4": {
+    "file": "logos/folio-nintendo.svg",
+    "credit": "Nintendo emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-dspnano-rtos-rowerbots-0e82f56": {
+    "file": "logos/folio-rtos.svg",
+    "credit": "Real-time & embedded OS emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-dx10-texas-instruments-5748ef5": {
+    "file": "logos/folio-ti.svg",
+    "credit": "Texas Instruments emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-dyseac-0110a49": {
+    "file": "logos/folio-mainframe.svg",
+    "credit": "Early computing & mainframe emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-eiex-robotron-759eeb0": {
+    "file": "logos/folio-robotron.svg",
+    "credit": "Robotron historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-es-nintendo-2f8be8a": {
+    "file": "logos/folio-nintendo.svg",
+    "credit": "Nintendo emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-etron-bc4f31b": {
+    "file": "logos/folio-rtos.svg",
+    "credit": "Real-time & embedded OS emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-euros-rtos-euros-7c632f9": {
+    "file": "logos/folio-rtos.svg",
+    "credit": "Real-time & embedded OS emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-exec-unisys-a541fa0": {
+    "file": "logos/folio-unisys.svg",
+    "credit": "Unisys / Burroughs / Sperry emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-exec-8-unisys-ef10105": {
+    "file": "logos/folio-unisys.svg",
+    "credit": "Unisys / Burroughs / Sperry emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-executive-waitlist-apollo-guidance-computer-c9f8ab6": {
+    "file": "logos/folio-mainframe.svg",
+    "credit": "Early computing & mainframe emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-fontac-monitor-fujitsu-fd08d0d": {
+    "file": "logos/folio-fujitsu.svg",
+    "credit": "Fujitsu emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-galileo-acorn-ecb9d23": {
+    "file": "logos/exp-riscos-062e5e16.png",
+    "credit": "Acorn / RISC OS brand mark.",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-gecos-gcos-general-electric-658daad": {
+    "file": "logos/folio-mainframe.svg",
+    "credit": "Early computing & mainframe emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-honor-band-os-huawei-4b09b52": {
+    "file": "logos/harmonyos.bc537ac8.svg",
+    "credit": "Huawei OS series mark.",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-hp-1000-rte-hp-19c46c9": {
+    "file": "logos/exp-hp-cbd2b75c.svg",
+    "credit": "HP brand mark.",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-imos-ncr-cc8c229": {
+    "file": "logos/folio-ncr.svg",
+    "credit": "NCR emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-iop-os-broad-on-nintendo-wii-3b46059": {
+    "file": "logos/folio-nintendo.svg",
+    "credit": "Nintendo emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-ios-cisco-999f03d": {
+    "file": "logos/folio-cisco.svg",
+    "credit": "Cisco emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-ios-u-nintendo-wii-u-a607117": {
+    "file": "logos/folio-nintendo.svg",
+    "credit": "Nintendo emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-itrustee-huawei-a20b533": {
+    "file": "logos/harmonyos.bc537ac8.svg",
+    "credit": "Huawei OS series mark.",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-is-m-robotron-88fe8a9": {
+    "file": "logos/folio-robotron.svg",
+    "credit": "Robotron historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-isis-intel-f31d565": {
+    "file": "logos/folio-intel.svg",
+    "credit": "Intel emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-its-c8ee15c": {
+    "file": "logos/folio-mit.svg",
+    "credit": "MIT historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-jamb-robotron-8d80c84": {
+    "file": "logos/folio-robotron.svg",
+    "credit": "Robotron historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-joss-on-johnniac-5c5c97d": {
+    "file": "logos/folio-mainframe.svg",
+    "credit": "Early computing & mainframe emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-joss-ii-0b0a620": {
+    "file": "logos/folio-mainframe.svg",
+    "credit": "Early computing & mainframe emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-jtron-2996306": {
+    "file": "logos/folio-rtos.svg",
+    "credit": "Real-time & embedded OS emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-kdf9-timesharing-director-english-electric-a18a432": {
+    "file": "logos/folio-mainframe.svg",
+    "credit": "Early computing & mainframe emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-kernal-commodore-0ccb75c": {
+    "file": "logos/folio-commodore.svg",
+    "credit": "Commodore emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-kobra-robotron-da8e166": {
+    "file": "logos/folio-robotron.svg",
+    "credit": "Robotron historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-lap-70186d4": {
+    "file": "logos/folio-mainframe.svg",
+    "credit": "Early computing & mainframe emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-lenovo-rtos-455fddb": {
+    "file": "logos/folio-rtos.svg",
+    "credit": "Real-time & embedded OS emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-leo-i-os-j-lyons-and-co-2f150e0": {
+    "file": "logos/folio-mainframe.svg",
+    "credit": "Early computing & mainframe emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-litebox-microsoft-ce8aaa9": {
+    "file": "logos/windows.31b93541.svg",
+    "credit": "Microsoft brand mark.",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-mcp-burroughs-69e52ce": {
+    "file": "logos/folio-unisys.svg",
+    "credit": "Unisys / Burroughs / Sperry emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-meos-robotron-6feddbd": {
+    "file": "logos/folio-robotron.svg",
+    "credit": "Robotron historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-microitron-fb356fa": {
+    "file": "logos/folio-rtos.svg",
+    "credit": "Real-time & embedded OS emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-netware-novell-adcc43e": {
+    "file": "logos/folio-novell.svg",
+    "credit": "Novell emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-on-time-rtos-32-on-time-informatik-07fa704": {
+    "file": "logos/folio-rtos.svg",
+    "credit": "Real-time & embedded OS emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-orion-l4-kernel-d2979db": {
+    "file": "logos/folio-rtos.svg",
+    "credit": "Real-time & embedded OS emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-osc245-ferranti-119de9d": {
+    "file": "logos/folio-mainframe.svg",
+    "credit": "Early computing & mainframe emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-panos-acorn-26f6bc5": {
+    "file": "logos/exp-riscos-062e5e16.png",
+    "credit": "Acorn / RISC OS brand mark.",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-papl-robotron-4b47788": {
+    "file": "logos/folio-robotron.svg",
+    "credit": "Robotron historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-pbs-plattenbetriebssystem-siemens-ca24ffe": {
+    "file": "logos/folio-siemens.svg",
+    "credit": "Siemens emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-playstation-portable-system-software-sony-17e9fac": {
+    "file": "logos/folio-playstation.svg",
+    "credit": "Sony PlayStation emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-playstation-vita-system-software-sony-28b1bd8": {
+    "file": "logos/folio-playstation.svg",
+    "credit": "Sony PlayStation emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-px5-rtos-7e382be": {
+    "file": "logos/folio-rtos.svg",
+    "credit": "Real-time & embedded OS emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-rbasic-robotron-051550c": {
+    "file": "logos/folio-robotron.svg",
+    "credit": "Robotron historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-rmos-siemens-210dc01": {
+    "file": "logos/folio-siemens.svg",
+    "credit": "Siemens emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-rmx-irmx-intel-5ef1c31": {
+    "file": "logos/folio-intel.svg",
+    "credit": "Intel emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-rtos-uh-c386c1d": {
+    "file": "logos/folio-rtos.svg",
+    "credit": "Real-time & embedded OS emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-s30-nokia-a4ddcef": {
+    "file": "logos/folio-nokia.svg",
+    "credit": "Nokia emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-sage-ibm-8e74ffc": {
+    "file": "logos/exp-ibm-e8cf7528.svg",
+    "credit": "IBM brand mark.",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "cat-sciopta-rtos-b8efff5": {
+    "file": "logos/folio-rtos.svg",
+    "credit": "Real-time & embedded OS emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-scope-control-data-83048d1": {
+    "file": "logos/folio-cdc.svg",
+    "credit": "Control Data Corporation emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-screenos-juniper-d7a2dc0": {
+    "file": "logos/folio-juniper.svg",
+    "credit": "Juniper Junos emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-share-43-remington-bf05e11": {
+    "file": "logos/folio-mainframe.svg",
+    "credit": "Early computing & mainframe emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-share-7-remington-1740ae3": {
+    "file": "logos/folio-mainframe.svg",
+    "credit": "Early computing & mainframe emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-simultaneous-operating-system-sios-control-data-5002649": {
+    "file": "logos/folio-cdc.svg",
+    "credit": "Control Data Corporation emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-sios-robotron-0f9dff2": {
+    "file": "logos/folio-robotron.svg",
+    "credit": "Robotron historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-sipros-control-data-fa19b23": {
+    "file": "logos/folio-cdc.svg",
+    "credit": "Control Data Corporation emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-switch-system-software-nintendo-bb6f514": {
+    "file": "logos/folio-nintendo.svg",
+    "credit": "Nintendo emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-sys-psa-robotron-118fb0c": {
+    "file": "logos/folio-robotron.svg",
+    "credit": "Robotron historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-taligent-apple-316bb3e": {
+    "file": "logos/apple.cbc36e6e.svg",
+    "credit": "Apple brand mark.",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "cat-tape-director-whirlwind-i-816cad4": {
+    "file": "logos/folio-mainframe.svg",
+    "credit": "Early computing & mainframe emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-tcl-rtos-e67229c": {
+    "file": "logos/folio-rtos.svg",
+    "credit": "Real-time & embedded OS emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-ti-rtos-texas-instruments-a2e5e87": {
+    "file": "logos/folio-ti.svg",
+    "credit": "Texas Instruments emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-tinyos-eff2594": {
+    "file": "logos/folio-rtos.svg",
+    "credit": "Real-time & embedded OS emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-titan-supervisor-8d9c3ca": {
+    "file": "logos/folio-mainframe.svg",
+    "credit": "Early computing & mainframe emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-tmx-ncr-0f4ce4e": {
+    "file": "logos/folio-ncr.svg",
+    "credit": "NCR emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-tx990-txds-texas-instruments-b794849": {
+    "file": "logos/folio-ti.svg",
+    "credit": "Texas Instruments emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-udos-robotron-323ae7e": {
+    "file": "logos/folio-robotron.svg",
+    "credit": "Robotron historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-unison-rtos-rowebots-ff518cd": {
+    "file": "logos/folio-rtos.svg",
+    "credit": "Real-time & embedded OS emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-viewpoint-globalview-xerox-017cffb": {
+    "file": "logos/folio-xerox.svg",
+    "credit": "Xerox PARC emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-virtuoso-rtos-eonic-7d25500": {
+    "file": "logos/folio-rtos.svg",
+    "credit": "Real-time & embedded OS emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-vm2000-siemens-2f1841c": {
+    "file": "logos/folio-siemens.svg",
+    "credit": "Siemens emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-vrx-ncr-2622478": {
+    "file": "logos/folio-ncr.svg",
+    "credit": "NCR emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-vspworks-wind-river-systems-2ab43da": {
+    "file": "logos/folio-rtos.svg",
+    "credit": "Real-time & embedded OS emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-xerox-alto-os-xerpx-1363734": {
+    "file": "logos/folio-xerox.svg",
+    "credit": "Xerox PARC emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-mit-lisp-machine": {
+    "file": "logos/folio-mit.svg",
+    "credit": "MIT historical emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
+  },
+  "cat-l4-original": {
+    "file": "logos/folio-rtos.svg",
+    "credit": "Real-time & embedded OS emblem (OS-Folio).",
+    "fullColor": true,
+    "needsLightPlate": false
   }
 }

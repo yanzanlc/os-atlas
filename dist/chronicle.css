@@ -15,7 +15,7 @@
   letter-spacing: -.7px;
 }
 .chron-heading h2::after {
-  content: "CHRONICLE";
+  content: "FOLIO CHRONICLE";
   padding: 3px 0 3px 15px;
   border-left: 1px solid #8cb3a745;
   color: #88a99d;
@@ -150,6 +150,27 @@
 .chron-nav-label { display: flex; flex-direction: column; gap: 6px; min-width: 126px; font-size: 10px; color: var(--ch-faint); letter-spacing: .8px; }
 .chron-nav-label output { color: var(--ch-text); font: 13px/1.4 ui-monospace, SFMono-Regular, Menlo, monospace; font-variant-numeric: tabular-nums; letter-spacing: .2px; }
 .chron-overview { position: relative; display: flex; flex: 1; min-width: 0; height: 51px; padding: 0; isolation: isolate; cursor: grab; touch-action: none; user-select: none; -webkit-user-select: none; }
+.chron-hover-tip {
+  position: absolute;
+  bottom: calc(100% + 6px);
+  left: clamp(54px, var(--hover-x, 0px), calc(100% - 54px));
+  transform: translate(-50%, 4px);
+  padding: 4px 9px;
+  border-radius: 7px;
+  background: var(--ch-chrome-raised);
+  border: 1px solid color-mix(in srgb, var(--ch-mint) 32%, var(--ch-line-strong));
+  box-shadow: 0 8px 22px var(--ch-shadow);
+  color: var(--ch-text);
+  font: 11px/1.35 ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+  pointer-events: none;
+  opacity: 0;
+  z-index: 12;
+  transition: opacity 140ms ease, transform 180ms cubic-bezier(.22,1,.36,1);
+}
+.chron-hover-tip b { color: var(--ch-mint); margin-right: 6px; }
+.chron-hover-tip.visible { opacity: 1; transform: translate(-50%, 0); }
 .chron-overview.dragging, .chron-overview.dragging .chron-decade { cursor: grabbing; }
 .chron-range-window {
   position: absolute;
@@ -229,7 +250,25 @@
   letter-spacing: 1px;
 }
 .chron-ruler { position: relative; flex-shrink: 0; overflow: hidden; }
-.chron-tick { position: absolute; top: 0; bottom: 0; padding-top: 11px; color: var(--ch-faint); font: 10px/1.5 ui-monospace, SFMono-Regular, Menlo, monospace; font-variant-numeric: tabular-nums; }
+.chron-era-band {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  pointer-events: none;
+  border-left: 1px solid color-mix(in srgb, var(--ch-mint) 12%, transparent);
+}
+.chron-era-band:nth-child(even) { background: color-mix(in srgb, var(--ch-mint) 2.2%, transparent); }
+.chron-era-tag {
+  position: absolute;
+  top: 3px;
+  left: 8px;
+  font: 9px/1.2 var(--sans);
+  letter-spacing: .8px;
+  color: color-mix(in srgb, var(--ch-mint) 55%, var(--ch-faint));
+  white-space: nowrap;
+  pointer-events: none;
+}
+.chron-tick { position: absolute; top: 0; bottom: 0; padding-top: 18px; color: var(--ch-faint); font: 10px/1.5 ui-monospace, SFMono-Regular, Menlo, monospace; font-variant-numeric: tabular-nums; }
 .chron-tick::after { content: ""; position: absolute; left: 0; bottom: 0; width: 1px; height: 5px; background: var(--ch-faint); opacity: .3; }
 .chron-tick.major { color: var(--ch-mint); font-size: 12px; font-weight: 500; }
 .chron-tick.major::after { height: 10px; background: var(--ch-mint); opacity: .7; }
@@ -247,7 +286,11 @@
   border-right: 1px solid var(--ch-line);
   background: var(--ch-chrome);
   box-shadow: 7px 0 14px #00000008;
+  transition: background-color 160ms ease;
 }
+.chron-lane-label[data-lane-focus] { cursor: pointer; text-align: left; }
+.chron-lane-label[data-lane-focus]:hover { background: var(--ch-chrome-raised); }
+.chron-lane-label[data-lane-focus]:hover strong { color: var(--ch-mint); }
 .chron-lane-label::before { content: ""; position: absolute; left: 10px; top: 26px; width: 4px; height: 4px; border-radius: 50%; background: var(--lane-color); box-shadow: 0 0 0 3px color-mix(in srgb, var(--lane-color) 9%, transparent); }
 .chron-lane-label strong { color: var(--ch-text); font-size: 12px; font-weight: 500; line-height: 1.6; letter-spacing: .2px; }
 .chron-lane-label > span { color: var(--ch-faint); font-size: 10px; line-height: 1.5; font-variant-numeric: tabular-nums; }
@@ -283,6 +326,9 @@
   box-shadow: 0 6px 16px var(--ch-shadow), 0 1px 0 #ffffff05 inset;
   transform: translateY(-2px);
 }
+.chron-board.has-chron-trace .chron-card:not(.chron-traced) { opacity: .34; }
+.chron-board.has-chron-trace .chron-card.chron-traced { z-index: 3; border-color: color-mix(in srgb, var(--lane-color, var(--ch-amber)) 68%, var(--ch-card)); box-shadow: 0 0 0 1px color-mix(in srgb, var(--lane-color, var(--ch-amber)) 35%, transparent), 0 8px 20px var(--ch-shadow); }
+.chron-card.chron-selected { border-color: var(--ch-mint); box-shadow: 0 0 0 2px color-mix(in srgb, var(--ch-mint) 28%, transparent); }
 .chron-card:focus-visible { z-index: 4; }
 .chron-card::before { content: ""; position: absolute; left: -3px; top: 17px; width: 4px; height: 4px; border: 1px solid var(--ch-canvas); border-radius: 50%; background: var(--lane-color); }
 .chron-system { display: flex; align-items: center; gap: 8px; height: 40px; padding: 5px 8px; }
