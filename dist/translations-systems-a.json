@@ -1,0 +1,3505 @@
+{
+  "multics": {
+    "kind": "Time-sharing operating system",
+    "origin": "United States",
+    "developer": "MIT, Bell Labs, GE / Honeywell",
+    "license": "Historically proprietary; later released under a permissive license",
+    "summary": "Computing as a public utility",
+    "description": "Launched with a published design in 1965, Multics envisioned reliable computing services shared by many users. It advanced ideas such as segmented memory, hierarchical file systems, and fine-grained permissions. After Bell Labs left the project, its participants brought that experience to UNIX. The connection is one of ideas, rather than a straightforward code fork.",
+    "features": [
+      "Time-sharing",
+      "Hierarchical file system",
+      "Access control"
+    ],
+    "websiteLabel": "Historical project archive",
+    "sources": [
+      {
+        "title": "Multics · Project information",
+        "url": "https://www.multicians.org/history.html"
+      }
+    ],
+    "parents": [
+      {
+        "id": "ctss",
+        "type": "influence",
+        "note": "Continued MIT's experience and design ideas in time-sharing"
+      }
+    ]
+  },
+  "unix": {
+    "kind": "Operating system family",
+    "origin": "United States",
+    "developer": "Bell Labs: Ken Thompson, Dennis Ritchie, and others",
+    "license": "Varies across historical releases",
+    "summary": "A main trunk of the modern operating system world",
+    "description": "UNIX originated at Bell Labs in 1969. Its later rewrite in C helped make operating systems portable across hardware. Processes, files, pipes, and small composable tools left a lasting influence. BSD and System V descend from its code tradition, while GNU, Linux, and others independently implemented many compatible ideas.",
+    "features": [
+      "Pipes and composition",
+      "Multiuser multitasking",
+      "Portable C implementation"
+    ],
+    "websiteLabel": "Official website",
+    "sources": [
+      {
+        "title": "UNIX · Project information",
+        "url": "https://www.nokia.com/bell-labs/about/dennis-m-ritchie/hist.html"
+      }
+    ],
+    "parents": [
+      {
+        "id": "multics",
+        "type": "influence",
+        "note": "Continuity of design experience and researchers, rather than a code fork"
+      }
+    ]
+  },
+  "systemv": {
+    "kind": "Commercial UNIX",
+    "origin": "United States",
+    "developer": "AT&T",
+    "license": "Proprietary",
+    "summary": "A major meeting point for commercial UNIX",
+    "description": "AT&T introduced System V in 1983, steering UNIX toward a unified commercial product line. SVR4 later incorporated technologies from BSD, SunOS, and Xenix, becoming a foundation for many commercial UNIX systems. System V and BSD were never entirely separate: their interfaces, tools, and networking technologies continually informed one another.",
+    "features": [
+      "Commercial UNIX",
+      "System V IPC",
+      "Technology convergence in SVR4"
+    ],
+    "websiteLabel": "UNIX standards organization",
+    "sources": [
+      {
+        "title": "UNIX System V · Project information",
+        "url": "https://en.wikipedia.org/wiki/UNIX_System_V"
+      }
+    ],
+    "parents": [
+      {
+        "id": "systemiii",
+        "type": "lineage",
+        "note": "System III evolved into the 1983 System V release"
+      }
+    ]
+  },
+  "bsd": {
+    "kind": "UNIX distribution",
+    "origin": "United States",
+    "developer": "University of California, Berkeley, CSRG",
+    "license": "BSD licenses; early releases included AT&T-licensed code",
+    "summary": "From university tapes to Internet infrastructure",
+    "description": "Berkeley Software Distribution began as add-on software for UNIX, with 1BSD released in 1978. Later versions became complete systems, contributing the TCP/IP network stack, virtual memory, and the Fast File System. Removing restricted code from BSD opened the way for free systems such as FreeBSD and NetBSD.",
+    "features": [
+      "TCP/IP",
+      "Fast File System",
+      "Permissive licensing tradition"
+    ],
+    "websiteLabel": "BSD historical resources",
+    "sources": [
+      {
+        "title": "BSD · Project information",
+        "url": "https://docs.freebsd.org/en/articles/explaining-bsd/"
+      },
+      {
+        "title": "FreeBSD Foundation · BSD timeline",
+        "url": "https://freebsdfoundation.org/wp-content/uploads/2023/06/FreeBSD_timeline_16x20.pdf"
+      }
+    ],
+    "parents": [
+      {
+        "id": "unixv6",
+        "type": "lineage",
+        "note": "The original 1BSD was a collection of add-on software for V6"
+      }
+    ]
+  },
+  "386bsd": {
+    "kind": "Operating system",
+    "origin": "United States",
+    "developer": "William Jolitz, Lynne Jolitz",
+    "license": "BSD-style licenses",
+    "summary": "Bringing BSD to personal computers",
+    "description": "Released for the Intel 80386 in 1992, 386BSD brought Berkeley-derived UNIX to personal computers. It was based on BSD Net/2 and encouraged community collaboration around patch kits. The early development of both FreeBSD and NetBSD was closely connected to this code base and its community.",
+    "features": [
+      "Intel 386",
+      "BSD Net/2",
+      "Open source"
+    ],
+    "websiteLabel": "Project history website",
+    "sources": [
+      {
+        "title": "386BSD · Project information",
+        "url": "https://www.netbsd.org/docs/guide/en/chap-intro.html"
+      }
+    ],
+    "parents": [
+      {
+        "id": "bsdnet2",
+        "type": "lineage",
+        "note": "Completed and ported the Net/2 code base to the Intel 386"
+      }
+    ]
+  },
+  "freebsd": {
+    "kind": "Operating system",
+    "origin": "United States / Global community",
+    "developer": "FreeBSD Project",
+    "license": "BSD-style and component-specific licenses",
+    "summary": "Refining the kernel and user space as one system",
+    "description": "FreeBSD emerged from the 386BSD patch community in 1993, emphasizing an integrated kernel, base utilities, and documentation. Its networking, storage, and isolation capabilities serve servers, networking equipment, and embedded products. Ports and binary packages extend the base system while maintaining a clear distinction between the two.",
+    "features": [
+      "Jails",
+      "ZFS",
+      "Ports collection"
+    ],
+    "websiteLabel": "Official website",
+    "sources": [
+      {
+        "title": "FreeBSD · Project information",
+        "url": "https://docs.freebsd.org/en/books/handbook/introduction/"
+      }
+    ],
+    "parents": [
+      {
+        "id": "386bsd",
+        "type": "lineage",
+        "note": "Originated in the 386BSD patch community in 1993"
+      },
+      {
+        "id": "bsd44lite",
+        "type": "lineage",
+        "note": "Incorporated 4.4BSD-Lite and later code from 1994 onward",
+        "since": 1994
+      }
+    ]
+  },
+  "netbsd": {
+    "kind": "Operating system",
+    "origin": "United States / Global community",
+    "developer": "NetBSD Foundation and community",
+    "license": "BSD-style and component-specific licenses",
+    "summary": "Of course it runs NetBSD",
+    "description": "First released in 1993, NetBSD is known for portability, clear design, and support across platforms. It builds on 386BSD and Berkeley BSD, adapting the same system architecture to many processors and machines. Its pkgsrc package management framework can also be used on other operating systems.",
+    "features": [
+      "Hardware portability",
+      "pkgsrc",
+      "Clear system design"
+    ],
+    "websiteLabel": "Official website",
+    "sources": [
+      {
+        "title": "NetBSD · Project information",
+        "url": "https://www.netbsd.org/about/history.html"
+      }
+    ],
+    "parents": [
+      {
+        "id": "386bsd",
+        "type": "lineage",
+        "note": "Started with 386BSD and other code in 1993"
+      },
+      {
+        "id": "bsdnet2",
+        "type": "lineage",
+        "note": "Inherited the 4.3BSD Net/2 foundation"
+      },
+      {
+        "id": "bsd44lite",
+        "type": "lineage",
+        "note": "Incorporated cleaned-up BSD code from 1994 onward",
+        "since": 1994
+      }
+    ]
+  },
+  "openbsd": {
+    "kind": "Operating system",
+    "origin": "Canada / Global community",
+    "developer": "Theo de Raadt and community",
+    "license": "Permissive licenses including BSD and ISC",
+    "summary": "Putting correctness and secure defaults first",
+    "description": "OpenBSD forked from NetBSD in 1995, with early releases appearing in 1996. Known for code auditing, documentation quality, and secure defaults, the project also created the widely used OpenSSH. It continues to explore memory protection, process restrictions, and least privilege, incorporating security mechanisms into the design of the system.",
+    "features": [
+      "OpenSSH",
+      "pledge and unveil",
+      "Proactive code auditing"
+    ],
+    "websiteLabel": "Official website",
+    "sources": [
+      {
+        "title": "OpenBSD · Project information",
+        "url": "https://www.openbsd.org/20.html"
+      }
+    ],
+    "parents": [
+      {
+        "id": "netbsd",
+        "type": "lineage",
+        "note": "Forked from NetBSD in 1995"
+      }
+    ]
+  },
+  "dragonfly": {
+    "kind": "Operating system",
+    "origin": "United States / Global community",
+    "developer": "Matthew Dillon and community",
+    "license": "BSD-style licenses",
+    "summary": "Another BSD path through multicore computing and storage",
+    "description": "DragonFly BSD forked from FreeBSD 4.8 in 2003, reexamining system architecture through concurrency, message passing, and symmetric multiprocessing. It developed the HAMMER and HAMMER2 file systems, demonstrating how members of the BSD family can take different technical directions from a shared starting point.",
+    "features": [
+      "HAMMER2",
+      "Multiprocessor architecture",
+      "BSD user space"
+    ],
+    "websiteLabel": "Official website",
+    "sources": [
+      {
+        "title": "DragonFly BSD · Project information",
+        "url": "https://www.dragonflybsd.org/history/"
+      }
+    ],
+    "parents": [
+      {
+        "id": "freebsd",
+        "type": "lineage",
+        "note": "Forked from FreeBSD 4.8"
+      }
+    ]
+  },
+  "solaris": {
+    "kind": "Commercial UNIX",
+    "origin": "United States",
+    "developer": "Sun Microsystems; later Oracle",
+    "license": "Proprietary and open-source components",
+    "summary": "From workstations to large servers",
+    "description": "Solaris 2 arrived in 1992, building on System V Release 4 while continuing the SunOS product line. Long used on SPARC and x86 servers, it developed technologies such as DTrace, ZFS, and Zones. Portions of its source code were later opened, providing an important foundation for OpenSolaris and illumos.",
+    "features": [
+      "DTrace",
+      "ZFS",
+      "Zones containers"
+    ],
+    "websiteLabel": "Official website",
+    "sources": [
+      {
+        "title": "Solaris · Project information",
+        "url": "https://www.oracle.com/solaris/technologies/releases.html"
+      }
+    ],
+    "parents": [
+      {
+        "id": "svr4",
+        "type": "lineage",
+        "note": "Solaris 2 / SunOS 5 is based on SVR4"
+      },
+      {
+        "id": "sunos",
+        "type": "lineage",
+        "note": "Continued the SunOS product line, retaining some Sun technology and compatibility"
+      }
+    ]
+  },
+  "opensolaris": {
+    "kind": "Open-source OS project",
+    "origin": "United States / Global community",
+    "developer": "Sun Microsystems and community",
+    "license": "Open-source licenses including CDDL",
+    "summary": "Opening commercial UNIX to a wider community",
+    "description": "OpenSolaris opened important parts of the Solaris source code in 2005, followed by a distribution of the same name in 2008. It brought ZFS, DTrace, and other system technologies into open collaboration, while revealing tensions between community participation and commercial control. After Oracle acquired Sun, the project's direction changed; illumos continued developing the open code.",
+    "features": [
+      "Open-source Solaris code",
+      "CDDL",
+      "Community distribution"
+    ],
+    "websiteLabel": "History and successor project resources",
+    "sources": [
+      {
+        "title": "illumos · OpenSolaris history",
+        "url": "https://illumos.github.io/docs/about/history/"
+      }
+    ],
+    "parents": [
+      {
+        "id": "solaris",
+        "type": "lineage",
+        "note": "Opened the main Solaris system source code"
+      }
+    ]
+  },
+  "illumos": {
+    "kind": "Operating system core",
+    "origin": "Global community",
+    "developer": "illumos community and corporate contributors",
+    "license": "Open-source licenses including CDDL",
+    "summary": "Continuing the open code of OpenSolaris",
+    "description": "Started in 2010, illumos continues developing the kernel, drivers, core libraries, and commands opened by OpenSolaris. It is a shared foundation for several systems rather than a single desktop distribution. Technologies such as ZFS, DTrace, and Zones continue to evolve in its ecosystem, with a focus on storage and server applications.",
+    "features": [
+      "OpenSolaris continuation",
+      "ZFS",
+      "DTrace"
+    ],
+    "websiteLabel": "Official website",
+    "sources": [
+      {
+        "title": "illumos · Project information",
+        "url": "https://illumos.github.io/docs/about/history/"
+      }
+    ],
+    "parents": [
+      {
+        "id": "opensolaris",
+        "type": "lineage",
+        "note": "Inherited and continues developing the OpenSolaris open-source code"
+      }
+    ]
+  },
+  "openindiana": {
+    "kind": "Distribution",
+    "origin": "United Kingdom / Global community",
+    "developer": "OpenIndiana community",
+    "license": "Various licenses including CDDL and GPL",
+    "summary": "An illumos system for users",
+    "description": "OpenIndiana appeared in 2010 to continue an open Solaris-style desktop and server experience. Based on the illumos core, it supplies installation media, software repositories, and a development environment, combining underlying projects into a usable system. It shows another way commercial UNIX technology can continue under community maintenance.",
+    "features": [
+      "illumos core",
+      "IPS packages",
+      "Desktop and server use"
+    ],
+    "websiteLabel": "Official website",
+    "sources": [
+      {
+        "title": "OpenIndiana · Project information",
+        "url": "https://www.openindiana.org/overview/"
+      }
+    ],
+    "parents": [
+      {
+        "id": "illumos",
+        "type": "lineage",
+        "note": "Builds a complete distribution on illumos"
+      }
+    ]
+  },
+  "aix": {
+    "kind": "Commercial UNIX",
+    "origin": "United States",
+    "developer": "IBM",
+    "license": "Proprietary",
+    "summary": "IBM's UNIX path for enterprise computing",
+    "description": "First introduced in 1986, AIX is IBM's UNIX operating system family, later closely associated with POWER hardware. Combining System V and BSD technologies, it targets critical enterprise workloads. Its emphasis on resource management, logical volumes, virtualization, and sustained operation has produced a distinctive enterprise computing ecosystem.",
+    "features": [
+      "POWER platform",
+      "Logical volume management",
+      "Enterprise virtualization"
+    ],
+    "websiteLabel": "Official website",
+    "sources": [
+      {
+        "title": "AIX · Project information",
+        "url": "https://www.ibm.com/products/aix"
+      }
+    ],
+    "parents": [
+      {
+        "id": "systemv",
+        "type": "lineage",
+        "note": "Derived from System V and incorporated BSD technologies"
+      }
+    ]
+  },
+  "hpux": {
+    "kind": "Commercial UNIX",
+    "origin": "United States",
+    "developer": "Hewlett-Packard / HPE",
+    "license": "Proprietary",
+    "summary": "Hewlett-Packard's enterprise UNIX tradition",
+    "description": "Introduced in 1984, HP-UX developed within the UNIX System V tradition while incorporating BSD features. Across several generations of Hewlett-Packard processors, it supported enterprise databases and critical business applications. Partitioning, availability, and resource management shaped its use in large organizations.",
+    "features": [
+      "Enterprise servers",
+      "Resource partitioning",
+      "High availability"
+    ],
+    "websiteLabel": "Official website",
+    "sources": [
+      {
+        "title": "HP-UX · Project information",
+        "url": "https://en.wikipedia.org/wiki/HP-UX"
+      }
+    ],
+    "parents": [
+      {
+        "id": "systemiii",
+        "type": "lineage",
+        "note": "Early HP-UX derived from System III; later versions incorporated System V and BSD features"
+      }
+    ]
+  },
+  "irix": {
+    "kind": "Commercial UNIX",
+    "origin": "United States",
+    "developer": "Silicon Graphics",
+    "license": "Proprietary",
+    "summary": "UNIX in the age of graphics workstations",
+    "description": "IRIX was Silicon Graphics' UNIX system for MIPS workstations and servers, using this product name from 1988. It combined System V and BSD technologies for 3D graphics, film production, and scientific visualization. Technologies such as the XFS file system continued to influence other operating systems.",
+    "features": [
+      "MIPS workstations",
+      "3D graphics",
+      "XFS"
+    ],
+    "websiteLabel": "Vendor history website",
+    "sources": [
+      {
+        "title": "IRIX · Project information",
+        "url": "https://en.wikipedia.org/wiki/IRIX"
+      }
+    ],
+    "parents": [
+      {
+        "id": "systemv",
+        "type": "lineage",
+        "note": "Derived from System V and incorporated BSD components"
+      }
+    ]
+  },
+  "minix": {
+    "kind": "Teaching / microkernel system",
+    "origin": "Netherlands",
+    "developer": "Andrew S. Tanenbaum and team",
+    "license": "BSD-style licenses in modern releases",
+    "summary": "An operating system you could learn by reading",
+    "description": "MINIX was released alongside an operating systems textbook in 1987, using a compact UNIX-like implementation to teach system principles. MINIX 3 later placed more emphasis on microkernels and fault isolation. MINIX provided a learning and development environment for the creation of Linux, but Linux was not directly forked from MINIX source code.",
+    "features": [
+      "Microkernel",
+      "Source code for teaching",
+      "Driver isolation"
+    ],
+    "websiteLabel": "Official website",
+    "sources": [
+      {
+        "title": "MINIX · Project information",
+        "url": "https://www.minix3.org/doc/faq.html"
+      }
+    ],
+    "parents": [
+      {
+        "id": "unix",
+        "type": "influence",
+        "note": "An independent implementation of UNIX-like interfaces for teaching"
+      }
+    ]
+  },
+  "plan9": {
+    "kind": "Research operating system",
+    "origin": "United States",
+    "developer": "Bell Labs; later community projects",
+    "license": "MIT for current source releases",
+    "summary": "Making the network part of the operating system",
+    "description": "Developed at Bell Labs in the mid-to-late 1980s, Plan 9 was first released outside the laboratory in 1992. It reconsidered the UNIX file abstraction, organizing local and remote resources through the 9P protocol and giving processes independent namespaces. It was a new research system, rather than a direct product upgrade to UNIX.",
+    "features": [
+      "9P protocol",
+      "Per-process namespaces",
+      "Distributed resources"
+    ],
+    "websiteLabel": "Original project archive",
+    "sources": [
+      {
+        "title": "Plan 9 · Project information",
+        "url": "https://9p.io/plan9/about.html"
+      }
+    ],
+    "parents": [
+      {
+        "id": "unix",
+        "type": "influence",
+        "note": "A subsequent research system redesigned by UNIX researchers"
+      }
+    ]
+  },
+  "gnu": {
+    "kind": "Free operating system project",
+    "origin": "United States / Global community",
+    "developer": "Richard Stallman, GNU Project",
+    "license": "Free software licenses including GPL and LGPL",
+    "summary": "Freedom is about users' rights, not price",
+    "description": "GNU was announced in 1983 and development began in 1984, with the goal of building a complete free UNIX-like system. Compilers, libraries, shells, and basic tools gradually took shape. Its free software philosophy and the GPL profoundly influenced software collaboration. Combining GNU with the Linux kernel produced many GNU/Linux systems.",
+    "features": [
+      "Free software",
+      "GCC and glibc",
+      "GPL"
+    ],
+    "websiteLabel": "Official website",
+    "sources": [
+      {
+        "title": "GNU · Project information",
+        "url": "https://www.gnu.org/gnu/gnu-history.html"
+      }
+    ],
+    "parents": [
+      {
+        "id": "unix",
+        "type": "influence",
+        "note": "Pursues UNIX compatibility without using its proprietary code"
+      }
+    ]
+  },
+  "hurd": {
+    "kind": "Microkernel server collection",
+    "origin": "United States / Global community",
+    "developer": "GNU Project",
+    "license": "GPL",
+    "summary": "GNU's alternative answer to kernel architecture",
+    "description": "Development of GNU Hurd began in 1990, with version 0.1 released in 1996. It divides traditional kernel responsibilities among servers running on the Mach microkernel, allowing users to extend file system interfaces through mechanisms such as translators. Hurd and Linux follow different kernel architectures while connecting to the early vision of free operating systems.",
+    "features": [
+      "Mach microkernel",
+      "User-space servers",
+      "Translators"
+    ],
+    "websiteLabel": "Official website",
+    "sources": [
+      {
+        "title": "GNU Hurd · Project information",
+        "url": "https://www.gnu.org/software/hurd/history.html"
+      }
+    ],
+    "parents": [
+      {
+        "id": "gnu",
+        "type": "lineage",
+        "note": "The GNU system's kernel implementation project"
+      },
+      {
+        "id": "mach",
+        "type": "kernel",
+        "note": "Hurd servers run on the GNU Mach microkernel"
+      }
+    ]
+  },
+  "linux": {
+    "kind": "Kernel",
+    "origin": "Finland / Global community",
+    "developer": "Linus Torvalds and contributors worldwide",
+    "license": "GPL-2.0-only",
+    "summary": "A hobby project that became global infrastructure",
+    "description": "Linux was first released in 1991 by Finnish student Linus Torvalds and adopted the GPL in 1992. It is an independently written UNIX-like kernel that manages processes, memory, devices, and networking. Combined with GNU and other user-space software, it forms distributions and also underpins Android. It is not a code fork of UNIX or MINIX.",
+    "features": [
+      "Monolithic kernel",
+      "Multiple hardware architectures",
+      "Worldwide collaborative development"
+    ],
+    "websiteLabel": "Official website",
+    "sources": [
+      {
+        "title": "Linux · Project information",
+        "url": "https://www.kernel.org/doc/html/latest/process/license-rules.html"
+      },
+      {
+        "title": "Linux Foundation · Kernel history report",
+        "url": "https://project.linuxfoundation.org/hubfs/Reports/2020_kernel_history_report_082720.pdf"
+      }
+    ],
+    "parents": [
+      {
+        "id": "unix",
+        "type": "influence",
+        "note": "Independently implements a UNIX-like design"
+      },
+      {
+        "id": "gnu",
+        "type": "influence",
+        "note": "Toolchain and free software ecosystem"
+      },
+      {
+        "id": "minix",
+        "type": "influence",
+        "note": "Early learning and development environment"
+      }
+    ]
+  },
+  "debian": {
+    "kind": "Distribution",
+    "origin": "United States / Global community",
+    "developer": "Debian Project",
+    "license": "Various open-source licenses including GPL",
+    "summary": "A general-purpose system maintained by its community",
+    "description": "Ian Murdock founded Debian in 1993 to assemble a complete system through open collaboration and a commitment to free software. It is known for stable releases, extensive software repositories, and a clearly stated Social Contract. Many later distributions began with Debian, while the project also works on systems for different kernels and hardware platforms.",
+    "features": [
+      "APT and dpkg",
+      "Social Contract",
+      "Community governance"
+    ],
+    "websiteLabel": "Official website",
+    "sources": [
+      {
+        "title": "Debian · Project information",
+        "url": "https://www.debian.org/doc/manuals/project-history/detailed.en.html"
+      }
+    ],
+    "parents": [
+      {
+        "id": "linux",
+        "type": "kernel",
+        "note": "Uses the Linux kernel"
+      }
+    ]
+  },
+  "ubuntu": {
+    "kind": "Distribution",
+    "origin": "United Kingdom / Global community",
+    "developer": "Canonical and Ubuntu community",
+    "license": "Various open-source licenses including GPL",
+    "summary": "Bringing Linux to everyday desktops",
+    "description": "Ubuntu was released in 2004 on a Debian foundation, emphasizing an accessible desktop, regular updates, and long-term support. It expanded into servers, the cloud, and devices, giving rise to multiple desktop flavors and downstream projects. Its name expresses a spirit of human community, connecting collaborative development with commercial support.",
+    "features": [
+      "Long-term support releases",
+      "Desktop and cloud",
+      "Ubuntu flavors"
+    ],
+    "websiteLabel": "Official website",
+    "sources": [
+      {
+        "title": "Ubuntu · Project information",
+        "url": "https://ubuntu.com/about"
+      }
+    ],
+    "parents": [
+      {
+        "id": "debian",
+        "type": "lineage",
+        "note": "Based on the Debian distribution ecosystem"
+      }
+    ]
+  },
+  "mint": {
+    "kind": "Distribution",
+    "origin": "Ireland / Global community",
+    "developer": "Clement Lefebvre and community",
+    "license": "Various open-source licenses including GPL",
+    "summary": "A familiar, comfortable Linux desktop",
+    "description": "Linux Mint first appeared in 2006. Its main edition is based on Ubuntu, while LMDE is based directly on Debian. The project focuses on a traditional desktop experience and develops components such as Cinnamon. Software management, update management, and system utilities aim to let users spend less time maintaining their systems during everyday work.",
+    "features": [
+      "Cinnamon",
+      "Update Manager",
+      "LMDE branch"
+    ],
+    "websiteLabel": "Official website",
+    "sources": [
+      {
+        "title": "Linux Mint · Project information",
+        "url": "https://www.linuxmint.com/about.php"
+      }
+    ],
+    "parents": [
+      {
+        "id": "ubuntu",
+        "type": "lineage",
+        "note": "Based on the Ubuntu distribution ecosystem"
+      }
+    ]
+  },
+  "kali": {
+    "kind": "Distribution",
+    "origin": "Global community",
+    "developer": "OffSec and community",
+    "license": "Various open-source licenses including GPL",
+    "summary": "A toolkit system for security research",
+    "description": "Kali Linux launched in 2013 as a rebuilt successor to BackTrack, using Debian as its foundation. It organizes specialist tools and system settings for authorized security testing, digital forensics, and research. With support for several architectures and ways to run it, Kali is a purpose-built working environment rather than a default choice for a general desktop.",
+    "features": [
+      "Security research tools",
+      "Digital forensics",
+      "Images for multiple platforms"
+    ],
+    "websiteLabel": "Official website",
+    "sources": [
+      {
+        "title": "Kali Linux · Project information",
+        "url": "https://www.kali.org/docs/introduction/what-is-kali-linux/"
+      }
+    ],
+    "parents": [
+      {
+        "id": "debian",
+        "type": "lineage",
+        "note": "Rebuilt and maintained on a Debian foundation"
+      },
+      {
+        "id": "backtrack",
+        "type": "influence",
+        "note": "Continues BackTrack's project and tool experience, with the system base changed to Debian"
+      }
+    ]
+  },
+  "raspbian": {
+    "kind": "Distribution",
+    "origin": "United Kingdom / Global community",
+    "developer": "Raspberry Pi and Raspbian community",
+    "license": "Various open-source licenses including GPL",
+    "summary": "Learning and creating on a single-board computer",
+    "description": "Raspbian provided a Debian-based foundation adapted for Raspberry Pi in 2012; the official system later adopted the name Raspberry Pi OS. It combines software for hardware support, programming education, and a desktop experience on single-board computers. Its underlying details differ between architecture versions, but all belong to the Debian ecosystem.",
+    "features": [
+      "Raspberry Pi hardware",
+      "Programming education",
+      "Debian software ecosystem"
+    ],
+    "websiteLabel": "Official website",
+    "sources": [
+      {
+        "title": "Raspberry Pi OS · Project information",
+        "url": "https://www.raspberrypi.com/software/operating-systems/"
+      }
+    ],
+    "parents": [
+      {
+        "id": "debian",
+        "type": "lineage",
+        "note": "Based on the Debian distribution ecosystem"
+      }
+    ]
+  },
+  "slackware": {
+    "kind": "Distribution",
+    "origin": "United States",
+    "developer": "Patrick Volkerding and community",
+    "license": "Various open-source licenses including GPL",
+    "summary": "Keeping a straightforward UNIX style",
+    "description": "First released in 1993, Slackware is one of the early Linux distributions still in development. It emphasizes simplicity, stability, and software behavior close to upstream projects. Traditional text configuration and straightforward package management preserve the administrator's control. Slackware also played an important role in the early history of distributions such as SUSE.",
+    "features": [
+      "Traditional UNIX style",
+      "Straightforward packages",
+      "User control"
+    ],
+    "websiteLabel": "Official website",
+    "sources": [
+      {
+        "title": "Slackware · Project information",
+        "url": "https://en.wikipedia.org/wiki/Slackware"
+      }
+    ],
+    "parents": [
+      {
+        "id": "linux",
+        "type": "kernel",
+        "note": "Uses the Linux kernel"
+      }
+    ]
+  },
+  "suse": {
+    "kind": "Distribution",
+    "origin": "Germany",
+    "developer": "SUSE",
+    "license": "Various open-source licenses including GPL",
+    "summary": "A main branch of Europe's commercial Linux ecosystem",
+    "description": "SUSE was founded in 1992, and its early Linux product was released on a Slackware foundation in 1994. The system gradually developed its own tools and distribution structure, with YaST becoming a signature administration tool. SUSE's enterprise products and the openSUSE community together helped shape a broad Linux ecosystem.",
+    "features": [
+      "YaST",
+      "Enterprise support",
+      "German origins"
+    ],
+    "websiteLabel": "Official website",
+    "sources": [
+      {
+        "title": "SUSE Linux · Project information",
+        "url": "https://en.wikipedia.org/wiki/OpenSUSE"
+      }
+    ],
+    "parents": [
+      {
+        "id": "slackware",
+        "type": "lineage",
+        "note": "Early SUSE products were based on Slackware, then developed independently"
+      }
+    ]
+  },
+  "opensuse": {
+    "kind": "Distribution",
+    "origin": "Germany / Global community",
+    "developer": "openSUSE Project",
+    "license": "Various open-source licenses including GPL",
+    "summary": "A choice between stable and rolling releases",
+    "description": "The openSUSE project launched publicly in 2005, organizing SUSE's community development as an open project. It offers system lines with different update schedules, including Tumbleweed's rolling releases backed by automated testing. YaST, Open Build Service, and openQA also serve the wider ecosystem of software building and delivery.",
+    "features": [
+      "Tumbleweed",
+      "openQA",
+      "Open Build Service"
+    ],
+    "websiteLabel": "Official website",
+    "sources": [
+      {
+        "title": "openSUSE · Project information",
+        "url": "https://en.opensuse.org/Portal:Project"
+      }
+    ],
+    "parents": [
+      {
+        "id": "suse",
+        "type": "lineage",
+        "note": "Based on the SUSE distribution ecosystem"
+      }
+    ]
+  },
+  "redhat": {
+    "kind": "Distribution",
+    "origin": "United States",
+    "developer": "Red Hat",
+    "license": "Various open-source licenses including GPL",
+    "summary": "An early starting point for the RPM ecosystem",
+    "description": "Red Hat Linux appeared publicly in 1994, helping popularize Linux through RPM package management and accessible installation. Its product line later divided into Fedora for community innovation and RHEL for enterprise use. This entry covers the historical Red Hat Linux, which should not be equated with today's enterprise product.",
+    "features": [
+      "RPM",
+      "Graphical installation",
+      "Commercial distribution"
+    ],
+    "websiteLabel": "Official website",
+    "sources": [
+      {
+        "title": "Red Hat Linux · Project information",
+        "url": "https://fedoraproject.org/wiki/History_of_Red_Hat_Linux"
+      }
+    ],
+    "parents": [
+      {
+        "id": "linux",
+        "type": "kernel",
+        "note": "Uses the Linux kernel"
+      }
+    ]
+  },
+  "rhel": {
+    "kind": "Distribution",
+    "origin": "United States",
+    "developer": "Red Hat",
+    "license": "Various open-source licenses including GPL",
+    "summary": "Linux for long-term enterprise deployment",
+    "description": "Introduced in 2002, Red Hat Enterprise Linux combines a stable release lifecycle, a certification ecosystem, and subscription support. It continues the technical history of Red Hat Linux and later incorporates development from Fedora and CentOS Stream. Its focus spans enterprise servers, cloud infrastructure, and critical applications.",
+    "features": [
+      "Long-term maintenance",
+      "Enterprise certification",
+      "Subscription support"
+    ],
+    "websiteLabel": "Official website",
+    "sources": [
+      {
+        "title": "Red Hat Enterprise Linux · Project information",
+        "url": "https://www.redhat.com/en/about/press-releases/red-hat-celebrates-ten-years-of-red-hat-enterprise-linux"
+      }
+    ],
+    "parents": [
+      {
+        "id": "redhat",
+        "type": "lineage",
+        "note": "Based on the Red Hat distribution ecosystem"
+      }
+    ]
+  },
+  "fedora": {
+    "kind": "Distribution",
+    "origin": "United States / Global community",
+    "developer": "Fedora Project",
+    "license": "Various open-source licenses including GPL",
+    "summary": "Bringing new technology to general-purpose Linux",
+    "description": "Fedora first appeared in 2003, continuing the community side of Red Hat Linux with an emphasis on integrating upstream innovation and open collaboration. It offers workstation, server, and other specialized editions. Fedora and RHEL are closely related, but serve different audiences with distinct release schedules and support models.",
+    "features": [
+      "Upstream innovation",
+      "Workstation edition",
+      "Community collaboration"
+    ],
+    "websiteLabel": "Official website",
+    "sources": [
+      {
+        "title": "Fedora · Project information",
+        "url": "https://fedoraproject.org/wiki/F20_release_announcement"
+      }
+    ],
+    "parents": [
+      {
+        "id": "redhat",
+        "type": "lineage",
+        "note": "Based on the Red Hat distribution ecosystem"
+      }
+    ]
+  },
+  "centos": {
+    "kind": "Distribution",
+    "origin": "United States / Global community",
+    "developer": "CentOS Project",
+    "license": "Various open-source licenses including GPL",
+    "summary": "From enterprise rebuild to development upstream",
+    "description": "CentOS Linux began releasing in 2004 and became known for rebuilding RHEL source code into a compatible community enterprise system. The project later shifted its focus to CentOS Stream, a continuously delivered branch within RHEL's development process. The two products have different roles; understanding that shift is essential to reading their lineage.",
+    "features": [
+      "Enterprise ecosystem",
+      "Community builds",
+      "CentOS Stream"
+    ],
+    "websiteLabel": "Official website",
+    "sources": [
+      {
+        "title": "CentOS · Project information",
+        "url": "https://www.centos.org/about/"
+      }
+    ],
+    "parents": [
+      {
+        "id": "rhel",
+        "type": "lineage",
+        "note": "Early CentOS Linux rebuilt RHEL; Stream has a different relationship"
+      }
+    ]
+  },
+  "rocky": {
+    "kind": "Distribution",
+    "origin": "United States / Global community",
+    "developer": "Rocky Enterprise Software Foundation",
+    "license": "Various open-source licenses including GPL",
+    "summary": "Enterprise Linux maintained by the community",
+    "description": "Rocky Linux began after the change in direction at CentOS, releasing its first stable version in 2021. It aims for RHEL compatibility for users seeking a community enterprise system. Infrastructure for long-term maintenance, migration, and open governance makes it an important branch of the reshaped enterprise Linux ecosystem.",
+    "features": [
+      "Enterprise compatibility",
+      "Community governance",
+      "Long-term maintenance"
+    ],
+    "websiteLabel": "Official website",
+    "sources": [
+      {
+        "title": "Rocky Linux · Project information",
+        "url": "https://rockylinux.org/about"
+      }
+    ],
+    "parents": [
+      {
+        "id": "rhel",
+        "type": "lineage",
+        "note": "Aims for RHEL compatibility through source rebuilding"
+      }
+    ]
+  },
+  "alma": {
+    "kind": "Distribution",
+    "origin": "United States / Global community",
+    "developer": "AlmaLinux OS Foundation",
+    "license": "Various open-source licenses including GPL",
+    "summary": "An enterprise Linux path with open governance",
+    "description": "AlmaLinux was released in 2021 in response to CentOS Linux users' need for a long-term enterprise system. Governed by a foundation and its community, it later made RHEL application binary interface compatibility its explicit goal, without requiring every source package to be identical. The project focuses on stability, migration, and broad hardware support.",
+    "features": [
+      "ABI compatibility",
+      "Foundation governance",
+      "Enterprise workloads"
+    ],
+    "websiteLabel": "Official website",
+    "sources": [
+      {
+        "title": "AlmaLinux · Project information",
+        "url": "https://almalinux.org/blog/future-of-almalinux/"
+      }
+    ],
+    "parents": [
+      {
+        "id": "rhel",
+        "type": "lineage",
+        "note": "Originated in the RHEL-compatible ecosystem; now emphasizes ABI compatibility"
+      }
+    ]
+  },
+  "arch": {
+    "kind": "Distribution",
+    "origin": "Canada / Global community",
+    "developer": "Judd Vinet; Arch community",
+    "license": "Various open-source licenses including GPL",
+    "summary": "Build a system of your own",
+    "description": "Arch Linux had its first official release in 2002, emphasizing simplicity, user control, and rolling updates. Starting from a minimal foundation, users choose their own system components. The pacman package manager, ArchWiki, and a community of user-built packages are defining features. Arch is an independent distribution, not a fork of Debian or Red Hat.",
+    "features": [
+      "pacman",
+      "Rolling releases",
+      "ArchWiki"
+    ],
+    "websiteLabel": "Official website",
+    "sources": [
+      {
+        "title": "Arch Linux · Project information",
+        "url": "https://wiki.archlinux.org/title/Arch_Linux"
+      }
+    ],
+    "parents": [
+      {
+        "id": "linux",
+        "type": "kernel",
+        "note": "Uses the Linux kernel"
+      }
+    ]
+  },
+  "manjaro": {
+    "kind": "Distribution",
+    "origin": "Germany / Austria / Global community",
+    "developer": "Manjaro team",
+    "license": "Various open-source licenses including GPL",
+    "summary": "Making the Arch ecosystem easier to enter",
+    "description": "First released in 2011, Manjaro builds on Arch Linux technology and software, adding graphical installation, hardware configuration, and its own repository process. It maintains rolling updates while integrating software before it reaches the stable branch. Manjaro is related to Arch, but is not simply an identical snapshot of Arch's repositories.",
+    "features": [
+      "Graphical installation",
+      "Hardware management",
+      "Rolling updates"
+    ],
+    "websiteLabel": "Official website",
+    "sources": [
+      {
+        "title": "Manjaro · Project information",
+        "url": "https://wiki.manjaro.org/index.php/About_Manjaro"
+      }
+    ],
+    "parents": [
+      {
+        "id": "arch",
+        "type": "lineage",
+        "note": "Based on the Arch distribution ecosystem"
+      }
+    ]
+  },
+  "endeavour": {
+    "kind": "Distribution",
+    "origin": "Netherlands / Global community",
+    "developer": "EndeavourOS community",
+    "license": "Various open-source licenses including GPL",
+    "summary": "A lightweight entry into Arch",
+    "description": "EndeavourOS appeared in 2019 after Antergos ended, offering a system close to Arch alongside a welcoming community. Its installer lowers the barrier to getting started while retaining terminal use, rolling releases, and user-directed configuration. Its emphasis is on opening a route into the Arch ecosystem, rather than extensively rewriting upstream components.",
+    "features": [
+      "Graphical installation",
+      "Close to upstream Arch",
+      "Community support"
+    ],
+    "websiteLabel": "Official website",
+    "sources": [
+      {
+        "title": "EndeavourOS · Project information",
+        "url": "https://endeavouros.com/about-us/"
+      }
+    ],
+    "parents": [
+      {
+        "id": "arch",
+        "type": "lineage",
+        "note": "Based on the Arch distribution ecosystem"
+      }
+    ]
+  },
+  "gentoo": {
+    "kind": "Distribution",
+    "origin": "United States / Global community",
+    "developer": "Daniel Robbins; Gentoo community",
+    "license": "Various open-source licenses including GPL",
+    "summary": "Compile a system to suit your needs",
+    "description": "Gentoo's predecessor Enoch began in 1999, and version 1.0 was released in 2002. Portage and USE flags let users choose software features and control how packages are built, producing a highly customizable system. Often called a metadistribution, Gentoo also influenced other projects involving source builds and device operating systems.",
+    "features": [
+      "Portage",
+      "USE flags",
+      "Extensive customization"
+    ],
+    "websiteLabel": "Official website",
+    "sources": [
+      {
+        "title": "Gentoo · Project information",
+        "url": "https://www.gentoo.org/get-started/about/"
+      }
+    ],
+    "parents": [
+      {
+        "id": "linux",
+        "type": "kernel",
+        "note": "Uses the Linux kernel"
+      }
+    ]
+  },
+  "funtoo": {
+    "kind": "Distribution",
+    "origin": "United States / Global community",
+    "developer": "Daniel Robbins and community",
+    "license": "Various open-source licenses including GPL",
+    "summary": "Experiments in customization, starting from Gentoo",
+    "description": "Funtoo was founded in 2008 by Gentoo creator Daniel Robbins. It retained the Portage ecosystem while exploring new approaches to profiles, builds, and collaboration. The original community project has ended; its website preserves historical documentation and introduces subsequent technology projects. It records an exploration of customization and maintenance in source-based distributions.",
+    "features": [
+      "Portage ecosystem",
+      "Configuration profiles",
+      "Source builds"
+    ],
+    "websiteLabel": "Official historical archive",
+    "sources": [
+      {
+        "title": "Funtoo · Project closure and next steps",
+        "url": "https://www.funtoo.org/"
+      }
+    ],
+    "parents": [
+      {
+        "id": "gentoo",
+        "type": "lineage",
+        "note": "Based on the Gentoo distribution ecosystem"
+      }
+    ]
+  },
+  "alpine": {
+    "kind": "Distribution",
+    "origin": "Global community",
+    "developer": "Alpine Linux development team",
+    "license": "Various open-source licenses including GPL",
+    "summary": "Keeping the system small",
+    "description": "Alpine Linux began development in 2005, focusing on a lightweight, straightforward, and security-conscious system. Its combination of musl libc, BusyBox, apk, and OpenRC differs from a traditional GNU user space. The small base makes it widely used in containers and suitable for networking devices and resource-constrained environments.",
+    "features": [
+      "musl and BusyBox",
+      "apk",
+      "OpenRC"
+    ],
+    "websiteLabel": "Official website",
+    "sources": [
+      {
+        "title": "Alpine Linux · Project information",
+        "url": "https://alpinelinux.org/about/"
+      }
+    ],
+    "parents": [
+      {
+        "id": "linux",
+        "type": "kernel",
+        "note": "Uses the Linux kernel"
+      }
+    ]
+  },
+  "nixos": {
+    "kind": "Distribution",
+    "origin": "Netherlands / Global community",
+    "developer": "Eelco Dolstra, Armijn Hemel and community",
+    "license": "Various open-source licenses including GPL",
+    "summary": "Describe an entire system declaratively",
+    "description": "Research into Nix package management began in 2003. Early NixOS prototypes followed in 2006, extending functional package management to the whole operating system. Users describe software and services with declarative configuration. Building and switching between system generations enables rollback and encourages reproducible environment configuration and deployment.",
+    "features": [
+      "Declarative configuration",
+      "Atomic switching",
+      "System rollback"
+    ],
+    "websiteLabel": "Official website",
+    "sources": [
+      {
+        "title": "NixOS · History and system design",
+        "url": "https://en.wikipedia.org/wiki/NixOS"
+      },
+      {
+        "title": "NixOS official history presentation",
+        "url": "https://www.youtube.com/watch?v=t6goF1dM3ag"
+      }
+    ],
+    "parents": [
+      {
+        "id": "linux",
+        "type": "kernel",
+        "note": "Uses the Linux kernel"
+      }
+    ]
+  },
+  "guix": {
+    "kind": "Distribution",
+    "origin": "France / Global community",
+    "developer": "GNU Guix community",
+    "license": "Various open-source licenses including GPL",
+    "summary": "A declarative system shaped by free software",
+    "description": "The GNU Guix package management project became public in 2012, followed by a demonstration system image in 2013 and an installable operating system in 2014. Guix System describes software and services in Guile Scheme, offering transactional upgrades, rollback, and reproducible environments while emphasizing GNU's free software principles.",
+    "features": [
+      "Guile Scheme",
+      "Transactional upgrades",
+      "Linux-libre"
+    ],
+    "websiteLabel": "Official website",
+    "sources": [
+      {
+        "title": "GNU Guix System · Project information",
+        "url": "https://guix.gnu.org/manual/en/html_node/Introduction.html"
+      },
+      {
+        "title": "GNU Guix official history timeline",
+        "url": "https://www.gnu.org/software/guix/guix-fosdem-20150131.pdf"
+      }
+    ],
+    "parents": [
+      {
+        "id": "linux",
+        "type": "kernel",
+        "note": "Uses the Linux kernel"
+      }
+    ]
+  },
+  "void": {
+    "kind": "Distribution",
+    "origin": "Spain / Global community",
+    "developer": "Juan Romero Pardines; Void community",
+    "license": "Various open-source licenses including GPL",
+    "summary": "An independent, streamlined rolling distribution",
+    "description": "Void Linux began development in 2008 with its own XBPS package manager and build system, using runit for service management. It supports both glibc and musl, emphasizing a simple structure and stable rolling updates. Void is an independent distribution; similarities in the style of some tools do not make it an Arch or BSD fork.",
+    "features": [
+      "XBPS",
+      "runit",
+      "glibc and musl"
+    ],
+    "websiteLabel": "Official website",
+    "sources": [
+      {
+        "title": "Void Linux · Project information",
+        "url": "https://voidlinux.org/"
+      }
+    ],
+    "parents": [
+      {
+        "id": "linux",
+        "type": "kernel",
+        "note": "Uses the Linux kernel"
+      }
+    ]
+  },
+  "popos": {
+    "kind": "Distribution",
+    "origin": "United States",
+    "developer": "System76",
+    "license": "Various open-source licenses including GPL",
+    "summary": "A desktop organized for creating and developing",
+    "description": "Computer manufacturer System76 introduced Pop!_OS in 2017. Based on the Ubuntu ecosystem, its desktop is designed around development, graphics work, and hardware integration. The project focuses on workspaces, window organization, and hardware support, gradually developing its own COSMIC desktop with an interaction model distinct from upstream.",
+    "features": [
+      "Workspaces",
+      "Window organization",
+      "COSMIC desktop"
+    ],
+    "websiteLabel": "Official website",
+    "sources": [
+      {
+        "title": "Pop!_OS · Project information",
+        "url": "https://system76.com/pop/"
+      }
+    ],
+    "parents": [
+      {
+        "id": "ubuntu",
+        "type": "lineage",
+        "note": "Based on the Ubuntu distribution ecosystem"
+      }
+    ]
+  },
+  "elementary": {
+    "kind": "Distribution",
+    "origin": "United States / Global community",
+    "developer": "elementary team",
+    "license": "Various open-source licenses including GPL",
+    "summary": "An open desktop with a consistent experience",
+    "description": "Released in 2011, elementary OS is based on Ubuntu and builds a consistent visual and interaction design around the Pantheon desktop. It combines desktop components, application design guidelines, and software distribution, emphasizing clarity, restraint, and respect for users. It shows how a Linux distribution can establish an identity through its design language.",
+    "features": [
+      "Pantheon",
+      "Application design guidelines",
+      "AppCenter"
+    ],
+    "websiteLabel": "Official website",
+    "sources": [
+      {
+        "title": "elementary OS · Project information",
+        "url": "https://elementary.io/"
+      }
+    ],
+    "parents": [
+      {
+        "id": "ubuntu",
+        "type": "lineage",
+        "note": "Based on the Ubuntu distribution ecosystem"
+      }
+    ]
+  },
+  "zorin": {
+    "kind": "Distribution",
+    "origin": "Ireland",
+    "developer": "Zorin Group",
+    "license": "Various open-source licenses including GPL",
+    "summary": "Helping users step into the Linux world",
+    "description": "The Zorin brothers introduced Zorin OS in 2009. Based on Ubuntu, it emphasizes familiarity for people moving from other desktop systems. Adjustable desktop layouts and integrated tools help reduce the learning curve. Different editions address different hardware and user needs, while the underlying system remains connected to the Linux and Ubuntu software ecosystems.",
+    "features": [
+      "Selectable desktop layouts",
+      "Migration-friendly design",
+      "Ubuntu foundation"
+    ],
+    "websiteLabel": "Official website",
+    "sources": [
+      {
+        "title": "Zorin OS · Project information",
+        "url": "https://zorin.com/about/"
+      }
+    ],
+    "parents": [
+      {
+        "id": "ubuntu",
+        "type": "lineage",
+        "note": "Based on the Ubuntu distribution ecosystem"
+      }
+    ]
+  },
+  "tails": {
+    "kind": "Distribution",
+    "origin": "Global community",
+    "developer": "Tails Project",
+    "license": "Various open-source licenses including GPL",
+    "summary": "A privacy system that starts from bootable media",
+    "description": "The Tails project dates to 2009. Built on Debian, it offers a portable environment designed to reduce traces left on the local computer. It combines Tor with preconfigured applications, usually runs from external media, and allows selective persistence. Its design depends on how it is used and should not be understood as automatic protection against every risk.",
+    "features": [
+      "Live system",
+      "Tor integration",
+      "Optional persistence"
+    ],
+    "websiteLabel": "Official website",
+    "sources": [
+      {
+        "title": "Tails · Project information",
+        "url": "https://tails.net/about/"
+      }
+    ],
+    "parents": [
+      {
+        "id": "debian",
+        "type": "lineage",
+        "note": "Based on the Debian distribution ecosystem"
+      }
+    ]
+  },
+  "steamos": {
+    "kind": "Distribution",
+    "origin": "United States",
+    "developer": "Valve",
+    "license": "Various open-source licenses including GPL",
+    "summary": "Linux for the living room and handhelds",
+    "description": "SteamOS first launched in 2013 on a Debian foundation. SteamOS 3, designed for Steam Deck, switched to Arch Linux and combined a gaming interface, system updates, and desktop mode. Compatibility technologies such as Proton allow more games to run on Linux, forming a new direction for PC gaming systems.",
+    "features": [
+      "Gaming mode",
+      "Proton",
+      "Handheld integration"
+    ],
+    "websiteLabel": "Official website",
+    "sources": [
+      {
+        "title": "SteamOS · Project information",
+        "url": "https://store.steampowered.com/steamos/"
+      }
+    ],
+    "parents": [
+      {
+        "id": "arch",
+        "type": "lineage",
+        "note": "SteamOS 3 is based on Arch; the first generation used Debian",
+        "since": 2022
+      },
+      {
+        "id": "debian",
+        "type": "lineage",
+        "since": 2013,
+        "note": "Debian was the historical base for SteamOS 1.x and 2.x; version 3.x switched to Arch Linux from 2022"
+      }
+    ]
+  },
+  "deepin": {
+    "kind": "Distribution",
+    "origin": "China",
+    "developer": "deepin community and contributors",
+    "license": "Various open-source licenses including GPL",
+    "summary": "A desktop Linux exploration from China",
+    "description": "The deepin project traces its history to Hiweed Linux in 2004, passing through different distribution bases and branding stages. Its DDE desktop and companion applications create a distinctive experience as it continues to develop its own system platform. Its lineage distinguishes early Debian and Ubuntu phases from later work on an independent upstream foundation.",
+    "features": [
+      "DDE desktop",
+      "Companion desktop applications",
+      "Chinese community"
+    ],
+    "websiteLabel": "Official website",
+    "sources": [
+      {
+        "title": "deepin · Project information",
+        "url": "https://www.deepin.org/en/aboutus/"
+      }
+    ],
+    "parents": [
+      {
+        "id": "debian",
+        "type": "lineage",
+        "note": "Historically based on Debian and Ubuntu; the current platform continues to develop independently"
+      }
+    ]
+  },
+  "openeuler": {
+    "kind": "Distribution",
+    "origin": "China / Global community",
+    "developer": "openEuler community",
+    "license": "Various open-source licenses including GPL",
+    "summary": "An open system across computing platforms",
+    "description": "openEuler became open source in 2019, developing an operating system platform for servers, cloud, edge, and embedded applications. Using the Linux kernel, it brings together packages, toolchains, and community collaboration across processor architectures. The project provides an open technical foundation for downstream commercial distributions and industry solutions.",
+    "features": [
+      "Multiple architectures",
+      "Servers and edge computing",
+      "Open community"
+    ],
+    "websiteLabel": "Official website",
+    "sources": [
+      {
+        "title": "openEuler · Open-source release and community launch in 2019",
+        "url": "https://www.openeuler.org/en/news/20200101"
+      }
+    ],
+    "parents": [
+      {
+        "id": "linux",
+        "type": "kernel",
+        "note": "Uses the Linux kernel"
+      }
+    ]
+  },
+  "openkylin": {
+    "kind": "Distribution",
+    "origin": "China",
+    "developer": "openKylin community",
+    "license": "Various open-source licenses including GPL",
+    "summary": "An upstream desktop community built through open collaboration",
+    "description": "The openKylin community was established in 2022 and released early versions, collaborating on desktop operating systems, UKUI, and foundational components. Built around the Linux kernel, it focuses on different processor platforms and developer participation. The project is related to commercial Kylin products, but the community distribution and commercial products are not the same release.",
+    "features": [
+      "UKUI",
+      "Desktop community",
+      "Multi-architecture support"
+    ],
+    "websiteLabel": "Official website",
+    "sources": [
+      {
+        "title": "openKylin · Official release history",
+        "url": "https://www.openkylin.top/downloads/os-cn.html"
+      }
+    ],
+    "parents": [
+      {
+        "id": "linux",
+        "type": "kernel",
+        "note": "Uses the Linux kernel"
+      }
+    ]
+  },
+  "chromiumos": {
+    "kind": "Open-source operating system",
+    "origin": "United States / Global community",
+    "developer": "Google and Chromium community",
+    "license": "Various open-source licenses",
+    "summary": "An open foundation for a browser-centered system",
+    "description": "ChromiumOS opened its source code in 2009. Centered on the Linux kernel and a browser experience, it explores fast startup, verified boot, and simpler maintenance. It is the open development foundation for ChromeOS, rather than the complete product shipped by manufacturers. Developers can use its code to build their own device systems.",
+    "features": [
+      "Browser-centered design",
+      "Verified boot",
+      "Open-source builds"
+    ],
+    "websiteLabel": "Official website",
+    "sources": [
+      {
+        "title": "ChromiumOS · Project information",
+        "url": "https://blog.chromium.org/2009/12/whats-difference-between-chromium-os.html"
+      }
+    ],
+    "parents": [
+      {
+        "id": "linux",
+        "type": "kernel",
+        "note": "Uses the Linux kernel"
+      },
+      {
+        "id": "gentoo",
+        "type": "influence",
+        "note": "Reuses Portage, ebuilds, and some package recipes; this does not mean adopting the entire Gentoo system",
+        "since": 2010
+      }
+    ]
+  },
+  "chromeos": {
+    "kind": "Desktop operating system",
+    "origin": "United States",
+    "developer": "Google",
+    "license": "A mix of proprietary and open-source components",
+    "summary": "Bringing cloud-based work to lightweight computers",
+    "description": "ChromeOS was announced in 2009 and shipped with the first commercial Chromebooks in 2011, building on the open ChromiumOS foundation. Initially designed around web applications, it later expanded to support more application environments. Automatic updates, verified boot, and device management distinguish its way of working from a traditional desktop.",
+    "features": [
+      "Chromebook",
+      "Automatic updates",
+      "Web applications"
+    ],
+    "websiteLabel": "Official website",
+    "sources": [
+      {
+        "title": "ChromeOS · Project information",
+        "url": "https://blog.chromium.org/2009/12/whats-difference-between-chromium-os.html"
+      }
+    ],
+    "parents": [
+      {
+        "id": "chromiumos",
+        "type": "lineage",
+        "note": "Uses ChromiumOS as its open development foundation"
+      }
+    ]
+  },
+  "knoppix": {
+    "kind": "Distribution",
+    "origin": "Germany",
+    "developer": "Klaus Knopper",
+    "license": "Various open-source licenses including GPL",
+    "summary": "Booting a complete Linux system from a single disc",
+    "description": "KNOPPIX was publicly demonstrated in 2000, using Debian software to build a complete system that could run directly from a CD. Automatic hardware detection, compressed file systems, and a desktop that needed no installation made it an important way to try Linux and rescue systems. It also provided a foundation for many later live distributions.",
+    "features": [
+      "Live CD",
+      "Automatic hardware detection",
+      "System rescue"
+    ],
+    "websiteLabel": "Official website",
+    "sources": [
+      {
+        "title": "Klaus Knopper · Project introduction from 2000",
+        "url": "https://www.knopper.net/knoppix/knoppix-als2000-folien.pdf"
+      },
+      {
+        "title": "Debian · Derivatives directory",
+        "url": "https://wiki.debian.org/Derivatives/Census/Knoppix"
+      }
+    ],
+    "parents": [
+      {
+        "id": "debian",
+        "type": "lineage",
+        "note": "Builds a live system from Debian packages"
+      }
+    ]
+  },
+  "mepis": {
+    "kind": "Distribution",
+    "origin": "United States",
+    "developer": "Warren Woodford and MEPIS community",
+    "license": "Various open-source licenses including GPL",
+    "summary": "From a live desktop to straightforward installation",
+    "description": "Released in 2003, MEPIS organized Debian software around an accessible live desktop and graphical installer. It used an Ubuntu foundation for a period before returning to Debian. As the project faded, some of its tools and community experience flowed into antiX and MX Linux, creating a desktop branch that continued to evolve.",
+    "features": [
+      "Live installation",
+      "Graphical configuration tools",
+      "Debian ecosystem"
+    ],
+    "websiteLabel": "System history archive",
+    "sources": [
+      {
+        "title": "ArchiveOS · MEPIS image archive",
+        "url": "https://sourceforge.net/projects/archiveos/files/m/mepis/"
+      },
+      {
+        "title": "MEPIS · History and releases",
+        "url": "https://en.wikipedia.org/wiki/MEPIS"
+      }
+    ],
+    "parents": [
+      {
+        "id": "debian",
+        "type": "lineage",
+        "note": "Based on Debian in its initial and later releases"
+      },
+      {
+        "id": "ubuntu",
+        "type": "lineage",
+        "note": "Used Ubuntu during the 6.x series, then returned to Debian",
+        "since": 2006
+      }
+    ]
+  },
+  "antix": {
+    "kind": "Distribution",
+    "origin": "Greece / Global community",
+    "developer": "anticapitalista and antiX community",
+    "license": "Various open-source licenses including GPL",
+    "summary": "Keeping a lightweight path open for older computers",
+    "description": "antiX emerged from the MEPIS ecosystem in 2007, using lightweight window managers in place of a full desktop environment. It later followed Debian directly, emphasizing low hardware requirements, live USB operation, and system choices without systemd. Some of its boot and live-system technologies also became foundations for MX Linux.",
+    "features": [
+      "Lightweight window managers",
+      "Live USB",
+      "Choice of init systems"
+    ],
+    "websiteLabel": "Official website",
+    "sources": [
+      {
+        "title": "Linux.com · Report on the first antiX release",
+        "url": "https://www.linux.com/news/antix-aims-bring-mepis-lightweight-machines/"
+      },
+      {
+        "title": "antiX project · Installer and documentation",
+        "url": "https://github.com/antiX-Linux/antix-installer"
+      }
+    ],
+    "parents": [
+      {
+        "id": "mepis",
+        "type": "lineage",
+        "note": "Originally based on MEPIS 6.5"
+      },
+      {
+        "id": "debian",
+        "type": "lineage",
+        "note": "Later based directly on Debian repositories"
+      }
+    ]
+  },
+  "mxlinux": {
+    "kind": "Distribution",
+    "origin": "United States / Greece / Global community",
+    "developer": "MX Linux development team",
+    "license": "Various open-source licenses including GPL",
+    "summary": "Community tools combined into a practical desktop",
+    "description": "First released in 2014, MX Linux grew from collaboration between antiX and the former MEPIS community. It uses Debian Stable as its main base, incorporates antiX live-system technology, and develops the MX Tools configuration suite. Its focus is everyday desktop use, maintainability, and system snapshots rather than pursuing a single new technology direction.",
+    "features": [
+      "MX Tools",
+      "Live-system utilities",
+      "Debian Stable"
+    ],
+    "websiteLabel": "Official website",
+    "sources": [
+      {
+        "title": "MX Linux · Official user manual",
+        "url": "https://raw.githubusercontent.com/MX-Linux/mx-docs/master/mxum_en.pdf"
+      }
+    ],
+    "parents": [
+      {
+        "id": "antix",
+        "type": "lineage",
+        "note": "Reuses antiX core and live-system technologies"
+      },
+      {
+        "id": "debian",
+        "type": "lineage",
+        "note": "Uses Debian Stable as its package base"
+      },
+      {
+        "id": "mepis",
+        "type": "influence",
+        "note": "The former MEPIS community and its tool experience helped shape the project"
+      }
+    ]
+  },
+  "devuan": {
+    "kind": "Distribution",
+    "origin": "International community",
+    "developer": "Veteran Unix Admins and Devuan community",
+    "license": "Various open-source licenses including GPL",
+    "summary": "Keeping the init system a choice",
+    "description": "Devuan announced its fork from Debian in 2014 and released its first stable version in 2017. It retains Debian package management and much of its software while maintaining alternative dependencies and repositories so users can choose different init systems. The fork also reflects debates in the free software community about technological centralization.",
+    "features": [
+      "Debian derivative",
+      "Choice of init systems",
+      "Independent repositories"
+    ],
+    "websiteLabel": "Official website",
+    "sources": [
+      {
+        "title": "Devuan · Fork announcement",
+        "url": "https://www.devuan.org/os/announce/"
+      },
+      {
+        "title": "Debian · Devuan directory entry",
+        "url": "https://wiki.debian.org/Derivatives/Census/Devuan"
+      }
+    ],
+    "parents": [
+      {
+        "id": "debian",
+        "type": "lineage",
+        "note": "Announced a Debian fork in 2014"
+      }
+    ]
+  },
+  "parrot": {
+    "kind": "Distribution",
+    "origin": "Italy / Global community",
+    "developer": "Lorenzo Faletra and Parrot Security",
+    "license": "Various open-source licenses including GPL",
+    "summary": "Security research and everyday work in one place",
+    "description": "Parrot OS had its first public release in 2013, organizing security research, digital forensics, and privacy tools on a Debian foundation. It also offers an environment for general work, allowing researchers to analyze, report, and develop within one system. Editions serve different purposes; not every edition comes with the entire tool collection installed.",
+    "features": [
+      "Security research",
+      "Digital forensics",
+      "Debian foundation"
+    ],
+    "websiteLabel": "Official website",
+    "sources": [
+      {
+        "title": "Parrot · Project and history",
+        "url": "https://docs.parrotsec.org/docs/"
+      }
+    ],
+    "parents": [
+      {
+        "id": "debian",
+        "type": "lineage",
+        "note": "Built on Debian"
+      }
+    ]
+  },
+  "trisquel": {
+    "kind": "Distribution",
+    "origin": "Spain / Global community",
+    "developer": "Rubén Rodríguez and Trisquel community",
+    "license": "Various open-source licenses including GPL",
+    "summary": "Making software freedom a distribution-wide choice",
+    "description": "Trisquel 1.0 was released in 2007 on a Debian foundation, switching to Ubuntu from version 2.0. The project removes nonfree components and maintains its own repositories, using free software principles to determine the system's contents. Its distinction from ordinary Ubuntu derivatives begins with the criteria used to select software and firmware.",
+    "features": [
+      "Free software principles",
+      "Linux-libre",
+      "Independent software repositories"
+    ],
+    "websiteLabel": "Official website",
+    "sources": [
+      {
+        "title": "Trisquel · Repositories and origins",
+        "url": "https://trisquel.info/en/wiki/packages-repository"
+      },
+      {
+        "title": "Trisquel · Release history",
+        "url": "https://trisquel.info/es/wiki/versiones"
+      }
+    ],
+    "parents": [
+      {
+        "id": "debian",
+        "type": "lineage",
+        "note": "Version 1.0 was based on Debian"
+      },
+      {
+        "id": "ubuntu",
+        "type": "lineage",
+        "note": "Uses an Ubuntu foundation from version 2.0 onward",
+        "since": 2008
+      }
+    ]
+  },
+  "slax": {
+    "kind": "Distribution",
+    "origin": "Czech Republic",
+    "developer": "Tomáš Matějíček",
+    "license": "Various open-source licenses including GPL",
+    "summary": "A modular live system that fits in your pocket",
+    "description": "Slax began in 2002 as an experiment in booting Slackware from a CD. It later developed into a compact, portable system assembled from modules. Its history includes changes involving Debian-based and Slackware editions. Its lineage therefore needs version-specific context, rather than a single upstream relationship assumed to remain unchanged forever.",
+    "features": [
+      "Portable live system",
+      "Modular design",
+      "Persistent storage"
+    ],
+    "websiteLabel": "Official website",
+    "sources": [
+      {
+        "title": "Slax · Interview with its creator",
+        "url": "https://www.slax.org/blog/22759-Interview-with-Slax-s-author.html"
+      },
+      {
+        "title": "KDE · Interview on the origins of Slax",
+        "url": "https://dot.kde.org/2006/06/14/kde-and-distributions-slax-interview/"
+      },
+      {
+        "title": "Slax · Switch to Debian in 2017",
+        "url": "https://www.slax.org/blog/24273-Proper-"
+      }
+    ],
+    "parents": [
+      {
+        "id": "slackware",
+        "type": "lineage",
+        "note": "Originally based on Slackware, with later Slackware editions as well"
+      },
+      {
+        "id": "debian",
+        "type": "lineage",
+        "note": "Later major releases adopted a Debian software foundation",
+        "since": 2017
+      }
+    ]
+  },
+  "backtrack": {
+    "kind": "Distribution",
+    "origin": "International community",
+    "developer": "WHAX, Auditor and Offensive Security team",
+    "license": "Various open-source licenses including GPL",
+    "summary": "The security research toolkit before Kali",
+    "description": "BackTrack formed in 2006 from the merger of WHAX and Auditor. Early versions were based on Slax and Slackware; versions 4 and 5 switched to Ubuntu. It assembled security testing tools into a live environment. In 2013, the team rebuilt its work on Debian as Kali, bringing BackTrack releases to an end.",
+    "features": [
+      "Security testing tools",
+      "Live CD",
+      "Project predecessor to Kali"
+    ],
+    "websiteLabel": "Official history website",
+    "sources": [
+      {
+        "title": "Kali · Official history",
+        "url": "https://www.kali.org/docs/introduction/kali-linux-history/"
+      },
+      {
+        "title": "BackTrack · Historical timeline",
+        "url": "https://www.backtrack-linux.org/"
+      }
+    ],
+    "parents": [
+      {
+        "id": "slax",
+        "type": "lineage",
+        "note": "Early versions used a Slax / Slackware live-system base"
+      },
+      {
+        "id": "ubuntu",
+        "type": "lineage",
+        "note": "Versions 4 and 5 used an Ubuntu foundation",
+        "since": 2010
+      }
+    ]
+  },
+  "kubuntu": {
+    "kind": "Distribution",
+    "origin": "United Kingdom / Global community",
+    "developer": "Kubuntu community",
+    "license": "Various open-source licenses including GPL",
+    "summary": "Ubuntu meets the KDE desktop",
+    "description": "Kubuntu first shipped as version 5.04 in 2005, making it one of Ubuntu's earliest official flavors. It shares Ubuntu's repositories, base system, and release schedule, choosing KDE Plasma and related applications for its desktop. The differences primarily concern integration and default software, rather than the development of a separate kernel.",
+    "features": [
+      "KDE Plasma",
+      "Ubuntu repositories",
+      "Community flavor"
+    ],
+    "websiteLabel": "Official website",
+    "sources": [
+      {
+        "title": "Ubuntu · Twentieth anniversary timeline",
+        "url": "https://ubuntu.com/20years"
+      },
+      {
+        "title": "Ubuntu · Official flavors",
+        "url": "https://ubuntu.com/desktop/flavors"
+      }
+    ],
+    "parents": [
+      {
+        "id": "ubuntu",
+        "type": "lineage",
+        "note": "Uses the Ubuntu foundation and distribution repositories"
+      }
+    ]
+  },
+  "xubuntu": {
+    "kind": "Distribution",
+    "origin": "Global community",
+    "developer": "Xubuntu team",
+    "license": "Various open-source licenses including GPL",
+    "summary": "A clean Ubuntu desktop built with Xfce",
+    "description": "Xubuntu's first release, 6.06, arrived in 2006, combining the Ubuntu base with the Xfce desktop. It balances configurability, traditional desktop interaction, and resource requirements while sharing Ubuntu's software ecosystem. Community maintenance and its choice of desktop environment have given this branch a user community of its own.",
+    "features": [
+      "Xfce",
+      "Ubuntu foundation",
+      "Community maintenance"
+    ],
+    "websiteLabel": "Official website",
+    "sources": [
+      {
+        "title": "Xubuntu · Project introduction",
+        "url": "https://docs.xubuntu.org/user/C/what-is-xubuntu.html"
+      },
+      {
+        "title": "Xubuntu · 6.06 release",
+        "url": "https://xubuntu.org/release/6.06/"
+      }
+    ],
+    "parents": [
+      {
+        "id": "ubuntu",
+        "type": "lineage",
+        "note": "Ubuntu's Xfce desktop flavor"
+      }
+    ]
+  },
+  "lubuntu": {
+    "kind": "Distribution",
+    "origin": "Global community",
+    "developer": "Lubuntu team",
+    "license": "Various open-source licenses including GPL",
+    "summary": "A lightweight desktop, from LXDE to LXQt",
+    "description": "Lubuntu released its first standalone distribution image in 2010, pairing Ubuntu software with a lightweight desktop. It originally used LXDE before migrating to the Qt-based LXQt. It illustrates how branches of the same distribution can serve different hardware and working habits through their selection of desktop components and default tools.",
+    "features": [
+      "LXQt",
+      "Lightweight desktop",
+      "Ubuntu repositories"
+    ],
+    "websiteLabel": "Official website",
+    "sources": [
+      {
+        "title": "Ubuntu · Historical Lubuntu releases",
+        "url": "https://help.ubuntu.com/community/lubuntu-lxde/PreviousReleases"
+      },
+      {
+        "title": "Ubuntu · Official flavors",
+        "url": "https://ubuntu.com/desktop/flavors"
+      }
+    ],
+    "parents": [
+      {
+        "id": "ubuntu",
+        "type": "lineage",
+        "note": "Ubuntu's lightweight desktop flavor"
+      }
+    ]
+  },
+  "ubuntumate": {
+    "kind": "Distribution",
+    "origin": "United Kingdom / Global community",
+    "developer": "Martin Wimpress, Alan Pope and community",
+    "license": "Various open-source licenses including GPL",
+    "summary": "Keeping familiar desktop habits alive",
+    "description": "Ubuntu MATE was first released in 2014 and became an official Ubuntu flavor in 2015. It uses the MATE desktop, which continues the interaction style of GNOME 2, alongside Ubuntu's base software. What began with personal desktop needs grew into a community distribution emphasizing familiar layouts, configuration tools, and ease of use.",
+    "features": [
+      "MATE desktop",
+      "Traditional desktop layouts",
+      "Ubuntu foundation"
+    ],
+    "websiteLabel": "Official website",
+    "sources": [
+      {
+        "title": "Ubuntu MATE · Official history",
+        "url": "https://ubuntu-mate.org/about/history/"
+      }
+    ],
+    "parents": [
+      {
+        "id": "ubuntu",
+        "type": "lineage",
+        "note": "Builds a MATE desktop system on Ubuntu"
+      }
+    ]
+  },
+  "ubuntustudio": {
+    "kind": "Distribution",
+    "origin": "Global community",
+    "developer": "Ubuntu Studio team",
+    "license": "Various open-source licenses including GPL",
+    "summary": "Tools and a working environment prepared for creators",
+    "description": "Ubuntu Studio first appeared in 2007, organizing Ubuntu software around audio, video, graphics, and publishing. It supplies creative applications and relevant system configuration, while its desktop environment has changed as the project evolved. The branch focuses on integrating professional workflows rather than creating a new underlying operating system.",
+    "features": [
+      "Audio production",
+      "Video and graphics",
+      "Creative workflows"
+    ],
+    "websiteLabel": "Official website",
+    "sources": [
+      {
+        "title": "Ubuntu · Official flavors",
+        "url": "https://ubuntu.com/desktop/flavors"
+      },
+      {
+        "title": "Ubuntu Studio · Early project records",
+        "url": "https://ubuntustudio.org/ubuntustudio/meetings/"
+      }
+    ],
+    "parents": [
+      {
+        "id": "ubuntu",
+        "type": "lineage",
+        "note": "Ubuntu's multimedia creation flavor"
+      }
+    ]
+  },
+  "kdeneon": {
+    "kind": "Distribution",
+    "origin": "Global community",
+    "developer": "KDE community",
+    "license": "Various open-source licenses including GPL",
+    "summary": "Fresh KDE software on a stable foundation",
+    "description": "KDE neon was announced in 2016. It uses an Ubuntu LTS base to provide continuously updated builds of KDE Plasma and applications. Like Kubuntu, it belongs to the Ubuntu ecosystem, but its goals and update cadence differ: neon showcases KDE upstream development more directly and also offers testing and development editions.",
+    "features": [
+      "KDE software updates",
+      "Ubuntu LTS",
+      "Testing builds"
+    ],
+    "websiteLabel": "Official website",
+    "sources": [
+      {
+        "title": "KDE · neon release announcement",
+        "url": "https://dot.kde.org/2016/01/30/fosdem-announcing-kde-neon/"
+      },
+      {
+        "title": "KDE neon · Official website",
+        "url": "https://neon.kde.org/"
+      }
+    ],
+    "parents": [
+      {
+        "id": "ubuntu",
+        "type": "lineage",
+        "note": "Uses an Ubuntu LTS system foundation"
+      }
+    ]
+  },
+  "lmde": {
+    "kind": "Distribution",
+    "origin": "Ireland / Global community",
+    "developer": "Linux Mint team",
+    "license": "Various open-source licenses including GPL",
+    "summary": "Connecting Mint directly to Debian",
+    "description": "LMDE first appeared in 2010, giving Linux Mint an alternative route based directly on Debian. It shares Mint's desktop and tool experience without passing through Ubuntu's software layer. It is both an everyday distribution and a way for the team to continually test whether the Mint experience works on a different upstream foundation.",
+    "features": [
+      "Debian foundation",
+      "Mint desktop tools",
+      "Cinnamon"
+    ],
+    "websiteLabel": "Official website",
+    "sources": [
+      {
+        "title": "Linux Mint · First LMDE release announcement",
+        "url": "https://blog.linuxmint.com/?p=1527"
+      }
+    ],
+    "parents": [
+      {
+        "id": "debian",
+        "type": "lineage",
+        "note": "Uses Debian software directly"
+      },
+      {
+        "id": "mint",
+        "type": "lineage",
+        "note": "Shares Linux Mint desktop components and project maintenance"
+      }
+    ]
+  },
+  "oraclelinux": {
+    "kind": "Distribution",
+    "origin": "United States",
+    "developer": "Oracle",
+    "license": "Various open-source licenses including GPL",
+    "summary": "Another support path for compatible enterprise Linux",
+    "description": "Introduced in 2006, Oracle Linux began by rebuilding enterprise Linux source code and offering a distribution and support for enterprise workloads. Users can choose a kernel line corresponding to RHEL or Oracle's Unbreakable Enterprise Kernel. System compatibility, kernel choice, and commercial services are central to understanding this branch.",
+    "features": [
+      "Enterprise compatibility",
+      "UEK kernel",
+      "Enterprise support"
+    ],
+    "websiteLabel": "Official website",
+    "sources": [
+      {
+        "title": "Oracle · Twenty years of Linux",
+        "url": "https://blogs.oracle.com/linux/two-decades-of-penguins-oracle-linux-turns-20"
+      }
+    ],
+    "parents": [
+      {
+        "id": "rhel",
+        "type": "lineage",
+        "note": "Began as a rebuild of RHEL source code and developed into a separate enterprise product"
+      }
+    ]
+  },
+  "centosstream": {
+    "kind": "Distribution",
+    "origin": "United States / Global community",
+    "developer": "CentOS Project and Red Hat",
+    "license": "Various open-source licenses including GPL",
+    "summary": "Opening enterprise Linux development earlier",
+    "description": "CentOS Stream launched in 2019, sitting between Fedora and RHEL in the development process so the community can test and contribute before later RHEL minor releases are finalized. Its role differs from traditional CentOS Linux, which rebuilt already-released RHEL versions. Stream presents the enterprise distribution as it is being developed.",
+    "features": [
+      "Continuous delivery",
+      "Upstream RHEL development",
+      "Community collaboration"
+    ],
+    "websiteLabel": "Official website",
+    "sources": [
+      {
+        "title": "CentOS · First Stream release announcement",
+        "url": "https://blog.centos.org/2019/09/centos-8-and-centos-stream-released/"
+      },
+      {
+        "title": "CentOS · Project overview",
+        "url": "https://centos.org/about/"
+      }
+    ],
+    "parents": [
+      {
+        "id": "fedora",
+        "type": "lineage",
+        "note": "Draws on the Fedora ecosystem to form a midstream enterprise development branch"
+      },
+      {
+        "id": "centos",
+        "type": "influence",
+        "note": "A new direction within the same CentOS project"
+      }
+    ]
+  },
+  "scientificlinux": {
+    "kind": "Distribution",
+    "origin": "United States / Switzerland",
+    "developer": "Fermilab, CERN, and partner laboratories",
+    "license": "Various open-source licenses including GPL",
+    "summary": "Enterprise Linux maintained by research institutions",
+    "description": "Scientific Linux was released in 2004 through collaboration among Fermilab, CERN, and other institutions. It rebuilt enterprise Linux source code and added integration for research environments, emphasizing long-term stability and shared maintenance experience. Research organizations later moved to other enterprise Linux options, leaving the project as a milestone in collaborative scientific computing.",
+    "features": [
+      "Scientific computing",
+      "RHEL source rebuilding",
+      "Long-term stability"
+    ],
+    "websiteLabel": "Official project website",
+    "sources": [
+      {
+        "title": "CERN · Project introduction from 2004",
+        "url": "https://indico.cern.ch/event/416627/contributions/1011262/attachments/857796/1199049/20040525-sieh-scientific-linux.pdf"
+      }
+    ],
+    "parents": [
+      {
+        "id": "rhel",
+        "type": "lineage",
+        "note": "Rebuilt RHEL source code and added integration for research environments"
+      }
+    ]
+  },
+  "amazonlinux": {
+    "kind": "Distribution",
+    "origin": "United States",
+    "developer": "Amazon Web Services",
+    "license": "Various open-source licenses including GPL",
+    "summary": "A Linux family tailored to cloud instances",
+    "description": "Amazon Linux AMI launched in 2010 as a streamlined, AWS-maintained system for EC2. Its generations use different software combinations. Amazon Linux 2023 draws from several Fedora releases and other upstream projects while choosing its kernel and maintenance lifecycle independently. The entire family should therefore not be described as a simple rebuild of one fixed release.",
+    "features": [
+      "EC2 integration",
+      "RPM package management",
+      "Independent lifecycle"
+    ],
+    "websiteLabel": "Official website",
+    "sources": [
+      {
+        "title": "AWS · First Amazon Linux release",
+        "url": "https://aws.amazon.com/blogs/aws/introducing-amazon-linux-ami/"
+      },
+      {
+        "title": "AWS · The relationship between AL2023 and Fedora",
+        "url": "https://docs.aws.amazon.com/linux/al2023/ug/relationship-to-fedora.html"
+      }
+    ],
+    "parents": [
+      {
+        "id": "fedora",
+        "type": "lineage",
+        "note": "AL2023 incorporates components from multiple Fedora releases rather than reproducing a single release",
+        "since": 2023
+      },
+      {
+        "id": "linux",
+        "type": "kernel",
+        "note": "Uses the Linux kernel"
+      }
+    ]
+  },
+  "leap": {
+    "kind": "Distribution",
+    "origin": "Germany / Global community",
+    "developer": "openSUSE Project",
+    "license": "Various open-source licenses including GPL",
+    "summary": "Connecting an enterprise base with a community desktop",
+    "description": "The first openSUSE Leap release, 42.1, arrived in 2015, combining the SUSE Linux Enterprise core with community software. It offers a versioned release line that complements the rolling Tumbleweed distribution. Its build relationships have changed over time, while a stable foundation and community collaboration remain defining characteristics.",
+    "features": [
+      "Regular versioned releases",
+      "Enterprise technology foundation",
+      "Community desktop"
+    ],
+    "websiteLabel": "Official website",
+    "sources": [
+      {
+        "title": "openSUSE · Leap history",
+        "url": "https://en.opensuse.org/openSUSE:Leap_History"
+      }
+    ],
+    "parents": [
+      {
+        "id": "opensuse",
+        "type": "lineage",
+        "note": "The regular-release line of openSUSE"
+      },
+      {
+        "id": "suse",
+        "type": "lineage",
+        "note": "The first generation of Leap incorporated the SUSE Linux Enterprise core"
+      }
+    ]
+  },
+  "tumbleweed": {
+    "kind": "Distribution",
+    "origin": "Germany / Global community",
+    "developer": "Greg Kroah-Hartman and openSUSE community",
+    "license": "Various open-source licenses including GPL",
+    "summary": "Moving forward through tested system snapshots",
+    "description": "Tumbleweed became public in 2010, initially as a repository supplying newer software on top of regular openSUSE releases. In 2014 it merged with Factory's rolling development line. It gradually established a release process centered on snapshots and automated testing, delivering new system components through users' routine updates.",
+    "features": [
+      "Rolling releases",
+      "openQA",
+      "Snapshot testing"
+    ],
+    "websiteLabel": "Official website",
+    "sources": [
+      {
+        "title": "openSUSE · 2010 retrospective",
+        "url": "https://news.opensuse.org/2011/01/03/opensuse-finished-2010-big/"
+      },
+      {
+        "title": "openSUSE · Rolling-release history",
+        "url": "https://conference.libreoffice.org/assets/libocon2020/Slides/oSC-2020-Rolling.pdf"
+      }
+    ],
+    "parents": [
+      {
+        "id": "opensuse",
+        "type": "lineage",
+        "note": "Evolved from the openSUSE rolling-update project"
+      }
+    ]
+  },
+  "garuda": {
+    "kind": "Distribution",
+    "origin": "India / Global community",
+    "developer": "Garuda Linux community",
+    "license": "Various open-source licenses including GPL",
+    "summary": "A rolling desktop with bold visuals and recovery tools",
+    "description": "Garuda Linux began public releases in 2020, providing integrated desktops and administration tools on an Arch foundation. The project emphasizes Btrfs snapshots, graphical configuration, and multiple desktop choices, and assembles gaming software. It retains Arch's rolling updates while creating its own everyday experience through default settings and tool combinations.",
+    "features": [
+      "Arch foundation",
+      "Btrfs snapshots",
+      "Desktop integration"
+    ],
+    "websiteLabel": "Official website",
+    "sources": [
+      {
+        "title": "Garuda · Release history",
+        "url": "https://wiki.garudalinux.org/en/changelogs/"
+      },
+      {
+        "title": "Garuda · Official website",
+        "url": "https://garudalinux.org/"
+      }
+    ],
+    "parents": [
+      {
+        "id": "arch",
+        "type": "lineage",
+        "note": "Built on an Arch software foundation"
+      }
+    ]
+  },
+  "artix": {
+    "kind": "Distribution",
+    "origin": "International community",
+    "developer": "Artix Linux community",
+    "license": "Various open-source licenses including GPL",
+    "summary": "Preserving init-system diversity in the Arch ecosystem",
+    "description": "Artix formed in 2017 by bringing together work from Arch OpenRC, Manjaro OpenRC, and related projects. It retains rolling releases and pacman package management while maintaining its own repositories and supporting init systems such as OpenRC and runit. Its relationship with Arch includes both shared origins and subsequent independent maintenance.",
+    "features": [
+      "No systemd by default",
+      "Multiple init systems",
+      "pacman"
+    ],
+    "websiteLabel": "Official website",
+    "sources": [
+      {
+        "title": "ArchWiki · Arch-based distributions",
+        "url": "https://wiki.archlinux.org/title/Arch-based_distributions"
+      },
+      {
+        "title": "Artix · History",
+        "url": "https://en.wikipedia.org/wiki/Artix_Linux"
+      }
+    ],
+    "parents": [
+      {
+        "id": "arch",
+        "type": "lineage",
+        "note": "Continues the distribution foundation of Arch OpenRC"
+      },
+      {
+        "id": "manjaro",
+        "type": "lineage",
+        "note": "Incorporated project and package work from Manjaro OpenRC"
+      }
+    ]
+  },
+  "cachyos": {
+    "kind": "Distribution",
+    "origin": "Germany / Global community",
+    "developer": "Peter Jung, Vladislav Nepogodin and community",
+    "license": "Various open-source licenses including GPL",
+    "summary": "Reworking Arch performance choices for modern hardware",
+    "description": "CachyOS began public releases in 2021, building a desktop-focused system on Arch. It recompiles some packages, offers optimizations for modern processors, and provides a choice of kernels. A graphical installer makes getting started easier, while rolling updates still require users to understand maintenance in a continually changing software environment.",
+    "features": [
+      "Optimized packages",
+      "Kernel choices",
+      "Graphical installation"
+    ],
+    "websiteLabel": "Official website",
+    "sources": [
+      {
+        "title": "CachyOS · About the project",
+        "url": "https://cachyos.org/about/"
+      },
+      {
+        "title": "CachyOS · Questions about the project origins",
+        "url": "https://wiki.cachyos.org/cachyos_basic/faq/"
+      }
+    ],
+    "parents": [
+      {
+        "id": "arch",
+        "type": "lineage",
+        "note": "Based on Arch with separately maintained optimized repositories"
+      }
+    ]
+  },
+  "blackarch": {
+    "kind": "Distribution",
+    "origin": "International community",
+    "developer": "BlackArch community",
+    "license": "Various open-source licenses including GPL",
+    "summary": "An Arch repository for security research tools",
+    "description": "Developed since 2013, BlackArch maintains security research tools and bootable images on an Arch foundation. It can be used as a complete system, or its tool repository can be added to an existing Arch installation. Its central work is packaging and categorizing tools, rather than creating a new underlying system for every testing task.",
+    "features": [
+      "Security tool repositories",
+      "Arch compatibility",
+      "Live images"
+    ],
+    "websiteLabel": "Official website",
+    "sources": [
+      {
+        "title": "BlackArch · Official introduction",
+        "url": "https://www.blackarch.org/"
+      }
+    ],
+    "parents": [
+      {
+        "id": "arch",
+        "type": "lineage",
+        "note": "Based on Arch with a compatible additional tool repository"
+      }
+    ]
+  },
+  "salix": {
+    "kind": "Distribution",
+    "origin": "Europe / Global community",
+    "developer": "Salix community",
+    "license": "Various open-source licenses including GPL",
+    "summary": "A considered desktop that keeps Slackware's character",
+    "description": "Salix was released in 2009 on a Slackware foundation with an emphasis on compatibility. It organizes default applications, administration tools, and repositories with dependency information, generally choosing one application for each type of task. Users retain access to Slackware's system structure while gaining more direct ways to handle everyday configuration.",
+    "features": [
+      "Slackware compatibility",
+      "Dependency management",
+      "Focused default applications"
+    ],
+    "websiteLabel": "Official website",
+    "sources": [
+      {
+        "title": "Salix · Official introduction",
+        "url": "https://www.salixos.org/"
+      },
+      {
+        "title": "Salix · 2009 release announcement",
+        "url": "https://forum.salixos.org/viewtopic.php?t=402"
+      }
+    ],
+    "parents": [
+      {
+        "id": "slackware",
+        "type": "lineage",
+        "note": "Based on Slackware and maintains package compatibility"
+      }
+    ]
+  },
+  "puppy": {
+    "kind": "Distribution",
+    "origin": "Australia / Global community",
+    "developer": "Barry Kauler and Puppy community",
+    "license": "Various open-source licenses including GPL",
+    "summary": "A complete desktop light enough to carry anywhere",
+    "description": "Puppy Linux appeared in 2003, exploring a desktop built around a small footprint, live booting, and running from memory. It later developed many community editions, using the Woof tools to draw packages from different distributions. Puppy is an independent family; each edition's relationship with Ubuntu, Debian, or Slackware must be considered separately.",
+    "features": [
+      "Live booting",
+      "Woof builds",
+      "Community editions"
+    ],
+    "websiteLabel": "Official website",
+    "sources": [
+      {
+        "title": "Puppy Linux · Official project introduction",
+        "url": "https://puppylinux-woof-ce.github.io/"
+      }
+    ],
+    "parents": [
+      {
+        "id": "linux",
+        "type": "kernel",
+        "note": "An independent distribution family using the Linux kernel"
+      }
+    ]
+  },
+  "sabayon": {
+    "kind": "Distribution",
+    "origin": "Italy",
+    "developer": "Fabio Erculiani and Sabayon community",
+    "license": "Various open-source licenses including GPL",
+    "summary": "Turning Gentoo into a ready-to-boot desktop",
+    "description": "Sabayon's predecessor RR4 began in 2004, adopting the Sabayon name in 2006. The project provided a complete live desktop on a Gentoo foundation, later adding the Entropy binary package system to reduce the compilation needed to get started. Subsequent development moved into MocaccinoOS, reflecting continued reworking of distribution tooling.",
+    "features": [
+      "Gentoo foundation",
+      "Live desktop",
+      "Entropy package management"
+    ],
+    "websiteLabel": "Successor project website",
+    "sources": [
+      {
+        "title": "KDE · Interview with the founder of Sabayon",
+        "url": "https://dot.kde.org/2006/07/27/kde-and-distributions-sabayonlinux/"
+      }
+    ],
+    "parents": [
+      {
+        "id": "gentoo",
+        "type": "lineage",
+        "note": "Developed RR4 / Sabayon on a Gentoo foundation"
+      }
+    ]
+  },
+  "calculate": {
+    "kind": "Distribution",
+    "origin": "Russia",
+    "developer": "Calculate Ltd. and community",
+    "license": "Various open-source licenses including GPL",
+    "summary": "Bringing Gentoo's flexibility to deployment at scale",
+    "description": "Calculate Linux's first release, 7.6, appeared in 2007. Built on Gentoo, it adds preconfigured desktops, binary repositories, and its own system administration tools. It serves both personal desktops and organizational deployment, reducing repetitive installation and configuration work while retaining Portage and customization capabilities.",
+    "features": [
+      "Gentoo compatibility",
+      "Binary repositories",
+      "Deployment tools"
+    ],
+    "websiteLabel": "Official website",
+    "sources": [
+      {
+        "title": "Calculate Linux · Official introduction and initial release",
+        "url": "https://old.calculate-linux.org/main/en/about"
+      }
+    ],
+    "parents": [
+      {
+        "id": "gentoo",
+        "type": "lineage",
+        "note": "Built on Gentoo while retaining compatibility"
+      }
+    ]
+  },
+  "solus": {
+    "kind": "Distribution",
+    "origin": "Ireland / Global community",
+    "developer": "Ikey Doherty and Solus community",
+    "license": "Various open-source licenses including GPL",
+    "summary": "Building a personal desktop from an independent base",
+    "description": "This entry covers the independent Solus distribution that entered public testing as Evolve OS in 2014 and released version 1.0 in 2015, distinct from the earlier Debian-based SolusOS. It uses its own repositories and the eopkg package manager, integrating the system around desktop applications. The development of Budgie is closely tied to this history.",
+    "features": [
+      "Independent distribution",
+      "eopkg",
+      "Budgie history"
+    ],
+    "websiteLabel": "Official website",
+    "sources": [
+      {
+        "title": "Solus · Version 1.0 and future plans",
+        "url": "https://getsol.us/2015/12/28/1-0-and-beyond/"
+      },
+      {
+        "title": "Solus · 2016 retrospective",
+        "url": "https://getsol.us/2017/01/03/this-year-in-solus-2016-edition/"
+      },
+      {
+        "title": "Solus · Evolve OS public testing in 2014",
+        "url": "https://getsol.us/2014/10/08/important-please-do-not-use-current-imagesinstallations/"
+      }
+    ],
+    "parents": [
+      {
+        "id": "linux",
+        "type": "kernel",
+        "note": "An independently built Linux distribution"
+      }
+    ]
+  },
+  "mandrake": {
+    "kind": "Distribution",
+    "origin": "France",
+    "developer": "Gaël Duval and MandrakeSoft",
+    "license": "Various open-source licenses including GPL",
+    "summary": "Making Linux installation accessible to everyday desktop users",
+    "description": "Mandrake Linux was released in 1998, initially combining Red Hat Linux with the KDE desktop before developing its own installation and configuration tools. It played an important part in the early spread of desktop Linux. The brand changed to Mandriva in 2005, and its code and community later extended into several successor projects.",
+    "features": [
+      "KDE desktop",
+      "Graphical installation",
+      "DrakX tools"
+    ],
+    "websiteLabel": "System history archive",
+    "sources": [
+      {
+        "title": "Mandriva · Historical archive",
+        "url": "https://archiveos.org/mandriva/"
+      },
+      {
+        "title": "An introduction to early Linux distributions",
+        "url": "https://catalogimages.wiley.com/images/db/pdf/0764579363.excerpt.pdf"
+      }
+    ],
+    "parents": [
+      {
+        "id": "redhat",
+        "type": "lineage",
+        "note": "The first release was based on Red Hat Linux"
+      }
+    ]
+  },
+  "mandriva": {
+    "kind": "Distribution",
+    "origin": "France / Brazil",
+    "developer": "Mandriva S.A. and community",
+    "license": "Various open-source licenses including GPL",
+    "summary": "A desktop distribution continuing the Mandrake lineage",
+    "description": "The Mandriva name emerged in 2005 amid the renaming of Mandrake and a merger with Conectiva. It continued developing RPM-based software, graphical installation, and a system control center. Changes in the company's business led the community to seek new forms of organization, with projects such as Mageia and OpenMandriva continuing parts of its technology and experience.",
+    "features": [
+      "RPM",
+      "Control center",
+      "Desktop Linux history"
+    ],
+    "websiteLabel": "System history archive",
+    "sources": [
+      {
+        "title": "Mandriva · Historical archive",
+        "url": "https://archiveos.org/mandriva/"
+      },
+      {
+        "title": "Mageia · Explanation of the fork",
+        "url": "https://www.mageia.org/en/about/2010-sept-announcement.html"
+      }
+    ],
+    "parents": [
+      {
+        "id": "mandrake",
+        "type": "lineage",
+        "note": "A direct continuation of Mandrake after its renaming"
+      }
+    ]
+  },
+  "mageia": {
+    "kind": "Distribution",
+    "origin": "France / Global community",
+    "developer": "Mageia community and nonprofit association",
+    "license": "Various open-source licenses including GPL",
+    "summary": "Putting a distribution's future in community hands",
+    "description": "Mageia announced its fork from Mandriva in 2010 and released its first official version in 2011. Former employees and community members sought to preserve the distribution's long-term independence through a nonprofit organization. They continued its control center, RPM software, and support for multiple desktops. The branch's creation is also a chapter in community governance.",
+    "features": [
+      "Community governance",
+      "RPM",
+      "Graphical control center"
+    ],
+    "websiteLabel": "Official website",
+    "sources": [
+      {
+        "title": "Mageia · Founding announcement from 2010",
+        "url": "https://www.mageia.org/en/about/2010-sept-announcement.html"
+      }
+    ],
+    "parents": [
+      {
+        "id": "mandriva",
+        "type": "lineage",
+        "note": "Announced in 2010 as a fork of Mandriva"
+      }
+    ]
+  },
+  "pclinuxos": {
+    "kind": "Distribution",
+    "origin": "United States / Global community",
+    "developer": "Bill Reynolds (Texstar) and community",
+    "license": "Various open-source licenses including GPL",
+    "summary": "From desktop packages to an independent rolling distribution",
+    "description": "PCLinuxOS appeared publicly in 2003 as a fork of Mandrake 9.2, growing from packages Texstar maintained for desktop users. It later established its own distribution line, combining RPM packages with APT and graphical management tools. Its focus is an accessible desktop with continuous updates; its historical origin does not mean it always follows its former upstream releases.",
+    "features": [
+      "APT-RPM",
+      "Rolling desktop",
+      "Live installation"
+    ],
+    "websiteLabel": "Official website",
+    "sources": [
+      {
+        "title": "PCLinuxOS community magazine · Tenth anniversary retrospective",
+        "url": "https://pclosmag.com/html/Issues/201310/page01.html"
+      },
+      {
+        "title": "LWN · 2003 release record",
+        "url": "https://lwn.net/Articles/63550/"
+      }
+    ],
+    "parents": [
+      {
+        "id": "mandrake",
+        "type": "lineage",
+        "note": "Forked from Mandrake 9.2 in 2003"
+      }
+    ]
+  },
+  "unixv1": {
+    "kind": "Research UNIX release",
+    "origin": "United States",
+    "developer": "Bell Labs",
+    "license": "Historically proprietary; preservation and redistribution of some source code is authorized",
+    "summary": "UNIX as recorded in its first manual",
+    "description": "The first UNIX manual, published in 1971, preserves a clear snapshot of the early system. Built for the PDP-11, it included a file system, process creation, an editor, and document formatting tools. UNIX was still written mainly in assembly language, and both research goals and practical document-processing needs drove its evolution.",
+    "features": [
+      "PDP-11",
+      "fork and files",
+      "ed and roff"
+    ],
+    "websiteLabel": "Project / official historical resources",
+    "sources": [
+      {
+        "title": "UNIX V1 · Historical and technical resources",
+        "url": "https://www.unix.org/unix_history.html"
+      }
+    ],
+    "parents": [
+      {
+        "id": "unix",
+        "type": "lineage",
+        "note": "The 1969 research system evolved into the version documented by the first manual"
+      }
+    ]
+  },
+  "unixv6": {
+    "kind": "Research UNIX release",
+    "origin": "United States",
+    "developer": "Bell Labs",
+    "license": "Historically proprietary; preservation and redistribution of some source code is authorized",
+    "summary": "A key release that carried UNIX beyond the laboratory",
+    "description": "Sixth Edition UNIX was released in 1975 and became an early version widely distributed to universities and research institutions. Its compact source code supported teaching, porting, and modification. Berkeley's first software additions and the PWB product line both developed from this base. These connections represent code ancestry, rather than merely a shared UNIX name.",
+    "features": [
+      "PDP-11",
+      "Adoption by universities",
+      "Source code for teaching"
+    ],
+    "websiteLabel": "Project / official historical resources",
+    "sources": [
+      {
+        "title": "UNIX V6 · Historical and technical resources",
+        "url": "https://en.wikipedia.org/wiki/Version_6_Unix"
+      }
+    ],
+    "parents": [
+      {
+        "id": "unixv1",
+        "type": "lineage",
+        "note": "Evolved through the V2 to V5 research releases"
+      }
+    ]
+  },
+  "unixv7": {
+    "kind": "Research UNIX release",
+    "origin": "United States",
+    "developer": "Bell Labs",
+    "license": "Historically proprietary; preservation and redistribution of some source code is authorized",
+    "summary": "A common ancestor of many commercial UNIX systems",
+    "description": "Seventh Edition UNIX was released in 1979, incorporating the Bourne shell, UUCP, and more mature development tools. Ported to many kinds of hardware, it became an important starting point for later research and commercial systems. UNIX/32V, Xenix, and AT&T's product lines all drew code and capabilities from this stage of development.",
+    "features": [
+      "Bourne shell",
+      "UUCP",
+      "Portable toolchain"
+    ],
+    "websiteLabel": "Project / official historical resources",
+    "sources": [
+      {
+        "title": "UNIX V7 · Historical and technical resources",
+        "url": "https://www.unix.org/unix_history.html"
+      }
+    ],
+    "parents": [
+      {
+        "id": "unixv6",
+        "type": "lineage",
+        "note": "A successor to Sixth Edition Research UNIX"
+      }
+    ]
+  },
+  "pwb": {
+    "kind": "Development environment / UNIX release",
+    "origin": "United States",
+    "developer": "Bell Labs Programmer’s Workbench team",
+    "license": "Historically proprietary; preservation and redistribution of some source code is authorized",
+    "summary": "Organizing UNIX for software development teams",
+    "description": "PWB/UNIX organized UNIX into a Programmer's Workbench suited to large software teams. Version 1.0 in 1977 was based on V6, while the later 2.0 incorporated V7. Its focus on development tools, documentation, and production needs made it an important source for AT&T's subsequent unified commercial systems.",
+    "features": [
+      "Team development",
+      "Documentation tools",
+      "AT&T product development"
+    ],
+    "websiteLabel": "Project / official historical resources",
+    "sources": [
+      {
+        "title": "PWB/UNIX · Historical and technical resources",
+        "url": "https://wiki.tuhs.org/doku.php?id=publications%3Amanuals%3Apwb"
+      }
+    ],
+    "parents": [
+      {
+        "id": "unixv6",
+        "type": "lineage",
+        "note": "PWB 1.0 was built on V6; the later 2.0 incorporated V7"
+      }
+    ]
+  },
+  "unix32v": {
+    "kind": "UNIX hardware port",
+    "origin": "United States",
+    "developer": "Bell Labs",
+    "license": "Historically proprietary; preservation and redistribution of some source code is authorized",
+    "summary": "Taking V7 to the 32-bit VAX",
+    "description": "Released in 1979, UNIX/32V ported V7 to DEC's VAX. It brought UNIX to 32-bit hardware but did not yet fully exploit the VAX's paged virtual memory. Berkeley added new memory management and tools to this foundation to create 3BSD, connecting Research UNIX to the later VAX BSD systems.",
+    "features": [
+      "VAX",
+      "32-bit port",
+      "Foundation for 3BSD"
+    ],
+    "websiteLabel": "Project / official historical resources",
+    "sources": [
+      {
+        "title": "UNIX/32V · Historical and technical resources",
+        "url": "https://en.wikipedia.org/wiki/UNIX/32V"
+      }
+    ],
+    "parents": [
+      {
+        "id": "unixv7",
+        "type": "lineage",
+        "note": "A port of Seventh Edition UNIX to the VAX"
+      }
+    ]
+  },
+  "systemiii": {
+    "kind": "Commercial UNIX release",
+    "origin": "United States",
+    "developer": "AT&T Unix Support Group",
+    "license": "Historically proprietary",
+    "summary": "Unifying several UNIX lines within AT&T",
+    "description": "System III brought together work from AT&T systems including V7, PWB, and 32V, becoming the direct predecessor of System V. Source archives often carry earlier internal version dates. This entry uses the external product release date of 1982, distinguishing internal development, announcement, and formal release stages.",
+    "features": [
+      "Integration of multiple system lines",
+      "Commercial release",
+      "Predecessor to System V"
+    ],
+    "websiteLabel": "Project / official historical resources",
+    "sources": [
+      {
+        "title": "UNIX System III · Historical and technical resources",
+        "url": "https://en.wikipedia.org/wiki/UNIX_System_III"
+      }
+    ],
+    "parents": [
+      {
+        "id": "pwb",
+        "type": "lineage",
+        "note": "Incorporated the PWB/UNIX 2.0 and UNIX/TS product lines"
+      },
+      {
+        "id": "unixv7",
+        "type": "lineage",
+        "note": "Integrated V7 code and tools"
+      },
+      {
+        "id": "unix32v",
+        "type": "lineage",
+        "note": "Incorporated VAX support from 32V"
+      }
+    ]
+  },
+  "svr4": {
+    "kind": "Commercial UNIX release",
+    "origin": "United States",
+    "developer": "AT&T and Sun Microsystems",
+    "license": "Historically proprietary",
+    "summary": "Bringing competing UNIX technologies together",
+    "description": "Released in 1989, SVR4 integrated System V with selected developments from BSD, SunOS, and Xenix. Its combination of network file systems, interfaces, and tools became a foundation for Solaris 2, UnixWare, and other systems. This was a convergence of multiple technical sources, not simply a single upgrade path without side branches.",
+    "features": [
+      "Technology convergence",
+      "ELF",
+      "NFS and networking interfaces"
+    ],
+    "websiteLabel": "Project / official historical resources",
+    "sources": [
+      {
+        "title": "System V Release 4 · Historical and technical resources",
+        "url": "https://en.wikipedia.org/wiki/UNIX_System_V"
+      }
+    ],
+    "parents": [
+      {
+        "id": "systemv",
+        "type": "lineage",
+        "note": "Evolved through System V Releases 2 and 3"
+      },
+      {
+        "id": "bsd43",
+        "type": "lineage",
+        "note": "Incorporated BSD system capabilities"
+      },
+      {
+        "id": "sunos",
+        "type": "lineage",
+        "note": "Integrated some SunOS 4 technologies"
+      },
+      {
+        "id": "xenix",
+        "type": "lineage",
+        "note": "Incorporated Xenix compatibility and features"
+      }
+    ]
+  },
+  "bsd2": {
+    "kind": "BSD add-on software release",
+    "origin": "United States",
+    "developer": "UC Berkeley",
+    "license": "BSD licenses and historical AT&T-licensed code",
+    "summary": "An early vehicle for spreading vi and the C shell",
+    "description": "Released in 1979, 2BSD was initially still a collection of software added to UNIX. It updated Berkeley's tools and included the vi editor and C shell. Its PDP-11 line continued to evolve independently, while tools were also ported to the VAX and incorporated into the new, complete 3BSD system.",
+    "features": [
+      "vi",
+      "C shell",
+      "PDP-11 tools"
+    ],
+    "websiteLabel": "Project / official historical resources",
+    "sources": [
+      {
+        "title": "2BSD · Historical and technical resources",
+        "url": "https://freebsdfoundation.org/wp-content/uploads/2023/06/FreeBSD_timeline.pdf"
+      }
+    ],
+    "parents": [
+      {
+        "id": "bsd",
+        "type": "lineage",
+        "note": "Continued the 1BSD add-on software collection"
+      }
+    ]
+  },
+  "bsd3": {
+    "kind": "BSD operating system release",
+    "origin": "United States",
+    "developer": "UC Berkeley CSRG",
+    "license": "BSD licenses and historical AT&T-licensed code",
+    "summary": "Virtual-memory BSD on the VAX",
+    "description": "Released in late 1979, 3BSD combined UNIX/32V, ported 2BSD tools, and Berkeley's virtual-memory implementation. It marked BSD's transition from add-on software to a complete VAX system. The research capabilities developed through this work also helped make subsequent DARPA support and networking technology development possible.",
+    "features": [
+      "VAX",
+      "Virtual memory",
+      "Complete operating system"
+    ],
+    "websiteLabel": "Project / official historical resources",
+    "sources": [
+      {
+        "title": "3BSD · Historical and technical resources",
+        "url": "https://en.wikipedia.org/wiki/Berkeley_Software_Distribution"
+      }
+    ],
+    "parents": [
+      {
+        "id": "unix32v",
+        "type": "lineage",
+        "note": "Rewrote and extended memory management in the 32V kernel"
+      },
+      {
+        "id": "bsd2",
+        "type": "lineage",
+        "note": "Ported the 2BSD user utilities"
+      }
+    ]
+  },
+  "bsd4": {
+    "kind": "BSD operating system release",
+    "origin": "United States",
+    "developer": "UC Berkeley CSRG",
+    "license": "BSD licenses and historical AT&T-licensed code",
+    "summary": "Berkeley's system enters sustained development",
+    "description": "4BSD succeeded 3BSD in 1980, refining the VAX system, job control, and everyday utilities. The following 4.1BSD emphasized performance and stability, while experimental 4.1 branches gradually introduced a new network stack and file system. This period established the technical foundation for the widespread adoption of 4.2BSD.",
+    "features": [
+      "VAX system",
+      "Job control",
+      "Evolution through 4.1BSD"
+    ],
+    "websiteLabel": "Project / official historical resources",
+    "sources": [
+      {
+        "title": "4BSD · Historical and technical resources",
+        "url": "https://en.wikipedia.org/wiki/History_of_the_Berkeley_Software_Distribution"
+      }
+    ],
+    "parents": [
+      {
+        "id": "bsd3",
+        "type": "lineage",
+        "note": "Continued development from 3BSD"
+      }
+    ]
+  },
+  "bsd42": {
+    "kind": "BSD operating system release",
+    "origin": "United States",
+    "developer": "UC Berkeley CSRG",
+    "license": "BSD licenses and historical AT&T-licensed code",
+    "summary": "Networking becomes an everyday system capability",
+    "description": "Released in August 1983, 4.2BSD brought TCP/IP, the sockets interface, and the Fast File System to a broad range of research and commercial users. It profoundly influenced programming interfaces for networked UNIX and supplied important technology to workstation systems from Sun, DEC, and others. It did not invent the TCP/IP protocols themselves.",
+    "features": [
+      "BSD sockets",
+      "TCP/IP",
+      "Fast File System"
+    ],
+    "websiteLabel": "Project / official historical resources",
+    "sources": [
+      {
+        "title": "4.2BSD · Historical and technical resources",
+        "url": "https://freebsdfoundation.org/wp-content/uploads/2023/06/FreeBSD_timeline_16x20.pdf"
+      }
+    ],
+    "parents": [
+      {
+        "id": "bsd4",
+        "type": "lineage",
+        "note": "Evolved through 4.1BSD and its experimental releases"
+      }
+    ]
+  },
+  "bsd43": {
+    "kind": "BSD operating system release",
+    "origin": "United States",
+    "developer": "UC Berkeley CSRG",
+    "license": "BSD licenses and historical AT&T-licensed code",
+    "summary": "A mature BSD with better networking and performance",
+    "description": "Released in 1986, 4.3BSD improved on 4.2BSD's performance, networking implementation, and system reliability. Later versions such as Tahoe and Reno continued developing hardware abstraction, virtual memory, and networking. Net/1 and Net/2, which removed restricted code, also emerged within this long-running release series.",
+    "features": [
+      "Network improvements",
+      "Tahoe and Reno",
+      "Portability"
+    ],
+    "websiteLabel": "Project / official historical resources",
+    "sources": [
+      {
+        "title": "4.3BSD · Historical and technical resources",
+        "url": "https://www.unix.org/unix_history.html"
+      }
+    ],
+    "parents": [
+      {
+        "id": "bsd42",
+        "type": "lineage",
+        "note": "A successor to 4.2BSD"
+      }
+    ]
+  },
+  "bsdnet2": {
+    "kind": "Open-source software distribution",
+    "origin": "United States",
+    "developer": "UC Berkeley CSRG",
+    "license": "BSD licenses; historically involved in code licensing disputes",
+    "summary": "Toward a freely redistributable BSD foundation",
+    "description": "Networking Release 2 appeared in 1991. Beyond networking code, it included many reimplemented tools, libraries, and parts of the kernel. It still lacked some files needed for a complete running system, but provided a crucial foundation for projects such as 386BSD. Subsequent litigation and settlement led to further cleanup in 4.4BSD-Lite.",
+    "features": [
+      "Source code cleanup",
+      "Tools and kernel code",
+      "Foundation for 386BSD"
+    ],
+    "websiteLabel": "Project / official historical resources",
+    "sources": [
+      {
+        "title": "BSD Net/2 · Historical and technical resources",
+        "url": "https://www2.dmst.aueb.gr/dds/pubs/jrnl/2016-EMPSE-unix-history/html/unix-history.pdf"
+      }
+    ],
+    "parents": [
+      {
+        "id": "bsd43",
+        "type": "lineage",
+        "note": "Produced by cleaning up code from releases including 4.3BSD-Reno"
+      }
+    ]
+  },
+  "bsd44": {
+    "kind": "BSD operating system release",
+    "origin": "United States",
+    "developer": "UC Berkeley CSRG",
+    "license": "BSD licenses and historical AT&T-licensed code",
+    "summary": "The final generation of complete BSD in the CSRG era",
+    "description": "Released in 1993, 4.4BSD gathered years of improvements in architecture support, file systems, networking, and virtual memory. The original complete release still required the appropriate UNIX source license. After the legal settlement, further removal of restricted material produced 4.4BSD-Lite, with a similar name but different redistribution boundaries.",
+    "features": [
+      "Multiple architectures",
+      "New virtual-memory system",
+      "Final CSRG period"
+    ],
+    "websiteLabel": "Project / official historical resources",
+    "sources": [
+      {
+        "title": "4.4BSD · Historical and technical resources",
+        "url": "https://www.tuhs.org/cgi-bin/utree.pl?file=4.4BSD"
+      }
+    ],
+    "parents": [
+      {
+        "id": "bsd43",
+        "type": "lineage",
+        "note": "Continued work from 4.3BSD-Tahoe, Reno, and related releases"
+      }
+    ]
+  },
+  "bsd44lite": {
+    "kind": "BSD source distribution",
+    "origin": "United States",
+    "developer": "UC Berkeley CSRG",
+    "license": "BSD licenses",
+    "summary": "An open foundation reorganized after the settlement",
+    "description": "4.4BSD-Lite was released after the 1994 legal settlement, removing restricted files so that obtaining it no longer required an AT&T UNIX source license. It was a collection of source code, not a complete system ready to install and run. FreeBSD, NetBSD, and others subsequently incorporated its code, followed by Lite Release 2 in 1995.",
+    "features": [
+      "Defined open-source boundaries",
+      "Foundation for later BSD systems",
+      "Lite Release 2"
+    ],
+    "websiteLabel": "Project / official historical resources",
+    "sources": [
+      {
+        "title": "4.4BSD-Lite · Historical and technical resources",
+        "url": "https://www.krsaborio.net/bsd/research/1994/0420.htm"
+      }
+    ],
+    "parents": [
+      {
+        "id": "bsd44",
+        "type": "lineage",
+        "note": "Cleaned up 4.4BSD source code according to the settlement"
+      }
+    ]
+  },
+  "sunos": {
+    "kind": "Workstation UNIX series",
+    "origin": "United States",
+    "developer": "Sun Microsystems",
+    "license": "Historically proprietary",
+    "summary": "A BSD workstation line that later converged into Solaris",
+    "description": "SunOS launched with Sun workstations in 1982. Initially based on 4.1BSD, it later incorporated 4.2BSD and 4.3BSD technologies. Developments such as NFS made it influential in the networked workstation era. This entry covers the BSD-based SunOS 1 through 4; SunOS 5 is the system core of Solaris 2.",
+    "features": [
+      "BSD workstations",
+      "NFS",
+      "Network computing"
+    ],
+    "websiteLabel": "Project / official historical resources",
+    "sources": [
+      {
+        "title": "SunOS 1–4 · Historical and technical resources",
+        "url": "https://en.wikipedia.org/wiki/SunOS"
+      }
+    ],
+    "parents": [
+      {
+        "id": "bsd4",
+        "type": "lineage",
+        "note": "SunOS 1 used 4.1BSD as its code base"
+      }
+    ]
+  },
+  "xenix": {
+    "kind": "Commercial UNIX",
+    "origin": "United States",
+    "developer": "Microsoft; SCO and other vendors",
+    "license": "Historically proprietary",
+    "summary": "Microsoft's early UNIX product line",
+    "description": "Microsoft announced Xenix in 1980, starting from AT&T-licensed V7, with ports and sales handled by several vendors. SCO later became an important developer. Xenix and Windows NT belong to different historical lines: some Xenix compatibility technology later entered the System V family, rather than becoming the Windows kernel.",
+    "features": [
+      "V7 foundation",
+      "Microcomputer UNIX",
+      "SCO ecosystem"
+    ],
+    "websiteLabel": "Project / official historical resources",
+    "sources": [
+      {
+        "title": "Xenix · Historical and technical resources",
+        "url": "https://en.wikipedia.org/wiki/Xenix"
+      }
+    ],
+    "parents": [
+      {
+        "id": "unixv7",
+        "type": "lineage",
+        "note": "Based on a licensed copy of Seventh Edition UNIX"
+      }
+    ]
+  },
+  "unixware": {
+    "kind": "Commercial UNIX",
+    "origin": "United States",
+    "developer": "Univel; Novell, SCO, Xinuos",
+    "license": "Proprietary",
+    "summary": "An SVR4 enterprise path on x86",
+    "description": "Univel introduced UnixWare in 1992, based on SVR4.2 and aimed at x86 enterprise systems with integrated networking. It passed through product ownership changes involving Novell, SCO, and others, with later versions carrying SVR5 technology. Although it has a history of integration with OpenServer, the two did not originally share the same code base.",
+    "features": [
+      "SVR4.2",
+      "x86 enterprise systems",
+      "Later SVR5 technology"
+    ],
+    "websiteLabel": "Vendor product website",
+    "sources": [
+      {
+        "title": "UnixWare · Historical and technical resources",
+        "url": "https://en.wikipedia.org/wiki/UnixWare"
+      }
+    ],
+    "parents": [
+      {
+        "id": "svr4",
+        "type": "lineage",
+        "note": "Based on System V Release 4.2"
+      }
+    ]
+  },
+  "scoopenserver": {
+    "kind": "Commercial UNIX release",
+    "origin": "United States",
+    "developer": "SCO; later provided by Xinuos",
+    "license": "Proprietary",
+    "summary": "Continuing the SCO UNIX application ecosystem",
+    "description": "OpenServer 5 launched in 1995, continuing SCO UNIX's SVR3.2 line for enterprise servers and existing applications. It differs from the SVR4-based UnixWare. Later OpenServer 6 and 10 adopted different foundations, illustrating that a continuing brand name does not necessarily mean an unchanged kernel lineage.",
+    "features": [
+      "SVR3.2",
+      "SCO application compatibility",
+      "Enterprise servers"
+    ],
+    "websiteLabel": "Vendor product website",
+    "sources": [
+      {
+        "title": "SCO OpenServer 5 · Historical and technical resources",
+        "url": "https://en.wikipedia.org/wiki/OpenServer"
+      }
+    ],
+    "parents": [
+      {
+        "id": "systemv",
+        "type": "lineage",
+        "note": "Evolved through SVR3.2 and the SCO UNIX product line"
+      },
+      {
+        "id": "xenix",
+        "type": "influence",
+        "note": "Continued the SCO customer base and some application compatibility traditions"
+      }
+    ]
+  },
+  "mach": {
+    "kind": "Kernel research project",
+    "origin": "United States",
+    "developer": "Carnegie Mellon University",
+    "license": "Mach / BSD-style licenses",
+    "summary": "Making communication, threads, and virtual memory kernel primitives",
+    "description": "The Mach project began in 1985 to study interprocess communication, threads, virtual memory, and multiprocessors. Early versions were closely integrated with the BSD kernel, while Mach 3 moved further toward a microkernel architecture. NeXTSTEP, OSF/1, and GNU Hurd adopted its technology in different ways without becoming the same operating system.",
+    "features": [
+      "IPC",
+      "Virtual memory",
+      "Microkernel research"
+    ],
+    "websiteLabel": "Project / official historical resources",
+    "sources": [
+      {
+        "title": "Mach · Historical and technical resources",
+        "url": "https://www.cs.cmu.edu/afs/cs.cmu.edu/project/mach/public/www/overview.html"
+      }
+    ],
+    "parents": [
+      {
+        "id": "bsd42",
+        "type": "lineage",
+        "note": "Early Mach gradually replaced kernel mechanisms within a BSD system foundation"
+      }
+    ]
+  },
+  "osf1": {
+    "kind": "Commercial UNIX platform",
+    "origin": "United States / Multivendor consortium",
+    "developer": "Open Software Foundation",
+    "license": "Historically proprietary with open components",
+    "summary": "Another combination amid competition between UNIX alliances",
+    "description": "First released in 1990, OSF/1 was the Open Software Foundation's UNIX platform, combining Mach, BSD networking, and components from several vendors. It addressed industry needs for common interfaces and technology integration. DEC later adopted and continued developing the platform into the Digital UNIX and Tru64 line.",
+    "features": [
+      "Mach foundation",
+      "Multivendor technology",
+      "OSF alliance"
+    ],
+    "websiteLabel": "Successor organization website",
+    "sources": [
+      {
+        "title": "OSF/1 · Historical and technical resources",
+        "url": "https://en.wikipedia.org/wiki/Open_Software_Foundation"
+      }
+    ],
+    "parents": [
+      {
+        "id": "mach",
+        "type": "kernel",
+        "note": "Used Mach 2.5 kernel technology"
+      },
+      {
+        "id": "bsd43",
+        "type": "lineage",
+        "note": "Incorporated BSD networking and system components"
+      }
+    ]
+  },
+  "tru64": {
+    "kind": "Commercial UNIX product line",
+    "origin": "United States",
+    "developer": "DEC; Compaq; HP",
+    "license": "Proprietary",
+    "summary": "A 64-bit UNIX developed around Alpha",
+    "description": "DEC introduced its OSF/1 product in 1992 and subsequently developed it for Alpha. It was renamed Digital UNIX in 1995 and Tru64 UNIX in 1999. Known for its 64-bit environment, AdvFS, and clustering technology, it continued DEC's presence in the UNIX market while using a different technical foundation from Ultrix.",
+    "features": [
+      "Alpha",
+      "AdvFS",
+      "TruCluster"
+    ],
+    "websiteLabel": "Successor vendor website",
+    "sources": [
+      {
+        "title": "DEC OSF/1 / Tru64 UNIX · Historical and technical resources",
+        "url": "https://en.wikipedia.org/wiki/Tru64_UNIX"
+      }
+    ],
+    "parents": [
+      {
+        "id": "osf1",
+        "type": "lineage",
+        "note": "DEC adopted and continued developing OSF/1"
+      },
+      {
+        "id": "ultrix",
+        "type": "influence",
+        "note": "Continued DEC's UNIX product role and addressed migration needs"
+      }
+    ]
+  },
+  "ultrix": {
+    "kind": "Commercial UNIX",
+    "origin": "United States",
+    "developer": "Digital Equipment Corporation",
+    "license": "Historically proprietary",
+    "summary": "DEC's BSD-based UNIX",
+    "description": "Ultrix-32 launched in 1984, using 4.2BSD as its foundation while incorporating some System V features. It served DEC's VAX workstations and servers and later supported MIPS. Ultrix gave DEC customers a vendor-supported UNIX environment; the later Alpha platform primarily used the separate OSF/1 technology line.",
+    "features": [
+      "4.2BSD foundation",
+      "VAX and MIPS",
+      "DEC workstations"
+    ],
+    "websiteLabel": "Historical technical documentation",
+    "sources": [
+      {
+        "title": "Ultrix · Historical and technical resources",
+        "url": "https://en.wikipedia.org/wiki/Ultrix"
+      }
+    ],
+    "parents": [
+      {
+        "id": "bsd42",
+        "type": "lineage",
+        "note": "Used 4.2BSD as its main code base"
+      },
+      {
+        "id": "systemv",
+        "type": "lineage",
+        "note": "Incorporated some non-kernel tools and features"
+      }
+    ]
+  },
+  "m0n0wall": {
+    "kind": "Firewall distribution",
+    "origin": "Switzerland",
+    "developer": "Manuel Kasper and community",
+    "license": "BSD-style licenses",
+    "summary": "Managing a small-device firewall through the web",
+    "description": "m0n0wall became public in 2003, using FreeBSD to build a firewall suited to embedded hardware with web configuration and compact system images. It simplified network-device administration through a visual interface and later became the starting point for the pfSense fork. The original project ended in 2015, while its technology and community experience continued into successor projects.",
+    "features": [
+      "Web administration",
+      "Compact images",
+      "Embedded firewall"
+    ],
+    "websiteLabel": "Official history website",
+    "sources": [
+      {
+        "title": "m0n0wall · Historical and technical resources",
+        "url": "https://www.netgate.com/blog/23.01-release-now-available"
+      }
+    ],
+    "parents": [
+      {
+        "id": "freebsd",
+        "type": "lineage",
+        "note": "Built a dedicated firewall system on FreeBSD"
+      }
+    ]
+  },
+  "pfsense": {
+    "kind": "Firewall distribution",
+    "origin": "United States / Global community",
+    "developer": "Chris Buechler, Scott Ullrich; Netgate",
+    "license": "Apache-2.0 and component-specific licenses",
+    "summary": "From embedded firewall to networking platform",
+    "description": "pfSense forked from m0n0wall in 2004 and released version 1.0 in 2006 on a FreeBSD foundation. Web administration, routing, VPNs, and add-ons developed into a platform for networking devices. Its open CE edition and commercial Plus product should be understood separately, and its components do not all use the same license.",
+    "features": [
+      "Web configuration",
+      "Routing and VPNs",
+      "Software extensions"
+    ],
+    "websiteLabel": "Official website",
+    "sources": [
+      {
+        "title": "pfSense · Historical and technical resources",
+        "url": "https://www.netgate.com/blog/13-years-of-pfsense"
+      }
+    ],
+    "parents": [
+      {
+        "id": "m0n0wall",
+        "type": "lineage",
+        "note": "Forked from m0n0wall in 2004"
+      }
+    ]
+  },
+  "opnsense": {
+    "kind": "Firewall distribution",
+    "origin": "Netherlands / Global community",
+    "developer": "Deciso and OPNsense community",
+    "license": "BSD-2-Clause and component-specific licenses",
+    "summary": "An open network security platform evolving independently",
+    "description": "The OPNsense development fork began in 2014, with its first official release in January 2015. It continues work from the historical foundations of pfSense and m0n0wall, emphasizing its administration interface, update process, and APIs. The underlying system remains part of the FreeBSD ecosystem, while its features and approach to upstream synchronization continue to evolve independently.",
+    "features": [
+      "Web interface",
+      "API",
+      "Plugin system"
+    ],
+    "websiteLabel": "Official website",
+    "sources": [
+      {
+        "title": "OPNsense · Historical and technical resources",
+        "url": "https://opnsense.org/opnsense/"
+      }
+    ],
+    "parents": [
+      {
+        "id": "pfsense",
+        "type": "lineage",
+        "note": "Fork development began in 2014, followed by the first official release in 2015"
+      }
+    ]
+  },
+  "freenas": {
+    "kind": "Network storage distribution",
+    "origin": "France / Global community",
+    "developer": "Olivier Cochard-Labbé; later developed by iXsystems",
+    "license": "BSD-style and component-specific licenses",
+    "summary": "Turning a PC into network storage",
+    "description": "FreeNAS began in 2005, using a web interface to manage FreeBSD-based network storage. Successive releases developed file sharing, disk management, and ZFS capabilities, with iXsystems later continuing the project. In 2020 it was unified with the TrueNAS product line, and the open community edition adopted the name TrueNAS CORE.",
+    "features": [
+      "Network file sharing",
+      "Web administration",
+      "Later ZFS support"
+    ],
+    "websiteLabel": "Official historical resources",
+    "sources": [
+      {
+        "title": "FreeNAS · Historical and technical resources",
+        "url": "https://www.truenas.com/freenas/"
+      }
+    ],
+    "parents": [
+      {
+        "id": "freebsd",
+        "type": "lineage",
+        "note": "Built a network storage system on FreeBSD"
+      }
+    ]
+  },
+  "truenascore": {
+    "kind": "Network storage distribution",
+    "origin": "United States / Global community",
+    "developer": "iXsystems / TrueNAS",
+    "license": "BSD-style and component-specific licenses",
+    "summary": "The BSD branch after FreeNAS and TrueNAS converged",
+    "description": "TrueNAS CORE launched in 2020 as part of a unified product line, inheriting the FreeBSD and ZFS foundation of FreeNAS. It focuses on file sharing, data management, and storage services. This entry specifically covers CORE and should not be conflated with the later Linux-based SCALE or a unified community product name.",
+    "features": [
+      "FreeBSD",
+      "OpenZFS",
+      "Storage services"
+    ],
+    "websiteLabel": "Official documentation",
+    "sources": [
+      {
+        "title": "TrueNAS CORE · Historical and technical resources",
+        "url": "https://www.truenas.com/freenas/"
+      }
+    ],
+    "parents": [
+      {
+        "id": "freenas",
+        "type": "lineage",
+        "note": "The FreeNAS 11 series continued as TrueNAS 12 CORE"
+      }
+    ]
+  },
+  "trueos": {
+    "kind": "Desktop / system distribution",
+    "origin": "United States / Global community",
+    "developer": "Kris Moore; iXsystems and community",
+    "license": "BSD-style and component-specific licenses",
+    "summary": "Making the FreeBSD desktop easier to enter",
+    "description": "PC-BSD released early versions in 2005, improving the FreeBSD desktop experience through graphical installation and PBI packages. Renamed TrueOS in 2016, the project later shifted toward a system platform before eventually ending development. Its history shows how the BSD community explored different desktop experiences and distribution methods on a shared foundation.",
+    "features": [
+      "Graphical installation",
+      "PBI",
+      "Later TrueOS development"
+    ],
+    "websiteLabel": "Project source archive",
+    "sources": [
+      {
+        "title": "PC-BSD / TrueOS · Historical and technical resources",
+        "url": "https://dot.kde.org/2006/09/05/pc-bsd-interview/"
+      },
+      {
+        "title": "TrueOS · Renaming and subsequent history",
+        "url": "https://en.wikipedia.org/wiki/TrueOS"
+      }
+    ],
+    "parents": [
+      {
+        "id": "freebsd",
+        "type": "lineage",
+        "note": "Based on FreeBSD, later moving between development branches"
+      }
+    ]
+  },
+  "ghostbsd": {
+    "kind": "Desktop distribution",
+    "origin": "Canada / Global community",
+    "developer": "Eric Turgeon and community",
+    "license": "BSD-style and component-specific licenses",
+    "summary": "An accessible desktop entry into FreeBSD",
+    "description": "GhostBSD released its first beta in 2009, offering a ready-to-try graphical desktop on a FreeBSD foundation. Installation, update, and configuration tools lower the barrier to use. It later went through a TrueOS-based phase before returning to following FreeBSD directly. Everyday desktop usability has remained its main goal.",
+    "features": [
+      "Live desktop",
+      "Graphical installation",
+      "FreeBSD ecosystem"
+    ],
+    "websiteLabel": "Official website",
+    "sources": [
+      {
+        "title": "GhostBSD · Historical and technical resources",
+        "url": "https://freebsdfoundation.org/our-work/journal/browser-based-edition/downstreams/ghostbsd-from-usability-to-struggle-and-renewal/"
+      }
+    ],
+    "parents": [
+      {
+        "id": "freebsd",
+        "type": "lineage",
+        "note": "Primarily based on FreeBSD, with a historical phase using TrueOS"
+      }
+    ]
+  }
+}

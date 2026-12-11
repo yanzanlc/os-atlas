@@ -23,10 +23,12 @@
     if (meta) meta.setAttribute('content', current === 'light' ? '#f4f6f3' : '#101315');
     if (button) {
       var next = current === 'dark' ? 'light' : 'dark';
-      var label = next === 'light' ? '浅色' : '深色';
+      var english = root.lang === 'en';
+      var label = next === 'light' ? (english ? 'Light' : '浅色') : (english ? 'Dark' : '深色');
+      var action = english ? 'Switch to ' + label.toLowerCase() + ' theme' : '切换到' + label + '主题';
       button.innerHTML = icons[next] + '<span class="theme-toggle-label">' + label + '</span>';
-      button.setAttribute('aria-label', '切换到' + label + '主题');
-      button.setAttribute('title', '切换到' + label + '主题');
+      button.setAttribute('aria-label', action);
+      button.setAttribute('title', action);
       button.setAttribute('aria-pressed', String(current === 'light'));
     }
     if (persist) {
@@ -54,6 +56,7 @@
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', ready, { once: true });
   else ready();
 
+  document.addEventListener('atlas:languagechange', function () { apply(current, false); });
   window.addEventListener('storage', function (event) {
     if (event.key === storageKey || event.key === null) apply(event.newValue === 'light' ? 'light' : 'dark', false);
   });

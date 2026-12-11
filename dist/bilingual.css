@@ -1,0 +1,59 @@
+/* Bilingual edition: quiet controls and generous, readable content. */
+.language-toggle{height:44px;min-width:48px;padding:0 13px;border:1px solid var(--p-border);border-radius:12px;background:var(--p-raised);color:var(--text);font-family:inherit;font-weight:600;font-size:12px;line-height:1;letter-spacing:.035em;transition:background .2s,border-color .2s,transform .2s}
+.language-toggle:hover{border-color:var(--accent);transform:translateY(-1px)}
+html[lang=en][data-theme] .map-shell{grid-template-columns:238px minmax(0,1fr)}
+html[lang=en] .family-button{gap:10px;padding-left:12px;padding-right:12px}
+html[lang=en] .family-name{white-space:normal;font-size:12px;letter-spacing:-.01em;line-height:1.35}
+html[lang=en] .map-title strong{font-size:13px}
+html[lang=en] .map-title{gap:8px}
+html[lang=en] .atlas-totals{font-size:11px}
+html[lang=en] .map-actions{gap:9px}
+html[lang=en] .map-actions .subtle-button{font-size:12px;padding:9px}
+html[lang=en] .switch-label{font-size:12px}
+html[lang=en] .brand strong span{font-size:8px;letter-spacing:.13em}
+html[lang=en] .main-nav button{padding-left:18px;padding-right:18px}
+html[lang=en] .node-year{font-size:8px}
+html[lang=en] .branch-picker>span{font-size:12px}
+html[lang=en] .branch-shortcuts{gap:5px}
+html[lang=en] .branch-shortcuts button{font-size:12px}
+html[lang=en] .detail-subtitle,html[lang=en] .detail-body{line-height:1.8}
+html[lang=en] .detail-facts dd{font-size:13px;line-height:1.6}
+html[lang=en] .map-hint{font-size:10px}
+html[lang=en] .below-map{gap:20px;font-size:11px}
+html[lang=en] .below-map .muted{display:none}
+.reference-projects{list-style:none;padding:0;margin:20px 0;display:grid;gap:14px;font-size:13px;line-height:1.7}
+.reference-projects a{color:var(--accent)}
+.reference-projects span{display:block;font-size:11px;color:var(--muted)}
+.directory-pagination{display:flex;align-items:center;justify-content:center;gap:22px;padding:36px 12px 12px;font-size:12px;color:var(--muted)}
+.directory-pagination [hidden]{display:none}
+.detail-renames{border-left:2px solid var(--accent);padding:2px 0 2px 17px;margin:24px 0;color:var(--muted);font-size:13px}
+.detail-renames>span{font-size:11px;text-transform:uppercase;letter-spacing:.08em}
+.detail-renames p{margin:9px 0 0;line-height:1.7;color:var(--text)}
+.lifetimes-control{display:flex;align-items:center;gap:6px;white-space:nowrap;font-size:11px;color:var(--muted);cursor:pointer}
+.lifetimes-control input{accent-color:var(--accent)}
+.chron-lifetime{position:absolute;width:var(--lifetime-width);height:3px;border-radius:2px;background:var(--lane-color);opacity:.38;pointer-events:none}
+.chron-lifetime:after{content:'';position:absolute;right:0;top:-3px;height:9px;width:2px;background:var(--lane-color);border-radius:2px}
+.chron-lifetime-label{position:absolute;right:3px;bottom:7px;font:9px/1.2 var(--mono,monospace);color:var(--muted);white-space:nowrap}
+@media(max-width:1200px){html[lang=en] .atlas-totals{display:none}.chron-toolbar{flex-wrap:wrap}.lifetimes-control{margin-left:auto}}
+@media(max-width:900px){html[lang=en] .family-sidebar{width:100%;min-width:0}html[lang=en] .family-name{font-size:12px}html[lang=en] .map-title strong{max-width:165px}.lifetimes-control{margin-left:0}.language-toggle{min-width:42px;height:42px;padding:0 9px}}
+@media(max-width:620px){html[lang=en] .brand strong span{font-size:7px;letter-spacing:.05em}.topbar-actions{gap:5px}.language-toggle{min-width:37px;height:42px;font-size:11px}html[lang=en] .main-nav button{font-size:12px;padding-left:10px;padding-right:10px}html[lang=en] .map-title strong{max-width:104px;font-size:11px}html[lang=en] .map-actions .subtle-button{font-size:10px;max-width:80px}html[lang=en] .map-caption{font-size:10px}html[lang=en] .branch-picker>span{display:none}.lifetimes-control{font-size:10px}.chron-toolbar{gap:10px}.detail-facts{grid-template-columns:1fr 1fr}.below-map p{max-width:60%}}
+@media(prefers-reduced-motion:reduce){.language-toggle{transition:none}}
+
+@media(max-width:900px){html[lang=en] .family-name{white-space:nowrap}}
+/* Maintenance controls are shared across the two language editions. */
+.activity-filter{display:inline-flex;align-items:center;gap:3px;padding:3px;border:1px solid var(--p-border);border-radius:11px;background:var(--p-canvas);margin-left:auto;flex-shrink:0}
+.activity-filter button{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:32px;padding:6px 10px;font-size:11px;white-space:nowrap;border-radius:8px;color:var(--p-muted)}
+.activity-filter button[aria-pressed=true]{background:var(--p-selected);color:var(--text);box-shadow:0 1px 3px #00000008}
+.activity-filter button:hover{color:var(--text);background:var(--p-hover)}
+.status-dot{display:inline-block;flex-shrink:0;width:6px;height:6px;border-radius:50%;vertical-align:middle}
+.status-dot.active,.node-activity.active{background:#319260;fill:#319260}
+.status-dot.inactive,.node-activity.inactive{background:#85928c;fill:#85928c}
+.node-activity{stroke:var(--p-node);stroke-width:1px}
+.system-status{display:inline-flex;align-items:center;gap:5px;padding:2px 6px;border-radius:5px;background:var(--p-subtle);font-size:10px;white-space:nowrap}
+.system-preview-meta{flex-wrap:wrap}
+.card-head>span .status-dot{margin-left:6px}
+.family-sidebar .sidebar-bottom{padding-top:32px}
+html[data-theme] .node[data-system]{cursor:pointer}
+@media(max-width:1250px){.activity-filter{margin-left:0}.branch-toolbar{gap:10px 16px}.branch-shortcuts{flex:1;min-width:330px}}
+@media(max-width:900px){.activity-filter{margin-left:auto}.branch-shortcuts{min-width:0;flex:none;width:100%}.activity-filter button{font-size:11px;min-height:31px}.branch-toolbar{gap:9px}}
+@media(max-width:620px){.activity-filter{width:100%;margin:0}.activity-filter button{flex:1}.branch-picker select{max-width:78%}.branch-shortcuts{order:3}.branch-toolbar{gap:8px}.system-preview-meta{gap:6px}}

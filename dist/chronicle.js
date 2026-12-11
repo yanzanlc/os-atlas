@@ -1,14 +1,20 @@
-const START = 1956, END = 2026, LABEL = 170;
+import {t,localizeUI} from './i18n.js';
+
+const DEFAULT_START = 1956, END = 2026, LABEL = 170;
+const hasRecordedEnd = item => Number.isFinite(item.endYear) && item.endYear >= item.year;
 
 // Share one year scale across every lane; allocate rows by card bounds.
-export function packTimeline(items, {scale = 76, width = 144, gap = 12, start = START} = {}) {
+export function packTimeline(items, {scale = 76, width = 144, gap = 12, start = DEFAULT_START, lifetimes = false} = {}) {
   const ends = [];
-  const cards = [...items].sort((a,b) => a.year-b.year || (a.name || a.title).localeCompare(b.name || b.title)).map(item => {
+  // IDs keep equal-year rows stable when translated names change.
+  const cards = [...items].sort((a,b) => a.year-b.year || String(a.id || a.name || a.title).localeCompare(String(b.id || b.name || b.title))).map(item => {
     const x = (item.year-start)*scale+16;
+    const lifetimeWidth = lifetimes && hasRecordedEnd(item) ? Math.max(1,(item.endYear-item.year)*scale) : 0;
+    const occupiedWidth = Math.max(width,lifetimeWidth ? lifetimeWidth+4 : 0);
     let row = ends.findIndex(end => end+gap <= x);
     if(row < 0) row = ends.length;
-    ends[row] = x+width;
-    return {...item,x,row,width};
+    ends[row] = x+occupiedWidth;
+    return {...item,x,row,width,lifetimeWidth,occupiedWidth};
   });
   return {cards,rows:ends.length};
 }
@@ -19,24 +25,55 @@ export function createChronicle({root,systems,events,families,logoHTML,esc,match
   const board = $('#timeline');
   const overview = $('#chron-overview');
   const rangeOutput = $('#chron-range');
+  const lifetimeControl = $('#chron-lifetimes');
   const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
   let scale = 76, query = '', family = 'all', category = 'all', resultYears = [];
+  let lifetimes = !!lifetimeControl?.checked;
+  let START = DEFAULT_START, years = [], rangeWindow = null;
   let active = true, focused = typeof document.hasFocus!=='function'||document.hasFocus(), drag = null, inertia = null, motionFrame = 0, rangeFrame = 0;
   let searchTimer = 0, searchPending = false, suppressClick = false, clickTimer = 0;
+  let overviewDrag = null, overviewFrame = 0, overviewSuppressClick = false, overviewClickTimer = 0;
   let metricsDirty = true, lastRange = '', lastRangeLeft = '', lastRangeWidth = '';
+  let lastRangeValue = '', lastRangeMax = '';
+  let savedPosition = null, deferredRefresh = null;
   let cardNodes = [];
   const animations = new Set();
   const metrics = {width:0,height:0,label:LABEL,maxX:0,maxY:0};
-  const years = Array.from({length:END-START+1},(_,i)=>START+i);
-  const counts = Object.fromEntries(years.map(year=>[year,{systems:systems.filter(s=>s.year===year).length,events:events.filter(e=>e.year===year).length}]));
-  const maxCount = Math.max(...Object.values(counts).map(n=>n.systems+n.events));
   const motion = () => reducedMotion.matches ? 'auto' : 'smooth';
   const clamp = (value,min,max) => Math.max(min,Math.min(max,value));
   const canAnimate = () => active && focused && !document.hidden && !reducedMotion.matches;
-  $('#chron-family').innerHTML=Object.entries(families).map(([id,f])=>`<option value="${id}">${esc(f.name)}</option>`).join('');
-  $('#chron-category').innerHTML=['all',...new Set(events.map(e=>e.category))].map(c=>`<option value="${esc(c)}">${c==='all'?'全部事件':esc(c)}</option>`).join('');
-  overview.innerHTML=years.map(year=>{const n=counts[year];return `<button class="chron-decade ${year%10===0?'major':''}" data-chron-year="${year}" aria-label="跳到 ${year} 年：${n.systems} 个系统，${n.events} 个事件" title="${year} · ${n.systems} 系统 / ${n.events} 事件"><span class="chron-density" style="height:${Math.max(2,(n.systems+n.events)/maxCount*24)}px"><i style="height:${n.events?Math.max(3,n.events/(n.events+n.systems)*100):0}%"></i></span>${year%10===0||year===START||year===END?`<small>${year}</small>`:''}</button>`}).join('')+'<span class="chron-range-window" aria-hidden="true"></span>';
-  const rangeWindow = overview.querySelector('.chron-range-window');
+  const eventCategory = event => event.categoryKey ?? event.category;
+  function rebuildCatalogUI(){
+    let earliest=Infinity;
+    for(const system of systems)if(Number.isFinite(system.year))earliest=Math.min(earliest,system.year);
+    START=Number.isFinite(earliest)?Math.min(END,Math.floor(earliest)):DEFAULT_START;
+    years=Array.from({length:END-START+1},(_,i)=>START+i);
+    const counts=new Map(years.map(year=>[year,{systems:0,events:0}]));
+    for(const system of systems){const count=counts.get(system.year);if(count)count.systems++;}
+    const categories=new Map();
+    for(const event of events){
+      const count=counts.get(event.year);if(count)count.events++;
+      const key=eventCategory(event);if(!categories.has(key))categories.set(key,event.category);
+    }
+    const maxCount=Math.max(1,...Array.from(counts.values(),count=>count.systems+count.events));
+    if(!families[family])family='all';
+    if(category!=='all'&&!categories.has(category))category='all';
+    $('#chron-family').innerHTML=Object.entries(families).map(([id,f])=>`<option value="${esc(id)}">${esc(t(f.name))}</option>`).join('');
+    $('#chron-family').value=family;
+    $('#chron-category').innerHTML=`<option value="all">${esc(t('全部事件'))}</option>`+Array.from(categories,([key,label])=>`<option value="${esc(key)}">${esc(t(label))}</option>`).join('');
+    $('#chron-category').value=category;
+    overview.innerHTML=years.map(year=>{
+      const n=counts.get(year);
+      const label=t(`跳到 ${year} 年：${n.systems} 个系统，${n.events} 个事件`);
+      const title=t(`${year} · ${n.systems} 系统 / ${n.events} 事件`);
+      return `<button class="chron-decade ${year%10===0?'major':''}" data-chron-year="${year}" aria-label="${esc(label)}" title="${esc(title)}"><span class="chron-density" style="height:${Math.max(2,(n.systems+n.events)/maxCount*24)}px"><i style="height:${n.events?Math.max(3,n.events/(n.events+n.systems)*100):0}%"></i></span>${year%10===0||year===START||year===END?`<small>${year}</small>`:''}</button>`;
+    }).join('')+`<span class="chron-range-window" role="slider" tabindex="0" aria-orientation="horizontal" aria-label="${esc(t('可见年代范围'))}" aria-valuemin="${START}" aria-valuemax="${END}" aria-valuenow="${START}" title="${esc(t('拖动浏览；方向键移动一年，Shift + 方向键移动十年，Home / End 跳到首尾'))}"></span>`;
+    rangeWindow=overview.querySelector('.chron-range-window');
+    const heading=$('.chron-heading p');
+    if(heading)heading.textContent=t(`${START}—${END} · 同一条时间轴，读懂系统演进与历史变革。`);
+    lastRange=lastRangeLeft=lastRangeWidth=lastRangeValue=lastRangeMax='';
+    metricsDirty=true;
+  }
 
   // Geometry changes on render/resize, not on every scroll event.
   function measure(){
@@ -55,7 +92,10 @@ export function createChronicle({root,systems,events,families,logoHTML,esc,match
     const first=clamp(START+left/scale,START,END);
     const last=clamp(START+(left+available)/scale,START,END);
     const text=`${Math.floor(first)}—${Math.ceil(last)}`;
-    if(text!==lastRange){rangeOutput.textContent=text;lastRange=text;}
+    if(text!==lastRange){rangeOutput.textContent=text;rangeWindow.setAttribute('aria-valuetext',`${t('可见年代范围')} ${text}`);lastRange=text;}
+    const rangeValue=first.toFixed(2),rangeMax=clamp(START+metrics.maxX/scale,START,END).toFixed(2);
+    if(rangeValue!==lastRangeValue){rangeWindow.setAttribute('aria-valuenow',rangeValue);lastRangeValue=rangeValue;}
+    if(rangeMax!==lastRangeMax){rangeWindow.setAttribute('aria-valuemax',rangeMax);lastRangeMax=rangeMax;}
     const rangeLeft=((first-START)/years.length*100).toFixed(3)+'%';
     const rangeWidth=((Math.min(END+1,last+1)-first)/years.length*100).toFixed(3)+'%';
     if(rangeLeft!==lastRangeLeft){rangeWindow.style.setProperty('--range-left',rangeLeft);lastRangeLeft=rangeLeft;}
@@ -63,9 +103,18 @@ export function createChronicle({root,systems,events,families,logoHTML,esc,match
   }
   function scheduleRange(){if(active&&!document.hidden&&!rangeFrame)rangeFrame=requestAnimationFrame(updateRange);}
   function clearClickSuppression(){clearTimeout(clickTimer);clickTimer=0;suppressClick=false;}
+  function clearOverviewClickSuppression(){clearTimeout(overviewClickTimer);overviewClickTimer=0;overviewSuppressClick=false;}
+  function stopOverviewDrag(){
+    if(overviewFrame)cancelAnimationFrame(overviewFrame);
+    overviewFrame=0;
+    const finished=overviewDrag;overviewDrag=null;
+    overview.classList.remove('dragging');
+    if(finished)try{if(finished.captureTarget.hasPointerCapture(finished.pointerId))finished.captureTarget.releasePointerCapture(finished.pointerId);}catch{}
+  }
   function cancelAnimations(){for(const animation of animations)animation.cancel();animations.clear();}
   function releasePointer(pointerId){try{if(viewport.hasPointerCapture(pointerId))viewport.releasePointerCapture(pointerId);}catch{}}
   function stopMotion(cancelNative=false){
+    stopOverviewDrag();clearOverviewClickSuppression();
     if(motionFrame)cancelAnimationFrame(motionFrame);
     motionFrame=0;inertia=null;
     const pointerId=drag?.pointerId;
@@ -128,7 +177,7 @@ export function createChronicle({root,systems,events,families,logoHTML,esc,match
     viewport.scrollTo({left:Math.max(0,(year-START)*scale),behavior});
     scheduleRange();
   }
-  function render({centerYear,resetTop=false,jumpToResults=false,jumpYear,animate=true}={}){
+  function render({centerYear,resetTop=false,restoreTop,jumpToResults=false,jumpYear,animate=true}={}){
     stopMotion(true);
     if(metricsDirty)measure();
     const previousLeft=viewport.scrollLeft,previousTop=viewport.scrollTop;
@@ -136,33 +185,51 @@ export function createChronicle({root,systems,events,families,logoHTML,esc,match
     const focusedKey=board.contains(document.activeElement)&&document.activeElement.matches('.chron-card')?cardKey(document.activeElement):null;
     cancelAnimations();
     const q=query.trim().toLowerCase();
-    const list=systems.filter(s=>(family==='all'||matchesFamily(s,family))&&(!q||[s.name,s.summary,s.kind,s.year].join(' ').toLowerCase().includes(q)));
-    const history=events.filter(e=>(category==='all'||e.category===category)&&(!q||[e.title,e.summary,e.category,e.year].join(' ').toLowerCase().includes(q)));
+    const list=systems.filter(s=>(family==='all'||matchesFamily(s,family))&&(!q||String(s._search||[s.name,s.summary,s.description,s.kind,s.origin,s.developer,s.license,...(s.features||[]),s.year].join(' ')).toLowerCase().includes(q)));
+    const history=events.filter(e=>(category==='all'||eventCategory(e)===category)&&(!q||String(e._search||[e.title,e.summary,e.description,e.category,eventCategory(e),e.year].join(' ')).toLowerCase().includes(q)));
     resultYears=[...list,...history].map(item=>item.year);
     const lanes=[];
-    if(history.length)lanes.push({id:'events',name:'历史事件',color:'var(--accent)',items:history,event:true});
+    if(history.length)lanes.push({id:'events',name:t('历史事件'),color:'var(--accent)',items:history,event:true});
     if(family!=='all') {if(list.length)lanes.push({id:family,...families[family],items:list});}
-    else for(const [id,f] of Object.entries(families)){if(id==='all')continue;const items=list.filter(s=>s.family===id);if(items.length)lanes.push({id,...f,items});}
-    const plotWidth=(END-START)*scale+220;
+    else {
+      const grouped=new Map();
+      for(const system of list){if(!grouped.has(system.family))grouped.set(system.family,[]);grouped.get(system.family).push(system);}
+      for(const [id,f] of Object.entries(families)){if(id==='all')continue;const items=grouped.get(id);if(items?.length)lanes.push({id,...f,items});}
+    }
+    let plotWidth=(END-START)*scale+220;
+    for(const lane of lanes){
+      lane.width=lane.event?196:144;
+      const laneLifetimes=!lane.event&&lifetimes&&lane.items.some(hasRecordedEnd);
+      lane.step=lane.event?64:laneLifetimes?72:48;
+      lane.packed=packTimeline(lane.items,{scale,width:lane.width,start:START,lifetimes:laneLifetimes});
+      lane.height=Math.max(lane.event?108:92,lane.packed.rows*lane.step+(lane.event?16:24));
+      for(const item of lane.packed.cards)plotWidth=Math.max(plotWidth,item.x+item.occupiedWidth+32);
+    }
     board.style.setProperty('--chron-plot-width',plotWidth+'px');
     board.style.setProperty('--chron-year-step',scale+'px');
-    board.innerHTML=`<div class="chron-axis"><div class="chron-corner">年份 / 家族</div><div class="chron-ruler" style="width:${plotWidth}px">${years.map(y=>`<span class="chron-tick ${y%10===0?'major':''}" style="left:${(y-START)*scale+16}px">${scale>=64||y%2===0?y:''}</span>`).join('')}</div></div>`+
+    board.innerHTML=`<div class="chron-axis"><div class="chron-corner">${esc(t('年份 / 家族'))}</div><div class="chron-ruler" style="width:${plotWidth}px">${years.map(y=>`<span class="chron-tick ${y%10===0?'major':''}" style="left:${(y-START)*scale+16}px">${scale>=64||y%2===0||y===START?y:''}</span>`).join('')}</div></div>`+
     lanes.map(lane=>{
-      const width=lane.event?196:144,step=lane.event?64:48;
-      const packed=packTimeline(lane.items,{scale,width});
-      const height=Math.max(lane.event?108:92,packed.rows*step+(lane.event?16:24));
-      return `<div class="chron-lane ${lane.event?'chron-event-lane':''}" style="height:${height}px;--lane-color:${lane.color}" data-chron-lane="${lane.id}"><div class="chron-lane-label"><strong>${esc(lane.name)}</strong><span>${lane.items.length} ${lane.event?'个事件':'个系统 / 版本'}</span></div><div class="chron-plot" style="width:${plotWidth}px">${packed.cards.map(item=>lane.event?
-        `<button class="chron-card chron-event" data-event="${esc(item.id)}" style="left:${item.x}px;top:${item.row*step+12}px;width:${width}px" title="${esc(item.title)}" aria-label="${item.year} 年，${esc(item.title)}，查看事件"><span class="chron-event-meta"><b>${item.year}</b>${esc(item.category)}</span><strong>${esc(item.title)}</strong></button>`:
-        `<button class="chron-card chron-system" data-system="${esc(item.id)}" style="left:${item.x}px;top:${item.row*step+12}px;width:${width}px;--card-color:${lane.color}" title="${esc(item.name)} · ${item.year} · ${esc(item.summary)}" aria-label="${item.year} 年，${esc(item.name)}，查看系统详情">${logoHTML(item,'chron-logo')}<span class="chron-card-copy"><strong>${esc(item.name)}</strong><small>${item.year} · ${esc(item.kind)}</small></span></button>`).join('')}</div></div>`;
-    }).join('')+(!lanes.length?'<div class="chron-empty">没有匹配的系统或事件。试试其他关键词或重置筛选。</div>':'');
-    $('#chron-count').innerHTML=`<b>${list.length}</b> 个系统 / 版本 <i>·</i> <b>${history.length}</b> 个事件`;
-    $('#chron-scale').textContent=scale<76?'紧凑':scale===76?'标准':'展开';
+      const {width,step,packed,height}=lane;
+      const cards=packed.cards.map(item=>{
+        const top=item.row*step+12;
+        if(lane.event)return `<button class="chron-card chron-event" data-event="${esc(item.id)}" style="left:${item.x}px;top:${top}px;width:${width}px" title="${esc(item.title)}" aria-label="${esc(t(`${item.year} 年，${item.title}，查看事件`))}"><span class="chron-event-meta"><b>${item.year}</b>${esc(t(item.category))}</span><strong>${esc(item.title)}</strong></button>`;
+        const period=item.lifetimeWidth?`${item.year}–${item.endYear}`:String(item.year);
+        const lifetimeText=item.lifetimeWidth?`${t('存续时间')}: ${period}`:'';
+        const label=t(`${item.year} 年，${item.name}，查看系统详情`)+(lifetimeText?` · ${lifetimeText}`:'');
+        const line=item.lifetimeWidth?`<span class="chron-lifetime" aria-hidden="true" style="left:${item.x}px;top:${item.row*step+60}px;--lifetime-width:${item.lifetimeWidth}px;width:${item.lifetimeWidth}px"></span>`:'';
+        return `${line}<button class="chron-card chron-system" data-system="${esc(item.id)}" style="left:${item.x}px;top:${top}px;width:${width}px;--card-color:${lane.color}" title="${esc(item.name)} · ${period} · ${esc(item.summary)}${lifetimeText?' · '+esc(lifetimeText):''}" aria-label="${esc(label)}">${logoHTML(item,'chron-logo')}<span class="chron-card-copy"><strong>${esc(item.name)}</strong><small>${period} · ${esc(item.kind)}</small></span></button>`;
+      }).join('');
+      return `<div class="chron-lane ${lane.event?'chron-event-lane':''}" style="height:${height}px;--lane-color:${lane.color}" data-chron-lane="${lane.id}"><div class="chron-lane-label"><strong>${esc(t(lane.name))}</strong><span>${esc(t(`${lane.items.length} ${lane.event?'个事件':'个系统 / 版本'}`))}</span></div><div class="chron-plot" style="width:${plotWidth}px">${cards}</div></div>`;
+    }).join('')+(!lanes.length?`<div class="chron-empty">${esc(t('没有匹配的系统或事件。试试其他关键词或重置筛选。'))}</div>`:'');
+    $('#chron-count').innerHTML=`<b>${list.length}</b> ${esc(t('个系统 / 版本'))} <i>·</i> <b>${history.length}</b> ${esc(t('个事件'))}`;
+    $('#chron-scale').textContent=t(scale<76?'紧凑':scale===76?'标准':'详细');
     $('#chron-out').disabled=scale<=40;$('#chron-in').disabled=scale>=120;
+    localizeUI(root);
     cardNodes=Array.from(board.querySelectorAll('.chron-card'));
     measure();
     if(jumpToResults&&resultYears.length)jumpYear=Math.max(START,Math.min(...resultYears)-1);
     const left=jumpYear!=null?(jumpYear-START)*scale:centerYear==null?previousLeft:(centerYear-START)*scale-(metrics.width-metrics.label)/2;
-    writeScroll(left,resetTop?0:previousTop);
+    writeScroll(left,resetTop?0:restoreTop??previousTop);
     if(focusedKey)(cardNodes.find(node=>cardKey(node)===focusedKey)||viewport).focus({preventScroll:true});
     animateCards(before);
   }
@@ -180,9 +247,73 @@ export function createChronicle({root,systems,events,families,logoHTML,esc,match
   });
   $('#chron-family').addEventListener('change',e=>{family=e.target.value;cancelSearch();searchPending=false;render({resetTop:true,jumpToResults:!!query.trim()});});
   $('#chron-category').addEventListener('change',e=>{category=e.target.value;cancelSearch();searchPending=false;render({resetTop:true,jumpToResults:!!query.trim()});});
+  lifetimeControl?.addEventListener('change',e=>{lifetimes=e.target.checked;render();});
   $('#chron-out').onclick=()=>zoom(-18);$('#chron-in').onclick=()=>zoom(18);
-  $('#chron-reset').onclick=()=>{cancelSearch();searchPending=false;scale=76;query='';family=category='all';$('#chron-query').value='';$('#chron-family').value=$('#chron-category').value='all';render({resetTop:true,jumpYear:metrics.width<600?1983:1978});};
-  overview.addEventListener('click',e=>{const b=e.target.closest('[data-chron-year]');if(b)jump(+b.dataset.chronYear);});
+  $('#chron-reset').onclick=()=>{cancelSearch();searchPending=false;scale=76;query='';family=category='all';lifetimes=false;if(lifetimeControl)lifetimeControl.checked=false;$('#chron-query').value='';$('#chron-family').value=$('#chron-category').value='all';render({resetTop:true,jumpYear:metrics.width<600?1983:1978});};
+  function writeOverviewScroll(){
+    overviewFrame=0;
+    if(overviewDrag)writeScroll(overviewDrag.left,overviewDrag.top);
+  }
+  function scheduleOverviewScroll(){if(!overviewFrame)overviewFrame=requestAnimationFrame(writeOverviewScroll);}
+  overview.addEventListener('pointerdown',e=>{
+    if(!active||e.button!==0||e.isPrimary===false||overviewDrag)return;
+    stopMotion(true);cancelAnimations();if(metricsDirty)measure();
+    const rect=overview.getBoundingClientRect(),width=rect.width||rect.right-rect.left;
+    if(width<=0||metrics.maxX<=0)return;
+    const available=Math.max(100,metrics.width-metrics.label);
+    const offset=clamp(e.clientX-rect.left,0,width);
+    const windowStart=parseFloat(lastRangeLeft||'0')/100*width;
+    const windowEnd=windowStart+parseFloat(lastRangeWidth||'0')/100*width;
+    const inside=offset>=windowStart&&offset<=windowEnd;
+    const button=e.target.closest('[data-chron-year]');
+    // Capture the year button itself so a stationary press keeps its native click.
+    const captureTarget=button||overview;
+    const centered=clamp(offset/width*years.length*scale-available/2,0,metrics.maxX);
+    overviewDrag={pointerId:e.pointerId,x:e.clientX,width,startLeft:viewport.scrollLeft,left:viewport.scrollLeft,top:viewport.scrollTop,centered,inside,button,captureTarget,moved:false};
+    try{captureTarget.setPointerCapture(e.pointerId);}catch{}
+    if(!button&&!inside){overviewDrag.startLeft=overviewDrag.left=centered;writeOverviewScroll();}
+    if(!button){rangeWindow.focus({preventScroll:true});e.preventDefault();}
+  });
+  overview.addEventListener('pointermove',e=>{
+    if(!overviewDrag||overviewDrag.pointerId!==e.pointerId)return;
+    const dx=e.clientX-overviewDrag.x;
+    if(!overviewDrag.moved&&Math.abs(dx)<=4)return;
+    if(!overviewDrag.moved){
+      overviewDrag.moved=true;
+      if(!overviewDrag.inside)overviewDrag.startLeft=overviewDrag.centered;
+      overview.classList.add('dragging');rangeWindow.focus({preventScroll:true});
+    }
+    e.preventDefault();
+    overviewDrag.left=clamp(overviewDrag.startLeft+dx/overviewDrag.width*years.length*scale,0,metrics.maxX);
+    scheduleOverviewScroll();
+  });
+  function finishOverviewDrag(e,cancelled){
+    if(!overviewDrag||overviewDrag.pointerId!==e.pointerId)return;
+    const finished=overviewDrag;
+    if(!cancelled&&(finished.moved||!finished.button))writeScroll(finished.left,finished.top);
+    stopOverviewDrag();
+    if(finished.moved){
+      // Suppress only the click generated by this drag, including a cancelled one.
+      overviewSuppressClick=true;overviewClickTimer=setTimeout(clearOverviewClickSuppression,0);
+    }
+  }
+  overview.addEventListener('pointerup',e=>finishOverviewDrag(e,false));
+  overview.addEventListener('pointercancel',e=>finishOverviewDrag(e,true));
+  overview.addEventListener('lostpointercapture',e=>finishOverviewDrag(e,true));
+  overview.addEventListener('click',e=>{
+    if(overviewSuppressClick&&e.detail!==0){e.preventDefault();e.stopPropagation();clearOverviewClickSuppression();return;}
+    const button=e.target.closest('[data-chron-year]');if(button)jump(+button.dataset.chronYear);
+  },true);
+  overview.addEventListener('keydown',e=>{
+    if(e.target!==rangeWindow)return;
+    const direction=e.key==='ArrowLeft'||e.key==='ArrowDown'?-1:e.key==='ArrowRight'||e.key==='ArrowUp'?1:0;
+    const page=e.key==='PageUp'?-1:e.key==='PageDown'?1:0;
+    if(!direction&&!page&&e.key!=='Home'&&e.key!=='End')return;
+    e.preventDefault();stopMotion(true);if(metricsDirty)measure();
+    const step=direction*scale*(e.shiftKey?10:1)+page*Math.max(scale,metrics.width-metrics.label);
+    const left=e.key==='Home'?0:e.key==='End'?metrics.maxX:clamp(viewport.scrollLeft+step,0,metrics.maxX);
+    viewport.scrollTo({left,top:viewport.scrollTop,behavior:motion()});scheduleRange();
+  });
   viewport.addEventListener('scroll',scheduleRange,{passive:true});
   viewport.addEventListener('wheel',e=>{stopMotion();if(e.shiftKey&&!e.deltaX){e.preventDefault();viewport.scrollLeft+=e.deltaY;scheduleRange();}},{passive:false});
   viewport.addEventListener('keydown',e=>{
@@ -232,15 +363,28 @@ export function createChronicle({root,systems,events,families,logoHTML,esc,match
   viewport.addEventListener('pointercancel',e=>finishDrag(e,true));
   viewport.addEventListener('lostpointercapture',e=>finishDrag(e,true));
   viewport.addEventListener('click',e=>{if(suppressClick&&e.detail!==0){e.preventDefault();e.stopPropagation();clearClickSuppression();}},true);
-  root.addEventListener('focusin',e=>{if(!viewport.contains(e.target))stopMotion(true);});
+  root.addEventListener('focusin',e=>{if(!viewport.contains(e.target)&&!overview.contains(e.target))stopMotion(true);});
   function pause(){stopMotion(true);cancelAnimations();if(rangeFrame)cancelAnimationFrame(rangeFrame);rangeFrame=0;}
-  function show(){active=true;metricsDirty=true;if(searchPending)applySearch();else scheduleRange();}
-  function hide(){active=false;cancelSearch();pause();}
+  function refresh(){
+    stopMotion(true);cancelSearch();searchPending=false;
+    const visible=active&&viewport.clientWidth>0;
+    const position=visible?{year:START+viewport.scrollLeft/scale,top:viewport.scrollTop}:savedPosition||deferredRefresh||{year:START,top:0};
+    rebuildCatalogUI();
+    if(visible){deferredRefresh=null;render({animate:false,jumpYear:position.year,restoreTop:position.top});}
+    else {deferredRefresh=position;localizeUI(root);}
+  }
+  function show(){
+    active=true;metricsDirty=true;
+    if(deferredRefresh){const position=deferredRefresh;deferredRefresh=null;render({animate:false,jumpYear:position.year,restoreTop:position.top});}
+    else if(searchPending)applySearch();
+    else scheduleRange();
+  }
+  function hide(){if(viewport.clientWidth>0)savedPosition={year:START+viewport.scrollLeft/scale,top:viewport.scrollTop};active=false;cancelSearch();pause();}
   window.addEventListener('blur',()=>{focused=false;pause();});
   window.addEventListener('focus',()=>{focused=true;if(active)show();});
   document.addEventListener('visibilitychange',()=>{if(document.hidden)pause();else if(active)show();});
   reducedMotion.addEventListener('change',()=>{if(reducedMotion.matches)pause();scheduleRange();});
-  new ResizeObserver(()=>{metricsDirty=true;scheduleRange();}).observe(viewport);
-  measure();render({animate:false,jumpYear:metrics.width<600?1983:1978});
-  return {show,hide,pause};
+  new ResizeObserver(()=>{stopOverviewDrag();metricsDirty=true;scheduleRange();}).observe(viewport);
+  rebuildCatalogUI();measure();render({animate:false,jumpYear:metrics.width<600?1983:1978});
+  return {show,hide,pause,refresh};
 }

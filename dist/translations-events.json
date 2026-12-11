@@ -1,0 +1,290 @@
+{
+  "timesharing": {
+    "title": "Time sharing: one machine, many users",
+    "category": "Technical breakthrough",
+    "summary": "CTSS turns waiting for jobs into an interactive conversation.",
+    "description": "Demonstrated at MIT in 1961, CTSS let multiple terminal users share computing resources interactively. Computers began shifting from machines that processed stacks of jobs to tools available on demand. Time-sharing practice further inspired Multics and influenced later multiuser system design.",
+    "sources": [
+      {
+        "title": "Multics historical archive",
+        "url": "https://www.multicians.org/history.html"
+      }
+    ]
+  },
+  "unix-birth": {
+    "title": "UNIX takes root at Bell Labs",
+    "category": "System birth",
+    "summary": "A small research system grows into a vast family.",
+    "description": "After Bell Labs withdrew from Multics, Ken Thompson, Dennis Ritchie and colleagues explored a smaller, more flexible computing environment. Their work in 1969 became the starting point of UNIX. It drew on earlier experience while developing its own code and traditions of files, processes and composable tools.",
+    "sources": [
+      {
+        "title": "Dennis Ritchie: The Evolution of the Unix Time-sharing System",
+        "url": "https://www.nokia.com/bell-labs/about/dennis-m-ritchie/hist.pdf"
+      }
+    ]
+  },
+  "unix-c": {
+    "title": "UNIX is rewritten in C",
+    "category": "Technical breakthrough",
+    "summary": "Operating systems begin crossing hardware boundaries.",
+    "description": "Much of the UNIX core moved from assembly to C, reducing the proportion of code tied closely to a particular machine. Portability became an important condition for the family's spread. Research institutions and commercial vendors could develop UNIX on different hardware, creating diverse branches and interface traditions.",
+    "sources": [
+      {
+        "title": "UNIX technical history report",
+        "url": "https://www.rcsri.org/library/sun/UNIX-A-Sun-Tech-Report.pdf"
+      }
+    ]
+  },
+  "ibm-pc": {
+    "title": "The IBM PC and DOS ecosystem begins",
+    "category": "Industry turning point",
+    "summary": "Compatible PCs bring operating systems into everyday office work.",
+    "description": "The IBM PC launched with Microsoft's PC DOS, adapted from 86-DOS. Compatible machines and the software industry expanded rapidly, while Microsoft supplied MS-DOS to other vendors. Hardware compatibility, application compatibility and licensing models together shaped the PC platform for decades.",
+    "sources": [
+      {
+        "title": "Computer History Museum: the origins of MS-DOS",
+        "url": "https://computerhistory.org/blog/microsoft-ms-dos-early-source-code/"
+      }
+    ]
+  },
+  "gnu-announcement": {
+    "title": "The GNU Project is announced",
+    "category": "Free software",
+    "summary": "Software freedom begins to become a movement.",
+    "description": "In September 1983, Richard Stallman announced GNU, aiming to build a Unix-like system that people could freely use, study, modify and share; development began in 1984. Free here concerns users' rights rather than price. GNU's tools and ideas subsequently had a profound influence on free software.",
+    "sources": [
+      {
+        "title": "GNU initial announcement",
+        "url": "https://www.gnu.org/gnu/initial-announcement.html"
+      }
+    ]
+  },
+  "fsf": {
+    "title": "The Free Software Foundation is established",
+    "category": "Free software",
+    "summary": "Long-term organizational support for free software.",
+    "description": "Founded in 1985, the Free Software Foundation supported GNU development and software-freedom advocacy. It connected code collaboration, user rights and license stewardship. The movement gained a lasting organizational home and continued debating the control that software users should have.",
+    "sources": [
+      {
+        "title": "FSF 35th anniversary retrospective",
+        "url": "https://www.fsf.org/blogs/licensing/celebrating-the-fsf2019s-35th-anniversary-stories-from-the-licensing-and-compliance-lab"
+      }
+    ]
+  },
+  "gpl1": {
+    "title": "The first GNU GPL is released",
+    "category": "Free software",
+    "summary": "Sharing rules travel onward with the code.",
+    "description": "The first GNU General Public License appeared in 1989, organizing copyleft principles into a common license usable across software projects. It permitted use, modification and distribution while setting corresponding redistribution conditions. GPLv2 followed in 1991 and became an important licensing foundation for GNU and Linux ecosystems.",
+    "sources": [
+      {
+        "title": "FSF licensing history retrospective",
+        "url": "https://www.fsf.org/blogs/licensing/celebrating-the-fsf2019s-35th-anniversary-stories-from-the-licensing-and-compliance-lab"
+      }
+    ]
+  },
+  "linux-announcement": {
+    "title": "“Just a hobby”: Linux becomes public",
+    "category": "System birth",
+    "summary": "A personal experiment connects to global collaboration.",
+    "description": "Linus Torvalds introduced his kernel project on Usenet and released early code that year. It was an independently implemented Unix-like kernel, not a branch of MINIX or UNIX source. Combined with GNU tools and other free software, Linux gradually became the foundation of complete distributions.",
+    "sources": [
+      {
+        "title": "Early Linux historical documents",
+        "url": "https://www.kernel.org/pub/linux/kernel/Historic/old-versions/"
+      }
+    ]
+  },
+  "linux-gpl": {
+    "title": "Linux adopts the GPL",
+    "category": "Free software",
+    "summary": "The kernel becomes more closely connected to free software.",
+    "description": "Linux's initial license restricted commercial redistribution. In 1992, the project adopted GNU GPLv2, establishing common rules for broader collaboration, redistribution and commercial participation. The Linux kernel and GNU user space together form many systems, but they remain separate projects with different technical responsibilities.",
+    "sources": [
+      {
+        "title": "FSF historical retrospective",
+        "url": "https://static.fsf.org/nosvn/magazine/2024-fall/fsf_bulletin_fall_2024.pdf"
+      }
+    ]
+  },
+  "debian-community": {
+    "title": "Debian: a distribution organized by its community",
+    "category": "Community collaboration",
+    "summary": "An operating system can also be a shared-governance project.",
+    "description": "Ian Murdock started Debian in 1993 to build a complete Linux distribution through open collaboration. The project subsequently developed package management, a Social Contract and Free Software Guidelines. It became a foundation for many later distributions and demonstrated how community governance, beyond technology, influences system development.",
+    "sources": [
+      {
+        "title": "A brief history of the Debian Project",
+        "url": "https://www.debian.org/doc/manuals/project-history/detailed.en.html"
+      }
+    ]
+  },
+  "bsd-settlement": {
+    "title": "The BSD settlement and 4.4BSD-Lite",
+    "category": "Industry turning point",
+    "summary": "Clarifying code boundaries opens room for development.",
+    "description": "The USL lawsuit over UNIX and BSD code was settled in 1994, followed by the cleaned-up 4.4BSD-Lite release. It provided an important foundation for free BSD systems. Projects such as FreeBSD and NetBSD incorporated the changes, while the BSD family continued evolving in networking, servers and systems research.",
+    "sources": [
+      {
+        "title": "FreeBSD Foundation: 25 years of FreeBSD",
+        "url": "https://papers.freebsd.org/2019/FOSDEM/deb-25_Years_of_FreeBSD.files/deb-25_Years_of_FreeBSD.pdf"
+      }
+    ]
+  },
+  "windows95-launch": {
+    "title": "The Start menu enters everyday life",
+    "category": "Interaction revolution",
+    "summary": "Windows 95 defines a generation of desktop habits.",
+    "description": "Windows 95 brought the Start menu, taskbar and a more unified desktop to a mass audience while accommodating older applications and new 32-bit programs. Its influence came not only from graphics but from an ecosystem of software, hardware and retail distribution. It belongs to 9x and should not be confused with the parallel NT kernel line.",
+    "sources": [
+      {
+        "title": "Windows 95 history",
+        "url": "https://en.wikipedia.org/wiki/Windows_95"
+      }
+    ]
+  },
+  "kde": {
+    "title": "KDE invites collaboration on the desktop",
+    "category": "Community collaboration",
+    "summary": "Free systems need a coherent, usable graphical experience.",
+    "description": "Matthias Ettrich proposed KDE in 1996 to give Unix-like systems a coordinated desktop and applications. Development and licensing discussions around Qt reflected the free-software ecosystem's concern with tool choices. KDE is a desktop and application community, not an independent operating-system kernel.",
+    "sources": [
+      {
+        "title": "KDE official 15th anniversary retrospective",
+        "url": "https://dot.kde.org/2011/10/05/freedom-15-years-party/"
+      }
+    ]
+  },
+  "gnome": {
+    "title": "GNOME begins another free-desktop path",
+    "category": "Community collaboration",
+    "summary": "Usability and free-software principles shape the desktop together.",
+    "description": "GNOME began in 1997 to provide a complete desktop and application tools based on free software. Together with KDE, it advanced graphical ecosystems on Linux and other Unix-like systems. Each developed interface ideas, application frameworks and community organizations, letting users choose different experiences above the same kernel.",
+    "sources": [
+      {
+        "title": "GNOME official tenth anniversary retrospective",
+        "url": "https://blogs.gnome.org/foundation/2007/08/15/gnome-community-celebrates-10-years-of-software-freedom-innovation-and-industry-adoption/"
+      }
+    ]
+  },
+  "opensource": {
+    "title": "The term “open source” and OSI emerge",
+    "category": "Community collaboration",
+    "summary": "Another way to describe open collaboration and software freedom.",
+    "description": "The term open source was proposed in 1998, followed by the founding of the Open Source Initiative to promote open development and license recognition. Its definition drew on the Debian Free Software Guidelines. Open source and free software overlap greatly, but the movements differ in emphasis and how they articulate their values.",
+    "sources": [
+      {
+        "title": "OSI official history",
+        "url": "https://opensource.org/about/history-of-the-open-source-initiative"
+      }
+    ]
+  },
+  "nt-unification": {
+    "title": "Windows XP unifies consumer and professional desktops",
+    "category": "Industry turning point",
+    "summary": "Mainstream consumer Windows leaves the 9x kernel behind.",
+    "description": "Windows XP brought NT technology to a common product platform for home and professional users. Windows 9x and NT had long coexisted, emphasizing consumer compatibility and enterprise reliability respectively. XP converged product lines; it did not mean that the DOS kernel gradually became NT.",
+    "sources": [
+      {
+        "title": "Windows XP product lifecycle",
+        "url": "https://learn.microsoft.com/lifecycle/products/windows-xp"
+      }
+    ]
+  },
+  "git": {
+    "title": "Git is created for Linux collaboration",
+    "category": "Community collaboration",
+    "summary": "Kernel development needs new distributed tools.",
+    "description": "After a change in tool licensing, the Linux development community needed a new version-control approach. Linus Torvalds began developing Git in 2005, emphasizing distributed history, fast branching and large-scale collaboration. Git later expanded beyond kernel development to become shared infrastructure for many operating systems and open-source projects.",
+    "sources": [
+      {
+        "title": "The official Git book: a short history",
+        "url": "https://git-scm.com/book/en/v2/Getting-Started-A-Short-History-of-Git"
+      }
+    ]
+  },
+  "iphone": {
+    "title": "Multitouch changes mobile computing",
+    "category": "Interaction revolution",
+    "summary": "Fingers become the main gateway to pocket computers.",
+    "description": "Apple introduced the iPhone, combining telephony, Web browsing and media in a multitouch interface. Smartphones already existed; the iPhone's significance lay in advancing a new interaction and software-platform model. Its subsequent application ecosystem further changed ideas about operating systems, software distribution and mobile devices.",
+    "sources": [
+      {
+        "title": "Apple's original iPhone announcement",
+        "url": "https://www.apple.com/newsroom/2007/01/09Apple-Reinvents-the-Phone-with-iPhone/"
+      }
+    ]
+  },
+  "android-open": {
+    "title": "Android 1.0 and the opening of its source",
+    "category": "System birth",
+    "summary": "The Linux kernel enters a new mobile ecosystem.",
+    "description": "In 2008, the Android 1.0 SDK was released, the first commercial device launched and Android source became public. It built its own runtime, frameworks and applications on Linux instead of simply transplanting a conventional desktop distribution. AOSP should still be distinguished from commercial phone systems with additional services.",
+    "sources": [
+      {
+        "title": "Android Developers Blog: Android becomes open source",
+        "url": "https://android-developers.googleblog.com/2008/10/android-is-now-open-source.html"
+      }
+    ]
+  },
+  "sel4-proof": {
+    "title": "seL4 completes a key formal proof",
+    "category": "Technical breakthrough",
+    "summary": "Mathematics checks a kernel implementation.",
+    "description": "In 2009, the seL4 team completed a machine-checked proof of kernel functional correctness, an important milestone in operating-system verification. Covering specific configurations and assumptions, the proof was subsequently extended. It showed that whether a system follows its design can be established through formal methods within explicit boundaries, as well as through testing.",
+    "sources": [
+      {
+        "title": "seL4 official history",
+        "url": "https://sel4.systems/About/history.html"
+      }
+    ]
+  },
+  "docker": {
+    "title": "Docker brings containers into everyday development",
+    "category": "Cloud and infrastructure",
+    "summary": "Application packaging changes deployment habits.",
+    "description": "Docker was publicly demonstrated in 2013, lowering the barrier to containers through image, build and distribution tools. Container isolation had a longer history; Docker's breakthrough was integrating the workflow. Linux containers generally share their host kernel, so a container image should not be treated as a complete virtual machine with its own kernel.",
+    "sources": [
+      {
+        "title": "Docker official ninth anniversary retrospective",
+        "url": "https://www.docker.com/blog/docker-nine-years-young/"
+      }
+    ]
+  },
+  "kubernetes": {
+    "title": "Kubernetes becomes open source",
+    "category": "Cloud and infrastructure",
+    "summary": "From managing one machine to scheduling a fleet.",
+    "description": "Kubernetes published its code in 2014, released version 1.0 in 2015 and joined the CNCF. It organized container scheduling, service discovery and declarative management into a common platform. Operating systems still manage processes, networking and resource isolation in the cloud, while orchestration coordinates application lifecycles across clusters.",
+    "sources": [
+      {
+        "title": "Kubernetes official tenth anniversary retrospective",
+        "url": "https://kubernetes.io/blog/2024/06/06/10-years-of-kubernetes/"
+      }
+    ]
+  },
+  "wsl": {
+    "title": "Windows and Linux development environments meet",
+    "category": "Technical breakthrough",
+    "summary": "Two lineages begin collaborating on one desktop.",
+    "description": "Microsoft released Windows Subsystem for Linux in 2016, enabling Linux command-line environments on Windows. The original WSL used system-call compatibility; WSL 2 later used a virtualized Linux kernel. These mechanisms differ, but neither replaces Windows' own NT kernel.",
+    "sources": [
+      {
+        "title": "Microsoft WSL release announcement",
+        "url": "https://devblogs.microsoft.com/commandline/bash-on-ubuntu-on-windows-download-now-3/"
+      }
+    ]
+  },
+  "openharmony-open": {
+    "title": "The OpenHarmony community launches",
+    "category": "Community collaboration",
+    "summary": "Multi-device systems begin evolving under open governance.",
+    "description": "OpenHarmony became public in 2020 as a project under the OpenAtom Foundation, offering configurable system capabilities for devices with different resource levels. It has technical connections to commercial HarmonyOS, but governance, release boundaries and product composition differ, so the two should appear separately in the lineage.",
+    "sources": [
+      {
+        "title": "OpenHarmony official documentation repository",
+        "url": "https://gitee.com/openharmony/docs"
+      }
+    ]
+  }
+}

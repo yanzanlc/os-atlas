@@ -1,0 +1,47 @@
+/* The view fills the screen; the document stays the overlay container. */
+main { padding-bottom: 24px; }
+.fullscreen-toggle { display: inline-flex; align-items: center; justify-content: center; gap: 7px; min-height: 34px; padding: 7px 10px; flex-shrink: 0; border-radius: 8px; background: var(--p-subtle); color: var(--p-secondary); font-size: 12px; white-space: nowrap; }
+.fullscreen-toggle:hover { background: var(--p-hover); color: var(--p-text); }
+.fullscreen-toggle svg { width: 17px; height: 17px; }
+.fullscreen-toggle[aria-pressed="true"] { color: var(--accent); background: var(--p-selected); }
+.fullscreen-search { display: none; flex-shrink: 0; width: 34px; height: 34px; padding: 7px; border-radius: 8px; color: var(--p-secondary); }
+.fullscreen-search svg { width: 17px; height: 17px; }
+html[data-atlas-fullscreen] .fullscreen-search { display: inline-grid; place-items: center; }
+.fullscreen-search:hover { background: var(--p-hover); color: var(--p-text); }
+.chron-toolbar .fullscreen-search { color: var(--ch-muted); }
+.chron-toolbar .fullscreen-toggle { color: var(--ch-muted); background: var(--ch-control); }
+.chron-toolbar .fullscreen-toggle:hover, .chron-toolbar .fullscreen-toggle[aria-pressed="true"] { color: var(--ch-mint); background: var(--ch-chrome-raised); }
+html[data-atlas-fullscreen], html[data-atlas-fullscreen] body { width: 100%; height: 100%; overflow: hidden !important; }
+html[data-atlas-fullscreen] .topbar { display: none; }
+html[data-atlas-fullscreen] main { width: 100%; max-width: none; height: 100dvh; margin: 0; padding: 0; }
+html[data-atlas-fullscreen] .view.active { height: 100%; animation: none; }
+html[data-atlas-fullscreen] :is(.map-shell, .chron-shell) { height: 100%; min-height: 0; border: 0; border-radius: 0; box-shadow: none; }
+html[data-atlas-fullscreen] .map-main { display: flex; flex-direction: column; min-width: 0; min-height: 0; }
+html[data-atlas-fullscreen] :is(.map-toolbar, .branch-toolbar, .branch-context, .era-bar) { flex-shrink: 0; }
+html[data-atlas-fullscreen] .map-main .graph-viewport { flex: 1 1 0; height: auto; min-height: 0; }
+html[data-atlas-fullscreen] .family-sidebar { overflow-y: auto; min-height: 0; }
+html[data-atlas-fullscreen] .chron-heading { display: none; }
+html[data-atlas-fullscreen] .chron-shell { display: flex; flex-direction: column; }
+html[data-atlas-fullscreen] :is(.chron-toolbar, .chron-navigator, .chron-footer) { flex-shrink: 0; }
+html[data-atlas-fullscreen] .chron-viewport { flex: 1 1 0; height: auto; min-height: 0; }
+@media(max-width:760px) {
+  .map-toolbar { gap: 6px; }
+  .map-title { min-width: 0; }
+  .map-title strong { white-space: nowrap; text-overflow: ellipsis; overflow: hidden; }
+  .fullscreen-toggle { width: 34px; padding: 7px; }
+  .fullscreen-toggle span { display: none; }
+  .chron-toolbar .fullscreen-toggle { order: 2; margin-left: auto; }
+  .chron-toolbar .fullscreen-search { order: 2; }
+  html[lang="en"] .chron-zoom { flex-basis: 116px; }
+  html[lang="en"] .chron-zoom output { width: 60px; }
+  html[data-atlas-fullscreen] .map-shell { display: flex; flex-direction: column; }
+  html[data-atlas-fullscreen] .family-sidebar { flex: 0 0 auto; overflow-y: hidden; padding-top: 8px; padding-bottom: 8px; }
+  html[data-atlas-fullscreen] .map-main { flex: 1; }
+  html[data-atlas-fullscreen] .branch-toolbar { padding-top: 7px; padding-bottom: 7px; }
+  html[data-atlas-fullscreen] .map-toolbar { min-height: 52px; height: 52px; }
+  html[data-atlas-fullscreen] .era-bar { height: 48px; }
+}
+@media(max-height:520px) and (min-width:761px) {
+  html[data-atlas-fullscreen] .connection-key { display: none; }
+  html[data-atlas-fullscreen] .branch-toolbar { padding-top: 5px; padding-bottom: 5px; min-height: 44px; }
+}

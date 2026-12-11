@@ -1,3 +1,4 @@
+import { localizeUI } from './i18n.js';
 let previewSequence = 0;
 
 export function createSystemPreview({ root, getSystem, getFamily, logoHTML, esc, safeUrl, openSystem }) {
@@ -77,9 +78,7 @@ export function createSystemPreview({ root, getSystem, getFamily, logoHTML, esc,
   }
   function positionCard(trigger, source) {
     const node = nodeFor(trigger);
-    const anchor = source === 'focus'
-      ? node?.querySelector('[data-preview-system], .node-logo') || trigger
-      : trigger;
+    const anchor = node || trigger;
     const a = anchor.getBoundingClientRect();
     if (!a.width && !a.height) return false;
     const visual = win.visualViewport;
@@ -117,11 +116,12 @@ export function createSystemPreview({ root, getSystem, getFamily, logoHTML, esc,
     currentTrigger = trigger;
     currentNode = nodeFor(trigger);
     card.style.setProperty('--preview-family-color', family.color || 'var(--accent)');
-    card.innerHTML = `<div class="system-preview-head">${logoHTML(system, 'system-preview-logo')}<div class="system-preview-heading"><span class="system-preview-family">${esc(family.name || system.kind)}</span><h2 id="${instanceId}-title">${esc(system.name)}</h2><p class="system-preview-meta"><span>${esc(system.year)}</span><span aria-hidden="true">·</span><span>${esc(system.kind)}</span></p></div><button class="system-preview-close" type="button" data-preview-action="close" aria-label="关闭系统预览" title="关闭预览（Esc）"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m7 7 10 10M7 17 17 7"/></svg></button></div><p class="system-preview-summary" id="${instanceId}-summary">${esc(system.summary)}</p><dl class="system-preview-facts"><div><dt>开发者</dt><dd>${esc(system.developer || '未记录')}</dd></div><div><dt>地区</dt><dd>${esc(system.origin || '未记录')}</dd></div><div><dt>许可</dt><dd>${esc(system.license || '见详细介绍')}</dd></div></dl><div class="system-preview-actions">${hasWebsite ? `<a class="system-preview-official" href="${esc(href)}" target="_blank" rel="noopener noreferrer">${esc(system.websiteLabel || '官方网站')}</a>` : '<span class="system-preview-unavailable">暂无官方链接</span>'}<button class="system-preview-details" type="button" data-preview-action="details">完整介绍</button></div><p class="system-preview-key-hint"${source === 'focus' ? '' : ' hidden'}>F2 进入预览 · Esc 关闭</p>`;
+    card.innerHTML = `<div class="system-preview-head">${logoHTML(system, 'system-preview-logo')}<div class="system-preview-heading"><span class="system-preview-family">${esc(family.name || system.kind)}</span><h2 id="${instanceId}-title">${esc(system.name)}</h2><p class="system-preview-meta"><span>${esc(system.year)}</span><span aria-hidden="true">·</span><span>${esc(system.kind)}</span>${system.activity==='active'||system.activity==='inactive'?`<span class="system-status ${system.activity}"><i class="status-dot ${system.activity}" aria-hidden="true"></i>${system.activity==='active'?'活跃':'不活跃'}</span>`:''}</p></div><button class="system-preview-close" type="button" data-preview-action="close" aria-label="关闭系统预览" title="关闭预览（Esc）"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m7 7 10 10M7 17 17 7"/></svg></button></div><p class="system-preview-summary" id="${instanceId}-summary">${esc(system.summary)}</p><dl class="system-preview-facts">${[['开发者',system.developer],['地区',system.origin],['许可',system.license]].filter(([,v])=>v).map(([k,v])=>`<div><dt>${k}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl><div class="system-preview-actions">${hasWebsite ? `<a class="system-preview-official" href="${esc(href)}" target="_blank" rel="noopener noreferrer">${esc(system.websiteLabel || '官方网站')}</a>` : ''}<button class="system-preview-details" type="button" data-preview-action="details">完整介绍</button></div><p class="system-preview-key-hint"${source === 'focus' ? '' : ' hidden'}>F2 进入预览 · Esc 关闭</p>`;
     card.setAttribute('aria-labelledby', `${instanceId}-title`);
     card.hidden = false;
     card.style.visibility = 'hidden';
     card.scrollTop = 0;
+    localizeUI(card);
     if (!positionCard(trigger, source)) { hide(); return; }
     card.style.visibility = '';
     if (source === 'focus' && currentNode) {
@@ -156,14 +156,14 @@ export function createSystemPreview({ root, getSystem, getFamily, logoHTML, esc,
 
   listen(root, 'pointerover', event => {
     if (!hoverMedia.matches || event.pointerType === 'touch' || event.buttons) return;
-    const trigger = element(event.target)?.closest('[data-preview-system]');
+    const trigger = element(event.target)?.closest('.node[data-system]');
     if (!trigger || !root.contains(trigger) || trigger.contains(event.relatedTarget)) return;
-    requestShow(trigger.dataset.previewSystem, trigger, 'hover');
+    requestShow(trigger.dataset.system, trigger, 'hover');
   });
   listen(root, 'pointerout', event => {
-    const trigger = element(event.target)?.closest('[data-preview-system]');
+    const trigger = element(event.target)?.closest('.node[data-system]');
     if (!trigger || trigger.contains(event.relatedTarget)) return;
-    if (dismissedId === trigger.dataset.previewSystem) dismissedId = null;
+    if (dismissedId === trigger.dataset.system) dismissedId = null;
     if (card.contains(event.relatedTarget)) {
       win.clearTimeout(showTimer);
       showTimer = null;

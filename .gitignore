@@ -3,3 +3,9 @@ node_modules/
 .dev.vars
 .dev.vars.*
 .env*
+
+# Local authoring and research caches
+/work/
+/research/logo-pages/
+/research/logo-check/
+/research/__pycache__/

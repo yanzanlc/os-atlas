@@ -149,7 +149,8 @@
 }
 .chron-nav-label { display: flex; flex-direction: column; gap: 6px; min-width: 126px; font-size: 10px; color: var(--ch-faint); letter-spacing: .8px; }
 .chron-nav-label output { color: var(--ch-text); font: 13px/1.4 ui-monospace, SFMono-Regular, Menlo, monospace; font-variant-numeric: tabular-nums; letter-spacing: .2px; }
-.chron-overview { position: relative; display: flex; flex: 1; min-width: 0; height: 51px; padding: 0; isolation: isolate; }
+.chron-overview { position: relative; display: flex; flex: 1; min-width: 0; height: 51px; padding: 0; isolation: isolate; cursor: grab; touch-action: none; user-select: none; -webkit-user-select: none; }
+.chron-overview.dragging, .chron-overview.dragging .chron-decade { cursor: grabbing; }
 .chron-range-window {
   position: absolute;
   z-index: 0;
@@ -164,10 +165,11 @@
   pointer-events: none;
   transition: left 90ms linear, width 100ms ease-out;
 }
+.chron-range-window:focus-visible { z-index: 2; outline: 2px solid var(--ch-mint); outline-offset: 2px; background: color-mix(in srgb, var(--ch-mint) 12%, transparent); }
 .chron-range-window::before, .chron-range-window::after { content: ""; position: absolute; top: 9px; bottom: 9px; width: 1px; background: var(--ch-mint); opacity: .65; }
 .chron-range-window::before { left: -1px; }
 .chron-range-window::after { right: -1px; }
-.chron-shell:has(.chron-viewport.dragging) .chron-range-window { transition: none; }
+.chron-shell:has(.chron-viewport.dragging) .chron-range-window, .chron-overview.dragging .chron-range-window { transition: none; }
 .chron-decade {
   position: relative;
   z-index: 1;
@@ -178,6 +180,8 @@
   height: 50px;
   padding: 2px 2px 20px;
   border-radius: 3px;
+  cursor: grab;
+  touch-action: none;
   transition: background-color .12s ease;
 }
 .chron-shell .chron-decade:hover { background: color-mix(in srgb, var(--ch-mint) 10%, transparent); }

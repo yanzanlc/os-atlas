@@ -1,0 +1,6416 @@
+{
+  "checkedAt": "2026-12-11",
+  "systems": {
+    "multics": {
+      "status": "active",
+      "basis": "原参与者社区记录 2026 年 12 月的 Multics MR 12.9 系统更新；此状态指社区复兴后的维护，不表示商业主机服务仍在运行。",
+      "basisEn": "The original-participant community records a December 2026 Multics MR 12.9 system update. This refers to revived community maintenance, not continued commercial mainframe service.",
+      "source": {
+        "title": "Multicians 社区",
+        "titleEn": "Multicians community",
+        "url": "https://www.multicians.org/"
+      },
+      "checkedAt": "2026-12-11",
+      "evidenceType": "community-revival-maintenance"
+    },
+    "unix": {
+      "status": "unknown"
+    },
+    "systemv": {
+      "status": "unknown"
+    },
+    "bsd": {
+      "status": "unknown"
+    },
+    "386bsd": {
+      "status": "unknown"
+    },
+    "freebsd": {
+      "status": "active",
+      "basis": "官方安全页面列有当前受维护的发行分支。",
+      "basisEn": "The official security page lists currently maintained release branches.",
+      "source": {
+        "title": "官方项目资料",
+        "titleEn": "Official project information",
+        "url": "https://www.freebsd.org/security/"
+      },
+      "checkedAt": "2026-12-11",
+      "evidenceType": "official-maintenance"
+    },
+    "netbsd": {
+      "status": "active",
+      "basis": "项目源码仓库在 2026-12-11 有推送记录，且未归档；这表示可观察到维护活动，不代表所有版本均受支持。",
+      "basisEn": "The project source repository was updated on 2026-12-11 and is not archived; this records maintenance activity, not support for every version.",
+      "source": {
+        "title": "项目源码仓库",
+        "titleEn": "Project source repository",
+        "url": "https://github.com/NetBSD/src"
+      },
+      "checkedAt": "2026-12-11",
+      "evidenceType": "repository-activity",
+      "repository": {
+        "archived": false,
+        "pushedAt": "2026-12-11T05:05:59Z",
+        "defaultBranch": "trunk"
+      }
+    },
+    "openbsd": {
+      "status": "active",
+      "basis": "官方网站宣布2026年10月发布OpenBSD 8.0。",
+      "basisEn": "The official site announces OpenBSD 8.0, released in October 2026.",
+      "source": {
+        "title": "官方项目资料",
+        "titleEn": "Official project information",
+        "url": "https://www.openbsd.org/"
+      },
+      "checkedAt": "2026-12-11",
+      "evidenceType": "official-maintenance"
+    },
+    "dragonfly": {
+      "status": "active",
+      "basis": "项目源码仓库在 2026-12-11 有推送记录，且未归档；这表示可观察到维护活动，不代表所有版本均受支持。",
+      "basisEn": "The project source repository was updated on 2026-12-11 and is not archived; this records maintenance activity, not support for every version.",
+      "source": {
+        "title": "项目源码仓库",
+        "titleEn": "Project source repository",
+        "url": "https://github.com/DragonFlyBSD/DragonFlyBSD"
+      },
+      "checkedAt": "2026-12-11",
+      "evidenceType": "repository-activity",
+      "repository": {
+        "archived": false,
+        "pushedAt": "2026-12-11T00:05:20Z",
+        "defaultBranch": "master"
+      }
+    },
+    "solaris": {
+      "status": "active",
+      "basis": "Oracle于2026年9月发布Solaris 11.4 SRU95维护与安全更新。",
+      "basisEn": "Oracle released Solaris 11.4 SRU95 maintenance and security updates in September 2026.",
+      "source": {
+        "title": "官方项目资料",
+        "titleEn": "Official project information",
+        "url": "https://blogs.oracle.com/solaris/announcing-oracle-solaris-11-4-sru95-sru"
+      },
+      "checkedAt": "2026-12-11",
+      "evidenceType": "official-maintenance"
+    },
+    "opensolaris": {
+      "status": "unknown"
+    },
+    "illumos": {
+      "status": "active",
+      "basis": "项目源码仓库在 2026-12-11 有推送记录，且未归档；这表示可观察到维护活动，不代表所有版本均受支持。",
+      "basisEn": "The project source repository was updated on 2026-12-11 and is not archived; this records maintenance activity, not support for every version.",
+      "source": {
+        "title": "项目源码仓库",
+        "titleEn": "Project source repository",
+        "url": "https://github.com/illumos/illumos-gate"
+      },
+      "checkedAt": "2026-12-11",
+      "evidenceType": "repository-activity",
+      "repository": {
+        "archived": false,
+        "pushedAt": "2026-12-11T12:24:25Z",
+        "defaultBranch": "master"
+      }
+    },
+    "openindiana": {
+      "status": "active",
+      "basis": "项目源码仓库在 2026-12-11 有推送记录，且未归档；这表示可观察到维护活动，不代表所有版本均受支持。",
+      "basisEn": "The project source repository was updated on 2026-12-11 and is not archived; this records maintenance activity, not support for every version.",
+      "source": {
+        "title": "项目源码仓库",
+        "titleEn": "Project source repository",
+        "url": "https://github.com/OpenIndiana/oi-userland"
+      },
+      "checkedAt": "2026-12-11",
+      "evidenceType": "repository-activity",
+      "repository": {
+        "archived": false,
+        "pushedAt": "2026-12-11T11:28:47Z",
+        "defaultBranch": "oi/hipster"
+      }
+    },
+    "aix": {
+      "status": "active",
+      "basis": "IBM维护周期表列有2026年技术级别和后续修复支持。",
+      "basisEn": "IBM’s lifecycle table lists 2026 technology levels and continuing fix support.",
+      "source": {
+        "title": "官方项目资料",
+        "titleEn": "Official project information",
+        "url": "https://www.ibm.com/support/pages/aix-support-lifecycle-information"
+      },
+      "checkedAt": "2026-12-11",
+      "evidenceType": "official-maintenance"
+    },
+    "hpux": {
+      "status": "unknown"
+    },
+    "irix": {
+      "status": "unknown"
+    },
+    "minix": {
+      "status": "unknown"
+    },
+    "plan9": {
+      "status": "unknown"
+    },
+    "classicmac": {
+      "status": "unknown"
+    },
+    "nextstep": {
+      "status": "unknown"
+    },
+    "darwin": {
+      "status": "active",
+      "basis": "项目源码仓库在 2026-06-18 有推送记录，且未归档；这表示可观察到维护活动，不代表所有版本均受支持。",
+      "basisEn": "The project source repository was updated on 2026-06-18 and is not archived; this records maintenance activity, not support for every version.",
+      "source": {
+        "title": "项目源码仓库",
+        "titleEn": "Project source repository",
+        "url": "https://github.com/apple-oss-distributions/xnu"
+      },
+      "checkedAt": "2026-12-11",
+      "evidenceType": "repository-activity",
+      "repository": {
+        "archived": false,
+        "pushedAt": "2026-06-18T03:58:44Z",
+        "defaultBranch": "main"
+      }
+    },
+    "macos": {
+      "status": "active",
+      "basis": "Apple官方安全发布页列有该系统家族的当前版本与近期更新。",
+      "basisEn": "Apple’s official security-release page lists current versions and recent updates for this system family.",
+      "source": {
+        "title": "官方项目资料",
+        "titleEn": "Official project information",
+        "url": "https://support.apple.com/en-us/100100"
+      },
+      "checkedAt": "2026-12-11",
+      "evidenceType": "official-maintenance"
+    },
+    "ios": {
+      "status": "active",
+      "basis": "Apple官方安全发布页列有该系统家族的当前版本与近期更新。",
+      "basisEn": "Apple’s official security-release page lists current versions and recent updates for this system family.",
+      "source": {
+        "title": "官方项目资料",
+        "titleEn": "Official project information",
+        "url": "https://support.apple.com/en-us/100100"
+      },
+      "checkedAt": "2026-12-11",
+      "evidenceType": "official-maintenance"
+    },
+    "ipados": {
+      "status": "active",
+      "basis": "Apple官方安全发布页列有该系统家族的当前版本与近期更新。",
+      "basisEn": "Apple’s official security-release page lists current versions and recent updates for this system family.",
+      "source": {
+        "title": "官方项目资料",
+        "titleEn": "Official project information",
+        "url": "https://support.apple.com/en-us/100100"
+      },
+      "checkedAt": "2026-12-11",
+      "evidenceType": "official-maintenance"
+    },
+    "watchos": {
+      "status": "active",
+      "basis": "Apple官方安全发布页列有该系统家族的当前版本与近期更新。",
+      "basisEn": "Apple’s official security-release page lists current versions and recent updates for this system family.",
+      "source": {
+        "title": "官方项目资料",
+        "titleEn": "Official project information",
+        "url": "https://support.apple.com/en-us/100100"
+      },
+      "checkedAt": "2026-12-11",
+      "evidenceType": "official-maintenance"
+    },
+    "tvos": {
+      "status": "active",
+      "basis": "Apple官方安全发布页列有该系统家族的当前版本与近期更新。",
+      "basisEn": "Apple’s official security-release page lists current versions and recent updates for this system family.",
+      "source": {
+        "title": "官方项目资料",
+        "titleEn": "Official project information",
+        "url": "https://support.apple.com/en-us/100100"
+      },
+      "checkedAt": "2026-12-11",
+      "evidenceType": "official-maintenance"
+    },
+    "visionos": {
+      "status": "active",
+      "basis": "Apple官方安全发布页列有该系统家族的当前版本与近期更新。",
+      "basisEn": "Apple’s official security-release page lists current versions and recent updates for this system family.",
+      "source": {
+        "title": "官方项目资料",
+        "titleEn": "Official project information",
+        "url": "https://support.apple.com/en-us/100100"
+      },
+      "checkedAt": "2026-12-11",
+      "evidenceType": "official-maintenance"
+    },
+    "gnu": {
+      "status": "active",
+      "basis": "GNU 系统的 Hurd 组件仍有明确开发活动；此条评价 GNU 项目，而非某个发行版本。",
+      "basisEn": "The GNU system's Hurd component remains under active development; this entry assesses the GNU project rather than a particular distribution release.",
+      "source": {
+        "title": "Debian GNU/Hurd 开发状态",
+        "titleEn": "Debian GNU/Hurd development status",
+        "url": "https://www.debian.org/ports/hurd/"
+      },
+      "checkedAt": "2026-12-11",
+      "evidenceType": "official-release-or-maintenance"
+    },
+    "hurd": {
+      "status": "active",
+      "basis": "Debian 官方明确说明 Hurd 仍在积极开发。",
+      "basisEn": "Debian explicitly describes Hurd as under active development.",
+      "source": {
+        "title": "项目官方资料",
+        "titleEn": "Official project information",
+        "url": "https://www.debian.org/ports/hurd/"
+      },
+      "checkedAt": "2026-12-11",
+      "evidenceType": "official-release-or-maintenance"
+    },
+    "linux": {
+      "status": "active",
+      "basis": "官方列有2026年12月的主线、稳定版和长期维护版更新。",
+      "basisEn": "The official archive lists mainline, stable and long-term maintenance updates in December 2026.",
+      "source": {
+        "title": "官方项目资料",
+        "titleEn": "Official project information",
+        "url": "https://www.kernel.org/"
+      },
+      "checkedAt": "2026-12-11",
+      "evidenceType": "official-maintenance"
+    },
+    "debian": {
+      "status": "active",
+      "basis": "官方说明stable/testing/unstable处于活跃维护，稳定版在2026年11月更新。",
+      "basisEn": "The official release page describes active maintenance of stable/testing/unstable, with a stable update in November 2026.",
+      "source": {
+        "title": "官方项目资料",
+        "titleEn": "Official project information",
+        "url": "https://www.debian.org/releases/"
+      },
+      "checkedAt": "2026-12-11",
+      "evidenceType": "official-maintenance"
+    },
+    "ubuntu": {
+      "status": "active",
+      "basis": "官方2026.10发布公告明确了Ubuntu基础与Kubuntu的持续发布及维护周期。",
+      "basisEn": "The official 26.10 announcement confirms continuing Ubuntu and Kubuntu releases and their maintenance period.",
+      "source": {
+        "title": "官方项目资料",
+        "titleEn": "Official project information",
+        "url": "https://www.kubuntu.org/news/"
+      },
+      "checkedAt": "2026-12-11",
+      "evidenceType": "official-maintenance"
+    },
+    "mint": {
+      "status": "active",
+      "basis": "官方列有2026年11月的新版本测试发布和2026年12月开发消息。",
+      "basisEn": "The official site lists a November 2026 beta release and December 2026 development news.",
+      "source": {
+        "title": "官方项目资料",
+        "titleEn": "Official project information",
+        "url": "https://www.linuxmint.com/"
+      },
+      "checkedAt": "2026-12-11",
+      "evidenceType": "official-maintenance"
+    },
+    "kali": {
+      "status": "active",
+      "basis": "官方发布了2026.3，并继续提供滚动更新。",
+      "basisEn": "The project released 2026.3 and continues rolling updates.",
+      "source": {
+        "title": "官方项目资料",
+        "titleEn": "Official project information",
+        "url": "https://www.kali.org/"
+      },
+      "checkedAt": "2026-12-11",
+      "evidenceType": "official-maintenance"
+    },
+    "raspbian": {
+      "status": "active",
+      "basis": "官方明确称其为受支持的系统，并列有2026年12月镜像。",
+      "basisEn": "The vendor identifies it as its supported operating system and lists December 2026 images.",
+      "source": {
+        "title": "官方项目资料",
+        "titleEn": "Official project information",
+        "url": "https://www.raspberrypi.com/software/operating-systems/"
+      },
+      "checkedAt": "2026-12-11",
+      "evidenceType": "official-maintenance"
+    },
+    "slackware": {
+      "status": "unknown"
+    },
+    "suse": {
+      "status": "unknown"
+    },
+    "opensuse": {
+      "status": "active",
+      "basis": "官方记录Leap 16.1于2026年11月发布并继续年度维护路线。",
+      "basisEn": "Official documentation records Leap 16.1 in November 2026 and its continuing annual maintenance roadmap.",
+      "source": {
+        "title": "官方项目资料",
+        "titleEn": "Official project information",
+        "url": "https://en.opensuse.org/Features_16.1"
+      },
+      "checkedAt": "2026-12-11",
+      "evidenceType": "official-maintenance"
+    },
+    "redhat": {
+      "status": "inactive",
+      "basis": "Red Hat发布的原始维护终止公告说明Red Hat Linux 9于2004年结束维护；本条不是RHEL或Fedora。",
+      "basisEn": "Red Hat’s preserved maintenance announcement ends Red Hat Linux 9 maintenance in 2004; this entry is not RHEL or Fedora.",
+      "source": {
+        "title": "Red Hat维护公告存档",
+        "titleEn": "Archived Red Hat maintenance announcement",
+        "url": "https://lwn.net/Articles/79391/"
+      },
+      "checkedAt": "2026-12-11",
+      "evidenceType": "official-discontinuation"
+    },
+    "rhel": {
+      "status": "active",
+      "basis": "官方发布表记录 2026 年 11 月的 RHEL 10.3。",
+      "basisEn": "The official release table records RHEL 10.3 in November 2026.",
+      "source": {
+        "title": "项目官方资料",
+        "titleEn": "Official project information",
+        "url": "https://access.redhat.com/kb/red-hat-enterprise-linux-release-dates"
+      },
+      "checkedAt": "2026-12-11",
+      "evidenceType": "official-release-or-maintenance"
+    },
+    "fedora": {
+      "status": "active",
+      "basis": "项目于 2026 年 11 月宣布 Fedora Linux 45。",
+      "basisEn": "The project announced Fedora Linux 45 in November 2026.",
+      "source": {
+        "title": "项目官方资料",
+        "titleEn": "Official project information",
+        "url": "https://discussion.fedoraproject.org/t/announcing-fedora-linux-45/206913"
+      },
+      "checkedAt": "2026-12-11",
+      "evidenceType": "official-release-or-maintenance"
+    },
+    "centos": {
+      "status": "inactive",
+      "basis": "CentOS Linux最后受支持的7系列于2024年6月结束更新；CentOS Stream另列。",
+      "basisEn": "The last supported CentOS Linux series ended updates in June 2024; CentOS Stream is a separate entry.",
+      "source": {
+        "title": "官方项目资料",
+        "titleEn": "Official project information",
+        "url": "https://blog.centos.org/2023/04/end-dates-are-coming-for-centos-stream-8-and-centos-linux-7/"
+      },
+      "checkedAt": "2026-12-11",
+      "evidenceType": "official-discontinuation"
+    },
+    "rocky": {
+      "status": "active",
+      "basis": "官方在2026年11月发布9.9、10.3及安全更新。",
+      "basisEn": "Official news records 9.9, 10.3 and security updates in November 2026.",
+      "source": {
+        "title": "官方项目资料",
+        "titleEn": "Official project information",
+        "url": "https://rockylinux.org/news"
+      },
+      "checkedAt": "2026-12-11",
+      "evidenceType": "official-maintenance"
+    },
+    "alma": {
+      "status": "active",
+      "basis": "官方博客在2026年11月至12月持续发布软件和安全修复消息。",
+      "basisEn": "The official blog reports software and security updates in November–December 2026.",
+      "source": {
+        "title": "官方项目资料",
+        "titleEn": "Official project information",
+        "url": "https://almalinux.org/blog/"
+      },
+      "checkedAt": "2026-12-11",
+      "evidenceType": "official-maintenance"
+    },
+    "arch": {
+      "status": "active",
+      "basis": "官方2026年维护公告和软件包更新显示滚动发行仍在维护。",
+      "basisEn": "Official 2026 maintenance notices and package updates show continuing rolling-release maintenance.",
+      "source": {
+        "title": "官方项目资料",
+        "titleEn": "Official project information",
+        "url": "https://archlinux.org/"
+      },
+      "checkedAt": "2026-12-11",
+      "evidenceType": "official-maintenance"
+    },
+    "manjaro": {
+      "status": "active",
+      "basis": "官方稳定频道公告记录 2026 年 11 月更新。",
+      "basisEn": "Official stable-channel announcements record a November 2026 update.",
+      "source": {
+        "title": "项目官方资料",
+        "titleEn": "Official project information",
+        "url": "https://forum.manjaro.org/c/announcements/stable-updates/12"
+      },
+      "checkedAt": "2026-12-11",
+      "evidenceType": "official-release-or-maintenance"
+    },
+    "endeavour": {
+      "status": "active",
+      "basis": "官方在2026年持续发布发行与项目开发消息。",
+      "basisEn": "Official 2026 announcements document continued releases and development.",
+      "source": {
+        "title": "官方项目资料",
+        "titleEn": "Official project information",
+        "url": "https://endeavouros.com/news/"
+      },
+      "checkedAt": "2026-12-11",
+      "evidenceType": "official-maintenance"
+    },
+    "gentoo": {
+      "status": "active",
+      "basis": "项目源码仓库在 2026-12-11 有推送记录，且未归档；这表示可观察到维护活动，不代表所有版本均受支持。",
+      "basisEn": "The project source repository was updated on 2026-12-11 and is not archived; this records maintenance activity, not support for every version.",
+      "source": {
+        "title": "项目源码仓库",
+        "titleEn": "Project source repository",
+        "url": "https://github.com/gentoo/gentoo"
+      },
+      "checkedAt": "2026-12-11",
+      "evidenceType": "repository-activity",
+      "repository": {
+        "archived": false,
+        "pushedAt": "2026-12-11T14:06:05Z",
+        "defaultBranch": "master"
+      }
+    },
+    "funtoo": {
+      "status": "inactive",
+      "basis": "创始人官网明确称Funtoo代码库冻结且不再维护；后续独立技术项目不等同于Funtoo恢复维护。",
+      "basisEn": "The founder’s official page says the Funtoo codebase is frozen and unmaintained; later independent technology projects do not mean the distribution resumed maintenance.",
+      "source": {
+        "title": "官方项目资料",
+        "titleEn": "Official project information",
+        "url": "https://www.funtoo.org/"
+      },
+      "checkedAt": "2026-12-11",
+      "evidenceType": "official-discontinuation"
+    },
+    "alpine": {
+      "status": "active",
+      "basis": "官方列有2026年12月新版本与当天软件包更新。",
+      "basisEn": "The official site lists a December 2026 release and current package updates.",
+      "source": {
+        "title": "官方项目资料",
+        "titleEn": "Official project information",
+        "url": "https://www.alpinelinux.org/"
+      },
+      "checkedAt": "2026-12-11",
+      "evidenceType": "official-maintenance"
+    },
+    "nixos": {
+      "status": "active",
+      "basis": "项目源码仓库在 2026-12-11 有维护活动；不代表所有历史版本仍受支持。",
+      "basisEn": "The project source repository records maintenance on 2026-12-11; this does not imply support for all historical versions.",
+      "source": {
+        "title": "项目源码仓库",
+        "titleEn": "Project source repository",
+        "url": "https://github.com/NixOS/nixpkgs"
+      },
+      "checkedAt": "2026-12-11",
+      "evidenceType": "repository-activity",
+      "repository": {
+        "archived": false,
+        "pushedAt": "2026-12-11T14:33:35Z",
+        "defaultBranch": "master"
+      }
+    },
+    "guix": {
+      "status": "active",
+      "basis": "GNU 官方构建服务记录 2026 年 12 月的 Guix 1.5.0 后续修订构建。",
+      "basisEn": "GNU's official build service records December 2026 builds of post-1.5.0 Guix revisions.",
+      "source": {
+        "title": "GNU Guix 官方构建服务",
+        "titleEn": "GNU Guix official build service",
+        "url": "https://bordeaux.guix.gnu.org/build/7ce87f5d-5f97-4b45-b033-222a3f9db4d7"
+      },
+      "checkedAt": "2026-12-11",
+      "evidenceType": "official-build-activity"
+    },
+    "void": {
+      "status": "active",
+      "basis": "项目源码仓库在 2026-12-11 有维护活动；不代表所有历史版本仍受支持。",
+      "basisEn": "The project source repository records maintenance on 2026-12-11; this does not imply support for all historical versions.",
+      "source": {
+        "title": "项目源码仓库",
+        "titleEn": "Project source repository",
+        "url": "https://github.com/void-linux/void-packages"
+      },
+      "checkedAt": "2026-12-11",
+      "evidenceType": "repository-activity",
+      "repository": {
+        "archived": false,
+        "pushedAt": "2026-12-11T10:26:11Z",
+        "defaultBranch": ""
+      }
+    },
+    "popos": {
+      "status": "active",
+      "basis": "项目源码仓库在 2026-11-24 有维护活动；不代表所有历史版本仍受支持。",
+      "basisEn": "The project source repository records maintenance on 2026-11-24; this does not imply support for all historical versions.",
+      "source": {
+        "title": "项目源码仓库",
+        "titleEn": "Project source repository",
+        "url": "https://github.com/pop-os/pop"
+      },
+      "checkedAt": "2026-12-11",
+      "evidenceType": "repository-activity",
+      "repository": {
+        "archived": false,
+        "pushedAt": "2026-11-24T19:51:50Z",
+        "defaultBranch": "master"
+      }
+    },
+    "elementary": {
+      "status": "active",
+      "basis": "官方2026年发布8.1.1及后续系统更新。",
+      "basisEn": "Official announcements record 8.1.1 and subsequent system updates in 2026.",
+      "source": {
+        "title": "官方项目资料",
+        "titleEn": "Official project information",
+        "url": "https://blog.elementary.io/"
+      },
+      "checkedAt": "2026-12-11",
+      "evidenceType": "official-maintenance"
+    },
+    "zorin": {
+      "status": "active",
+      "basis": "官方于2026年12月发布Zorin OS 18.2。",
+      "basisEn": "The official blog announces Zorin OS 18.2 in December 2026.",
+      "source": {
+        "title": "官方项目资料",
+        "titleEn": "Official project information",
+        "url": "https://blog.zorin.com/"
+      },
+      "checkedAt": "2026-12-11",
+      "evidenceType": "official-maintenance"
+    },
+    "tails": {
+      "status": "unknown"
+    },
+    "steamos": {
+      "status": "unknown"
+    },
+    "deepin": {
+      "status": "unknown"
+    },
+    "openeuler": {
+      "status": "active",
+      "basis": "项目源码仓库在 2026-12-11 有维护活动；不代表所有历史版本仍受支持。",
+      "basisEn": "The project source repository records maintenance on 2026-12-11; this does not imply support for all historical versions.",
+      "source": {
+        "title": "项目源码仓库",
+        "titleEn": "Project source repository",
+        "url": "https://github.com/openeuler-mirror/kernel"
+      },
+      "checkedAt": "2026-12-11",
+      "evidenceType": "repository-activity",
+      "repository": {
+        "archived": false,
+        "pushedAt": "2026-12-11T12:12:22Z",
+        "defaultBranch": "OLK-6.6"
+      }
+    },
+    "openkylin": {
+      "status": "active",
+      "basis": "官方 2026 年 11 月报告记录 openKylin 3.0 SP1 与 XR 版本发布。",
+      "basisEn": "The official November 2026 report records openKylin 3.0 SP1 and XR releases.",
+      "source": {
+        "title": "项目官方资料",
+        "titleEn": "Official project information",
+        "url": "https://www.openkylin.top/news/"
+      },
+      "checkedAt": "2026-12-11",
+      "evidenceType": "official-release-or-maintenance"
+    },
+    "android": {
+      "status": "active",
+      "basis": "AOSP官方安全公告截至2026年12月持续更新。",
+      "basisEn": "AOSP’s official security bulletins continue through December 2026.",
+      "source": {
+        "title": "官方项目资料",
+        "titleEn": "Official project information",
+        "url": "https://source.android.com/docs/security/bulletin"
+      },
+      "checkedAt": "2026-12-11",
+      "evidenceType": "official-maintenance"
+    },
+    "chromiumos": {
+      "status": "unknown"
+    },
+    "chromeos": {
+      "status": "active",
+      "basis": "Google 于 2026 年 12 月发布 ChromeOS 稳定频道更新。",
+      "basisEn": "Google released a ChromeOS stable-channel update in December 2026.",
+      "source": {
+        "title": "项目官方资料",
+        "titleEn": "Official project information",
+        "url": "https://chromereleases.googleblog.com/2026/12/?hl=en_US"
+      },
+      "checkedAt": "2026-12-11",
+      "evidenceType": "official-release-or-maintenance"
+    },
+    "lineageos": {
+      "status": "active",
+      "basis": "项目源码仓库在 2026-12-11 有推送记录，且未归档；这表示可观察到维护活动，不代表所有版本均受支持。",
+      "basisEn": "The project source repository was updated on 2026-12-11 and is not archived; this records maintenance activity, not support for every version.",
+      "source": {
+        "title": "项目源码仓库",
+        "titleEn": "Project source repository",
+        "url": "https://github.com/LineageOS/android"
+      },
+      "checkedAt": "2026-12-11",
+      "evidenceType": "repository-activity",
+      "repository": {
+        "archived": false,
+        "pushedAt": "2026-12-11T07:23:04Z",
+        "defaultBranch": "lineage-24.0"
+      }
+    },
+    "gmnaa": {
+      "status": "unknown"
+    },
+    "ctss": {
+      "status": "inactive",
+      "basis": "亲历者历史记录明确记述MIT的CTSS服务于1973年关闭；保存与模拟活动不等同于原项目继续开发。",
+      "basisEn": "A participant’s history records MIT’s CTSS shutdown in 1973; preservation and emulation do not by themselves mean continued original-project development.",
+      "source": {
+        "title": "CTSS亲历者历史",
+        "titleEn": "CTSS participant history",
+        "url": "https://www.multicians.org/thvv/7094.html"
+      },
+      "checkedAt": "2026-12-11",
+      "evidenceType": "official-discontinuation"
+    },
+    "os360": {
+      "status": "unknown"
+    },
+    "mvs": {
+      "status": "unknown"
+    },
+    "zos": {
+      "status": "active",
+      "basis": "IBM当前产品页面列有z/OS V3.2及持续交付更新。",
+      "basisEn": "IBM’s current product page lists z/OS V3.2 and continuous-delivery updates.",
+      "source": {
+        "title": "官方项目资料",
+        "titleEn": "Official project information",
+        "url": "https://www.ibm.com/products/zos"
+      },
+      "checkedAt": "2026-12-11",
+      "evidenceType": "official-maintenance"
+    },
+    "vm": {
+      "status": "unknown"
+    },
+    "vms": {
+      "status": "unknown"
+    },
+    "openvms": {
+      "status": "active",
+      "basis": "VSI官方提供当前x86生产版及持续维护产品；不据此推断旧VAX版本仍受支持。",
+      "basisEn": "VSI provides current x86 production releases and maintenance; this does not imply support for old VAX versions.",
+      "source": {
+        "title": "官方项目资料",
+        "titleEn": "Official project information",
+        "url": "https://vmssoftware.com/about/news/"
+      },
+      "checkedAt": "2026-12-11",
+      "evidenceType": "official-maintenance"
+    },
+    "cpm": {
+      "status": "unknown"
+    },
+    "86dos": {
+      "status": "unknown"
+    },
+    "msdos": {
+      "status": "unknown"
+    },
+    "pcdos": {
+      "status": "unknown"
+    },
+    "freedos": {
+      "status": "active",
+      "basis": "项目源码仓库在 2026-12-11 有维护活动；不代表所有历史版本仍受支持。",
+      "basisEn": "The project source repository records maintenance on 2026-12-11; this does not imply support for all historical versions.",
+      "source": {
+        "title": "项目源码仓库",
+        "titleEn": "Project source repository",
+        "url": "https://github.com/FDOS/kernel"
+      },
+      "checkedAt": "2026-12-11",
+      "evidenceType": "repository-activity",
+      "repository": {
+        "archived": false,
+        "pushedAt": "2026-12-11T02:02:58Z",
+        "defaultBranch": "master"
+      }
+    },
+    "windows1": {
+      "status": "unknown"
+    },
+    "windows95": {
+      "status": "unknown"
+    },
+    "windows98": {
+      "status": "inactive",
+      "basis": "微软官方安全公告明确指出Windows 98/98SE/Me支持于2006年7月11日结束。",
+      "basisEn": "Microsoft’s official bulletin states that support for Windows 98/98SE/Me ended on July 11, 2006.",
+      "source": {
+        "title": "官方状态资料",
+        "titleEn": "Official status information",
+        "url": "https://learn.microsoft.com/en-us/security-updates/securitybulletins/2007/ms07-016"
+      },
+      "checkedAt": "2026-12-11",
+      "evidenceType": "official-discontinuation"
+    },
+    "windowsme": {
+      "status": "inactive",
+      "basis": "微软官方安全公告明确指出Windows 98/98SE/Me支持于2006年7月11日结束。",
+      "basisEn": "Microsoft’s official bulletin states that support for Windows 98/98SE/Me ended on July 11, 2006.",
+      "source": {
+        "title": "官方状态资料",
+        "titleEn": "Official status information",
+        "url": "https://learn.microsoft.com/en-us/security-updates/securitybulletins/2007/ms07-016"
+      },
+      "checkedAt": "2026-12-11",
+      "evidenceType": "official-discontinuation"
+    },
+    "windowsnt": {
+      "status": "unknown"
+    },
+    "windows2000": {
+      "status": "inactive",
+      "basis": "Microsoft 明确宣布 Windows 2000 支持于 2010 年 7 月结束。",
+      "basisEn": "Microsoft explicitly ended Windows 2000 support in July 2010.",
+      "source": {
+        "title": "Microsoft 产品终止支持公告",
+        "titleEn": "Microsoft end-of-support announcement",
+        "url": "https://techcommunity.microsoft.com/blog/systemcenterblog/support-for-windows-xp-sp2-and-windows-2000-ends-on-july-13-2010/341365"
+      },
+      "checkedAt": "2026-12-11",
+      "evidenceType": "official-product-end-of-support"
+    },
+    "windowsxp": {
+      "status": "inactive",
+      "basis": "微软明确说明该产品支持已结束；状态仅针对XP这个历史产品。",
+      "basisEn": "Microsoft explicitly states that support for this historical product has ended.",
+      "source": {
+        "title": "官方项目资料",
+        "titleEn": "Official project information",
+        "url": "https://learn.microsoft.com/en-us/lifecycle/products/windows-xp"
+      },
+      "checkedAt": "2026-12-11",
+      "evidenceType": "official-discontinuation"
+    },
+    "windowsvista": {
+      "status": "inactive",
+      "basis": "微软明确说明Windows Vista产品支持已结束。",
+      "basisEn": "Microsoft explicitly states that Windows Vista product support has ended.",
+      "source": {
+        "title": "官方项目资料",
+        "titleEn": "Official project information",
+        "url": "https://learn.microsoft.com/en-us/lifecycle/products/windows-vista"
+      },
+      "checkedAt": "2026-12-11",
+      "evidenceType": "official-discontinuation"
+    },
+    "windows7": {
+      "status": "inactive",
+      "basis": "微软生命周期表显示产品支持和第三年延长安全更新均已结束。",
+      "basisEn": "Microsoft’s lifecycle table shows that product support and the third year of extended security updates have ended.",
+      "source": {
+        "title": "官方项目资料",
+        "titleEn": "Official project information",
+        "url": "https://learn.microsoft.com/en-us/lifecycle/products/windows-7"
+      },
+      "checkedAt": "2026-12-11",
+      "evidenceType": "official-discontinuation"
+    },
+    "windows8": {
+      "status": "inactive",
+      "basis": "微软明确说明Windows 8支持已结束；不由此推断Windows家族状态。",
+      "basisEn": "Microsoft explicitly states that Windows 8 support has ended; this is not a claim about the Windows family.",
+      "source": {
+        "title": "官方项目资料",
+        "titleEn": "Official project information",
+        "url": "https://learn.microsoft.com/en-us/lifecycle/products/windows-8"
+      },
+      "checkedAt": "2026-12-11",
+      "evidenceType": "official-discontinuation"
+    },
+    "windows10": {
+      "status": "unknown",
+      "basis": "常规支持已结束，但ESU和LTSC维护范围不同；该宽泛条目暂不压缩为单一活跃或不活跃判断。",
+      "basisEn": "General support has ended while ESU and LTSC maintenance have different scopes; this broad entry is not reduced to a single active/inactive judgment.",
+      "source": {
+        "title": "官方项目资料",
+        "titleEn": "Official project information",
+        "url": "https://www.microsoft.com/en-us/windows/extended-security-updates"
+      },
+      "checkedAt": "2026-12-11",
+      "evidenceType": "official-maintenance"
+    },
+    "windows11": {
+      "status": "active",
+      "basis": "微软生命周期页面明确标记In Support，并列有2026年新版本。",
+      "basisEn": "Microsoft’s lifecycle page explicitly marks the product In Support and lists 2026 releases.",
+      "source": {
+        "title": "官方项目资料",
+        "titleEn": "Official project information",
+        "url": "https://learn.microsoft.com/en-us/lifecycle/products/windows-11-home-and-pro"
+      },
+      "checkedAt": "2026-12-11",
+      "evidenceType": "official-maintenance"
+    },
+    "windowsserver": {
+      "status": "unknown"
+    },
+    "windowsce": {
+      "status": "unknown"
+    },
+    "windowsphone": {
+      "status": "unknown"
+    },
+    "os2": {
+      "status": "unknown"
+    },
+    "reactos": {
+      "status": "active",
+      "basis": "项目源码仓库在 2026-12-11 有推送记录，且未归档；这表示可观察到维护活动，不代表所有版本均受支持。",
+      "basisEn": "The project source repository was updated on 2026-12-11 and is not archived; this records maintenance activity, not support for every version.",
+      "source": {
+        "title": "项目源码仓库",
+        "titleEn": "Project source repository",
+        "url": "https://github.com/reactos/reactos"
+      },
+      "checkedAt": "2026-12-11",
+      "evidenceType": "repository-activity",
+      "repository": {
+        "archived": false,
+        "pushedAt": "2026-12-11T13:27:14Z",
+        "defaultBranch": "master"
+      }
+    },
+    "beos": {
+      "status": "unknown"
+    },
+    "haiku": {
+      "status": "active",
+      "basis": "项目源码仓库在 2026-12-11 有推送记录，且未归档；这表示可观察到维护活动，不代表所有版本均受支持。",
+      "basisEn": "The project source repository was updated on 2026-12-11 and is not archived; this records maintenance activity, not support for every version.",
+      "source": {
+        "title": "项目源码仓库",
+        "titleEn": "Project source repository",
+        "url": "https://github.com/haiku/haiku"
+      },
+      "checkedAt": "2026-12-11",
+      "evidenceType": "repository-activity",
+      "repository": {
+        "archived": false,
+        "pushedAt": "2026-12-11T12:00:07Z",
+        "defaultBranch": "master"
+      }
+    },
+    "amigaos": {
+      "status": "unknown"
+    },
+    "aros": {
+      "status": "active",
+      "basis": "项目源码仓库在 2026-12-11 有推送记录，且未归档；这表示可观察到维护活动，不代表所有版本均受支持。",
+      "basisEn": "The project source repository was updated on 2026-12-11 and is not archived; this records maintenance activity, not support for every version.",
+      "source": {
+        "title": "项目源码仓库",
+        "titleEn": "Project source repository",
+        "url": "https://github.com/aros-development-team/AROS"
+      },
+      "checkedAt": "2026-12-11",
+      "evidenceType": "repository-activity",
+      "repository": {
+        "archived": false,
+        "pushedAt": "2026-12-11T14:16:06Z",
+        "defaultBranch": "master"
+      }
+    },
+    "morphos": {
+      "status": "active",
+      "basis": "项目于 2026 年 11 月发布 MorphOS 3.20。",
+      "basisEn": "The project released MorphOS 3.20 in November 2026.",
+      "source": {
+        "title": "项目官方资料",
+        "titleEn": "Official project information",
+        "url": "https://www.morphos-team.net/news"
+      },
+      "checkedAt": "2026-12-11",
+      "evidenceType": "official-release-or-maintenance"
+    },
+    "riscos": {
+      "status": "unknown"
+    },
+    "menuetos": {
+      "status": "active",
+      "basis": "项目于 2026 年 12 月发布 Menuet64 1.64.10。",
+      "basisEn": "The project released Menuet64 1.64.10 in December 2026.",
+      "source": {
+        "title": "项目官方资料",
+        "titleEn": "Official project information",
+        "url": "https://www.menuetos.net/"
+      },
+      "checkedAt": "2026-12-11",
+      "evidenceType": "official-release-or-maintenance"
+    },
+    "kolibrios": {
+      "status": "active",
+      "basis": "项目源码仓库在 2026-12-10 有维护活动；不代表所有历史版本仍受支持。",
+      "basisEn": "The project source repository records maintenance on 2026-12-10; this does not imply support for all historical versions.",
+      "source": {
+        "title": "项目源码仓库",
+        "titleEn": "Project source repository",
+        "url": "https://github.com/KolibriOS/kolibrios"
+      },
+      "checkedAt": "2026-12-11",
+      "evidenceType": "repository-activity",
+      "repository": {
+        "archived": false,
+        "pushedAt": "2026-12-10T15:24:25Z",
+        "defaultBranch": "main"
+      }
+    },
+    "redox": {
+      "status": "active",
+      "basis": "项目源码仓库在 2026-12-11 有推送记录，且未归档；这表示可观察到维护活动，不代表所有版本均受支持。",
+      "basisEn": "The project source repository was updated on 2026-12-11 and is not archived; this records maintenance activity, not support for every version.",
+      "source": {
+        "title": "项目源码仓库",
+        "titleEn": "Project source repository",
+        "url": "https://github.com/redox-os/redox"
+      },
+      "checkedAt": "2026-12-11",
+      "evidenceType": "repository-activity",
+      "repository": {
+        "archived": false,
+        "pushedAt": "2026-12-11T14:17:52Z",
+        "defaultBranch": "master"
+      }
+    },
+    "serenity": {
+      "status": "active",
+      "basis": "项目源码仓库在 2026-12-11 有推送记录，且未归档；这表示可观察到维护活动，不代表所有版本均受支持。",
+      "basisEn": "The project source repository was updated on 2026-12-11 and is not archived; this records maintenance activity, not support for every version.",
+      "source": {
+        "title": "项目源码仓库",
+        "titleEn": "Project source repository",
+        "url": "https://github.com/SerenityOS/serenity"
+      },
+      "checkedAt": "2026-12-11",
+      "evidenceType": "repository-activity",
+      "repository": {
+        "archived": false,
+        "pushedAt": "2026-12-11T13:41:22Z",
+        "defaultBranch": "master"
+      }
+    },
+    "helenos": {
+      "status": "active",
+      "basis": "项目源码仓库在 2026-10-26 有推送记录，且未归档；这表示可观察到维护活动，不代表所有版本均受支持。",
+      "basisEn": "The project source repository was updated on 2026-10-26 and is not archived; this records maintenance activity, not support for every version.",
+      "source": {
+        "title": "项目源码仓库",
+        "titleEn": "Project source repository",
+        "url": "https://github.com/HelenOS/helenos"
+      },
+      "checkedAt": "2026-12-11",
+      "evidenceType": "repository-activity",
+      "repository": {
+        "archived": false,
+        "pushedAt": "2026-10-26T22:38:53Z",
+        "defaultBranch": "master"
+      }
+    },
+    "templeos": {
+      "status": "unknown"
+    },
+    "qnx": {
+      "status": "unknown"
+    },
+    "vxworks": {
+      "status": "unknown"
+    },
+    "freertos": {
+      "status": "active",
+      "basis": "项目源码仓库在 2026-12-01 有推送记录，且未归档；这表示可观察到维护活动，不代表所有版本均受支持。",
+      "basisEn": "The project source repository was updated on 2026-12-01 and is not archived; this records maintenance activity, not support for every version.",
+      "source": {
+        "title": "项目源码仓库",
+        "titleEn": "Project source repository",
+        "url": "https://github.com/FreeRTOS/FreeRTOS-Kernel"
+      },
+      "checkedAt": "2026-12-11",
+      "evidenceType": "repository-activity",
+      "repository": {
+        "archived": false,
+        "pushedAt": "2026-12-01T01:14:13Z",
+        "defaultBranch": "main"
+      }
+    },
+    "zephyr": {
+      "status": "active",
+      "basis": "官方源码仓库在2026年12月有更新记录。",
+      "basisEn": "The official source repository has updates in December 2026.",
+      "source": {
+        "title": "Zephyr 官方源码仓库",
+        "titleEn": "Zephyr official source repository",
+        "url": "https://github.com/zephyrproject-rtos/zephyr"
+      },
+      "checkedAt": "2026-12-11",
+      "evidenceType": "repository-activity",
+      "repository": {
+        "archived": false,
+        "pushedAt": "2026-12-11T12:24:50Z"
+      }
+    },
+    "rtthread": {
+      "status": "active",
+      "basis": "项目源码仓库在 2026-12-11 有推送记录，且未归档；这表示可观察到维护活动，不代表所有版本均受支持。",
+      "basisEn": "The project source repository was updated on 2026-12-11 and is not archived; this records maintenance activity, not support for every version.",
+      "source": {
+        "title": "项目源码仓库",
+        "titleEn": "Project source repository",
+        "url": "https://github.com/RT-Thread/rt-thread"
+      },
+      "checkedAt": "2026-12-11",
+      "evidenceType": "repository-activity",
+      "repository": {
+        "archived": false,
+        "pushedAt": "2026-12-11T05:02:08Z",
+        "defaultBranch": "master"
+      }
+    },
+    "riot": {
+      "status": "active",
+      "basis": "项目源码仓库在 2026-12-11 有推送记录，且未归档；这表示可观察到维护活动，不代表所有版本均受支持。",
+      "basisEn": "The project source repository was updated on 2026-12-11 and is not archived; this records maintenance activity, not support for every version.",
+      "source": {
+        "title": "项目源码仓库",
+        "titleEn": "Project source repository",
+        "url": "https://github.com/RIOT-OS/RIOT"
+      },
+      "checkedAt": "2026-12-11",
+      "evidenceType": "repository-activity",
+      "repository": {
+        "archived": false,
+        "pushedAt": "2026-12-11T14:17:55Z",
+        "defaultBranch": "master"
+      }
+    },
+    "nuttx": {
+      "status": "active",
+      "basis": "项目源码仓库在 2026-12-11 有推送记录，且未归档；这表示可观察到维护活动，不代表所有版本均受支持。",
+      "basisEn": "The project source repository was updated on 2026-12-11 and is not archived; this records maintenance activity, not support for every version.",
+      "source": {
+        "title": "项目源码仓库",
+        "titleEn": "Project source repository",
+        "url": "https://github.com/apache/nuttx"
+      },
+      "checkedAt": "2026-12-11",
+      "evidenceType": "repository-activity",
+      "repository": {
+        "archived": false,
+        "pushedAt": "2026-12-11T14:09:03Z",
+        "defaultBranch": "master"
+      }
+    },
+    "contiki": {
+      "status": "unknown"
+    },
+    "sel4": {
+      "status": "active",
+      "basis": "项目源码仓库在 2026-12-10 有推送记录，且未归档；这表示可观察到维护活动，不代表所有版本均受支持。",
+      "basisEn": "The project source repository was updated on 2026-12-10 and is not archived; this records maintenance activity, not support for every version.",
+      "source": {
+        "title": "项目源码仓库",
+        "titleEn": "Project source repository",
+        "url": "https://github.com/seL4/seL4"
+      },
+      "checkedAt": "2026-12-11",
+      "evidenceType": "repository-activity",
+      "repository": {
+        "archived": false,
+        "pushedAt": "2026-12-10T10:47:03Z",
+        "defaultBranch": "master"
+      }
+    },
+    "epoc": {
+      "status": "unknown"
+    },
+    "symbian": {
+      "status": "unknown"
+    },
+    "palmos": {
+      "status": "unknown"
+    },
+    "webos": {
+      "status": "active",
+      "basis": "LG官方2026年产品公告推出webOS 26；本条指webOS产品家族，而非仅早期Palm手机版本。",
+      "basisEn": "LG’s 2026 product announcement introduces webOS 26; this entry represents the webOS product family, not only the original Palm phone release.",
+      "source": {
+        "title": "官方项目资料",
+        "titleEn": "Official project information",
+        "url": "https://www.lg.com/au/about-lg/press-and-media/lg-electronics-australia-ushers-in-new-era-of-entertainment/"
+      },
+      "checkedAt": "2026-12-11",
+      "evidenceType": "official-maintenance"
+    },
+    "tizen": {
+      "status": "unknown"
+    },
+    "harmonyos": {
+      "status": "unknown"
+    },
+    "openharmony": {
+      "status": "active",
+      "basis": "项目源码仓库在 2026-12-11 有维护活动；不代表所有历史版本仍受支持。",
+      "basisEn": "The project source repository records maintenance on 2026-12-11; this does not imply support for all historical versions.",
+      "source": {
+        "title": "项目源码仓库",
+        "titleEn": "Project source repository",
+        "url": "https://github.com/openharmony/manifest"
+      },
+      "checkedAt": "2026-12-11",
+      "evidenceType": "repository-activity",
+      "repository": {
+        "archived": false,
+        "pushedAt": "2026-12-11T05:49:11Z",
+        "defaultBranch": "master"
+      }
+    },
+    "uos": {
+      "status": "unknown"
+    },
+    "ubuntukylin": {
+      "status": "unknown"
+    },
+    "fuchsia": {
+      "status": "active",
+      "basis": "Google 官方源码库在核验当日持续接收系统代码提交。",
+      "basisEn": "Google's official source repository records ongoing system-code commits on the verification date.",
+      "source": {
+        "title": "Fuchsia 官方源码库",
+        "titleEn": "Official Fuchsia source repository",
+        "url": "https://fuchsia.googlesource.com/fuchsia/"
+      },
+      "checkedAt": "2026-12-11",
+      "evidenceType": "repository-activity"
+    },
+    "knoppix": {
+      "status": "unknown"
+    },
+    "mepis": {
+      "status": "unknown"
+    },
+    "antix": {
+      "status": "active",
+      "basis": "官方记录antiX 26.1于2026年9月发布。",
+      "basisEn": "The official download page records antiX 26.1 in September 2026.",
+      "source": {
+        "title": "官方项目资料",
+        "titleEn": "Official project information",
+        "url": "https://antixlinux.com/download/"
+      },
+      "checkedAt": "2026-12-11",
+      "evidenceType": "official-maintenance"
+    },
+    "mxlinux": {
+      "status": "active",
+      "basis": "项目源码仓库在 2026-12-01 有维护活动；不代表所有历史版本仍受支持。",
+      "basisEn": "The project source repository records maintenance on 2026-12-01; this does not imply support for all historical versions.",
+      "source": {
+        "title": "项目源码仓库",
+        "titleEn": "Project source repository",
+        "url": "https://github.com/MX-Linux/mx-packageinstaller"
+      },
+      "checkedAt": "2026-12-11",
+      "evidenceType": "repository-activity",
+      "repository": {
+        "archived": false,
+        "pushedAt": "2026-12-01T12:56:33Z",
+        "defaultBranch": "master"
+      }
+    },
+    "devuan": {
+      "status": "active",
+      "basis": "官方提供当前Excalibur发行版及从Debian Trixie迁移的维护文档。",
+      "basisEn": "The official site provides the current Excalibur release and maintained Debian Trixie migration documentation.",
+      "source": {
+        "title": "官方项目资料",
+        "titleEn": "Official project information",
+        "url": "https://www.devuan.org/"
+      },
+      "checkedAt": "2026-12-11",
+      "evidenceType": "official-maintenance"
+    },
+    "parrot": {
+      "status": "active",
+      "basis": "官方发布Parrot 7.5，日期为2026年12月5日。",
+      "basisEn": "The official site records Parrot 7.5 on December 5, 2026.",
+      "source": {
+        "title": "官方项目资料",
+        "titleEn": "Official project information",
+        "url": "https://www.parrotsec.org/blog/"
+      },
+      "checkedAt": "2026-12-11",
+      "evidenceType": "official-maintenance"
+    },
+    "trisquel": {
+      "status": "active",
+      "basis": "官方发布Trisquel 12.0并提供当前生产发行与维护渠道。",
+      "basisEn": "The project announces Trisquel 12.0 and provides its current production release and maintenance channels.",
+      "source": {
+        "title": "官方项目资料",
+        "titleEn": "Official project information",
+        "url": "https://trisquel.info/"
+      },
+      "checkedAt": "2026-12-11",
+      "evidenceType": "official-maintenance"
+    },
+    "slax": {
+      "status": "active",
+      "basis": "官方当前提供Slax 2026.13，并说明继续发布新版本。",
+      "basisEn": "The official site provides Slax 2026.13 and describes continuing releases.",
+      "source": {
+        "title": "官方项目资料",
+        "titleEn": "Official project information",
+        "url": "https://www.slax.org/"
+      },
+      "checkedAt": "2026-12-11",
+      "evidenceType": "official-maintenance"
+    },
+    "backtrack": {
+      "status": "inactive",
+      "basis": "原项目官网明确显示BackTrack支持结束，后继Kali另列。",
+      "basisEn": "The original project site states that BackTrack support ends; successor Kali is listed separately.",
+      "source": {
+        "title": "官方项目资料",
+        "titleEn": "Official project information",
+        "url": "https://www.backtrack-linux.org/"
+      },
+      "checkedAt": "2026-12-11",
+      "evidenceType": "official-discontinuation"
+    },
+    "kubuntu": {
+      "status": "active",
+      "basis": "官方2026.10发布公告明确了Ubuntu基础与Kubuntu的持续发布及维护周期。",
+      "basisEn": "The official 26.10 announcement confirms continuing Ubuntu and Kubuntu releases and their maintenance period.",
+      "source": {
+        "title": "官方项目资料",
+        "titleEn": "Official project information",
+        "url": "https://www.kubuntu.org/news/"
+      },
+      "checkedAt": "2026-12-11",
+      "evidenceType": "official-maintenance"
+    },
+    "xubuntu": {
+      "status": "active",
+      "basis": "官方新闻记录 2026 年 10 月的发行与维护公告。",
+      "basisEn": "Official news records release and maintenance announcements in October 2026.",
+      "source": {
+        "title": "项目官方资料",
+        "titleEn": "Official project information",
+        "url": "https://xubuntu.org/news/"
+      },
+      "checkedAt": "2026-12-11",
+      "evidenceType": "official-release-or-maintenance"
+    },
+    "lubuntu": {
+      "status": "unknown"
+    },
+    "ubuntumate": {
+      "status": "active",
+      "basis": "项目官方博客记录 2026 年的后续开发和发行。",
+      "basisEn": "The official project blog records continued development and releases in 2026.",
+      "source": {
+        "title": "项目官方资料",
+        "titleEn": "Official project information",
+        "url": "https://ubuntu-mate.org/blog/"
+      },
+      "checkedAt": "2026-12-11",
+      "evidenceType": "official-release-or-maintenance"
+    },
+    "ubuntustudio": {
+      "status": "unknown"
+    },
+    "kdeneon": {
+      "status": "active",
+      "basis": "官方说明 Plasma 与 KDE 应用在 KDE neon 中持续更新。",
+      "basisEn": "The project documents continuous updates to Plasma and KDE applications in KDE neon.",
+      "source": {
+        "title": "项目官方资料",
+        "titleEn": "Official project information",
+        "url": "https://neon.kde.org/"
+      },
+      "checkedAt": "2026-12-11",
+      "evidenceType": "official-release-or-maintenance"
+    },
+    "ubuntutouch": {
+      "status": "active",
+      "basis": "UBports于2026年12月公布Ubuntu Touch维护版测试；旧GitHub问题仓库归档不代表项目结束。",
+      "basisEn": "UBports announced a maintenance-release candidate in December 2026; its archived former GitHub issue tracker does not mean project termination.",
+      "source": {
+        "title": "官方项目资料",
+        "titleEn": "Official project information",
+        "url": "https://ubports.com/blog"
+      },
+      "checkedAt": "2026-12-11",
+      "evidenceType": "official-maintenance"
+    },
+    "lmde": {
+      "status": "active",
+      "basis": "官方仍提供LMDE 7当前发行和发行说明；不把旧LMDE版本停止支持视为整个项目结束。",
+      "basisEn": "The official site provides current LMDE 7 downloads and release notes; older-version EOL is not treated as project termination.",
+      "source": {
+        "title": "官方项目资料",
+        "titleEn": "Official project information",
+        "url": "https://www.linuxmint.com/download_lmde.php"
+      },
+      "checkedAt": "2026-12-11",
+      "evidenceType": "official-maintenance"
+    },
+    "oraclelinux": {
+      "status": "active",
+      "basis": "官方于 2026 年 11 月发布 Oracle Linux 9.9 与 10.3。",
+      "basisEn": "Oracle announced Linux 9.9 and 10.3 in November 2026.",
+      "source": {
+        "title": "项目官方资料",
+        "titleEn": "Official project information",
+        "url": "https://blogs.oracle.com/linux/oracle-linux-9-9-and-10-3-are-now-generally-available"
+      },
+      "checkedAt": "2026-12-11",
+      "evidenceType": "official-release-or-maintenance"
+    },
+    "centosstream": {
+      "status": "active",
+      "basis": "项目将 CentOS Stream 定义为持续交付、面向 RHEL 开发的发行版。",
+      "basisEn": "The project describes CentOS Stream as a continuously delivered distribution for RHEL development.",
+      "source": {
+        "title": "项目官方资料",
+        "titleEn": "Official project information",
+        "url": "https://www.centos.org/centos-stream/"
+      },
+      "checkedAt": "2026-12-11",
+      "evidenceType": "official-release-or-maintenance"
+    },
+    "scientificlinux": {
+      "status": "inactive",
+      "basis": "官方明确宣布Scientific Linux于2024年6月30日结束生命周期。",
+      "basisEn": "The official project states that Scientific Linux reached end of life on June 30, 2024.",
+      "source": {
+        "title": "官方项目资料",
+        "titleEn": "Official project information",
+        "url": "https://scientificlinux.org/"
+      },
+      "checkedAt": "2026-12-11",
+      "evidenceType": "official-discontinuation"
+    },
+    "amazonlinux": {
+      "status": "active",
+      "basis": "Amazon Linux 2023 仍处于官方维护期，计划支持至 2029 年 6 月。",
+      "basisEn": "Amazon Linux 2023 remains within its published support period, scheduled through June 2029.",
+      "source": {
+        "title": "项目官方资料",
+        "titleEn": "Official project information",
+        "url": "https://docs.aws.amazon.com/linux/al2023/ug/release-cadence.html"
+      },
+      "checkedAt": "2026-12-11",
+      "evidenceType": "official-release-or-maintenance"
+    },
+    "leap": {
+      "status": "active",
+      "basis": "官方记录Leap 16.1于2026年11月发布并继续年度维护路线。",
+      "basisEn": "Official documentation records Leap 16.1 in November 2026 and its continuing annual maintenance roadmap.",
+      "source": {
+        "title": "官方项目资料",
+        "titleEn": "Official project information",
+        "url": "https://en.opensuse.org/Features_16.1"
+      },
+      "checkedAt": "2026-12-11",
+      "evidenceType": "official-maintenance"
+    },
+    "tumbleweed": {
+      "status": "active",
+      "basis": "官方将Tumbleweed作为当前滚动发行提供持续快照与更新。",
+      "basisEn": "The official project provides Tumbleweed as its current rolling distribution with ongoing snapshots and updates.",
+      "source": {
+        "title": "官方项目资料",
+        "titleEn": "Official project information",
+        "url": "https://get.opensuse.org/tumbleweed/"
+      },
+      "checkedAt": "2026-12-11",
+      "evidenceType": "official-maintenance"
+    },
+    "garuda": {
+      "status": "unknown"
+    },
+    "artix": {
+      "status": "unknown"
+    },
+    "cachyos": {
+      "status": "active",
+      "basis": "官方列有2026年11月发行版。",
+      "basisEn": "The official blog lists a November 2026 release.",
+      "source": {
+        "title": "官方项目资料",
+        "titleEn": "Official project information",
+        "url": "https://cachyos.org/blog/"
+      },
+      "checkedAt": "2026-12-11",
+      "evidenceType": "official-maintenance"
+    },
+    "blackarch": {
+      "status": "active",
+      "basis": "项目源码仓库在 2026-12-10 有推送记录，且未归档；这表示可观察到维护活动，不代表所有版本均受支持。",
+      "basisEn": "The project source repository was updated on 2026-12-10 and is not archived; this records maintenance activity, not support for every version.",
+      "source": {
+        "title": "项目源码仓库",
+        "titleEn": "Project source repository",
+        "url": "https://github.com/BlackArch/blackarch"
+      },
+      "checkedAt": "2026-12-11",
+      "evidenceType": "repository-activity",
+      "repository": {
+        "archived": false,
+        "pushedAt": "2026-12-10T14:54:21Z",
+        "defaultBranch": "master"
+      }
+    },
+    "salix": {
+      "status": "unknown"
+    },
+    "puppy": {
+      "status": "active",
+      "basis": "项目源码仓库在 2026-12-11 有推送记录，且未归档；这表示可观察到维护活动，不代表所有版本均受支持。",
+      "basisEn": "The project source repository was updated on 2026-12-11 and is not archived; this records maintenance activity, not support for every version.",
+      "source": {
+        "title": "项目源码仓库",
+        "titleEn": "Project source repository",
+        "url": "https://github.com/puppylinux-woof-CE/woof-CE"
+      },
+      "checkedAt": "2026-12-11",
+      "evidenceType": "repository-activity",
+      "repository": {
+        "archived": false,
+        "pushedAt": "2026-12-11T06:55:49Z",
+        "defaultBranch": "testing"
+      }
+    },
+    "sabayon": {
+      "status": "unknown"
+    },
+    "calculate": {
+      "status": "unknown"
+    },
+    "solus": {
+      "status": "active",
+      "basis": "项目源码仓库在 2026-12-11 有维护活动；不代表所有历史版本仍受支持。",
+      "basisEn": "The project source repository records maintenance on 2026-12-11; this does not imply support for all historical versions.",
+      "source": {
+        "title": "项目源码仓库",
+        "titleEn": "Project source repository",
+        "url": "https://github.com/getsolus/packages"
+      },
+      "checkedAt": "2026-12-11",
+      "evidenceType": "repository-activity",
+      "repository": {
+        "archived": false,
+        "pushedAt": "2026-12-11T13:58:47Z",
+        "defaultBranch": "main"
+      }
+    },
+    "mandrake": {
+      "status": "unknown"
+    },
+    "mandriva": {
+      "status": "unknown"
+    },
+    "mageia": {
+      "status": "active",
+      "basis": "官方列有2026年7月发布的Mageia 10及后续项目消息。",
+      "basisEn": "The official site lists Mageia 10 from July 2026 and subsequent project news.",
+      "source": {
+        "title": "官方项目资料",
+        "titleEn": "Official project information",
+        "url": "https://www.mageia.org/en/"
+      },
+      "checkedAt": "2026-12-11",
+      "evidenceType": "official-maintenance"
+    },
+    "pclinuxos": {
+      "status": "unknown"
+    },
+    "aosp": {
+      "status": "active",
+      "basis": "AOSP官方安全公告截至2026年12月持续更新。",
+      "basisEn": "AOSP’s official security bulletins continue through December 2026.",
+      "source": {
+        "title": "官方项目资料",
+        "titleEn": "Official project information",
+        "url": "https://source.android.com/docs/security/bulletin"
+      },
+      "checkedAt": "2026-12-11",
+      "evidenceType": "official-maintenance"
+    },
+    "cyanogenmod": {
+      "status": "unknown"
+    },
+    "grapheneos": {
+      "status": "active",
+      "basis": "官方发布记录包含2026年12月6日的系统版本。",
+      "basisEn": "Official releases include a system build dated December 6, 2026.",
+      "source": {
+        "title": "官方项目资料",
+        "titleEn": "Official project information",
+        "url": "https://grapheneos.org/releases"
+      },
+      "checkedAt": "2026-12-11",
+      "evidenceType": "official-maintenance"
+    },
+    "maemo": {
+      "status": "unknown"
+    },
+    "moblin": {
+      "status": "unknown"
+    },
+    "meego": {
+      "status": "unknown"
+    },
+    "mer": {
+      "status": "unknown"
+    },
+    "sailfish": {
+      "status": "active",
+      "basis": "官方描述当前商业产品及持续的开源开发协作模式。",
+      "basisEn": "The official site describes the current commercial product and ongoing open-source development model.",
+      "source": {
+        "title": "官方项目资料",
+        "titleEn": "Official project information",
+        "url": "https://sailfishos.org/"
+      },
+      "checkedAt": "2026-12-11",
+      "evidenceType": "official-maintenance"
+    },
+    "postmarketos": {
+      "status": "active",
+      "basis": "更名后的官方项目在2026年12月发布开发月报。",
+      "basisEn": "The renamed official project published its development report in December 2026.",
+      "source": {
+        "title": "官方项目资料",
+        "titleEn": "Official project information",
+        "url": "https://nura.eco/blog/"
+      },
+      "checkedAt": "2026-12-11",
+      "evidenceType": "official-maintenance"
+    },
+    "unixv1": {
+      "status": "unknown"
+    },
+    "unixv6": {
+      "status": "unknown"
+    },
+    "unixv7": {
+      "status": "unknown"
+    },
+    "pwb": {
+      "status": "unknown"
+    },
+    "unix32v": {
+      "status": "unknown"
+    },
+    "systemiii": {
+      "status": "unknown"
+    },
+    "svr4": {
+      "status": "unknown"
+    },
+    "bsd2": {
+      "status": "unknown"
+    },
+    "bsd3": {
+      "status": "inactive",
+      "basis": "此历史版本的 Berkeley CSRG 开发系列于 1995 年最终发布后结束；现代 BSD 后继项目另行判断。",
+      "basisEn": "This historical Berkeley release belongs to the CSRG development series concluded in 1995. Modern BSD successors are assessed separately.",
+      "source": {
+        "title": "McKusick：Berkeley UNIX 二十年",
+        "titleEn": "McKusick: Twenty Years of Berkeley Unix",
+        "url": "https://www.oreilly.com/openbook/opensources/book/kirkmck.html"
+      },
+      "checkedAt": "2026-12-11",
+      "evidenceType": "participant-project-history"
+    },
+    "bsd4": {
+      "status": "inactive",
+      "basis": "此历史版本的 Berkeley CSRG 开发系列于 1995 年最终发布后结束；现代 BSD 后继项目另行判断。",
+      "basisEn": "This historical Berkeley release belongs to the CSRG development series concluded in 1995. Modern BSD successors are assessed separately.",
+      "source": {
+        "title": "McKusick：Berkeley UNIX 二十年",
+        "titleEn": "McKusick: Twenty Years of Berkeley Unix",
+        "url": "https://www.oreilly.com/openbook/opensources/book/kirkmck.html"
+      },
+      "checkedAt": "2026-12-11",
+      "evidenceType": "participant-project-history"
+    },
+    "bsd42": {
+      "status": "inactive",
+      "basis": "此历史版本的 Berkeley CSRG 开发系列于 1995 年最终发布后结束；现代 BSD 后继项目另行判断。",
+      "basisEn": "This historical Berkeley release belongs to the CSRG development series concluded in 1995. Modern BSD successors are assessed separately.",
+      "source": {
+        "title": "McKusick：Berkeley UNIX 二十年",
+        "titleEn": "McKusick: Twenty Years of Berkeley Unix",
+        "url": "https://www.oreilly.com/openbook/opensources/book/kirkmck.html"
+      },
+      "checkedAt": "2026-12-11",
+      "evidenceType": "participant-project-history"
+    },
+    "bsd43": {
+      "status": "inactive",
+      "basis": "此历史版本的 Berkeley CSRG 开发系列于 1995 年最终发布后结束；现代 BSD 后继项目另行判断。",
+      "basisEn": "This historical Berkeley release belongs to the CSRG development series concluded in 1995. Modern BSD successors are assessed separately.",
+      "source": {
+        "title": "McKusick：Berkeley UNIX 二十年",
+        "titleEn": "McKusick: Twenty Years of Berkeley Unix",
+        "url": "https://www.oreilly.com/openbook/opensources/book/kirkmck.html"
+      },
+      "checkedAt": "2026-12-11",
+      "evidenceType": "participant-project-history"
+    },
+    "bsdnet2": {
+      "status": "inactive",
+      "basis": "此历史版本的 Berkeley CSRG 开发系列于 1995 年最终发布后结束；现代 BSD 后继项目另行判断。",
+      "basisEn": "This historical Berkeley release belongs to the CSRG development series concluded in 1995. Modern BSD successors are assessed separately.",
+      "source": {
+        "title": "McKusick：Berkeley UNIX 二十年",
+        "titleEn": "McKusick: Twenty Years of Berkeley Unix",
+        "url": "https://www.oreilly.com/openbook/opensources/book/kirkmck.html"
+      },
+      "checkedAt": "2026-12-11",
+      "evidenceType": "participant-project-history"
+    },
+    "bsd44": {
+      "status": "inactive",
+      "basis": "此历史版本的 Berkeley CSRG 开发系列于 1995 年最终发布后结束；现代 BSD 后继项目另行判断。",
+      "basisEn": "This historical Berkeley release belongs to the CSRG development series concluded in 1995. Modern BSD successors are assessed separately.",
+      "source": {
+        "title": "McKusick：Berkeley UNIX 二十年",
+        "titleEn": "McKusick: Twenty Years of Berkeley Unix",
+        "url": "https://www.oreilly.com/openbook/opensources/book/kirkmck.html"
+      },
+      "checkedAt": "2026-12-11",
+      "evidenceType": "participant-project-history"
+    },
+    "bsd44lite": {
+      "status": "inactive",
+      "basis": "此历史版本的 Berkeley CSRG 开发系列于 1995 年最终发布后结束；现代 BSD 后继项目另行判断。",
+      "basisEn": "This historical Berkeley release belongs to the CSRG development series concluded in 1995. Modern BSD successors are assessed separately.",
+      "source": {
+        "title": "McKusick：Berkeley UNIX 二十年",
+        "titleEn": "McKusick: Twenty Years of Berkeley Unix",
+        "url": "https://www.oreilly.com/openbook/opensources/book/kirkmck.html"
+      },
+      "checkedAt": "2026-12-11",
+      "evidenceType": "participant-project-history"
+    },
+    "sunos": {
+      "status": "unknown"
+    },
+    "xenix": {
+      "status": "unknown"
+    },
+    "unixware": {
+      "status": "unknown"
+    },
+    "scoopenserver": {
+      "status": "unknown"
+    },
+    "mach": {
+      "status": "inactive",
+      "basis": "CMU 官方说明其 Mach 研究项目已经基本结束；后继实现另行判断。",
+      "basisEn": "CMU states that its Mach research project has mostly concluded; successor implementations are assessed separately.",
+      "source": {
+        "title": "CMU Mach 项目概览",
+        "titleEn": "CMU Mach project overview",
+        "url": "https://www.cs.cmu.edu/afs/cs/project/mach/public/www/overview.html"
+      },
+      "checkedAt": "2026-12-11",
+      "evidenceType": "official-project-conclusion"
+    },
+    "osf1": {
+      "status": "unknown"
+    },
+    "tru64": {
+      "status": "unknown"
+    },
+    "ultrix": {
+      "status": "unknown"
+    },
+    "m0n0wall": {
+      "status": "inactive",
+      "basis": "官方宣布项目结束，不再开发或发布新版本。",
+      "basisEn": "The official announcement ends the project, further development and releases.",
+      "source": {
+        "title": "官方项目资料",
+        "titleEn": "Official project information",
+        "url": "https://m0n0.ch/wall/end_announcement.php"
+      },
+      "checkedAt": "2026-12-11",
+      "evidenceType": "official-discontinuation"
+    },
+    "pfsense": {
+      "status": "active",
+      "basis": "项目源码仓库在 2026-03-31 有推送记录，且未归档；这表示可观察到维护活动，不代表所有版本均受支持。",
+      "basisEn": "The project source repository was updated on 2026-03-31 and is not archived; this records maintenance activity, not support for every version.",
+      "source": {
+        "title": "项目源码仓库",
+        "titleEn": "Project source repository",
+        "url": "https://github.com/pfsense/pfsense"
+      },
+      "checkedAt": "2026-12-11",
+      "evidenceType": "repository-activity",
+      "repository": {
+        "archived": false,
+        "pushedAt": "2026-03-31T18:28:13Z",
+        "defaultBranch": "master"
+      }
+    },
+    "opnsense": {
+      "status": "active",
+      "basis": "项目源码仓库在 2026-12-11 有推送记录，且未归档；这表示可观察到维护活动，不代表所有版本均受支持。",
+      "basisEn": "The project source repository was updated on 2026-12-11 and is not archived; this records maintenance activity, not support for every version.",
+      "source": {
+        "title": "项目源码仓库",
+        "titleEn": "Project source repository",
+        "url": "https://github.com/opnsense/core"
+      },
+      "checkedAt": "2026-12-11",
+      "evidenceType": "repository-activity",
+      "repository": {
+        "archived": false,
+        "pushedAt": "2026-12-11T13:32:23Z",
+        "defaultBranch": "master"
+      }
+    },
+    "freenas": {
+      "status": "unknown"
+    },
+    "truenascore": {
+      "status": "inactive",
+      "basis": "官方软件状态页明确称TrueNAS CORE已不再活跃开发；TrueNAS其他产品线另行判断。",
+      "basisEn": "The official software-status page states that TrueNAS CORE is no longer under active development; other TrueNAS product lines are separate.",
+      "source": {
+        "title": "官方项目资料",
+        "titleEn": "Official project information",
+        "url": "https://cdn.truenas.com/docs/softwarestatus/"
+      },
+      "checkedAt": "2026-12-11",
+      "evidenceType": "official-discontinuation"
+    },
+    "trueos": {
+      "status": "inactive",
+      "basis": "项目团队官方宣布停止TrueOS开发。",
+      "basisEn": "The project team officially announced the discontinuation of TrueOS development.",
+      "source": {
+        "title": "官方项目资料",
+        "titleEn": "Official project information",
+        "url": "https://www.truenas.com/trueos-discontinuation/"
+      },
+      "checkedAt": "2026-12-11",
+      "evidenceType": "official-discontinuation"
+    },
+    "ghostbsd": {
+      "status": "active",
+      "basis": "项目源码仓库在 2026-12-11 有推送记录，且未归档；这表示可观察到维护活动，不代表所有版本均受支持。",
+      "basisEn": "The project source repository was updated on 2026-12-11 and is not archived; this records maintenance activity, not support for every version.",
+      "source": {
+        "title": "项目源码仓库",
+        "titleEn": "Project source repository",
+        "url": "https://github.com/ghostbsd/ghostbsd-src"
+      },
+      "checkedAt": "2026-12-11",
+      "evidenceType": "repository-activity",
+      "repository": {
+        "archived": false,
+        "pushedAt": "2026-12-11T12:00:45Z",
+        "defaultBranch": "stable/15"
+      }
+    },
+    "openstep": {
+      "status": "unknown"
+    },
+    "rhapsody": {
+      "status": "unknown"
+    },
+    "macsystem7": {
+      "status": "unknown"
+    },
+    "macos8": {
+      "status": "unknown"
+    },
+    "macos9": {
+      "status": "unknown"
+    },
+    "osxserver": {
+      "status": "unknown"
+    },
+    "osxtiger": {
+      "status": "unknown"
+    },
+    "osxleopard": {
+      "status": "unknown"
+    },
+    "osxsnowleopard": {
+      "status": "unknown"
+    },
+    "macosbigsur": {
+      "status": "unknown"
+    },
+    "aux": {
+      "status": "unknown"
+    },
+    "windows2": {
+      "status": "unknown"
+    },
+    "windows3": {
+      "status": "unknown"
+    },
+    "windows31": {
+      "status": "unknown"
+    },
+    "wfw311": {
+      "status": "unknown"
+    },
+    "windowsnt35": {
+      "status": "unknown"
+    },
+    "windowsnt4": {
+      "status": "inactive",
+      "basis": "微软官方安全公告明确指出NT4工作站与服务器支持周期已于2004年结束；不代表NT架构家族结束。",
+      "basisEn": "Microsoft’s official bulletin records the end of NT4 Workstation and Server support in 2004; this does not end the NT architecture family.",
+      "source": {
+        "title": "官方状态资料",
+        "titleEn": "Official status information",
+        "url": "https://learn.microsoft.com/en-us/security-updates/securitybulletins/2006/ms06-078"
+      },
+      "checkedAt": "2026-12-11",
+      "evidenceType": "official-discontinuation"
+    },
+    "server2003": {
+      "status": "inactive",
+      "basis": "Microsoft 确认 Windows Server 2003 扩展支持于 2015 年 7 月结束。",
+      "basisEn": "Microsoft confirms Windows Server 2003 extended support ended in July 2015.",
+      "source": {
+        "title": "Microsoft 终止支持问答",
+        "titleEn": "Microsoft end-of-support FAQ",
+        "url": "https://learn.microsoft.com/en-us/troubleshoot/azure/virtual-machines/windows/ms-azure-windows-eos-2003-faq"
+      },
+      "checkedAt": "2026-12-11",
+      "evidenceType": "official-product-end-of-support"
+    },
+    "windowsmobile": {
+      "status": "unknown"
+    },
+    "windowsphone7": {
+      "status": "inactive",
+      "basis": "Microsoft 明确结束 Windows Phone 7.8 的支持；这是该 7.x 产品线的末次版本。",
+      "basisEn": "Microsoft explicitly ended support for Windows Phone 7.8, the final release in the 7.x product line.",
+      "source": {
+        "title": "Microsoft 产品生命周期",
+        "titleEn": "Microsoft product lifecycle",
+        "url": "https://learn.microsoft.com/en-us/lifecycle/products/windows-phone-78"
+      },
+      "checkedAt": "2026-12-11",
+      "evidenceType": "official-product-end-of-support"
+    },
+    "windowsphone8": {
+      "status": "inactive",
+      "basis": "微软生命周期表所列Windows Phone 8支持期限已结束。",
+      "basisEn": "The Windows Phone 8 support period in Microsoft’s lifecycle table has ended.",
+      "source": {
+        "title": "官方项目资料",
+        "titleEn": "Official project information",
+        "url": "https://learn.microsoft.com/en-us/lifecycle/products/windows-phone-8"
+      },
+      "checkedAt": "2026-12-11",
+      "evidenceType": "official-discontinuation"
+    },
+    "windowsrt": {
+      "status": "inactive",
+      "basis": "微软生命周期表所列Windows RT支持期限已结束。",
+      "basisEn": "The Windows RT support period listed in Microsoft’s lifecycle table has ended.",
+      "source": {
+        "title": "官方项目资料",
+        "titleEn": "Official project information",
+        "url": "https://learn.microsoft.com/en-us/lifecycle/products/windows-rt"
+      },
+      "checkedAt": "2026-12-11",
+      "evidenceType": "official-discontinuation"
+    },
+    "cpm86": {
+      "status": "unknown"
+    },
+    "mpm": {
+      "status": "unknown"
+    },
+    "concurrentcpm": {
+      "status": "unknown"
+    },
+    "concurrentdos": {
+      "status": "unknown"
+    },
+    "drdos": {
+      "status": "unknown"
+    },
+    "os2warp": {
+      "status": "unknown"
+    },
+    "ecomstation": {
+      "status": "unknown"
+    },
+    "arcaos": {
+      "status": "unknown"
+    },
+    "amigaos4": {
+      "status": "unknown"
+    },
+    "tron": {
+      "status": "unknown"
+    },
+    "itron": {
+      "status": "unknown"
+    },
+    "tkernel": {
+      "status": "unknown"
+    },
+    "utkernel": {
+      "status": "active",
+      "basis": "项目源码仓库在 2026-10-12 有推送记录，且未归档；这表示可观察到维护活动，不代表所有版本均受支持。",
+      "basisEn": "The project source repository was updated on 2026-10-12 and is not archived; this records maintenance activity, not support for every version.",
+      "source": {
+        "title": "项目源码仓库",
+        "titleEn": "Project source repository",
+        "url": "https://github.com/tron-forum/mtkernel_3"
+      },
+      "checkedAt": "2026-12-11",
+      "evidenceType": "repository-activity",
+      "repository": {
+        "archived": false,
+        "pushedAt": "2026-10-12T08:51:18Z",
+        "defaultBranch": "master"
+      }
+    },
+    "toppers": {
+      "status": "unknown"
+    },
+    "rtems": {
+      "status": "active",
+      "basis": "项目源码仓库在 2026-12-11 有推送记录，且未归档；这表示可观察到维护活动，不代表所有版本均受支持。",
+      "basisEn": "The project source repository was updated on 2026-12-11 and is not archived; this records maintenance activity, not support for every version.",
+      "source": {
+        "title": "项目源码仓库",
+        "titleEn": "Project source repository",
+        "url": "https://github.com/RTEMS/rtems"
+      },
+      "checkedAt": "2026-12-11",
+      "evidenceType": "repository-activity",
+      "repository": {
+        "archived": false,
+        "pushedAt": "2026-12-11T03:09:06Z",
+        "defaultBranch": "main"
+      }
+    },
+    "ecos": {
+      "status": "unknown"
+    },
+    "threadx": {
+      "status": "active",
+      "basis": "项目源码仓库在 2026-12-03 有推送记录，且未归档；这表示可观察到维护活动，不代表所有版本均受支持。",
+      "basisEn": "The project source repository was updated on 2026-12-03 and is not archived; this records maintenance activity, not support for every version.",
+      "source": {
+        "title": "项目源码仓库",
+        "titleEn": "Project source repository",
+        "url": "https://github.com/eclipse-threadx/threadx"
+      },
+      "checkedAt": "2026-12-11",
+      "evidenceType": "repository-activity",
+      "repository": {
+        "archived": false,
+        "pushedAt": "2026-12-03T16:40:27Z",
+        "defaultBranch": "master"
+      }
+    },
+    "nucleus": {
+      "status": "unknown"
+    },
+    "ucos": {
+      "status": "unknown"
+    },
+    "liteos": {
+      "status": "unknown"
+    },
+    "rtthreadnano": {
+      "status": "unknown"
+    },
+    "ataritos": {
+      "status": "unknown"
+    },
+    "freemint": {
+      "status": "active",
+      "basis": "项目源码仓库在 2026-12-11 有推送记录，且未归档；这表示可观察到维护活动，不代表所有版本均受支持。",
+      "basisEn": "The project source repository was updated on 2026-12-11 and is not archived; this records maintenance activity, not support for every version.",
+      "source": {
+        "title": "项目源码仓库",
+        "titleEn": "Project source repository",
+        "url": "https://github.com/freemint/freemint"
+      },
+      "checkedAt": "2026-12-11",
+      "evidenceType": "repository-activity",
+      "repository": {
+        "archived": false,
+        "pushedAt": "2026-12-11T08:42:27Z",
+        "defaultBranch": "master"
+      }
+    },
+    "acornmos": {
+      "status": "unknown"
+    },
+    "dos360": {
+      "status": "unknown"
+    },
+    "osvs2": {
+      "status": "unknown"
+    },
+    "mvsxa": {
+      "status": "unknown"
+    },
+    "mvsesa": {
+      "status": "unknown"
+    },
+    "os390": {
+      "status": "unknown"
+    },
+    "cat-ausam-e8b5ed3": {
+      "status": "unknown"
+    },
+    "cat-bkunix-7d6fecc": {
+      "status": "unknown"
+    },
+    "cat-brl-unix-5f1f17a": {
+      "status": "unknown"
+    },
+    "cat-cb-unix-99f4fa4": {
+      "status": "unknown"
+    },
+    "cat-cocanet-unix-85c3363": {
+      "status": "unknown"
+    },
+    "cat-dmert-4481e5b": {
+      "status": "unknown"
+    },
+    "cat-idris-whitesmiths-5829975": {
+      "status": "unknown"
+    },
+    "cat-inmos-4f316be": {
+      "status": "unknown"
+    },
+    "cat-is-1-interactive-a9bc7ee": {
+      "status": "unknown"
+    },
+    "cat-lsx-2bf4781": {
+      "status": "unknown"
+    },
+    "cat-mert-cd7c993": {
+      "status": "unknown"
+    },
+    "cat-micronix-morrow-4c6fd34": {
+      "status": "unknown"
+    },
+    "cat-mini-unix-b68d531": {
+      "status": "unknown"
+    },
+    "cat-mnos-4cb59e5": {
+      "status": "unknown"
+    },
+    "cat-mos-multicomputer-os-adb90fb": {
+      "status": "unknown"
+    },
+    "cat-munix-generics-78281f6": {
+      "status": "unknown"
+    },
+    "cat-pc-ix-interactive-systems-corp-4ac6000": {
+      "status": "unknown"
+    },
+    "cat-sinix-siemens-0de7bec": {
+      "status": "unknown"
+    },
+    "cat-sri-nosc-unix-95a6a72": {
+      "status": "unknown"
+    },
+    "cat-tnix-tektronix-ad146b9": {
+      "status": "unknown"
+    },
+    "cat-trusted-xenix-sco-ae4839c": {
+      "status": "unknown"
+    },
+    "cat-ucla-locus-d51054a": {
+      "status": "unknown"
+    },
+    "cat-ucla-secure-unix-98910dc": {
+      "status": "unknown"
+    },
+    "cat-uniplus-system-v-unisoft-4aad4db": {
+      "status": "unknown"
+    },
+    "cat-unix-ts-14f74c2": {
+      "status": "unknown"
+    },
+    "cat-unsw-a86db0a": {
+      "status": "unknown"
+    },
+    "cat-usg-bbb993d": {
+      "status": "unknown"
+    },
+    "cat-v7-x86-5a3b612": {
+      "status": "unknown"
+    },
+    "cat-v7m-dec-fe13b7d": {
+      "status": "unknown"
+    },
+    "cat-wollongong-unix-674a0e8": {
+      "status": "unknown"
+    },
+    "cat-venix-venturcom-0c9813c": {
+      "status": "unknown"
+    },
+    "cat-amiga-unix-amiga-f219e08": {
+      "status": "unknown"
+    },
+    "cat-atari-unix-atari-f0f871c": {
+      "status": "unknown"
+    },
+    "cat-cosix-cs-s-fd8650c": {
+      "status": "unknown"
+    },
+    "cat-ctix-convergent-548b022": {
+      "status": "unknown"
+    },
+    "cat-cxos-cray-1742804": {
+      "status": "unknown"
+    },
+    "cat-dc-osx-pyramid-acf3cfa": {
+      "status": "unknown"
+    },
+    "cat-dell-unix-dell-1100333": {
+      "status": "unknown"
+    },
+    "cat-dg-ux-data-general-7643a37": {
+      "status": "unknown"
+    },
+    "cat-esos-nec-9c2153a": {
+      "status": "unknown"
+    },
+    "cat-eurix-generics-unix-generics-92df3e3": {
+      "status": "unknown"
+    },
+    "cat-hi-ux-hitachi-bf4492d": {
+      "status": "unknown"
+    },
+    "cat-iris-gl2-sgi-66e904f": {
+      "status": "unknown"
+    },
+    "cat-microport-unix-258f85c": {
+      "status": "unknown"
+    },
+    "cat-monterey-22a7729": {
+      "status": "unknown"
+    },
+    "cat-mosix-f7e795a": {
+      "status": "unknown"
+    },
+    "cat-mp-ras-unix-ncr-4ffb908": {
+      "status": "unknown"
+    },
+    "cat-nonstop-ux-hp-dcb15d1": {
+      "status": "unknown"
+    },
+    "cat-risc-unix-acorn-d2ad177": {
+      "status": "unknown"
+    },
+    "cat-risc-os-mips-511760d": {
+      "status": "unknown"
+    },
+    "cat-rx-v-4d143e8": {
+      "status": "unknown"
+    },
+    "cat-spix-bull-computers-52c6024": {
+      "status": "unknown"
+    },
+    "cat-super-ux-nec-7831175": {
+      "status": "unknown"
+    },
+    "cat-plexus-system-plexus-7cf512a": {
+      "status": "unknown"
+    },
+    "cat-ti-system-v-texas-instruments-aca5a47": {
+      "status": "unknown"
+    },
+    "cat-trusted-irix-b-sgi-f743e00": {
+      "status": "unknown"
+    },
+    "cat-unicos-max-cray-f92b12a": {
+      "status": "unknown"
+    },
+    "cat-unicos-mk-cray-fe7ce67": {
+      "status": "unknown"
+    },
+    "cat-unicos-mp-cray-981aed0": {
+      "status": "unknown"
+    },
+    "cat-unix-ns-ncr-d1a1bee": {
+      "status": "unknown"
+    },
+    "cat-uts-amdahl-bf6c42d": {
+      "status": "unknown"
+    },
+    "cat-uts-m-fujitsu-c221616": {
+      "status": "unknown"
+    },
+    "cat-uxp-ds-fujitsu-e60962b": {
+      "status": "unknown"
+    },
+    "cat-v-386-b466785": {
+      "status": "unknown"
+    },
+    "cat-wega-east-germany-329ba77": {
+      "status": "unknown"
+    },
+    "cat-belenix-9e94a30": {
+      "status": "unknown"
+    },
+    "cat-dilos-4514c6c": {
+      "status": "unknown"
+    },
+    "cat-dyson-3f19a87": {
+      "status": "unknown"
+    },
+    "cat-helios-8dd5a8b": {
+      "status": "unknown"
+    },
+    "cat-illumian-b901b84": {
+      "status": "unknown"
+    },
+    "cat-martux-aac4283": {
+      "status": "unknown"
+    },
+    "cat-milax-a9565c5": {
+      "status": "unknown"
+    },
+    "cat-nexenta-os-f6e38e2": {
+      "status": "unknown"
+    },
+    "cat-nexentastor-820c6ee": {
+      "status": "unknown"
+    },
+    "cat-omnios-5cda199": {
+      "status": "unknown"
+    },
+    "cat-schillix-9a3fc49": {
+      "status": "unknown"
+    },
+    "cat-smartos-50c3d43": {
+      "status": "active",
+      "basis": "项目源码仓库在 2026-12-10 有维护活动；不代表所有历史版本仍受支持。",
+      "basisEn": "The project source repository records maintenance on 2026-12-10; this does not imply support for all historical versions.",
+      "source": {
+        "title": "项目源码仓库",
+        "titleEn": "Project source repository",
+        "url": "https://github.com/TritonDataCenter/smartos-live"
+      },
+      "checkedAt": "2026-12-11",
+      "evidenceType": "repository-activity",
+      "repository": {
+        "archived": false,
+        "pushedAt": "2026-12-10T09:40:53Z",
+        "defaultBranch": "master"
+      }
+    },
+    "cat-tribblix-ad6aaac": {
+      "status": "unknown"
+    },
+    "cat-trusted-solaris-sun-2fb7467": {
+      "status": "unknown"
+    },
+    "cat-unleashed-4920490": {
+      "status": "unknown"
+    },
+    "cat-airyxos-22aaa2e": {
+      "status": "unknown"
+    },
+    "cat-aos-ibm-3552207": {
+      "status": "unknown"
+    },
+    "cat-bitrig-2eb12cd": {
+      "status": "unknown"
+    },
+    "cat-bsd-net-1-acorn-155ae32": {
+      "status": "unknown"
+    },
+    "cat-bsd-os-27af3fd": {
+      "status": "unknown"
+    },
+    "cat-cellos-sony-playstation-3-b4eb212": {
+      "status": "unknown"
+    },
+    "cat-concentrix-alliant-35929b3": {
+      "status": "unknown"
+    },
+    "cat-convexos-convex-8cd8141": {
+      "status": "unknown"
+    },
+    "cat-demos-9ccb360": {
+      "status": "unknown"
+    },
+    "cat-desktopbsd-a66e47c": {
+      "status": "unknown"
+    },
+    "cat-discobsd-edc488b": {
+      "status": "unknown"
+    },
+    "cat-dynix-sequent-computer-systems-7080b8a": {
+      "status": "unknown"
+    },
+    "cat-dynix-ptx-ac3a0e4": {
+      "status": "unknown"
+    },
+    "cat-ekkobsd-e22466a": {
+      "status": "unknown"
+    },
+    "cat-furybsd-2027616": {
+      "status": "unknown"
+    },
+    "cat-genix-national-semiconductor-b27c13f": {
+      "status": "unknown"
+    },
+    "cat-hardenedbsd-b80e448": {
+      "status": "active",
+      "basis": "项目源码仓库在 2026-12-11 有维护活动；不代表所有历史版本仍受支持。",
+      "basisEn": "The project source repository records maintenance on 2026-12-11; this does not imply support for all historical versions.",
+      "source": {
+        "title": "项目源码仓库",
+        "titleEn": "Project source repository",
+        "url": "https://github.com/HardenedBSD/hardenedBSD"
+      },
+      "checkedAt": "2026-12-11",
+      "evidenceType": "repository-activity",
+      "repository": {
+        "archived": false,
+        "pushedAt": "2026-12-11T12:02:04Z",
+        "defaultBranch": ""
+      }
+    },
+    "cat-hellosystem-858896a": {
+      "status": "unknown"
+    },
+    "cat-hep-upx-denelcor-d157e16": {
+      "status": "unknown"
+    },
+    "cat-hpbsd-hp-9c2ef8c": {
+      "status": "unknown"
+    },
+    "cat-jibbed-b5dad06": {
+      "status": "unknown"
+    },
+    "cat-junos-juniper-bf9e396": {
+      "status": "unknown"
+    },
+    "cat-kylin-cd856a6": {
+      "status": "unknown"
+    },
+    "cat-maxion-os-concurrent-20bf523": {
+      "status": "unknown"
+    },
+    "cat-midnightbsd-c8d6d4f": {
+      "status": "active",
+      "basis": "项目源码仓库在 2026-12-10 有维护活动；不代表所有历史版本仍受支持。",
+      "basisEn": "The project source repository records maintenance on 2026-12-10; this does not imply support for all historical versions.",
+      "source": {
+        "title": "项目源码仓库",
+        "titleEn": "Project source repository",
+        "url": "https://github.com/MidnightBSD/src"
+      },
+      "checkedAt": "2026-12-11",
+      "evidenceType": "repository-activity",
+      "repository": {
+        "archived": false,
+        "pushedAt": "2026-12-10T05:14:53Z",
+        "defaultBranch": ""
+      }
+    },
+    "cat-miros-22ca105": {
+      "status": "unknown"
+    },
+    "cat-more-bsd-mt-xinu-2d533b7": {
+      "status": "unknown"
+    },
+    "cat-ndix-norsk-data-9cd2e36": {
+      "status": "unknown"
+    },
+    "cat-nextbsd-a390e66": {
+      "status": "unknown"
+    },
+    "cat-news-os-sony-659011d": {
+      "status": "unknown"
+    },
+    "cat-nixbsd-95c5d8d": {
+      "status": "unknown"
+    },
+    "cat-openserver-v10-xinuos-9cdbd2c": {
+      "status": "unknown"
+    },
+    "cat-os-mp-solbourne-5fad2b7": {
+      "status": "unknown"
+    },
+    "cat-pacbsd-88e70a0": {
+      "status": "unknown"
+    },
+    "cat-picobsd-c4d1069": {
+      "status": "unknown"
+    },
+    "cat-real-time-unix-concurrent-5018902": {
+      "status": "unknown"
+    },
+    "cat-retrobsd-1700ea9": {
+      "status": "unknown"
+    },
+    "cat-rt-pc-aos-ibm-cec61d3": {
+      "status": "unknown"
+    },
+    "cat-starbsd-fe8032e": {
+      "status": "unknown"
+    },
+    "cat-umax-4-3-encore-633c202": {
+      "status": "unknown"
+    },
+    "cat-utek-tektronix-cc63ded": {
+      "status": "unknown"
+    },
+    "cat-utx-32-s-gould-0d9010c": {
+      "status": "unknown"
+    },
+    "cat-lites-044fe43": {
+      "status": "unknown"
+    },
+    "cat-mach386-mt-xinu-1abd9a3": {
+      "status": "unknown"
+    },
+    "cat-machten-tenon-59d768d": {
+      "status": "unknown"
+    },
+    "cat-mach-us-46d0a65": {
+      "status": "unknown"
+    },
+    "cat-macmach-bc48dd6": {
+      "status": "unknown"
+    },
+    "cat-masix-d089c66": {
+      "status": "unknown"
+    },
+    "cat-rt-mach-a994245": {
+      "status": "unknown"
+    },
+    "cat-tmach-trusted-information-systems-985f4aa": {
+      "status": "unknown"
+    },
+    "cat-workplace-os-6c6093b": {
+      "status": "unknown"
+    },
+    "cat-xmach-c897b63": {
+      "status": "unknown"
+    },
+    "cat-dec-osf-1-axp-51c1367": {
+      "status": "unknown"
+    },
+    "cat-hi-osf-1-mj-hitachi-83388df": {
+      "status": "unknown"
+    },
+    "cat-hp-osf-1-hp-c23269e": {
+      "status": "unknown"
+    },
+    "cat-ksr-osf-1-kendall-square-research-c947fc1": {
+      "status": "unknown"
+    },
+    "cat-mklinux-cceae3a": {
+      "status": "unknown"
+    },
+    "cat-osf-1-ad-locus-computing-ffaf177": {
+      "status": "unknown"
+    },
+    "cat-osf-mk-f667532": {
+      "status": "unknown"
+    },
+    "cat-paragon-osf-1-paragon-6eb4343": {
+      "status": "unknown"
+    },
+    "cat-spp-ux-convex-49b0741": {
+      "status": "unknown"
+    },
+    "cat-uros-de538f5": {
+      "status": "unknown"
+    },
+    "cat-gnu-hurd-ppc-b27e2d0": {
+      "status": "unknown"
+    },
+    "cat-audioos-apple-89e42b4": {
+      "status": "unknown"
+    },
+    "cat-bridgeos-apple-4dad9fc": {
+      "status": "unknown"
+    },
+    "cat-darwinbsd-fc9be12": {
+      "status": "unknown"
+    },
+    "cat-darwin-on-arm-4b62f6d": {
+      "status": "unknown"
+    },
+    "cat-freedarwin-599f86a": {
+      "status": "unknown"
+    },
+    "cat-gnu-darwin-5787823": {
+      "status": "unknown"
+    },
+    "cat-mac-os-x-server-10-apple-60f68eb": {
+      "status": "unknown"
+    },
+    "cat-opendarwin-cc56ccf": {
+      "status": "unknown"
+    },
+    "cat-puredarwin-d1591e8": {
+      "status": "unknown"
+    },
+    "cat-altos-system-v-altos-5ee7bfc": {
+      "status": "unknown"
+    },
+    "cat-arix-unix-arix-corp-43bd54e": {
+      "status": "unknown"
+    },
+    "cat-auros-auragen-cc42c7a": {
+      "status": "unknown"
+    },
+    "cat-consensys-unix-aa70415": {
+      "status": "unknown"
+    },
+    "cat-cpix-ibm-c03976e": {
+      "status": "unknown"
+    },
+    "cat-cx-rt-harris-9745e80": {
+      "status": "unknown"
+    },
+    "cat-cx-sx-harris-9c5e982": {
+      "status": "unknown"
+    },
+    "cat-cx-ux-harris-58ca992": {
+      "status": "unknown"
+    },
+    "cat-distrix-convergent-technologies-b70de97": {
+      "status": "unknown"
+    },
+    "cat-enix-everex-6558f50": {
+      "status": "unknown"
+    },
+    "cat-ep-ix-control-data-275c5df": {
+      "status": "unknown"
+    },
+    "cat-esix-unix-everex-77d5f8d": {
+      "status": "unknown"
+    },
+    "cat-ews-ux-nec-7697f45": {
+      "status": "unknown"
+    },
+    "cat-for-pro-fortune-systems-b7f3b72": {
+      "status": "unknown"
+    },
+    "cat-ftx-stratus-technologies-d44dc02": {
+      "status": "unknown"
+    },
+    "cat-hcr-unix-human-computing-resources-ef87a16": {
+      "status": "unknown"
+    },
+    "cat-mst-unix-micro-station-technology-4882117": {
+      "status": "unknown"
+    },
+    "cat-mutos-robotron-ed93f91": {
+      "status": "unknown"
+    },
+    "cat-onix-onyx-corp-254a9a2": {
+      "status": "unknown"
+    },
+    "cat-opus5-opus-systems-69ee7f8": {
+      "status": "unknown"
+    },
+    "cat-pnx-perq-systems-7af84b3": {
+      "status": "unknown"
+    },
+    "cat-qnix-spider-systems-78a794f": {
+      "status": "unknown"
+    },
+    "cat-real-ix-aeg-4fe46a8": {
+      "status": "unknown"
+    },
+    "cat-regulus-alcyon-8b397d2": {
+      "status": "unknown"
+    },
+    "cat-rt-emt-human-computing-resources-61b4d3f": {
+      "status": "unknown"
+    },
+    "cat-rtux-emerge-systems-3fe8f0a": {
+      "status": "unknown"
+    },
+    "cat-serix-cmi-corp-7f23483": {
+      "status": "unknown"
+    },
+    "cat-sorix-siemens-5e16270": {
+      "status": "unknown"
+    },
+    "cat-sphinx-data-general-0312efa": {
+      "status": "unknown"
+    },
+    "cat-stellix-stardent-3219f78": {
+      "status": "unknown"
+    },
+    "cat-sunix-sgs-ates-147de4c": {
+      "status": "unknown"
+    },
+    "cat-topix-sequioa-8971ded": {
+      "status": "unknown"
+    },
+    "cat-uhc-unix-uhc-b7ddc18": {
+      "status": "unknown"
+    },
+    "cat-umax-v-encore-b6a225c": {
+      "status": "unknown"
+    },
+    "cat-uniq-uni-digital-technologies-5e14c78": {
+      "status": "unknown"
+    },
+    "cat-unisis-codata-f0cbc5c": {
+      "status": "unknown"
+    },
+    "cat-unisys-unix-unisys-471bdf3": {
+      "status": "unknown"
+    },
+    "cat-unity-human-computing-resources-d4c7154": {
+      "status": "unknown"
+    },
+    "cat-up-ux-nec-5f11d19": {
+      "status": "unknown"
+    },
+    "cat-zenith-unix-8a0e817": {
+      "status": "unknown"
+    },
+    "cat-zeny-unix-8949e5e": {
+      "status": "unknown"
+    },
+    "cat-zeus-zilog-97d0684": {
+      "status": "unknown"
+    },
+    "cat-qnx-neutrino-qnx-software-a918b7a": {
+      "status": "unknown"
+    },
+    "cat-blackberry-10-blackberry-d3b86f2": {
+      "status": "unknown"
+    },
+    "cat-blackberry-playbook-os-rim-8838c1a": {
+      "status": "unknown"
+    },
+    "cat-ios-xr-cisco-9025191": {
+      "status": "unknown"
+    },
+    "cat-mss-560c618": {
+      "status": "unknown"
+    },
+    "cat-mr-8d3c44f": {
+      "status": "unknown"
+    },
+    "cat-abcenix-luxor-18316d3": {
+      "status": "unknown"
+    },
+    "cat-aero-6e6f59c": {
+      "status": "unknown"
+    },
+    "cat-agnix-55d2c37": {
+      "status": "unknown"
+    },
+    "cat-analix-aad2a9b": {
+      "status": "unknown"
+    },
+    "cat-aquilaos-f5a4d96": {
+      "status": "unknown"
+    },
+    "cat-arcrascent-os-4fa8ddf": {
+      "status": "unknown"
+    },
+    "cat-asterinas-49e4a87": {
+      "status": "unknown"
+    },
+    "cat-astral-83caa8a": {
+      "status": "unknown"
+    },
+    "cat-beeos-5a75aad": {
+      "status": "unknown"
+    },
+    "cat-banan-os-a58cf29": {
+      "status": "unknown"
+    },
+    "cat-boxos-adec898": {
+      "status": "unknown"
+    },
+    "cat-brutal-33095b9": {
+      "status": "unknown"
+    },
+    "cat-bunnix-fba29b9": {
+      "status": "unknown"
+    },
+    "cat-cavos-2cfd6f2": {
+      "status": "unknown"
+    },
+    "cat-c-executive-jmi-software-b26edab": {
+      "status": "unknown"
+    },
+    "cat-catk-98992bc": {
+      "status": "unknown"
+    },
+    "cat-chorus-chorus-systemes-35fce1f": {
+      "status": "unknown"
+    },
+    "cat-cinux-8619bf0": {
+      "status": "unknown"
+    },
+    "cat-coherent-mwc-fa9eee7": {
+      "status": "unknown"
+    },
+    "cat-core-os-risc-v-47a9c23": {
+      "status": "unknown"
+    },
+    "cat-crocos-cdaf508": {
+      "status": "unknown"
+    },
+    "cat-cromix-cromemco-dd0bee8": {
+      "status": "unknown"
+    },
+    "cat-cute-81f410d": {
+      "status": "unknown"
+    },
+    "cat-data-ontap-netapp-835fa51": {
+      "status": "unknown"
+    },
+    "cat-dcc-ix-7833f77": {
+      "status": "unknown"
+    },
+    "cat-dennix-b3f9b39": {
+      "status": "unknown"
+    },
+    "cat-digix-digirede-5088a8c": {
+      "status": "unknown"
+    },
+    "cat-dnix-dataindustrier-69dbeb2": {
+      "status": "unknown"
+    },
+    "cat-drm-system-nv-philips-d063766": {
+      "status": "unknown"
+    },
+    "cat-dsd-6589904": {
+      "status": "unknown"
+    },
+    "cat-duckos-ee8dbcf": {
+      "status": "unknown"
+    },
+    "cat-edix-7df49a8": {
+      "status": "unknown"
+    },
+    "cat-embox-002c05e": {
+      "status": "unknown"
+    },
+    "cat-escape-4411f85": {
+      "status": "unknown"
+    },
+    "cat-ethereal-566ef38": {
+      "status": "unknown"
+    },
+    "cat-fiwixos-c9b76a8": {
+      "status": "unknown"
+    },
+    "cat-forthos-dae8784": {
+      "status": "unknown"
+    },
+    "cat-fotix-a98ca19": {
+      "status": "unknown"
+    },
+    "cat-fractal-c036062": {
+      "status": "unknown"
+    },
+    "cat-freeunix-159fe6d": {
+      "status": "unknown"
+    },
+    "cat-fuzixos-7739a1c": {
+      "status": "unknown"
+    },
+    "cat-ginger-os-a2b6d51": {
+      "status": "unknown"
+    },
+    "cat-gix-79de42f": {
+      "status": "unknown"
+    },
+    "cat-gloire-2e0817c": {
+      "status": "unknown"
+    },
+    "cat-gno-me-procyon-23bd089": {
+      "status": "unknown"
+    },
+    "cat-gramado-d91463b": {
+      "status": "unknown"
+    },
+    "cat-helios-perihelion-f5088b2": {
+      "status": "unknown"
+    },
+    "cat-hp-rt-hp-991fc70": {
+      "status": "unknown"
+    },
+    "cat-ironclad-c6de115": {
+      "status": "unknown"
+    },
+    "cat-jimix-os-649bb64": {
+      "status": "unknown"
+    },
+    "cat-js-os-3cdb8b4": {
+      "status": "unknown"
+    },
+    "cat-kerla-b1d9fc8": {
+      "status": "unknown"
+    },
+    "cat-lemonos-a57e273": {
+      "status": "unknown"
+    },
+    "cat-little-kernel-66b7a27": {
+      "status": "unknown"
+    },
+    "cat-lunix-c865b38": {
+      "status": "unknown"
+    },
+    "cat-lynxos-8b9d347": {
+      "status": "unknown"
+    },
+    "cat-maestro-389e4c8": {
+      "status": "unknown"
+    },
+    "cat-managarm-7b30960": {
+      "status": "unknown"
+    },
+    "cat-manrix-c64f1a0": {
+      "status": "unknown"
+    },
+    "cat-mattise-1b0780c": {
+      "status": "unknown"
+    },
+    "cat-mazzanetos-36996d1": {
+      "status": "unknown"
+    },
+    "cat-menix-fa7addb": {
+      "status": "unknown"
+    },
+    "cat-merlin-silicon-valley-software-f12c31d": {
+      "status": "unknown"
+    },
+    "cat-meshix-13f954a": {
+      "status": "unknown"
+    },
+    "cat-mimiker-7892358": {
+      "status": "unknown"
+    },
+    "cat-minirighi-8df304e": {
+      "status": "unknown"
+    },
+    "cat-mos-1e1fc5c": {
+      "status": "unknown"
+    },
+    "cat-moss-2265cde": {
+      "status": "unknown"
+    },
+    "cat-mulplix-8e2a7ce": {
+      "status": "unknown"
+    },
+    "cat-multiplix-b528ab0": {
+      "status": "unknown"
+    },
+    "cat-nachos-5652f1e": {
+      "status": "unknown"
+    },
+    "cat-nexnix-5777413": {
+      "status": "unknown"
+    },
+    "cat-nightingale-b9b7b77": {
+      "status": "unknown"
+    },
+    "cat-novix-d253217": {
+      "status": "unknown"
+    },
+    "cat-oasis-phase-one-systems-c84b15f": {
+      "status": "unknown"
+    },
+    "cat-octox-32a741f": {
+      "status": "unknown"
+    },
+    "cat-onyx-0d6c70a": {
+      "status": "unknown"
+    },
+    "cat-os67-e7d0ac6": {
+      "status": "unknown"
+    },
+    "cat-osv-clodius-systems-8c85cb5": {
+      "status": "unknown"
+    },
+    "cat-pintos-2670bee": {
+      "status": "unknown"
+    },
+    "cat-playbit-86ddd0c": {
+      "status": "unknown"
+    },
+    "cat-uni-orion-os-d00b06f": {
+      "status": "unknown"
+    },
+    "cat-plurix-229ff1c": {
+      "status": "unknown"
+    },
+    "cat-ponyos-7bb9f00": {
+      "status": "unknown"
+    },
+    "cat-powernex-089f5ba": {
+      "status": "unknown"
+    },
+    "cat-punix-264d095": {
+      "status": "unknown"
+    },
+    "cat-quantix-os-df4f68f": {
+      "status": "unknown"
+    },
+    "cat-qword-ec73ab0": {
+      "status": "unknown"
+    },
+    "cat-real-0e94d37": {
+      "status": "unknown"
+    },
+    "cat-reenix-b272280": {
+      "status": "unknown"
+    },
+    "cat-rtmk-3d8d4d5": {
+      "status": "unknown"
+    },
+    "cat-rxv64-ebfbe33": {
+      "status": "unknown"
+    },
+    "cat-seaos-750c05e": {
+      "status": "unknown"
+    },
+    "cat-sidix-11be3ae": {
+      "status": "unknown"
+    },
+    "cat-skiftos-83e6661": {
+      "status": "unknown"
+    },
+    "cat-sortix-ab0a0d1": {
+      "status": "unknown"
+    },
+    "cat-soso-26fd1bf": {
+      "status": "unknown"
+    },
+    "cat-sox-cobra-tecnologia-646e81c": {
+      "status": "unknown"
+    },
+    "cat-sprite-9279cc6": {
+      "status": "unknown"
+    },
+    "cat-steinsos-97b5e91": {
+      "status": "unknown"
+    },
+    "cat-sugar-ux-139f9af": {
+      "status": "unknown"
+    },
+    "cat-synthesis-4eaeb3e": {
+      "status": "unknown"
+    },
+    "cat-system-88-os-ibm-192d2f8": {
+      "status": "unknown"
+    },
+    "cat-tacos-29f8d44": {
+      "status": "unknown"
+    },
+    "cat-tc-ix-control-data-267fd54": {
+      "status": "unknown"
+    },
+    "cat-thix-8921194": {
+      "status": "unknown"
+    },
+    "cat-thoroughbred-os-omega-d6a8f28": {
+      "status": "unknown"
+    },
+    "cat-tilck-a473a8f": {
+      "status": "unknown"
+    },
+    "cat-tinix-6529a91": {
+      "status": "unknown"
+    },
+    "cat-toaruos-1556dbb": {
+      "status": "unknown"
+    },
+    "cat-travoros-db64d36": {
+      "status": "unknown"
+    },
+    "cat-trinix-7473f5a": {
+      "status": "unknown"
+    },
+    "cat-trix-3355337": {
+      "status": "unknown"
+    },
+    "cat-trustyos-google-e1548c3": {
+      "status": "unknown"
+    },
+    "cat-tunis-575fce1": {
+      "status": "unknown"
+    },
+    "cat-tupai-ed58ac1": {
+      "status": "unknown"
+    },
+    "cat-ultra-029a914": {
+      "status": "unknown"
+    },
+    "cat-unite-rtos-1683495": {
+      "status": "unknown"
+    },
+    "cat-unos-charles-river-data-systems-30a7e10": {
+      "status": "unknown"
+    },
+    "cat-usix-system-six-77891d8": {
+      "status": "unknown"
+    },
+    "cat-uzix-0446b73": {
+      "status": "unknown"
+    },
+    "cat-valkyrie-7210160": {
+      "status": "unknown"
+    },
+    "cat-viengoos-077b704": {
+      "status": "unknown"
+    },
+    "cat-vinix-48a8dbc": {
+      "status": "unknown"
+    },
+    "cat-virtuallogix-c5-jaluna-4fea504": {
+      "status": "unknown"
+    },
+    "cat-vmeexec-motorola-d6f85e6": {
+      "status": "unknown"
+    },
+    "cat-vos-stratus-technologies-89b8ce4": {
+      "status": "unknown"
+    },
+    "cat-vsta-f80dab7": {
+      "status": "unknown"
+    },
+    "cat-wanix-ebace5f": {
+      "status": "unknown"
+    },
+    "cat-wings-7173403": {
+      "status": "unknown"
+    },
+    "cat-winix-d3d0353": {
+      "status": "unknown"
+    },
+    "cat-x1-352e154": {
+      "status": "unknown"
+    },
+    "cat-x15-b7bb39d": {
+      "status": "unknown"
+    },
+    "cat-xdi-crescendo-communications-f7ead0b": {
+      "status": "unknown"
+    },
+    "cat-xinu-f27bd39": {
+      "status": "unknown"
+    },
+    "cat-xv6-3696725": {
+      "status": "active",
+      "basis": "项目源码仓库在 2026-11-05 有维护活动；不代表所有历史版本仍受支持。",
+      "basisEn": "The project source repository records maintenance on 2026-11-05; this does not imply support for all historical versions.",
+      "source": {
+        "title": "项目源码仓库",
+        "titleEn": "Project source repository",
+        "url": "https://github.com/mit-pdos/xv6-riscv"
+      },
+      "checkedAt": "2026-12-11",
+      "evidenceType": "repository-activity",
+      "repository": {
+        "archived": false,
+        "pushedAt": "2026-11-05T16:38:32Z",
+        "defaultBranch": ""
+      }
+    },
+    "cat-xv7-165c898": {
+      "status": "unknown"
+    },
+    "cat-yamit-ac944aa": {
+      "status": "unknown"
+    },
+    "cat-zeldaos-c1cce31": {
+      "status": "unknown"
+    },
+    "cat-zex-os-2bca25c": {
+      "status": "unknown"
+    },
+    "cat-bcc-minix-3c32964": {
+      "status": "unknown"
+    },
+    "cat-intel-me-firmware-intel-1a7ec28": {
+      "status": "unknown"
+    },
+    "cat-macminix-1ddbba8": {
+      "status": "unknown"
+    },
+    "cat-magic-1-minix-a42303d": {
+      "status": "unknown"
+    },
+    "cat-meikos-meiko-scientific-0f9662d": {
+      "status": "unknown"
+    },
+    "cat-minix-rpi-b-1a3e1b7": {
+      "status": "unknown"
+    },
+    "cat-minix-vmd-f2397ac": {
+      "status": "unknown"
+    },
+    "cat-minix4rt-447b2fb": {
+      "status": "unknown"
+    },
+    "cat-preventa-2ba1228": {
+      "status": "unknown"
+    },
+    "cat-reminix-os-bc55a7d": {
+      "status": "unknown"
+    },
+    "cat-rt-minix-cfcdea1": {
+      "status": "unknown"
+    },
+    "cat-os-9-rtos-microware-d7d12aa": {
+      "status": "unknown"
+    },
+    "cat-cd-rtos-04b64f8": {
+      "status": "unknown"
+    },
+    "cat-david-microware-407aae9": {
+      "status": "unknown"
+    },
+    "cat-nitros-9-c49543a": {
+      "status": "unknown"
+    },
+    "cat-os-9-68k-microware-93f42a0": {
+      "status": "unknown"
+    },
+    "cat-os-9000-microware-bcdb943": {
+      "status": "unknown"
+    },
+    "cat-9atom-cb0fa71": {
+      "status": "unknown"
+    },
+    "cat-9ferno-cf46890": {
+      "status": "unknown"
+    },
+    "cat-9front-a5267ab": {
+      "status": "unknown"
+    },
+    "cat-harvey-os-ee999a5": {
+      "status": "unknown"
+    },
+    "cat-inferno-e8e4c17": {
+      "status": "active",
+      "basis": "项目源码仓库在 2026-06-21 有维护活动；不代表所有历史版本仍受支持。",
+      "basisEn": "The project source repository records maintenance on 2026-06-21; this does not imply support for all historical versions.",
+      "source": {
+        "title": "项目源码仓库",
+        "titleEn": "Project source repository",
+        "url": "https://github.com/inferno-os/inferno-os"
+      },
+      "checkedAt": "2026-12-11",
+      "evidenceType": "repository-activity",
+      "repository": {
+        "archived": false,
+        "pushedAt": "2026-06-21T21:54:23Z",
+        "defaultBranch": "master"
+      }
+    },
+    "cat-infernode-93ea0c3": {
+      "status": "unknown"
+    },
+    "cat-jehanne-bd8054c": {
+      "status": "unknown"
+    },
+    "cat-mos-fa4b22e": {
+      "status": "unknown"
+    },
+    "cat-nix-7344e4c": {
+      "status": "unknown"
+    },
+    "cat-opuntiaos-4b08116": {
+      "status": "unknown"
+    },
+    "cat-plan-b-8c5783a": {
+      "status": "unknown"
+    },
+    "cat-pranaos-121f5f1": {
+      "status": "unknown"
+    },
+    "cat-purgatorio-def1666": {
+      "status": "unknown"
+    },
+    "cat-r9-8e9fbb3": {
+      "status": "unknown"
+    },
+    "cat-googlebook-os-google-a8bc325": {
+      "status": "unknown"
+    },
+    "cat-caldera-openlinux-7bd830e": {
+      "status": "unknown"
+    },
+    "cat-calyxos-ce9c169": {
+      "status": "unknown"
+    },
+    "cat-clear-linux-intel-d0d85d3": {
+      "status": "unknown"
+    },
+    "cat-conectiva-linux-b87f39e": {
+      "status": "unknown"
+    },
+    "cat-copperheados-eb33bf4": {
+      "status": "unknown"
+    },
+    "cat-divestos-fc306c5": {
+      "status": "unknown"
+    },
+    "cat-eelo-6e7703f": {
+      "status": "unknown"
+    },
+    "cat-euleros-huawei-d94d013": {
+      "status": "unknown"
+    },
+    "cat-fabric-os-linux-based-brocade-00dacda": {
+      "status": "unknown"
+    },
+    "cat-fire-os-amazon-77cd1e0": {
+      "status": "unknown"
+    },
+    "cat-firefox-os-mozilla-e0c16b1": {
+      "status": "unknown"
+    },
+    "cat-goboliux-19596b3": {
+      "status": "unknown"
+    },
+    "cat-iodeos-7bdf347": {
+      "status": "unknown"
+    },
+    "cat-kaios-kaios-technologies-51a745f": {
+      "status": "unknown"
+    },
+    "cat-klinux-d8bd7e0": {
+      "status": "unknown"
+    },
+    "cat-linux-8086-47bb547": {
+      "status": "unknown"
+    },
+    "cat-linux-libre-0942273": {
+      "status": "unknown"
+    },
+    "cat-lycoris-desktop-6fff4e4": {
+      "status": "unknown"
+    },
+    "cat-mer-05a63da": {
+      "status": "unknown"
+    },
+    "cat-my-home-screen-panasonic-60a318f": {
+      "status": "unknown"
+    },
+    "cat-openwrt-b43cd25": {
+      "status": "unknown"
+    },
+    "cat-rosa-linux-6e84ebf": {
+      "status": "unknown"
+    },
+    "cat-suse-linux-enterprise-suse-10ec6e2": {
+      "status": "active",
+      "basis": "SLES 16 的官方生命周期包含 2026 年，维护规划延伸至 2037 年。",
+      "basisEn": "SLES 16 has a published support lifecycle covering 2026 and extending to 2037.",
+      "source": {
+        "title": "项目官方资料",
+        "titleEn": "Official project information",
+        "url": "https://documentation.suse.com/releasenotes/sles/html/releasenotes_sles_16.0/index.html"
+      },
+      "checkedAt": "2026-12-11",
+      "evidenceType": "official-release-or-maintenance"
+    },
+    "cat-wearos-google-30855cc": {
+      "status": "unknown"
+    },
+    "cat-uniflex-tsc-7ecdaff": {
+      "status": "unknown"
+    },
+    "cat-inos-introl-a044f3c": {
+      "status": "unknown"
+    },
+    "cat-pcunix-pcnx-wendin-b8cad8a": {
+      "status": "unknown"
+    },
+    "cat-afros-1e0d9af": {
+      "status": "unknown"
+    },
+    "cat-blackberry-os-rim-a6650c8": {
+      "status": "unknown"
+    },
+    "cat-4680-os-ibm-a679099": {
+      "status": "unknown"
+    },
+    "cat-apple-cp-m-apple-4c316a1": {
+      "status": "unknown"
+    },
+    "cat-cci-multiuser-dos-concurrent-controls-525f6bb": {
+      "status": "unknown"
+    },
+    "cat-concurrent-cp-m-68k-digital-research-b654574": {
+      "status": "unknown"
+    },
+    "cat-concurrent-cpm-80-digital-research-2f8e0a1": {
+      "status": "unknown"
+    },
+    "cat-cp-m-80-digital-research-19079c2": {
+      "status": "unknown"
+    },
+    "cat-datapac-multiuser-dos-datapac-1524c42": {
+      "status": "unknown"
+    },
+    "cat-dos-plus-digital-research-285dd5c": {
+      "status": "unknown"
+    },
+    "cat-dr-palmdos-digital-research-774ee73": {
+      "status": "unknown"
+    },
+    "cat-dr-dos-opendos-digital-research-98a33c3": {
+      "status": "unknown"
+    },
+    "cat-svardos-edr-dos-based-e9ed39b": {
+      "status": "unknown"
+    },
+    "cat-flexos-digital-research-7bceb93": {
+      "status": "unknown"
+    },
+    "cat-ims-multiuser-dos-a47c437": {
+      "status": "unknown"
+    },
+    "cat-mp-m-80-digital-research-3fd840a": {
+      "status": "unknown"
+    },
+    "cat-mp-m-86-digital-research-5abf6ce": {
+      "status": "unknown"
+    },
+    "cat-s5-dos-mt-siemens-f092cf6": {
+      "status": "unknown"
+    },
+    "cat-doesmu-ddb5a23": {
+      "status": "unknown"
+    },
+    "cat-fdpp-96822a3": {
+      "status": "unknown"
+    },
+    "cat-microos-dd0f251": {
+      "status": "unknown"
+    },
+    "cat-night-kernel-620d478": {
+      "status": "unknown"
+    },
+    "cat-svarog386-0846676": {
+      "status": "unknown"
+    },
+    "cat-streamos-64ac297": {
+      "status": "unknown"
+    },
+    "cat-xdos-8db0384": {
+      "status": "unknown"
+    },
+    "cat-compaq-dos-compaq-939fa37": {
+      "status": "unknown"
+    },
+    "cat-dcp-robotron-2522575": {
+      "status": "unknown"
+    },
+    "cat-dip-dos-atari-a480a91": {
+      "status": "unknown"
+    },
+    "cat-msx-dos-microsoft-02a3a29": {
+      "status": "unknown"
+    },
+    "cat-towns-os-fujitsu-2ae7d59": {
+      "status": "unknown"
+    },
+    "cat-wendin-dos-wendin-a8b5e3e": {
+      "status": "unknown"
+    },
+    "cat-z-dos-microsoft-b482963": {
+      "status": "unknown"
+    },
+    "cat-bcu880-robotron-c9d5157": {
+      "status": "unknown"
+    },
+    "cat-cos-psa-robotron-ba6c47e": {
+      "status": "unknown"
+    },
+    "cat-cp-a-robotron-c0b16c7": {
+      "status": "unknown"
+    },
+    "cat-cp-k-robotron-b5296c6": {
+      "status": "unknown"
+    },
+    "cat-cp-kc-robotron-4cd4f15": {
+      "status": "unknown"
+    },
+    "cat-cp-l-robotron-9d6df41": {
+      "status": "unknown"
+    },
+    "cat-cp-z-robotron-8b38289": {
+      "status": "unknown"
+    },
+    "cat-cpm-fde-robotron-9e13b8f": {
+      "status": "unknown"
+    },
+    "cat-csoc-robotron-80f0d28": {
+      "status": "unknown"
+    },
+    "cat-csos-robotron-8d94f0b": {
+      "status": "unknown"
+    },
+    "cat-dac-robotron-9fad72d": {
+      "status": "unknown"
+    },
+    "cat-dos-psa-robotron-f632839": {
+      "status": "unknown"
+    },
+    "cat-k8918-os-robotron-0ad2cfc": {
+      "status": "unknown"
+    },
+    "cat-mfa-cpa-robotron-1cb9778": {
+      "status": "unknown"
+    },
+    "cat-microdos-robotron-f377a10": {
+      "status": "unknown"
+    },
+    "cat-os-m-robotron-7baac2d": {
+      "status": "unknown"
+    },
+    "cat-scp-robotron-8391ab9": {
+      "status": "unknown"
+    },
+    "cat-scp-m-robotron-3640cf6": {
+      "status": "unknown"
+    },
+    "cat-scp-ibe-robotron-adb4f8c": {
+      "status": "unknown"
+    },
+    "cat-tos-m-robotron-78603bb": {
+      "status": "unknown"
+    },
+    "cat-bonnydos-286-24ec4ce": {
+      "status": "unknown"
+    },
+    "cat-paragon-dos-paragon-e613121": {
+      "status": "unknown"
+    },
+    "cat-pc-mos-386-software-link-34a3db2": {
+      "status": "unknown"
+    },
+    "cat-pts-dos-phystechsoft-1c7bc68": {
+      "status": "unknown"
+    },
+    "cat-altair-dos-mits-628fea5": {
+      "status": "unknown"
+    },
+    "cat-amsdos-amstrad-fc4efe8": {
+      "status": "unknown"
+    },
+    "cat-andos-026b6aa": {
+      "status": "unknown"
+    },
+    "cat-apple-dos-apple-f2ebeda": {
+      "status": "unknown"
+    },
+    "cat-apple-sos-apple-d2cb8f6": {
+      "status": "unknown"
+    },
+    "cat-atari-dos-atari-1dafe88": {
+      "status": "unknown"
+    },
+    "cat-batch-11-dos-11-dec-77ba03e": {
+      "status": "unknown"
+    },
+    "cat-cdos-cromemco-c2eef45": {
+      "status": "unknown"
+    },
+    "cat-cmb-dos-commodore-38e3978": {
+      "status": "unknown"
+    },
+    "cat-csi-dos-ab4c5a8": {
+      "status": "unknown"
+    },
+    "cat-dos-xl-optimized-systems-188a5ff": {
+      "status": "unknown"
+    },
+    "cat-embedded-dos-general-software-5aee717": {
+      "status": "unknown"
+    },
+    "cat-gdos-miles-gordon-technology-40a241e": {
+      "status": "unknown"
+    },
+    "cat-gs-os-apple-6f2b732": {
+      "status": "unknown"
+    },
+    "cat-hdos-heath-company-7c064f6": {
+      "status": "unknown"
+    },
+    "cat-human68k-393537b": {
+      "status": "unknown"
+    },
+    "cat-is-dos-60d460e": {
+      "status": "unknown"
+    },
+    "cat-mdos-midas-microsoft-5939d83": {
+      "status": "unknown"
+    },
+    "cat-minidos-6de6da0": {
+      "status": "unknown"
+    },
+    "cat-mk-dos-60b1f52": {
+      "status": "unknown"
+    },
+    "cat-newdos-80-apparat-7819532": {
+      "status": "unknown"
+    },
+    "cat-netdos-0902ad0": {
+      "status": "unknown"
+    },
+    "cat-oric-dos-tangerine-294d4ea": {
+      "status": "unknown"
+    },
+    "cat-pdos-ee480b8": {
+      "status": "unknown"
+    },
+    "cat-pocket-os-1996001": {
+      "status": "unknown"
+    },
+    "cat-prodos-apple-5643139": {
+      "status": "unknown"
+    },
+    "cat-rom-dos-datalight-a2b1140": {
+      "status": "unknown"
+    },
+    "cat-rou2exos-e88773b": {
+      "status": "unknown"
+    },
+    "cat-rxdos-b6374fe": {
+      "status": "unknown"
+    },
+    "cat-simpleos-dos-like-0e6fa91": {
+      "status": "unknown"
+    },
+    "cat-sinclair-qdos-2e98e1b": {
+      "status": "unknown"
+    },
+    "cat-smsq-e-118dcb1": {
+      "status": "unknown"
+    },
+    "cat-spartados-x-icd-inc-3b490cd": {
+      "status": "unknown"
+    },
+    "cat-ssb-dos-smoke-signal-dos-tsc-16787f8": {
+      "status": "unknown"
+    },
+    "cat-st-dos-5f37ad3": {
+      "status": "unknown"
+    },
+    "cat-superdos-c5070a2": {
+      "status": "unknown"
+    },
+    "cat-tasis-4ebf45d": {
+      "status": "unknown"
+    },
+    "cat-tr-dos-technology-research-7143795": {
+      "status": "unknown"
+    },
+    "cat-trsdos-tandy-40de830": {
+      "status": "unknown"
+    },
+    "cat-turbodos-software-2000-555835b": {
+      "status": "unknown"
+    },
+    "cat-udos-43b59aa": {
+      "status": "unknown"
+    },
+    "cat-yhos-1eb05b6": {
+      "status": "unknown"
+    },
+    "cat-aos-data-general-0c91156": {
+      "status": "unknown"
+    },
+    "cat-aos-rt32-data-general-24449ec": {
+      "status": "unknown"
+    },
+    "cat-aos-vs-data-general-455a476": {
+      "status": "unknown"
+    },
+    "cat-aos-vs-ii-data-general-6674155": {
+      "status": "unknown"
+    },
+    "cat-dg-sos-data-general-c0eb284": {
+      "status": "unknown"
+    },
+    "cat-icos-ce55876": {
+      "status": "unknown"
+    },
+    "cat-mp-aos-data-general-9870762": {
+      "status": "unknown"
+    },
+    "cat-mp-os-data-general-9c59864": {
+      "status": "unknown"
+    },
+    "cat-rsx-11m-dec-ed84739": {
+      "status": "unknown"
+    },
+    "cat-rsx-11m-dec-8f8ed6c": {
+      "status": "unknown"
+    },
+    "cat-rsx-11s-dec-af5abcc": {
+      "status": "unknown"
+    },
+    "cat-rsx-15-dec-d85bf6d": {
+      "status": "unknown"
+    },
+    "cat-dos-rv-ocpbm-soviet-union-f2351ff": {
+      "status": "unknown"
+    },
+    "cat-ias-dec-6a66524": {
+      "status": "unknown"
+    },
+    "cat-micro-rsx-dec-b69a10c": {
+      "status": "unknown"
+    },
+    "cat-moos-robotron-499e38e": {
+      "status": "unknown"
+    },
+    "cat-omos-robotron-d0b07a4": {
+      "status": "unknown"
+    },
+    "cat-os-rw-soviet-union-50d6374": {
+      "status": "unknown"
+    },
+    "cat-rsx180-7a7f00f": {
+      "status": "unknown"
+    },
+    "cat-rsx-20f-dec-d136c09": {
+      "status": "unknown"
+    },
+    "cat-sm-evm-soviet-union-5d02929": {
+      "status": "unknown"
+    },
+    "cat-vaxeln-dec-564fbf7": {
+      "status": "unknown"
+    },
+    "cat-desktop-vms-2b212b5": {
+      "status": "unknown"
+    },
+    "cat-microvms-dec-031b82c": {
+      "status": "unknown"
+    },
+    "cat-mos-vp-182928a": {
+      "status": "unknown"
+    },
+    "cat-pcvms-wendin-effb637": {
+      "status": "unknown"
+    },
+    "cat-freevms-7b80d37": {
+      "status": "unknown"
+    },
+    "cat-osfree-1e3d039": {
+      "status": "unknown"
+    },
+    "cat-lan-manager-microsoft-3com-6f0feed": {
+      "status": "unknown"
+    },
+    "cat-voyager-221ee5d": {
+      "status": "unknown"
+    },
+    "cat-exectos-ff86561": {
+      "status": "unknown"
+    },
+    "cat-windows-10-mobile-microsoft-b91f876": {
+      "status": "unknown"
+    },
+    "cat-windows-server-2000-microsoft-dba7dca": {
+      "status": "unknown"
+    },
+    "cat-xbox-system-software-microsoft-e747d0b": {
+      "status": "unknown"
+    },
+    "cat-xbox-360-system-software-microsoft-f40b11a": {
+      "status": "unknown"
+    },
+    "cat-xbox-one-x-s-system-software-microsoft-c924a47": {
+      "status": "unknown"
+    },
+    "cat-libernt-f8376eb": {
+      "status": "unknown"
+    },
+    "cat-ekush-os-c18cd81": {
+      "status": "unknown"
+    },
+    "cat-free95-302b0d8": {
+      "status": "unknown"
+    },
+    "cat-midori-microsoft-3eeea46": {
+      "status": "unknown"
+    },
+    "cat-pocket-pc-microsoft-fb27c4a": {
+      "status": "unknown"
+    },
+    "cat-singularity-microsoft-1b9c3df": {
+      "status": "inactive",
+      "basis": "微软研究院明确声明该研究项目已经结束，页面仅供档案参考。",
+      "basisEn": "Microsoft Research explicitly states that the project has concluded and its pages are archival.",
+      "source": {
+        "title": "官方状态资料",
+        "titleEn": "Official status information",
+        "url": "https://www.microsoft.com/en-us/research/project/singularity/"
+      },
+      "checkedAt": "2026-12-11",
+      "evidenceType": "official-discontinuation"
+    },
+    "cat-amigaos-3-5-haage-partner-9f165fa": {
+      "status": "unknown"
+    },
+    "cat-apollo-os-ac69df0": {
+      "status": "unknown"
+    },
+    "cat-aspireos-a7df904": {
+      "status": "unknown"
+    },
+    "cat-atheos-dadedba": {
+      "status": "unknown"
+    },
+    "cat-syllable-5c35d1f": {
+      "status": "unknown"
+    },
+    "cat-cambridge-distributed-computing-system-57a6fc2": {
+      "status": "unknown"
+    },
+    "cat-cdtv-4283f7c": {
+      "status": "unknown"
+    },
+    "cat-curios-86e4f97": {
+      "status": "unknown"
+    },
+    "cat-newos-2517913": {
+      "status": "unknown"
+    },
+    "cat-phos-phosphuros-97485c5": {
+      "status": "unknown"
+    },
+    "cat-pos-prodad-b15d366": {
+      "status": "unknown"
+    },
+    "cat-pyroos-af5232d": {
+      "status": "unknown"
+    },
+    "cat-renkuos-11f3250": {
+      "status": "unknown"
+    },
+    "cat-tripos-6a445f3": {
+      "status": "unknown"
+    },
+    "cat-vmwaros-c37e492": {
+      "status": "unknown"
+    },
+    "cat-amigaos-xl-haage-partner-65091ed": {
+      "status": "unknown"
+    },
+    "cat-amithlon-haage-partner-0eff1c6": {
+      "status": "unknown"
+    },
+    "cat-ncos-element-15-ec2c2eb": {
+      "status": "unknown"
+    },
+    "cat-risc-os-5-castle-technology-risc-os-open-fa5c388": {
+      "status": "unknown"
+    },
+    "cat-bsepp-vm-bse-ibm-c652024": {
+      "status": "unknown"
+    },
+    "cat-cp-cms-ibm-e1e8108": {
+      "status": "unknown"
+    },
+    "cat-im-370-ibm-29530f7": {
+      "status": "unknown"
+    },
+    "cat-sepp-vm-se-ibm-b1c170b": {
+      "status": "unknown"
+    },
+    "cat-vm-is-f195eaf": {
+      "status": "unknown"
+    },
+    "cat-vm-ix-interactive-ibm-d069118": {
+      "status": "unknown"
+    },
+    "cat-vp-css-ncss-4596d7f": {
+      "status": "unknown"
+    },
+    "cat-tos-360-ibm-fa36551": {
+      "status": "unknown"
+    },
+    "cat-ibsys-ibm-4f6ad93": {
+      "status": "unknown"
+    },
+    "cat-os-mvt-ibm-ed8a830": {
+      "status": "unknown"
+    },
+    "cat-os-pcp-ibm-77babc5": {
+      "status": "unknown"
+    },
+    "cat-srtos-ibm-dbcbd1d": {
+      "status": "unknown"
+    },
+    "cat-cpf-ibm-e4716b3": {
+      "status": "unknown"
+    },
+    "cat-os-400-ibm-dba555e": {
+      "status": "unknown"
+    },
+    "cat-sabre-ibm-ec6a1a0": {
+      "status": "unknown"
+    },
+    "cat-bos-360-ibm-241be68": {
+      "status": "unknown"
+    },
+    "cat-cp-40-cp-67-ibm-56460ae": {
+      "status": "unknown"
+    },
+    "cat-fortran-monitor-system-fms-ibm-68be9db": {
+      "status": "unknown"
+    },
+    "cat-ibm-1410-7010-os-ibm-3dca6e0": {
+      "status": "unknown"
+    },
+    "cat-saber-ibm-091e692": {
+      "status": "unknown"
+    },
+    "cat-ssp-ibm-c272185": {
+      "status": "unknown"
+    },
+    "cat-system-3-ibm-58da139": {
+      "status": "unknown"
+    },
+    "cat-system-32-ibm-171c75f": {
+      "status": "unknown"
+    },
+    "cat-tss-360-ibm-a1e9cb4": {
+      "status": "unknown"
+    },
+    "cat-bos-fujitsu-1cc3708": {
+      "status": "unknown"
+    },
+    "cat-osiv-f2-fujitsu-2a55fcc": {
+      "status": "unknown"
+    },
+    "cat-bs3000-siemens-5d54b34": {
+      "status": "unknown"
+    },
+    "cat-os-es-soviet-union-62f50d9": {
+      "status": "unknown"
+    },
+    "cat-osiv-espiii-fujitsu-77c888a": {
+      "status": "unknown"
+    },
+    "cat-osiv-f4-fujitsu-71d93d4": {
+      "status": "unknown"
+    },
+    "cat-osiv-x8-fujitsu-bcf0288": {
+      "status": "unknown"
+    },
+    "cat-osiv-xsp-fujitsu-48d9863": {
+      "status": "unknown"
+    },
+    "cat-vos2-hitachi-841a1c9": {
+      "status": "unknown"
+    },
+    "cat-avm-ef-fujitsu-fd98114": {
+      "status": "unknown"
+    },
+    "cat-dos-es-robotron-7714d00": {
+      "status": "unknown"
+    },
+    "cat-edos-tscs-782328a": {
+      "status": "unknown"
+    },
+    "cat-mod-nec-f08b723": {
+      "status": "unknown"
+    },
+    "cat-tops-toshiba-9c5ef93": {
+      "status": "unknown"
+    },
+    "cat-cos-mt-toshiba-b36798d": {
+      "status": "unknown"
+    },
+    "cat-mjcs-toshiba-1fb7515": {
+      "status": "unknown"
+    },
+    "cat-pos-primary-os-hitachi-95fb8e1": {
+      "status": "unknown"
+    },
+    "cat-tos-tape-os-hitachi-4d819a8": {
+      "status": "unknown"
+    },
+    "cat-tdos-tape-disk-os-hitachi-4abb751": {
+      "status": "unknown"
+    },
+    "cat-dos-hitachi-9c2114d": {
+      "status": "unknown"
+    },
+    "cat-edos-hitachi-50b75ce": {
+      "status": "unknown"
+    },
+    "cat-edos-mso-hitachi-e77c5f0": {
+      "status": "unknown"
+    },
+    "cat-model-10t-os-mitsubishi-ae7470a": {
+      "status": "unknown"
+    },
+    "cat-model-10pt-os-mitsubishi-903a50b": {
+      "status": "unknown"
+    },
+    "cat-model-30t-os-mitsubishi-ba2ec7f": {
+      "status": "unknown"
+    },
+    "cat-mark-series-mitsubishi-3d3d3f3": {
+      "status": "unknown"
+    },
+    "cat-facom-mcp-fujitsu-9399412": {
+      "status": "unknown"
+    },
+    "cat-facom-monitor-fujitsu-b720e40": {
+      "status": "unknown"
+    },
+    "cat-ros-fujitsu-a68f025": {
+      "status": "unknown"
+    },
+    "cat-dips-ntt-c6120ca": {
+      "status": "unknown"
+    },
+    "cat-rbm-real-time-batch-monitor-mitsubishi-0ecddf5": {
+      "status": "unknown"
+    },
+    "cat-bpm-batch-processing-monitor-mitsubishi-afc20cc": {
+      "status": "unknown"
+    },
+    "cat-btm-batch-time-sharing-monitor-mitsubishi-9914927": {
+      "status": "unknown"
+    },
+    "cat-utm-universal-time-sharing-monitor-mitsubishi-f1433c9": {
+      "status": "unknown"
+    },
+    "cat-os8-hitachi-3d6a4d7": {
+      "status": "unknown"
+    },
+    "cat-osii-hitachi-c960076": {
+      "status": "unknown"
+    },
+    "cat-ndos-hitachi-5a46a0c": {
+      "status": "unknown"
+    },
+    "cat-acos-nec-2ce3368": {
+      "status": "unknown"
+    },
+    "cat-uts-vm-mitsubishi-77ed3c5": {
+      "status": "unknown"
+    },
+    "cat-vms-hitachi-f24ff39": {
+      "status": "unknown"
+    },
+    "cat-gos-vs-mitsubishi-60a4f27": {
+      "status": "unknown"
+    },
+    "cat-mpe-a-hp-0ae6e5d": {
+      "status": "unknown"
+    },
+    "cat-codezero-bb7c1c7": {
+      "status": "unknown"
+    },
+    "cat-nova-c2bd8af": {
+      "status": "unknown"
+    },
+    "cat-osker-abe7e83": {
+      "status": "unknown"
+    },
+    "cat-p4-d62ea77": {
+      "status": "unknown"
+    },
+    "cat-ux-rt-d9cffa4": {
+      "status": "unknown"
+    },
+    "cat-kataos-google-d003c06": {
+      "status": "unknown"
+    },
+    "cat-neptune-os-d1f45d5": {
+      "status": "unknown"
+    },
+    "cat-lionsos-6fcaa26": {
+      "status": "unknown"
+    },
+    "cat-skyos-nio-da4977e": {
+      "status": "unknown"
+    },
+    "cat-fiasco-19d18bc": {
+      "status": "unknown"
+    },
+    "cat-fiasco-oc-l4re-f3e914b": {
+      "status": "active",
+      "basis": "项目源码仓库在 2026-12-11 有维护活动；不代表所有历史版本仍受支持。",
+      "basisEn": "The project source repository records maintenance on 2026-12-11; this does not imply support for all historical versions.",
+      "source": {
+        "title": "项目源码仓库",
+        "titleEn": "Project source repository",
+        "url": "https://github.com/kernkonzept/fiasco"
+      },
+      "checkedAt": "2026-12-11",
+      "evidenceType": "repository-activity",
+      "repository": {
+        "archived": false,
+        "pushedAt": "2026-12-11T09:15:36Z",
+        "defaultBranch": "master"
+      }
+    },
+    "cat-tud-os-7611f71": {
+      "status": "unknown"
+    },
+    "cat-l2-eumel-9401da1": {
+      "status": "unknown"
+    },
+    "cat-l4-alpha-0ddb2d7": {
+      "status": "inactive",
+      "basis": "项目公告明确停止该内核的所有开发，转向 Pistachio。",
+      "basisEn": "The project announcement explicitly ended development of this kernel in favor of Pistachio.",
+      "source": {
+        "title": "TU Dresden L4 项目公告",
+        "titleEn": "TU Dresden L4 project announcements",
+        "url": "https://os.inf.tu-dresden.de/L4/"
+      },
+      "checkedAt": "2026-12-11",
+      "evidenceType": "official-project-conclusion"
+    },
+    "cat-l4-mips-bdf6973": {
+      "status": "inactive",
+      "basis": "项目公告明确停止该内核的所有开发，转向 Pistachio。",
+      "basisEn": "The project announcement explicitly ended development of this kernel in favor of Pistachio.",
+      "source": {
+        "title": "TU Dresden L4 项目公告",
+        "titleEn": "TU Dresden L4 project announcements",
+        "url": "https://os.inf.tu-dresden.de/L4/"
+      },
+      "checkedAt": "2026-12-11",
+      "evidenceType": "official-project-conclusion"
+    },
+    "cat-e1-distributed-os-19633d1": {
+      "status": "unknown"
+    },
+    "cat-gnuppix-gnu-hurd-l4-d21f156": {
+      "status": "unknown"
+    },
+    "cat-darbat-dc71cb8": {
+      "status": "unknown"
+    },
+    "cat-l4ka-pistachio-x-2-a8e6e16": {
+      "status": "unknown"
+    },
+    "cat-wrmos-12f4599": {
+      "status": "unknown"
+    },
+    "cat-nicta-l4-embedded-46a1b70": {
+      "status": "unknown"
+    },
+    "cat-okl4-a33d7af": {
+      "status": "unknown"
+    },
+    "cat-iguana-wombat-os-6017f7d": {
+      "status": "unknown"
+    },
+    "cat-rex-os-0644421": {
+      "status": "unknown"
+    },
+    "cat-erika-enterprise-3028bc1": {
+      "status": "unknown"
+    },
+    "cat-ercos-etas-b25dea9": {
+      "status": "unknown"
+    },
+    "cat-oscan-vector-informatik-4815f17": {
+      "status": "unknown"
+    },
+    "cat-microsar-os-vector-informatik-afd3d57": {
+      "status": "unknown"
+    },
+    "cat-proosek-3soft-elektrobit-b8af42b": {
+      "status": "unknown"
+    },
+    "cat-proosek-time-3soft-elektrobit-971315b": {
+      "status": "unknown"
+    },
+    "cat-rta-osek-etas-fe96d48": {
+      "status": "unknown"
+    },
+    "cat-rta-os-etas-17921a2": {
+      "status": "unknown"
+    },
+    "cat-tresos-3soft-elektrobit-b450067": {
+      "status": "unknown"
+    },
+    "cat-ttp-os-tttech-5a6be66": {
+      "status": "unknown"
+    },
+    "cat-arctic-core-476c273": {
+      "status": "unknown"
+    },
+    "cat-freeosek-87050cd": {
+      "status": "unknown"
+    },
+    "cat-nxtosek-1b746c7": {
+      "status": "unknown"
+    },
+    "cat-ev3osek-b6f8f7e": {
+      "status": "unknown"
+    },
+    "cat-openosek-ca3ccff": {
+      "status": "unknown"
+    },
+    "cat-toppers-osek-74d91e6": {
+      "status": "unknown"
+    },
+    "cat-trampoline-c5c9e87": {
+      "status": "unknown"
+    },
+    "cat-osekturbo-metrowerks-2076717": {
+      "status": "unknown"
+    },
+    "cat-trioz-osek-rtos-trioztech-04ffc9f": {
+      "status": "unknown"
+    },
+    "cat-picos18-pragmatic-3810f84": {
+      "status": "unknown"
+    },
+    "cat-mkernel-82a5810": {
+      "status": "unknown"
+    },
+    "cat-amos-alpha-microsystems-879d89f": {
+      "status": "unknown"
+    },
+    "cat-amos-l-alpha-microsystems-d9fed92": {
+      "status": "unknown"
+    },
+    "cat-amos-32-alpha-microsystems-e34cc6f": {
+      "status": "unknown"
+    },
+    "cat-amigod-e177f26": {
+      "status": "unknown"
+    },
+    "cat-tsos-rca-ba77b15": {
+      "status": "unknown"
+    },
+    "cat-bs2000-siemens-94c581b": {
+      "status": "unknown"
+    },
+    "cat-osd-bc-fujitsu-ac8ddae": {
+      "status": "unknown"
+    },
+    "cat-osd-xc-fujitsu-315856d": {
+      "status": "unknown"
+    },
+    "cat-gnosis-c80582a": {
+      "status": "unknown"
+    },
+    "cat-coyotos-1dc053a": {
+      "status": "unknown"
+    },
+    "cat-vrtx-wind-river-systems-0fe0cd2": {
+      "status": "unknown"
+    },
+    "cat-vxworks-ae-wind-river-systems-40c9bc1": {
+      "status": "unknown"
+    },
+    "cat-extremeware-extreme-networks-40e57a6": {
+      "status": "unknown"
+    },
+    "cat-fabric-os-brocade-f565a27": {
+      "status": "unknown"
+    },
+    "cat-rt-11-dec-5a54ee5": {
+      "status": "unknown"
+    },
+    "cat-gamma-11-dec-f41b766": {
+      "status": "unknown"
+    },
+    "cat-ht-11-heathkit-e04d445": {
+      "status": "unknown"
+    },
+    "cat-micro-velosity-green-hills-software-d1658a6": {
+      "status": "unknown"
+    },
+    "cat-integrity-green-hills-software-63e1b25": {
+      "status": "unknown"
+    },
+    "cat-integrity-178b-green-hills-software-70599d5": {
+      "status": "unknown"
+    },
+    "cat-ms-8-dec-52dd364": {
+      "status": "unknown"
+    },
+    "cat-multi-8-dec-9cde1b6": {
+      "status": "unknown"
+    },
+    "cat-multos-dec-02ca7b4": {
+      "status": "unknown"
+    },
+    "cat-multos-8-dec-b4bfacb": {
+      "status": "unknown"
+    },
+    "cat-ps-8-dec-cccbde0": {
+      "status": "unknown"
+    },
+    "cat-os-78-dec-0221f97": {
+      "status": "unknown"
+    },
+    "cat-mace-control-data-45f2a3d": {
+      "status": "unknown"
+    },
+    "cat-kronos-control-data-41d71cf": {
+      "status": "unknown"
+    },
+    "cat-nos-control-data-f891ecf": {
+      "status": "unknown"
+    },
+    "cat-mikeos-8722e54": {
+      "status": "unknown"
+    },
+    "cat-pathos-17cd752": {
+      "status": "unknown"
+    },
+    "cat-aquariusos-172b75b": {
+      "status": "unknown"
+    },
+    "cat-blue-jay-e46a790": {
+      "status": "unknown"
+    },
+    "cat-cyberos-8114cc5": {
+      "status": "unknown"
+    },
+    "cat-dl-dos-4a19249": {
+      "status": "unknown"
+    },
+    "cat-grvtyfllsos-395fee6": {
+      "status": "unknown"
+    },
+    "cat-lorenos-dcaa4e9": {
+      "status": "unknown"
+    },
+    "cat-mattos-508800c": {
+      "status": "unknown"
+    },
+    "cat-michalos-c3a6e73": {
+      "status": "unknown"
+    },
+    "cat-sax-os-eb110e2": {
+      "status": "unknown"
+    },
+    "cat-shookos-cb4abc3": {
+      "status": "unknown"
+    },
+    "cat-starlungos-13069d4": {
+      "status": "unknown"
+    },
+    "cat-zachos-a172afd": {
+      "status": "unknown"
+    },
+    "cat-tachyonos-82667eb": {
+      "status": "unknown"
+    },
+    "cat-tomos-ab00276": {
+      "status": "unknown"
+    },
+    "cat-dnx-rtos-0d5cf07": {
+      "status": "unknown"
+    },
+    "cat-frank-os-8577631": {
+      "status": "unknown"
+    },
+    "cat-lua-rtos-339e4a9": {
+      "status": "unknown"
+    },
+    "cat-muditaos-4ab66a6": {
+      "status": "unknown"
+    },
+    "cat-openrtos-wittenstein-c4b293a": {
+      "status": "unknown"
+    },
+    "cat-pebbleos-d5e43f9": {
+      "status": "unknown"
+    },
+    "cat-safertos-wittenstein-cdfc7f2": {
+      "status": "unknown"
+    },
+    "cat-zepp-os-huawei-3c28ded": {
+      "status": "unknown"
+    },
+    "cat-hurricane-5208352": {
+      "status": "unknown"
+    },
+    "cat-tornado-17350f3": {
+      "status": "unknown"
+    },
+    "cat-k42-ibm-31f5c35": {
+      "status": "unknown"
+    },
+    "cat-gmos-general-motors-da97b09": {
+      "status": "unknown"
+    },
+    "cat-share-operating-system-sos-7cc7831": {
+      "status": "unknown"
+    },
+    "cat-umes-university-of-michigan-executive-system-8d1fe2b": {
+      "status": "unknown"
+    },
+    "cat-harmonyos-next-huawei-64280a1": {
+      "status": "unknown"
+    },
+    "cat-hongmeng-huawei-1996192": {
+      "status": "unknown"
+    },
+    "cat-oniro-608cd73": {
+      "status": "unknown"
+    },
+    "cat-kaihongos-389eaef": {
+      "status": "unknown"
+    },
+    "cat-10biforthos-e2a4dff": {
+      "status": "unknown"
+    },
+    "cat-1tgr-rust-os-4ab306f": {
+      "status": "unknown"
+    },
+    "cat-3ds-system-software-nintendo-0c9035f": {
+      "status": "unknown"
+    },
+    "cat-a-rose-apple-3dd8128": {
+      "status": "unknown"
+    },
+    "cat-a2-a-k-a-aos-or-bluebottle-21c32a1": {
+      "status": "unknown"
+    },
+    "cat-accent-kernel-539c099": {
+      "status": "unknown"
+    },
+    "cat-ackos-a6cf01f": {
+      "status": "unknown"
+    },
+    "cat-adaos-62a8bbd": {
+      "status": "unknown"
+    },
+    "cat-admiral-93c9806": {
+      "status": "unknown"
+    },
+    "cat-aegis-1990s-bf41767": {
+      "status": "unknown"
+    },
+    "cat-aegis-apollo-1f9aaa7": {
+      "status": "unknown"
+    },
+    "cat-aksel-96b6dc1": {
+      "status": "unknown"
+    },
+    "cat-al-1-a31e3c4": {
+      "status": "unknown"
+    },
+    "cat-aleph-kernel-5c7ed96": {
+      "status": "unknown"
+    },
+    "cat-alliedware-allies-telesis-1a3c0f5": {
+      "status": "unknown"
+    },
+    "cat-almos-2ec0271": {
+      "status": "unknown"
+    },
+    "cat-almos-mkh-130742b": {
+      "status": "unknown"
+    },
+    "cat-amazfit-os-non-android-huawei-5db3eb8": {
+      "status": "unknown"
+    },
+    "cat-amboss-siemens-a2f8340": {
+      "status": "unknown"
+    },
+    "cat-amethyst-3a539c8": {
+      "status": "unknown"
+    },
+    "cat-amoeba-e8470f9": {
+      "status": "unknown"
+    },
+    "cat-an-fsq-32-510d737": {
+      "status": "unknown"
+    },
+    "cat-angel-cf671f4": {
+      "status": "unknown"
+    },
+    "cat-anillo-os-8ba667c": {
+      "status": "unknown"
+    },
+    "cat-anos-53c4790": {
+      "status": "unknown"
+    },
+    "cat-aos-burroughs-6478b66": {
+      "status": "unknown"
+    },
+    "cat-apache-mynewt-9d05d6e": {
+      "status": "unknown"
+    },
+    "cat-apollo-project-030c54e": {
+      "status": "unknown"
+    },
+    "cat-apple-ii-pascal-apple-f16a1c4": {
+      "status": "unknown"
+    },
+    "cat-aqueous-a66154c": {
+      "status": "unknown"
+    },
+    "cat-arax-os-14ddd84": {
+      "status": "unknown"
+    },
+    "cat-ares-helios-microkernel-8e72cbd": {
+      "status": "unknown"
+    },
+    "cat-armos-itoshea-9bfed11": {
+      "status": "unknown"
+    },
+    "cat-armos-maxmade-df5f547": {
+      "status": "unknown"
+    },
+    "cat-armos-thanoskoutr-3202d67": {
+      "status": "unknown"
+    },
+    "cat-arvernsos-8f293e8": {
+      "status": "unknown"
+    },
+    "cat-arx-acorn-baca26b": {
+      "status": "unknown"
+    },
+    "cat-ascendereos-8e5b1d3": {
+      "status": "unknown"
+    },
+    "cat-asha-platform-nokia-c53f82a": {
+      "status": "unknown"
+    },
+    "cat-asuro-023ccad": {
+      "status": "unknown"
+    },
+    "cat-atlas-i-supervisor-5a5386d": {
+      "status": "unknown"
+    },
+    "cat-atos-52c6cb7": {
+      "status": "unknown"
+    },
+    "cat-auraos-f955ee5": {
+      "status": "unknown"
+    },
+    "cat-aura-fdd5491": {
+      "status": "unknown"
+    },
+    "cat-avana-f9c4b16": {
+      "status": "unknown"
+    },
+    "cat-awooos-63d2449": {
+      "status": "unknown"
+    },
+    "cat-axid-os-3e38d4f": {
+      "status": "unknown"
+    },
+    "cat-b1-b2-b3-b4-ncr-56fbcfe": {
+      "status": "unknown"
+    },
+    "cat-bada-samsung-b7df109": {
+      "status": "unknown"
+    },
+    "cat-baget-rtos-os2000-46bfd42": {
+      "status": "unknown"
+    },
+    "cat-bagros-4000-97fbae2": {
+      "status": "unknown"
+    },
+    "cat-banana-14ccfe7": {
+      "status": "unknown"
+    },
+    "cat-banyan-vines-banyan-systems-d83ea26": {
+      "status": "unknown"
+    },
+    "cat-baremetal-return-infinity-a88887c": {
+      "status": "unknown"
+    },
+    "cat-barrelfish-microsoft-8de19b7": {
+      "status": "unknown"
+    },
+    "cat-basic-executive-system-408f255": {
+      "status": "unknown"
+    },
+    "cat-beelzebub-cf16286": {
+      "status": "unknown"
+    },
+    "cat-berkeley-timesharing-system-b9fe952": {
+      "status": "unknown"
+    },
+    "cat-bertos-cf794f1": {
+      "status": "unknown"
+    },
+    "cat-besys-bell-labs-at-t-5412586": {
+      "status": "unknown"
+    },
+    "cat-bcos-9f7fdbb": {
+      "status": "unknown"
+    },
+    "cat-biscuit-2f1a2f9": {
+      "status": "unknown"
+    },
+    "cat-bkernel-014ad3d": {
+      "status": "unknown"
+    },
+    "cat-bky-ee9bdf5": {
+      "status": "unknown"
+    },
+    "cat-bleskos-c7ca3a7": {
+      "status": "unknown"
+    },
+    "cat-blis-cobol-information-processing-inc-4788358": {
+      "status": "unknown"
+    },
+    "cat-blueos-9371f0b": {
+      "status": "unknown"
+    },
+    "cat-boneos-5c82f1a": {
+      "status": "unknown"
+    },
+    "cat-bootos-318a622": {
+      "status": "unknown"
+    },
+    "cat-bos1810-robotron-c3718b6": {
+      "status": "unknown"
+    },
+    "cat-brickos-9d565ce": {
+      "status": "unknown"
+    },
+    "cat-brix-926378d": {
+      "status": "unknown"
+    },
+    "cat-bros-robotron-01f1a06": {
+      "status": "unknown"
+    },
+    "cat-bs-m-siemens-0cc74ee": {
+      "status": "unknown"
+    },
+    "cat-bs3-for-tr-440-aeg-telefunken-b66b762": {
+      "status": "unknown"
+    },
+    "cat-bs600-robotron-5385c69": {
+      "status": "unknown"
+    },
+    "cat-btron-a30b08d": {
+      "status": "unknown"
+    },
+    "cat-c64-os-88a1990": {
+      "status": "unknown"
+    },
+    "cat-cactusos-b839563": {
+      "status": "unknown"
+    },
+    "cat-cal-ff9dff5": {
+      "status": "unknown"
+    },
+    "cat-cal-tss-e80e5f9": {
+      "status": "unknown"
+    },
+    "cat-cambridge-cap-os-f770d73": {
+      "status": "unknown"
+    },
+    "cat-cambridge-ring-fb3aabc": {
+      "status": "unknown"
+    },
+    "cat-caos-amiga-a8e5a00": {
+      "status": "unknown"
+    },
+    "cat-caps-11-dec-6c56654": {
+      "status": "unknown"
+    },
+    "cat-caps-8-dec-c7b1a94": {
+      "status": "unknown"
+    },
+    "cat-caracal-3130b7b": {
+      "status": "unknown"
+    },
+    "cat-ccos-corvus-systems-4ade65d": {
+      "status": "unknown"
+    },
+    "cat-cedille-c6b42c1": {
+      "status": "unknown"
+    },
+    "cat-chaios-3d9959f": {
+      "status": "unknown"
+    },
+    "cat-chaos-b052bb3": {
+      "status": "unknown"
+    },
+    "cat-chibios-rt-9d200c0": {
+      "status": "unknown"
+    },
+    "cat-chios-6a6b848": {
+      "status": "unknown"
+    },
+    "cat-chippewa-operating-system-cray-43a933a": {
+      "status": "unknown"
+    },
+    "cat-choacuryos-1e132ee": {
+      "status": "unknown"
+    },
+    "cat-chrysalisp-755d655": {
+      "status": "unknown"
+    },
+    "cat-classios-fd56b08": {
+      "status": "unknown"
+    },
+    "cat-cleese-d6d0314": {
+      "status": "unknown"
+    },
+    "cat-clicker32-5764c7b": {
+      "status": "unknown"
+    },
+    "cat-clive-137f515": {
+      "status": "unknown"
+    },
+    "cat-clix-os-iriver-3f6a06d": {
+      "status": "unknown"
+    },
+    "cat-cloudiumos-9d60e50": {
+      "status": "unknown"
+    },
+    "cat-cnk-os-ibm-590f4c7": {
+      "status": "unknown"
+    },
+    "cat-collapse-os-833d5cc": {
+      "status": "unknown"
+    },
+    "cat-color-basic-microsoft-fc21035": {
+      "status": "unknown"
+    },
+    "cat-colorforth-os-5c8fdac": {
+      "status": "unknown"
+    },
+    "cat-combos-trueb-ag-winter-ag-565f3b1": {
+      "status": "unknown"
+    },
+    "cat-conifer-b5fb4bb": {
+      "status": "unknown"
+    },
+    "cat-contiki-ng-70631af": {
+      "status": "active",
+      "basis": "项目源码仓库在 2026-12-09 有维护活动；不代表所有历史版本仍受支持。",
+      "basisEn": "The project source repository records maintenance on 2026-12-09; this does not imply support for all historical versions.",
+      "source": {
+        "title": "项目源码仓库",
+        "titleEn": "Project source repository",
+        "url": "https://github.com/contiki-ng/contiki-ng"
+      },
+      "checkedAt": "2026-12-11",
+      "evidenceType": "repository-activity",
+      "repository": {
+        "archived": false,
+        "pushedAt": "2026-12-09T16:32:49Z",
+        "defaultBranch": "develop"
+      }
+    },
+    "cat-copland-apple-c33de77": {
+      "status": "unknown"
+    },
+    "cat-coqos-opensynergy-69c2b28": {
+      "status": "unknown"
+    },
+    "cat-cos-310-350-dec-8665eae": {
+      "status": "unknown"
+    },
+    "cat-cosmos-555bb63": {
+      "status": "unknown"
+    },
+    "cat-cp-6-honeywell-527ded7": {
+      "status": "unknown"
+    },
+    "cat-cpc-os-amstrad-b5b7a56": {
+      "status": "unknown"
+    },
+    "cat-cps-ibm-series-1-ibm-aa12673": {
+      "status": "unknown"
+    },
+    "cat-cray-operating-system-cray-dea9d10": {
+      "status": "unknown"
+    },
+    "cat-cray-time-sharing-system-ctss-35a1fea": {
+      "status": "unknown"
+    },
+    "cat-crazierl-75489c3": {
+      "status": "unknown"
+    },
+    "cat-croquet-ea349b6": {
+      "status": "unknown"
+    },
+    "cat-csironet-dcff1cf": {
+      "status": "unknown"
+    },
+    "cat-cthulhu-os-1123834": {
+      "status": "unknown"
+    },
+    "cat-ctos-convergent-technologies-8aaf360": {
+      "status": "unknown"
+    },
+    "cat-ctron-6730abe": {
+      "status": "unknown"
+    },
+    "cat-cubit-615864a": {
+      "status": "unknown"
+    },
+    "cat-cyanos-cbdee06": {
+      "status": "unknown"
+    },
+    "cat-cyjon-de179ee": {
+      "status": "unknown"
+    },
+    "cat-d264b-b2373c3": {
+      "status": "unknown"
+    },
+    "cat-daintree-510815e": {
+      "status": "unknown"
+    },
+    "cat-dancy-9eccbc7": {
+      "status": "unknown"
+    },
+    "cat-danger-os-danger-ltd-ed5db5b": {
+      "status": "unknown"
+    },
+    "cat-dartmouth-time-sharing-system-dtss-5d83b04": {
+      "status": "unknown"
+    },
+    "cat-dawnos-88c3cd8": {
+      "status": "unknown"
+    },
+    "cat-dbos-73770a0": {
+      "status": "unknown"
+    },
+    "cat-dectape-library-system-dec-6f74906": {
+      "status": "unknown"
+    },
+    "cat-deos-ddc-i-47970ea": {
+      "status": "unknown"
+    },
+    "cat-dex-extensible-operating-system-dex-os-8355abe": {
+      "status": "unknown"
+    },
+    "cat-dexos-18dbd5c": {
+      "status": "unknown"
+    },
+    "cat-dgos-28b3047": {
+      "status": "unknown"
+    },
+    "cat-dipos-nixdorf-31a8eb8": {
+      "status": "unknown"
+    },
+    "cat-discos-7556566": {
+      "status": "unknown"
+    },
+    "cat-distaff-352350c": {
+      "status": "unknown"
+    },
+    "cat-diyos-4c90dbe": {
+      "status": "unknown"
+    },
+    "cat-dms-ibm-1130-ibm-aba275f": {
+      "status": "unknown"
+    },
+    "cat-dms-ibm-series-3-ibm-fd68adc": {
+      "status": "unknown"
+    },
+    "cat-dnos-dell-d305f5b": {
+      "status": "unknown"
+    },
+    "cat-dnos-texas-instruments-2b417d6": {
+      "status": "unknown"
+    },
+    "cat-dpcx-ibm-8100-ibm-09105b5": {
+      "status": "unknown"
+    },
+    "cat-dppx-ibm-8100-ibm-66fc39e": {
+      "status": "unknown"
+    },
+    "cat-dragon-slayer-6aba605": {
+      "status": "unknown"
+    },
+    "cat-dreamos-54ff913": {
+      "status": "unknown"
+    },
+    "cat-dreckigos-2f2f421": {
+      "status": "unknown"
+    },
+    "cat-drex-204ef19": {
+      "status": "unknown"
+    },
+    "cat-drone-os-e5bdd55": {
+      "status": "unknown"
+    },
+    "cat-dryos-canon-da09d38": {
+      "status": "unknown"
+    },
+    "cat-dsi-system-software-nintendo-d27e3f4": {
+      "status": "unknown"
+    },
+    "cat-dspnano-rtos-rowerbots-0e82f56": {
+      "status": "unknown"
+    },
+    "cat-dusk-os-22ed5e0": {
+      "status": "unknown"
+    },
+    "cat-dux-30161a8": {
+      "status": "unknown"
+    },
+    "cat-dx10-texas-instruments-5748ef5": {
+      "status": "unknown"
+    },
+    "cat-dynacube-028cf2b": {
+      "status": "unknown"
+    },
+    "cat-dyseac-0110a49": {
+      "status": "unknown"
+    },
+    "cat-eduos-rs-5368784": {
+      "status": "unknown"
+    },
+    "cat-edx-ibm-series-1-ibm-31252fd": {
+      "status": "unknown"
+    },
+    "cat-eggos-4e44f00": {
+      "status": "unknown"
+    },
+    "cat-eiex-robotron-759eeb0": {
+      "status": "unknown"
+    },
+    "cat-einherjar-5ed8b12": {
+      "status": "unknown"
+    },
+    "cat-elbrus-1-1604095": {
+      "status": "unknown"
+    },
+    "cat-elementary-operating-system-eos-coleco-industries-5e3487d": {
+      "status": "unknown"
+    },
+    "cat-emas-aee5c5a": {
+      "status": "unknown"
+    },
+    "cat-embassy-f18b49a": {
+      "status": "unknown"
+    },
+    "cat-embeddedos-apple-7ba7a7d": {
+      "status": "unknown"
+    },
+    "cat-embos-segger-b470882": {
+      "status": "unknown"
+    },
+    "cat-emerald-7ce2197": {
+      "status": "unknown"
+    },
+    "cat-emutos-0598dd6": {
+      "status": "unknown"
+    },
+    "cat-enarx-36f3664": {
+      "status": "unknown"
+    },
+    "cat-enigma-core-14b04d7": {
+      "status": "unknown"
+    },
+    "cat-enterprise-os-mcdata-ca6dd2f": {
+      "status": "unknown"
+    },
+    "cat-eos-eta-systems-ec16a5b": {
+      "status": "unknown"
+    },
+    "cat-epsilon-e68f5ab": {
+      "status": "unknown"
+    },
+    "cat-es-nintendo-2f8be8a": {
+      "status": "unknown"
+    },
+    "cat-essence-cd57a2f": {
+      "status": "unknown"
+    },
+    "cat-esx-vmware-171711b": {
+      "status": "unknown"
+    },
+    "cat-etheryal-5639edd": {
+      "status": "unknown"
+    },
+    "cat-etos-26cfa1a": {
+      "status": "unknown"
+    },
+    "cat-etron-bc4f31b": {
+      "status": "unknown"
+    },
+    "cat-euros-rtos-euros-7c632f9": {
+      "status": "unknown"
+    },
+    "cat-ewokos-1dfca89": {
+      "status": "unknown"
+    },
+    "cat-excelsior-soviet-union-b24a04e": {
+      "status": "unknown"
+    },
+    "cat-exec-unisys-a541fa0": {
+      "status": "unknown"
+    },
+    "cat-exec-8-unisys-ef10105": {
+      "status": "unknown"
+    },
+    "cat-executive-icl-493a097": {
+      "status": "unknown"
+    },
+    "cat-executive-waitlist-apollo-guidance-computer-c9f8ab6": {
+      "status": "unknown"
+    },
+    "cat-exos-9cfbff1": {
+      "status": "unknown"
+    },
+    "cat-expos-139c2a2": {
+      "status": "unknown"
+    },
+    "cat-flachsos-c051f4a": {
+      "status": "unknown"
+    },
+    "cat-flex-technical-systems-consultants-acf87f5": {
+      "status": "unknown"
+    },
+    "cat-flingos-442001b": {
+      "status": "unknown"
+    },
+    "cat-florenceos-abe548c": {
+      "status": "unknown"
+    },
+    "cat-fomos-aee4708": {
+      "status": "unknown"
+    },
+    "cat-foton-cc51936": {
+      "status": "unknown"
+    },
+    "cat-fontac-monitor-fujitsu-fd08d0d": {
+      "status": "unknown"
+    },
+    "cat-frameos-8e368d5": {
+      "status": "unknown"
+    },
+    "cat-frost-9eeb0a4": {
+      "status": "unknown"
+    },
+    "cat-fsaos-94b4161": {
+      "status": "unknown"
+    },
+    "cat-fudge-716d38c": {
+      "status": "unknown"
+    },
+    "cat-funk-2d6bb37": {
+      "status": "unknown"
+    },
+    "cat-fusion-os-22dec82": {
+      "status": "unknown"
+    },
+    "cat-future-os-d0d8673": {
+      "status": "unknown"
+    },
+    "cat-galileo-acorn-ecb9d23": {
+      "status": "unknown"
+    },
+    "cat-geckos-204df1c": {
+      "status": "unknown"
+    },
+    "cat-gecos-gcos-general-electric-658daad": {
+      "status": "unknown"
+    },
+    "cat-geekos-fe78a32": {
+      "status": "unknown"
+    },
+    "cat-gemini-07e4257": {
+      "status": "unknown"
+    },
+    "cat-genera-symbolics-d8f57ca": {
+      "status": "unknown"
+    },
+    "cat-genesis-032e009": {
+      "status": "unknown"
+    },
+    "cat-genode-922aa32": {
+      "status": "unknown"
+    },
+    "cat-gentleos-16-e8acfea": {
+      "status": "unknown"
+    },
+    "cat-gentleos-32-c2fb547": {
+      "status": "unknown"
+    },
+    "cat-george-icl-4536202": {
+      "status": "unknown"
+    },
+    "cat-geos-berkeley-softworks-99ee6fb": {
+      "status": "unknown"
+    },
+    "cat-ghost-os-9a5103e": {
+      "status": "unknown"
+    },
+    "cat-gopher-os-8c7c2c6": {
+      "status": "unknown"
+    },
+    "cat-gotee-42c3a16": {
+      "status": "unknown"
+    },
+    "cat-govnos-625f716": {
+      "status": "unknown"
+    },
+    "cat-greenteaos-e86e6a2": {
+      "status": "unknown"
+    },
+    "cat-grid-os-4fc1c7f": {
+      "status": "unknown"
+    },
+    "cat-gubernatrix-2192598": {
+      "status": "unknown"
+    },
+    "cat-halide-ca1739c": {
+      "status": "unknown"
+    },
+    "cat-heartos-ddc-i-81374b3": {
+      "status": "unknown"
+    },
+    "cat-helix-e9670d6": {
+      "status": "unknown"
+    },
+    "cat-hep-os-denelcor-6ae8bb9": {
+      "status": "unknown"
+    },
+    "cat-hhuos-8154dcf": {
+      "status": "unknown"
+    },
+    "cat-hoho-92768e0": {
+      "status": "unknown"
+    },
+    "cat-honor-band-os-huawei-4b09b52": {
+      "status": "unknown"
+    },
+    "cat-hoshi-c66821c": {
+      "status": "unknown"
+    },
+    "cat-house-a6f1db2": {
+      "status": "unknown"
+    },
+    "cat-hp-1000-rte-hp-19c46c9": {
+      "status": "unknown"
+    },
+    "cat-hubris-oxide-923e334": {
+      "status": "unknown"
+    },
+    "cat-hydra-9c3032a": {
+      "status": "unknown"
+    },
+    "cat-hydrogen-3940b70": {
+      "status": "unknown"
+    },
+    "cat-hypnoticos-3f649b9": {
+      "status": "unknown"
+    },
+    "cat-ianos-7b44055": {
+      "status": "unknown"
+    },
+    "cat-ibox-3560927": {
+      "status": "unknown"
+    },
+    "cat-ida-61972b2": {
+      "status": "unknown"
+    },
+    "cat-idylla-os-0a37790": {
+      "status": "unknown"
+    },
+    "cat-iiumos-6354c1a": {
+      "status": "unknown"
+    },
+    "cat-ijmon-ibm-0e17ec4": {
+      "status": "unknown"
+    },
+    "cat-ilios-7908f09": {
+      "status": "unknown"
+    },
+    "cat-imos-ncr-cc8c229": {
+      "status": "unknown"
+    },
+    "cat-includeos-e6c00a3": {
+      "status": "unknown"
+    },
+    "cat-infinity-os-5b2b7bf": {
+      "status": "unknown"
+    },
+    "cat-interim-os-b1bace7": {
+      "status": "unknown"
+    },
+    "cat-intermezzos-19a0d0e": {
+      "status": "unknown"
+    },
+    "cat-iop-os-broad-on-nintendo-wii-3b46059": {
+      "status": "unknown"
+    },
+    "cat-ios-cisco-999f03d": {
+      "status": "unknown"
+    },
+    "cat-ios-u-nintendo-wii-u-a607117": {
+      "status": "unknown"
+    },
+    "cat-ironos-51d7697": {
+      "status": "unknown"
+    },
+    "cat-ironware-foundry-networks-c753bba": {
+      "status": "unknown"
+    },
+    "cat-itrustee-huawei-a20b533": {
+      "status": "unknown"
+    },
+    "cat-is-m-robotron-88fe8a9": {
+      "status": "unknown"
+    },
+    "cat-isis-intel-f31d565": {
+      "status": "unknown"
+    },
+    "cat-itos-ctm-computer-a2dfdc7": {
+      "status": "unknown"
+    },
+    "cat-its-c8ee15c": {
+      "status": "unknown"
+    },
+    "cat-ix-f571dd1": {
+      "status": "unknown"
+    },
+    "cat-j-operating-system-losethos-391e431": {
+      "status": "unknown"
+    },
+    "cat-tinkeros-0c31dbf": {
+      "status": "unknown"
+    },
+    "cat-zealos-7aac9ff": {
+      "status": "unknown"
+    },
+    "cat-j-multijob-icl-bf37d77": {
+      "status": "unknown"
+    },
+    "cat-jaeos-341408c": {
+      "status": "unknown"
+    },
+    "cat-jamb-robotron-8d80c84": {
+      "status": "unknown"
+    },
+    "cat-javaos-sun-microsystems-e11cde3": {
+      "status": "unknown"
+    },
+    "cat-jio-bharat-platform-836fff6": {
+      "status": "unknown"
+    },
+    "cat-jnode-1eaed7a": {
+      "status": "unknown"
+    },
+    "cat-jonos-866abcb": {
+      "status": "unknown"
+    },
+    "cat-joss-on-johnniac-5c5c97d": {
+      "status": "unknown"
+    },
+    "cat-joss-ii-0b0a620": {
+      "status": "unknown"
+    },
+    "cat-jsd-os-c8cbb83": {
+      "status": "unknown"
+    },
+    "cat-jslk-01fef3e": {
+      "status": "unknown"
+    },
+    "cat-jtron-2996306": {
+      "status": "unknown"
+    },
+    "cat-jx-232b3c7": {
+      "status": "unknown"
+    },
+    "cat-kasperskyos-kaspersky-228ecdb": {
+      "status": "unknown"
+    },
+    "cat-kdf9-timesharing-director-english-electric-a18a432": {
+      "status": "unknown"
+    },
+    "cat-kernal-commodore-0ccb75c": {
+      "status": "unknown"
+    },
+    "cat-ki-telnex-783ea41": {
+      "status": "unknown"
+    },
+    "cat-kitten-sandia-2450320": {
+      "status": "unknown"
+    },
+    "cat-klika-os-7add9fe": {
+      "status": "unknown"
+    },
+    "cat-kmon-4c58aaa": {
+      "status": "unknown"
+    },
+    "cat-knightos-508bfbf": {
+      "status": "unknown"
+    },
+    "cat-kobra-robotron-da8e166": {
+      "status": "unknown"
+    },
+    "cat-kora-os-6e8116a": {
+      "status": "unknown"
+    },
+    "cat-kosar-os-6e68d02": {
+      "status": "unknown"
+    },
+    "cat-kripayaos-c360fcc": {
+      "status": "unknown"
+    },
+    "cat-krnel-948ff18": {
+      "status": "unknown"
+    },
+    "cat-kwast-1c8a818": {
+      "status": "unknown"
+    },
+    "cat-lambda-os-e8b6518": {
+      "status": "unknown"
+    },
+    "cat-langos-0364d1b": {
+      "status": "unknown"
+    },
+    "cat-lap-70186d4": {
+      "status": "unknown"
+    },
+    "cat-lap6-dial-819d052": {
+      "status": "unknown"
+    },
+    "cat-lateral-5db994a": {
+      "status": "unknown"
+    },
+    "cat-lcos-lancom-systems-52268a4": {
+      "status": "unknown"
+    },
+    "cat-legoos-efd2358": {
+      "status": "unknown"
+    },
+    "cat-lejos-321c1ff": {
+      "status": "unknown"
+    },
+    "cat-lenovo-rtos-455fddb": {
+      "status": "unknown"
+    },
+    "cat-leo-i-os-j-lyons-and-co-2f150e0": {
+      "status": "unknown"
+    },
+    "cat-leos-22f48c9": {
+      "status": "unknown"
+    },
+    "cat-lf-os-311651f": {
+      "status": "unknown"
+    },
+    "cat-lilith-304b9a7": {
+      "status": "unknown"
+    },
+    "cat-lilos-ab3576e": {
+      "status": "unknown"
+    },
+    "cat-lisa-os-apple-4330c62": {
+      "status": "unknown"
+    },
+    "cat-litebox-microsoft-ce8aaa9": {
+      "status": "unknown"
+    },
+    "cat-livermore-time-sharing-system-ltss-2ca165c": {
+      "status": "unknown"
+    },
+    "cat-los-7bb8983": {
+      "status": "unknown"
+    },
+    "cat-lowest-kernel-os-e04d563": {
+      "status": "unknown"
+    },
+    "cat-lse-os-54039d9": {
+      "status": "unknown"
+    },
+    "cat-lyre-c7902a9": {
+      "status": "unknown"
+    },
+    "cat-m3-tu-dresden-746292d": {
+      "status": "unknown"
+    },
+    "cat-magic-cap-general-magic-b3d80a0": {
+      "status": "unknown"
+    },
+    "cat-mai-basic-four-ebf48fb": {
+      "status": "unknown"
+    },
+    "cat-mako-158bab9": {
+      "status": "unknown"
+    },
+    "cat-manticore-66cb41c": {
+      "status": "unknown"
+    },
+    "cat-marte-os-a0b85d0": {
+      "status": "unknown"
+    },
+    "cat-martos-aeg-99d56dc": {
+      "status": "unknown"
+    },
+    "cat-martos-k-aeg-97019e4": {
+      "status": "unknown"
+    },
+    "cat-maslos-2-ae7e8f9": {
+      "status": "unknown"
+    },
+    "cat-mbed-bd04ea4": {
+      "status": "unknown"
+    },
+    "cat-mcos-re-b9c960a": {
+      "status": "unknown"
+    },
+    "cat-mcp-burroughs-69e52ce": {
+      "status": "unknown"
+    },
+    "cat-mdos-micropolis-f4f63a1": {
+      "status": "unknown"
+    },
+    "cat-medos-2-d43b964": {
+      "status": "unknown"
+    },
+    "cat-meetix-os-5c749ce": {
+      "status": "unknown"
+    },
+    "cat-melon-9394253": {
+      "status": "unknown"
+    },
+    "cat-mentos-7c9344e": {
+      "status": "unknown"
+    },
+    "cat-meos-robotron-6feddbd": {
+      "status": "unknown"
+    },
+    "cat-merlon-0a3f15b": {
+      "status": "unknown"
+    },
+    "cat-metta-16c0681": {
+      "status": "unknown"
+    },
+    "cat-mezzano-5533834": {
+      "status": "unknown"
+    },
+    "cat-mi-band-os-xiaomi-bc3498f": {
+      "status": "unknown"
+    },
+    "cat-mica-dec-1a781c4": {
+      "status": "unknown"
+    },
+    "cat-michigan-terminal-system-mts-b17cf10": {
+      "status": "unknown"
+    },
+    "cat-micro-rsts-dec-bea4c07": {
+      "status": "unknown"
+    },
+    "cat-microbe-os-76b1e58": {
+      "status": "unknown"
+    },
+    "cat-microc-os-micrium-68fa5ac": {
+      "status": "unknown"
+    },
+    "cat-microitron-fb356fa": {
+      "status": "unknown"
+    },
+    "cat-micromore-access-115a232": {
+      "status": "unknown"
+    },
+    "cat-micrompx-encore-ce4ab6d": {
+      "status": "unknown"
+    },
+    "cat-micropythonos-fa233c3": {
+      "status": "unknown"
+    },
+    "cat-mikado-2d9ff2d": {
+      "status": "unknown"
+    },
+    "cat-mimosa-580a2d5": {
+      "status": "unknown"
+    },
+    "cat-minoca-os-291c0f4": {
+      "status": "unknown"
+    },
+    "cat-mintia-4c5f761": {
+      "status": "unknown"
+    },
+    "cat-mirage-88733d9": {
+      "status": "unknown"
+    },
+    "cat-mkfreeos-9053b63": {
+      "status": "unknown"
+    },
+    "cat-mobius-c084edf": {
+      "status": "unknown"
+    },
+    "cat-mojo-os-66c4a1a": {
+      "status": "unknown"
+    },
+    "cat-mollenos-2903323": {
+      "status": "unknown"
+    },
+    "cat-monaos-f1b1cab": {
+      "status": "unknown"
+    },
+    "cat-mongoose-f14a355": {
+      "status": "unknown"
+    },
+    "cat-moros-b89a055": {
+      "status": "unknown"
+    },
+    "cat-mosys-c46c887": {
+      "status": "unknown"
+    },
+    "cat-mpx-ibm-1800-ibm-8c8b447": {
+      "status": "unknown"
+    },
+    "cat-mpx-32-systems-engineering-labs-78b1080": {
+      "status": "unknown"
+    },
+    "cat-mtower-samsung-8bb6e27": {
+      "status": "unknown"
+    },
+    "cat-mu-55c417f": {
+      "status": "unknown"
+    },
+    "cat-mumps-04ab380": {
+      "status": "unknown"
+    },
+    "cat-munal-os-94ec394": {
+      "status": "unknown"
+    },
+    "cat-mungi-44e6b30": {
+      "status": "unknown"
+    },
+    "cat-music-sp-f4f8eb0": {
+      "status": "unknown"
+    },
+    "cat-msb-os-1a98a77": {
+      "status": "unknown"
+    },
+    "cat-mycelium-f5c638a": {
+      "status": "unknown"
+    },
+    "cat-mysticos-9ee772d": {
+      "status": "unknown"
+    },
+    "cat-myxomycota-9e973dc": {
+      "status": "unknown"
+    },
+    "cat-mzos-micropolis-c5bbb7d": {
+      "status": "unknown"
+    },
+    "cat-nano-aa1f54a": {
+      "status": "unknown"
+    },
+    "cat-nanobyte-os-55f1ac0": {
+      "status": "unknown"
+    },
+    "cat-nanos-fee765d": {
+      "status": "unknown"
+    },
+    "cat-nanos-nanovms-d1346fd": {
+      "status": "unknown"
+    },
+    "cat-nanos-ngw-b47d68d": {
+      "status": "unknown"
+    },
+    "cat-nanos-peter-hultqvist-9039750": {
+      "status": "unknown"
+    },
+    "cat-nanos-strike11-60b490b": {
+      "status": "unknown"
+    },
+    "cat-nanoshell-4ab8375": {
+      "status": "unknown"
+    },
+    "cat-ndk-ad94ceb": {
+      "status": "unknown"
+    },
+    "cat-nemesis-6598162": {
+      "status": "unknown"
+    },
+    "cat-netware-novell-adcc43e": {
+      "status": "unknown"
+    },
+    "cat-network-livermore-time-sharing-system-nltss-21e149f": {
+      "status": "unknown"
+    },
+    "cat-newton-os-apple-4aff4f8": {
+      "status": "unknown"
+    },
+    "cat-node-replicated-kernel-c728778": {
+      "status": "unknown"
+    },
+    "cat-nonstop-tandem-7f28ed4": {
+      "status": "unknown"
+    },
+    "cat-nope-os-f9d188b": {
+      "status": "unknown"
+    },
+    "cat-nos-microkernel-os-da3de5a": {
+      "status": "unknown"
+    },
+    "cat-nos-veecle-d4a73f0": {
+      "status": "unknown"
+    },
+    "cat-nut-os-f9a2a4c": {
+      "status": "unknown"
+    },
+    "cat-oberon-8561fce": {
+      "status": "unknown"
+    },
+    "cat-octaos-46b0994": {
+      "status": "unknown"
+    },
+    "cat-omega-4f032e9": {
+      "status": "unknown"
+    },
+    "cat-ominos-60bc0b3": {
+      "status": "unknown"
+    },
+    "cat-on-time-rtos-32-on-time-informatik-07fa704": {
+      "status": "unknown"
+    },
+    "cat-onem-os-2110bc7": {
+      "status": "unknown"
+    },
+    "cat-openblt-8998c27": {
+      "status": "unknown"
+    },
+    "cat-opencatamount-sandia-6351e6e": {
+      "status": "unknown"
+    },
+    "cat-opencomrtos-virtuoso-next-altreonic-560c901": {
+      "status": "unknown"
+    },
+    "cat-op-tee-fa820e0": {
+      "status": "unknown"
+    },
+    "cat-orange-slice-8ef289e": {
+      "status": "unknown"
+    },
+    "cat-orion-andromeda-kernel-41cd7a6": {
+      "status": "unknown"
+    },
+    "cat-orion-l4-kernel-d2979db": {
+      "status": "unknown"
+    },
+    "cat-orion-nyrarosu-350b882": {
+      "status": "unknown"
+    },
+    "cat-ork-720df83": {
+      "status": "unknown"
+    },
+    "cat-orvyl-a710148": {
+      "status": "unknown"
+    },
+    "cat-os-k-bcc7aef": {
+      "status": "unknown"
+    },
+    "cat-os-z-758acb1": {
+      "status": "unknown"
+    },
+    "cat-os-periment-bc2f29a": {
+      "status": "unknown"
+    },
+    "cat-osakaos-e6a5180": {
+      "status": "unknown"
+    },
+    "cat-osc245-ferranti-119de9d": {
+      "status": "unknown"
+    },
+    "cat-ose-os80-enea-ab-5a4cba5": {
+      "status": "unknown"
+    },
+    "cat-osle-b0d5d10": {
+      "status": "unknown"
+    },
+    "cat-osso-c1cc68c": {
+      "status": "unknown"
+    },
+    "cat-ostin-083e01d": {
+      "status": "unknown"
+    },
+    "cat-ov-secure-kernel-af91cc0": {
+      "status": "unknown"
+    },
+    "cat-oxide-7e27eca": {
+      "status": "unknown"
+    },
+    "cat-ozone-cf8316c": {
+      "status": "unknown"
+    },
+    "cat-p-system-4bbd81b": {
+      "status": "unknown"
+    },
+    "cat-panos-acorn-26f6bc5": {
+      "status": "unknown"
+    },
+    "cat-papl-robotron-4b47788": {
+      "status": "unknown"
+    },
+    "cat-patchworkos-03ebbd5": {
+      "status": "unknown"
+    },
+    "cat-patienceos-9c55af6": {
+      "status": "unknown"
+    },
+    "cat-pbs-plattenbetriebssystem-siemens-ca24ffe": {
+      "status": "unknown"
+    },
+    "cat-pc-blis-a52b090": {
+      "status": "unknown"
+    },
+    "cat-pdp-1-os-dec-3ce3ad4": {
+      "status": "unknown"
+    },
+    "cat-pdp-6-monitor-dec-5f68aa1": {
+      "status": "unknown"
+    },
+    "cat-pearl-operating-system-pos-brown-boverie-cie-e368376": {
+      "status": "unknown"
+    },
+    "cat-pebble-operating-system-7357271": {
+      "status": "unknown"
+    },
+    "cat-pedigree-e9ed1e4": {
+      "status": "unknown"
+    },
+    "cat-penos-a817c11": {
+      "status": "unknown"
+    },
+    "cat-penpoint-os-go-corp-7c72b2f": {
+      "status": "unknown"
+    },
+    "cat-perception-3fa737e": {
+      "status": "unknown"
+    },
+    "cat-perq-three-rivers-b2432cf": {
+      "status": "unknown"
+    },
+    "cat-petros-trumpet-software-da771c0": {
+      "status": "unknown"
+    },
+    "cat-phantom-os-3397652": {
+      "status": "unknown"
+    },
+    "cat-pick-288d72c": {
+      "status": "unknown"
+    },
+    "cat-pidi-os-12a71a7": {
+      "status": "unknown"
+    },
+    "cat-pilos-3684076": {
+      "status": "unknown"
+    },
+    "cat-plain-os-3e740f0": {
+      "status": "unknown"
+    },
+    "cat-plan-42-f735bb5": {
+      "status": "unknown"
+    },
+    "cat-plantos-169ef72": {
+      "status": "unknown"
+    },
+    "cat-playstation-portable-system-software-sony-17e9fac": {
+      "status": "unknown"
+    },
+    "cat-playstation-vita-system-software-sony-28b1bd8": {
+      "status": "unknown"
+    },
+    "cat-plusos-a81b5d6": {
+      "status": "unknown"
+    },
+    "cat-pluto-9081ed0": {
+      "status": "unknown"
+    },
+    "cat-pok-84a6cf4": {
+      "status": "unknown"
+    },
+    "cat-poplar-8a7cf75": {
+      "status": "unknown"
+    },
+    "cat-potatos-6493d90": {
+      "status": "unknown"
+    },
+    "cat-poulpyos-3bf49e3": {
+      "status": "unknown"
+    },
+    "cat-prex-75961fd": {
+      "status": "unknown"
+    },
+    "cat-primos-prime-88f5d95": {
+      "status": "unknown"
+    },
+    "cat-project-dragonfly-vos-70b7cbd": {
+      "status": "unknown"
+    },
+    "cat-proteanos-d96628b": {
+      "status": "unknown"
+    },
+    "cat-psos-software-components-group-88d99d4": {
+      "status": "unknown"
+    },
+    "cat-puddingos-5f62e70": {
+      "status": "unknown"
+    },
+    "cat-pure64-f21d49e": {
+      "status": "unknown"
+    },
+    "cat-px5-rtos-7e382be": {
+      "status": "unknown"
+    },
+    "cat-quasar-bfeb1c4": {
+      "status": "unknown"
+    },
+    "cat-qnodeos-9623c0a": {
+      "status": "unknown"
+    },
+    "cat-quark-operating-system-cb9d4b7": {
+      "status": "unknown"
+    },
+    "cat-qubes-os-f6a9299": {
+      "status": "active",
+      "basis": "项目源码仓库在 2026-12-11 有维护活动；不代表所有历史版本仍受支持。",
+      "basisEn": "The project source repository records maintenance on 2026-12-11; this does not imply support for all historical versions.",
+      "source": {
+        "title": "项目源码仓库",
+        "titleEn": "Project source repository",
+        "url": "https://github.com/QubesOS/qubes-core-admin"
+      },
+      "checkedAt": "2026-12-11",
+      "evidenceType": "repository-activity",
+      "repository": {
+        "archived": false,
+        "pushedAt": "2026-12-11T12:55:21Z",
+        "defaultBranch": "main"
+      }
+    },
+    "cat-quilt-os-b17cc52": {
+      "status": "unknown"
+    },
+    "cat-r3-ea0646d": {
+      "status": "unknown"
+    },
+    "cat-racaos-fcbb12a": {
+      "status": "unknown"
+    },
+    "cat-racs-86f80c4": {
+      "status": "unknown"
+    },
+    "cat-radioos-86e0f06": {
+      "status": "unknown"
+    },
+    "cat-rainbow-e44103a": {
+      "status": "unknown"
+    },
+    "cat-rbasic-robotron-051550c": {
+      "status": "unknown"
+    },
+    "cat-rc-4000-ms-regnecentralen-7b3a487": {
+      "status": "unknown"
+    },
+    "cat-rcore-3885791": {
+      "status": "unknown"
+    },
+    "cat-realme-wearable-os-fde18f6": {
+      "status": "unknown"
+    },
+    "cat-reaver-os-9ec28b9": {
+      "status": "unknown"
+    },
+    "cat-redleaf-aaaaa5b": {
+      "status": "unknown"
+    },
+    "cat-redshirt-c7c1798": {
+      "status": "unknown"
+    },
+    "cat-resea-452d258": {
+      "status": "unknown"
+    },
+    "cat-retro-rocket-713661a": {
+      "status": "unknown"
+    },
+    "cat-retros-32-bb64515": {
+      "status": "unknown"
+    },
+    "cat-rezos-a663b6f": {
+      "status": "unknown"
+    },
+    "cat-rhinos-daebd87": {
+      "status": "unknown"
+    },
+    "cat-rhombus-90540be": {
+      "status": "unknown"
+    },
+    "cat-ridge-operating-system-8476564": {
+      "status": "unknown"
+    },
+    "cat-rkernel-4d7745f": {
+      "status": "unknown"
+    },
+    "cat-rmos-siemens-210dc01": {
+      "status": "unknown"
+    },
+    "cat-rmx-irmx-intel-5ef1c31": {
+      "status": "unknown"
+    },
+    "cat-rockbox-074976e": {
+      "status": "unknown"
+    },
+    "cat-roku-lt-os-roku-52d7155": {
+      "status": "unknown"
+    },
+    "cat-rps-ibm-series-1-ibm-48aec9a": {
+      "status": "unknown"
+    },
+    "cat-rsts-11-dec-3548351": {
+      "status": "unknown"
+    },
+    "cat-rtmos-general-electric-8fbdfc9": {
+      "status": "unknown"
+    },
+    "cat-rtos-uh-c386c1d": {
+      "status": "unknown"
+    },
+    "cat-rtxc-quadros-c89a3e1": {
+      "status": "unknown"
+    },
+    "cat-rumprun-0fc0fd2": {
+      "status": "unknown"
+    },
+    "cat-rustboot-70cc03a": {
+      "status": "unknown"
+    },
+    "cat-rustos-f7df88a": {
+      "status": "unknown"
+    },
+    "cat-rustyhermut-7c94193": {
+      "status": "unknown"
+    },
+    "cat-rux-2d87820": {
+      "status": "unknown"
+    },
+    "cat-rymos-8c8245b": {
+      "status": "unknown"
+    },
+    "cat-s-os-aa0e407": {
+      "status": "unknown"
+    },
+    "cat-s30-nokia-a4ddcef": {
+      "status": "unknown"
+    },
+    "cat-safaos-4604aca": {
+      "status": "unknown"
+    },
+    "cat-sage-ibm-8e74ffc": {
+      "status": "unknown"
+    },
+    "cat-sanos-97ba584": {
+      "status": "unknown"
+    },
+    "cat-sartoris-ed44e40": {
+      "status": "unknown"
+    },
+    "cat-savaje-1bf6f3c": {
+      "status": "unknown"
+    },
+    "cat-sciopta-rtos-b8efff5": {
+      "status": "unknown"
+    },
+    "cat-scomp-bae-systems-a78d5bb": {
+      "status": "unknown"
+    },
+    "cat-scope-control-data-83048d1": {
+      "status": "unknown"
+    },
+    "cat-scorchos-d8c36cb": {
+      "status": "unknown"
+    },
+    "cat-scout-4079b07": {
+      "status": "unknown"
+    },
+    "cat-screenos-juniper-d7a2dc0": {
+      "status": "unknown"
+    },
+    "cat-secos-ca9da67": {
+      "status": "unknown"
+    },
+    "cat-segfaultos-c40d148": {
+      "status": "unknown"
+    },
+    "cat-sepaeos-26c8823": {
+      "status": "unknown"
+    },
+    "cat-sepia-kolter-electronic-a92a2ff": {
+      "status": "unknown"
+    },
+    "cat-sepos-secure-enclave-processor-apple-a7b7a1a": {
+      "status": "unknown"
+    },
+    "cat-serena-8646350": {
+      "status": "unknown"
+    },
+    "cat-serix-ibm-series-1-ibm-358ae1f": {
+      "status": "unknown"
+    },
+    "cat-share-43-remington-bf05e11": {
+      "status": "unknown"
+    },
+    "cat-share-7-remington-1740ae3": {
+      "status": "unknown"
+    },
+    "cat-sharpos-bc31bf8": {
+      "status": "unknown"
+    },
+    "cat-shrine-429e91d": {
+      "status": "unknown"
+    },
+    "cat-silcos-5b99ad9": {
+      "status": "unknown"
+    },
+    "cat-simple-os-de64c27": {
+      "status": "unknown"
+    },
+    "cat-simultaneous-operating-system-sios-control-data-5002649": {
+      "status": "unknown"
+    },
+    "cat-singos-9b9547b": {
+      "status": "unknown"
+    },
+    "cat-sintran-i-norsk-data-d0fcc2d": {
+      "status": "unknown"
+    },
+    "cat-sios-robotron-0f9dff2": {
+      "status": "unknown"
+    },
+    "cat-sipros-control-data-fa19b23": {
+      "status": "unknown"
+    },
+    "cat-sivelkiriaos-07464a4": {
+      "status": "unknown"
+    },
+    "cat-skyos-94fa865": {
+      "status": "unknown"
+    },
+    "cat-smiddyos-4e979fe": {
+      "status": "unknown"
+    },
+    "cat-snowdrop-os-dfec59f": {
+      "status": "unknown"
+    },
+    "cat-so3-0b49160": {
+      "status": "unknown"
+    },
+    "cat-solar-os-531dae0": {
+      "status": "unknown"
+    },
+    "cat-sombrero-b94bdaa": {
+      "status": "unknown"
+    },
+    "cat-specos-1330ac3": {
+      "status": "unknown"
+    },
+    "cat-spin-c9be10b": {
+      "status": "unknown"
+    },
+    "cat-spring-sun-microsystems-f90bc82": {
+      "status": "unknown"
+    },
+    "cat-spsys-1b2a964": {
+      "status": "unknown"
+    },
+    "cat-squeaknos-8ad2852": {
+      "status": "unknown"
+    },
+    "cat-squeakos-45421ea": {
+      "status": "unknown"
+    },
+    "cat-srt8-dec-88ee622": {
+      "status": "unknown"
+    },
+    "cat-stardustos-8ccb74a": {
+      "status": "unknown"
+    },
+    "cat-starina-91988c1": {
+      "status": "unknown"
+    },
+    "cat-stss-d890491": {
+      "status": "unknown"
+    },
+    "cat-stupid-operating-system-sos-16170bb": {
+      "status": "unknown"
+    },
+    "cat-sunmos-sandia-f3ee7b6": {
+      "status": "unknown"
+    },
+    "cat-swift-project1-0f1cd9e": {
+      "status": "unknown"
+    },
+    "cat-switch-system-software-nintendo-bb6f514": {
+      "status": "unknown"
+    },
+    "cat-symbos-d651264": {
+      "status": "unknown"
+    },
+    "cat-symobi-miray-software-c374bce": {
+      "status": "unknown"
+    },
+    "cat-synestiaos-dae1502": {
+      "status": "unknown"
+    },
+    "cat-sys-psa-robotron-118fb0c": {
+      "status": "unknown"
+    },
+    "cat-sysmic-r2e-3db5801": {
+      "status": "unknown"
+    },
+    "cat-system7-b3ffff6": {
+      "status": "unknown"
+    },
+    "cat-tachyon-f84e509": {
+      "status": "unknown"
+    },
+    "cat-taligent-apple-316bb3e": {
+      "status": "unknown"
+    },
+    "cat-taos-tao-group-e93af3d": {
+      "status": "unknown"
+    },
+    "cat-tape-director-whirlwind-i-816cad4": {
+      "status": "unknown"
+    },
+    "cat-tcl-rtos-e67229c": {
+      "status": "unknown"
+    },
+    "cat-tcos-t-systems-0748673": {
+      "status": "unknown"
+    },
+    "cat-tdos-df257db": {
+      "status": "unknown"
+    },
+    "cat-tenex-bbn-eb6f856": {
+      "status": "unknown"
+    },
+    "cat-the-multiprogramming-system-606bce1": {
+      "status": "unknown"
+    },
+    "cat-the-operating-system-dlandahl-76b62eb": {
+      "status": "unknown"
+    },
+    "cat-theseus-7543c00": {
+      "status": "unknown"
+    },
+    "cat-thor-os-c14efde": {
+      "status": "unknown"
+    },
+    "cat-thoth-4afbfb8": {
+      "status": "unknown"
+    },
+    "cat-thu-ucore-os-plus-92c692c": {
+      "status": "unknown"
+    },
+    "cat-ti-rtos-texas-instruments-a2e5e87": {
+      "status": "unknown"
+    },
+    "cat-tifflin-219baf9": {
+      "status": "unknown"
+    },
+    "cat-timos-alcatel-lucent-504c516": {
+      "status": "unknown"
+    },
+    "cat-tinyos-eff2594": {
+      "status": "unknown"
+    },
+    "cat-titan-supervisor-8d9c3ca": {
+      "status": "unknown"
+    },
+    "cat-tme-icl-5e37a95": {
+      "status": "unknown"
+    },
+    "cat-tmx-ncr-0f4ce4e": {
+      "status": "unknown"
+    },
+    "cat-tock-os-f46b24d": {
+      "status": "unknown"
+    },
+    "cat-toddler-5368a50": {
+      "status": "unknown"
+    },
+    "cat-topaz-taos-7f6a369": {
+      "status": "unknown"
+    },
+    "cat-tops-20-dec-9b2674c": {
+      "status": "unknown"
+    },
+    "cat-topsy-626b307": {
+      "status": "unknown"
+    },
+    "cat-torsion-cee9d1d": {
+      "status": "unknown"
+    },
+    "cat-triangleos-72d2a76": {
+      "status": "unknown"
+    },
+    "cat-trion-f1515f7": {
+      "status": "unknown"
+    },
+    "cat-tss-8-dec-0eed894": {
+      "status": "unknown"
+    },
+    "cat-tsx-ibm-1800-ibm-14bfe22": {
+      "status": "unknown"
+    },
+    "cat-tsx-32-s-h-computer-systems-a23af65": {
+      "status": "unknown"
+    },
+    "cat-twizzler-8512354": {
+      "status": "unknown"
+    },
+    "cat-tx990-txds-texas-instruments-b794849": {
+      "status": "unknown"
+    },
+    "cat-tymcom-x-tymshare-b1f8693": {
+      "status": "unknown"
+    },
+    "cat-tyndur-15ad901": {
+      "status": "unknown"
+    },
+    "cat-typos-96d7f0b": {
+      "status": "unknown"
+    },
+    "cat-tysos-0406f1a": {
+      "status": "unknown"
+    },
+    "cat-udos-mainframe-os-871709f": {
+      "status": "unknown"
+    },
+    "cat-udos-robotron-323ae7e": {
+      "status": "unknown"
+    },
+    "cat-uinxed-kernel-986da30": {
+      "status": "unknown"
+    },
+    "cat-ultibo-core-a0f2a88": {
+      "status": "unknown"
+    },
+    "cat-ultralegacy-e3d1e6a": {
+      "status": "unknown"
+    },
+    "cat-ultronos-448fb98": {
+      "status": "unknown"
+    },
+    "cat-unison-rtos-rowebots-ff518cd": {
+      "status": "unknown"
+    },
+    "cat-upsilon-559697a": {
+      "status": "unknown"
+    },
+    "cat-urbit-d435242": {
+      "status": "unknown"
+    },
+    "cat-v-system-a0cb599": {
+      "status": "unknown"
+    },
+    "cat-v2-os-638cf7d": {
+      "status": "unknown"
+    },
+    "cat-valix-cb73115": {
+      "status": "unknown"
+    },
+    "cat-vanadinite-61b75c8": {
+      "status": "unknown"
+    },
+    "cat-vanadium-os-c550bb2": {
+      "status": "unknown"
+    },
+    "cat-vekos-845bd02": {
+      "status": "unknown"
+    },
+    "cat-verex-0e1458d": {
+      "status": "unknown"
+    },
+    "cat-versados-b7ef9d6": {
+      "status": "unknown"
+    },
+    "cat-viewpoint-globalview-xerox-017cffb": {
+      "status": "unknown"
+    },
+    "cat-virtuoso-rtos-eonic-7d25500": {
+      "status": "unknown"
+    },
+    "cat-visopsys-51a8cd9": {
+      "status": "unknown"
+    },
+    "cat-vm2000-siemens-2f1841c": {
+      "status": "unknown"
+    },
+    "cat-vme-b-icl-f1d9ff9": {
+      "status": "unknown"
+    },
+    "cat-vme-k-icl-db9dfef": {
+      "status": "unknown"
+    },
+    "cat-vrx-ncr-2622478": {
+      "status": "unknown"
+    },
+    "cat-vsos-wang-9e8f5e3": {
+      "status": "unknown"
+    },
+    "cat-vspworks-wind-river-systems-2ab43da": {
+      "status": "unknown"
+    },
+    "cat-waits-46edf02": {
+      "status": "unknown"
+    },
+    "cat-wingos-36e7e20": {
+      "status": "unknown"
+    },
+    "cat-wisdom-d5ee287": {
+      "status": "unknown"
+    },
+    "cat-wmcs-wicat-6eae6bb": {
+      "status": "unknown"
+    },
+    "cat-wps-wang-f69ab17": {
+      "status": "unknown"
+    },
+    "cat-xen-hypervisor-881c8d8": {
+      "status": "unknown"
+    },
+    "cat-xenevaos-7290bd2": {
+      "status": "unknown"
+    },
+    "cat-xenus-8409357": {
+      "status": "unknown"
+    },
+    "cat-xeos-b363c60": {
+      "status": "unknown"
+    },
+    "cat-xerox-alto-os-xerpx-1363734": {
+      "status": "unknown"
+    },
+    "cat-xj380-os-b4159d7": {
+      "status": "unknown"
+    },
+    "cat-xok-9fdaa4a": {
+      "status": "unknown"
+    },
+    "cat-xomb-1f86108": {
+      "status": "unknown"
+    },
+    "cat-xos-2e439dd": {
+      "status": "unknown"
+    },
+    "cat-xous-b3347f5": {
+      "status": "unknown"
+    },
+    "cat-yaxos-2d12527": {
+      "status": "unknown"
+    },
+    "cat-z80-rio-zilog-e13bcb5": {
+      "status": "unknown"
+    },
+    "cat-zot-os-370611a": {
+      "status": "unknown"
+    },
+    "cat-zygos-051b5ca": {
+      "status": "unknown"
+    },
+    "cat-mit-lisp-machine": {
+      "status": "unknown"
+    },
+    "cat-l4-original": {
+      "status": "unknown"
+    }
+  },
+  "metadata": {
+    "version": 2,
+    "scope": "操作系统项目或明确命名的历史版本；不代表每个安装实例的支持资格。",
+    "scopeEn": "Operating-system projects or explicitly named historical versions; not support eligibility for every installation.",
+    "definitions": {
+      "active": "有可核验的近期开发、发布或维护证据。",
+      "inactive": "有明确停止、退役或该命名历史产品结束支持的证据。",
+      "unknown": "证据不足、范围混合或只有陈旧来源。"
+    },
+    "definitionsEn": {
+      "active": "Verifiable recent development, release, or maintenance evidence.",
+      "inactive": "Explicit discontinuation, retirement, or ended support for the named historical product.",
+      "unknown": "Insufficient evidence, mixed scope, or only stale sources."
+    },
+    "method": "不从CSV颜色、2100、upstreamActive、绘图终点、年代或后继系统自动推断；仓库归档也必须排除迁移。",
+    "methodEn": "No inference from CSV colors, 2100, upstreamActive, drawing endpoints, age, or descendants; archived repositories must be checked for migration.",
+    "counts": {
+      "active": 109,
+      "inactive": 32,
+      "unknown": 1486
+    },
+    "defaultFilter": "all",
+    "unknownVisibleIn": "all",
+    "methodologyFile": "../research/activity-methodology.md",
+    "snapshot": true,
+    "maintenanceWindow": "2026年可核验活动，或仍适用的明确维护/支持声明",
+    "maintenanceWindowEn": "Verifiable activity during 2026, or an explicit maintenance/support statement still applicable."
+  }
+}

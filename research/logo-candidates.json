@@ -1,0 +1,216 @@
+{
+  "funtoo": {
+    "source": "https://www.funtoo.org/",
+    "icons": [],
+    "logos": []
+  },
+  "templeos": {
+    "source": "https://templeos.org/",
+    "icons": [
+      "https://templeos.org/favicon.ico"
+    ],
+    "logos": [
+      "https://templeos.org/Logo128x152.jpg"
+    ]
+  },
+  "minix": {
+    "source": "https://www.minix3.org/",
+    "icons": [],
+    "logos": []
+  },
+  "helenos": {
+    "source": "https://www.helenos.org/",
+    "icons": [
+      "https://www.helenos.org/favicon.ico"
+    ],
+    "logos": [
+      "https://www.helenos.org/chrome/common/trac_logo_mini.png"
+    ]
+  },
+  "uos": {
+    "source": "https://www.chinauos.com/",
+    "icons": [],
+    "logos": []
+  },
+  "kolibrios": {
+    "source": "https://kolibrios.org/en/",
+    "icons": [],
+    "logos": []
+  },
+  "morphos": {
+    "source": "https://www.morphos-team.net/",
+    "icons": [],
+    "logos": []
+  },
+  "openindiana": {
+    "source": "https://www.openindiana.org/",
+    "icons": [
+      "https://www.openindiana.org/oi_small.svg"
+    ],
+    "logos": []
+  },
+  "amigaos": {
+    "source": "https://www.amigaos.net/",
+    "icons": [
+      "https://www.amigaos.net/sites/default/files/favicon.png"
+    ],
+    "logos": []
+  },
+  "vxworks": {
+    "source": "https://www.windriver.com/products/embedded/vxworks",
+    "icons": [
+      "https://www.windriver.com/sites/default/files/wr-icon_3.png"
+    ],
+    "logos": [
+      "https://www.windriver.com/themes/wr/global/images/svg/logo-white.svg",
+      "https://www.windriver.com/themes/wr/global/images/svg/logo.svg",
+      "https://www.windriver.com/sites/default/files/2025-10/collinslogo%202.svg",
+      "https://www.windriver.com/themes/wr/global/images/aptiv-footer-logo.png"
+    ]
+  },
+  "riscos": {
+    "source": "https://www.riscosopen.org/content/",
+    "icons": [],
+    "logos": []
+  },
+  "fuchsia": {
+    "source": "https://fuchsia.dev/",
+    "icons": [
+      "https://www.gstatic.com/devrel-devsite/prod/vb4b03099cc75a4c275280b885e0c433ed42d1b2bf24a1b5034f63b17a1c1c826/fuchsia/images/favicon.png",
+      "https://www.gstatic.com/devrel-devsite/prod/vb4b03099cc75a4c275280b885e0c433ed42d1b2bf24a1b5034f63b17a1c1c826/fuchsia/images/touchicon-180.png"
+    ],
+    "logos": []
+  },
+  "webos": {
+    "source": "https://www.webosose.org/",
+    "icons": [],
+    "logos": []
+  },
+  "puppy": {
+    "source": "https://puppylinux-woof-ce.github.io/",
+    "icons": [
+      "https://puppylinux-woof-ce.github.io/c/puppylogo96.png"
+    ],
+    "logos": []
+  },
+  "ubuntustudio": {
+    "source": "https://ubuntustudio.org/",
+    "icons": [
+      "https://ubuntustudio.org/wp-content/uploads/fbrfg/favicon-96x96.png",
+      "https://ubuntustudio.org/wp-content/uploads/fbrfg/favicon.svg",
+      "https://ubuntustudio.org/wp-content/uploads/fbrfg/favicon.ico",
+      "https://ubuntustudio.org/wp-content/uploads/fbrfg/apple-touch-icon.png",
+      "https://ubuntustudio.org/wp-content/uploads/2022/04/cropped-favicon-150x150.png",
+      "https://ubuntustudio.org/wp-content/uploads/2022/04/cropped-favicon-200x200.png"
+    ],
+    "logos": []
+  },
+  "antix": {
+    "source": "https://antixlinux.com/",
+    "icons": [
+      "https://antixlinux.com/wp-content/uploads/2017/03/logo_antiX-100x100.png",
+      "https://antixlinux.com/wp-content/uploads/2017/03/logo_antiX.png"
+    ],
+    "logos": [
+      "https://antixlinux.com/wp-content/uploads/2017/03/logo_antiX.png"
+    ]
+  },
+  "sel4": {
+    "source": "https://sel4.systems/",
+    "icons": [
+      "https://sel4.systems/images/icons/apple-touch-icon-57x57.png",
+      "https://sel4.systems/images/icons/apple-touch-icon-114x114.png",
+      "https://sel4.systems/images/icons/apple-touch-icon-72x72.png",
+      "https://sel4.systems/images/icons/apple-touch-icon-144x144.png",
+      "https://sel4.systems/images/icons/apple-touch-icon-60x60.png",
+      "https://sel4.systems/images/icons/apple-touch-icon-120x120.png",
+      "https://sel4.systems/images/icons/apple-touch-icon-76x76.png",
+      "https://sel4.systems/images/icons/apple-touch-icon-152x152.png",
+      "https://sel4.systems/images/icons/favicon-96x96.png",
+      "https://sel4.systems/images/icons/favicon-32x32.png",
+      "https://sel4.systems/images/icons/favicon-16x16.png",
+      "https://sel4.systems/images/icons/favicon.ico"
+    ],
+    "logos": [
+      "https://sel4.systems/images/seL4.svg",
+      "https://sel4.systems/images/seL4-short.svg",
+      "https://sel4.systems/images/foundation-logo-3d.png",
+      "https://sel4.systems/Foundation/Membership/LOGOS/apple.svg",
+      "https://sel4.systems/Foundation/Membership/LOGOS/anu.svg",
+      "https://sel4.systems/Foundation/Membership/LOGOS/autoware.svg",
+      "https://sel4.systems/Foundation/Membership/LOGOS/Cyberagentur.svg",
+      "https://sel4.systems/Foundation/Membership/LOGOS/DornerWorks.svg"
+    ]
+  },
+  "blackarch": {
+    "source": "https://www.blackarch.org/",
+    "icons": [
+      "https://www.blackarch.org/images/favicon.ico"
+    ],
+    "logos": [
+      "https://www.blackarch.org/images/logo/ba-logo.png",
+      "https://www.blackarch.org/images/logo/ba-font.png"
+    ]
+  },
+  "ghostbsd": {
+    "source": "https://www.ghostbsd.org/",
+    "icons": [
+      "https://www.ghostbsd.org/sites/default/files/glogo.ico"
+    ],
+    "logos": [
+      "https://www.ghostbsd.org/sites/default/files/HG_Logo_0.png",
+      "https://www.ghostbsd.org/sites/default/files/webform/sponsorship_form/3/iXsystems_Logo-OnDark.webp",
+      "https://www.ghostbsd.org/sites/default/files/webform/sponsorship_request/29/logo.png",
+      "https://www.ghostbsd.org/sites/default/files/webform/sponsorship_request/17/logo2-small.png",
+      "https://www.ghostbsd.org/sites/default/files/webform/stealthnet labs logo white on black.png"
+    ]
+  },
+  "toppers": {
+    "source": "https://toppers.jp/en/project.html",
+    "icons": [
+      "https://toppers.jp/favicon.ico"
+    ],
+    "logos": [
+      "https://toppers.jp/en/imgs/logo.gif"
+    ]
+  },
+  "rtems": {
+    "source": "https://www.rtems.org/",
+    "icons": [],
+    "logos": []
+  },
+  "ecos": {
+    "source": "https://ecos.sourceware.org/",
+    "icons": [],
+    "logos": []
+  },
+  "arcaos": {
+    "source": "https://www.arcanoae.com/arcaos/",
+    "icons": [],
+    "logos": []
+  },
+  "threadx": {
+    "source": "https://threadx.io/",
+    "icons": [],
+    "logos": []
+  },
+  "m0n0wall": {
+    "source": "https://m0n0.ch/wall/",
+    "icons": [],
+    "logos": []
+  },
+  "freemint": {
+    "source": "https://freemint.github.io/",
+    "icons": [],
+    "logos": []
+  },
+  "scientificlinux": {
+    "source": "https://scientificlinux.org/",
+    "icons": [],
+    "logos": [
+      "https://scientificlinux.org/wp-content/themes/masterblog-scientificlinuxorg/masterblog-scientificlinuxorg/img/sl-logo.png",
+      "https://scientificlinux.org/wp-content/themes/masterblog-scientificlinuxorg/masterblog-scientificlinuxorg/img/sl-logo-mobile.png",
+      "https://scientificlinux.org/wp-content/themes/masterblog-scientificlinuxorg/masterblog-scientificlinuxorg/img/FNAL-Logo-NAL-Blue.png"
+    ]
+  }
+}

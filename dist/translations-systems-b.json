@@ -1,0 +1,3633 @@
+{
+  "classicmac": {
+    "kind": "Desktop operating system",
+    "developer": "Apple",
+    "license": "Proprietary",
+    "websiteLabel": "Vendor website",
+    "origin": "United States",
+    "summary": "Bringing the graphical interface to everyday desktops",
+    "description": "Classic Mac OS arrived with the Macintosh in 1984, building its experience around a mouse, windows, menus and a desktop. It evolved from System Software through Mac OS 9 and developed a rich software ecosystem. Modern macOS carries on its product and interface traditions, but its technical core comes from the separate NeXT and UNIX line.",
+    "features": [
+      "Graphical desktop",
+      "Finder",
+      "Macintosh software ecosystem"
+    ],
+    "sources": [
+      {
+        "title": "Classic Mac OS · project information",
+        "url": "https://en.wikipedia.org/wiki/Classic_Mac_OS"
+      }
+    ],
+    "parents": []
+  },
+  "nextstep": {
+    "kind": "Workstation operating system",
+    "developer": "NeXT",
+    "license": "Proprietary and open components",
+    "websiteLabel": "Successor vendor website",
+    "origin": "United States",
+    "summary": "A deep ancestor of modern Apple software",
+    "description": "The production release of NeXTSTEP arrived in 1989, combining Mach, BSD and object-oriented graphical development frameworks. It gave developers tools such as Interface Builder, and the early World Wide Web was created on a NeXT machine. After Apple acquired NeXT, this technology became a key foundation of Mac OS X.",
+    "features": [
+      "Mach and BSD",
+      "Objective-C frameworks",
+      "Interface Builder"
+    ],
+    "sources": [
+      {
+        "title": "NeXTSTEP · project information",
+        "url": "https://en.wikipedia.org/wiki/NeXTSTEP"
+      }
+    ],
+    "parents": [
+      {
+        "id": "mach",
+        "type": "kernel",
+        "note": "Uses Mach kernel mechanisms integrated with BSD components"
+      },
+      {
+        "id": "bsd43",
+        "type": "lineage",
+        "note": "Incorporates BSD system components and user space"
+      }
+    ]
+  },
+  "darwin": {
+    "kind": "Open-source system foundation",
+    "developer": "Apple and the open-source community",
+    "license": "APSL, BSD and other licenses",
+    "websiteLabel": "Official website",
+    "origin": "United States",
+    "summary": "The shared open foundation of Apple systems",
+    "description": "Darwin first became public in 1999, with version 1.0 following in 2000. It includes the XNU kernel and a Unix-like user space, combining Mach, BSD and I/O Kit technologies. It underpins macOS and several other Apple systems. Darwin itself does not include the complete commercial desktop or every application framework.",
+    "features": [
+      "XNU kernel",
+      "BSD user space",
+      "I/O Kit"
+    ],
+    "sources": [
+      {
+        "title": "Darwin · project information",
+        "url": "https://www.apple.com/newsroom/2000/04/05Apple-Releases-Darwin-1-0-Open-Source/"
+      },
+      {
+        "title": "Darwin first public release · 1999 report",
+        "url": "https://www.abc.net.au/science/archive/articles/1999/03/18/20108.htm"
+      }
+    ],
+    "parents": [
+      {
+        "id": "rhapsody",
+        "type": "lineage",
+        "note": "Publishes the core system from the NeXT / Rhapsody technology line"
+      },
+      {
+        "id": "freebsd",
+        "type": "lineage",
+        "note": "Incorporates selected FreeBSD kernel, library and user-space components"
+      }
+    ]
+  },
+  "macos": {
+    "kind": "Desktop operating system",
+    "developer": "Apple",
+    "license": "Proprietary and open-source components",
+    "websiteLabel": "Official website",
+    "origin": "United States",
+    "summary": "Where a UNIX foundation meets the Mac experience",
+    "description": "Mac OS X 10.0 was released in 2001 and later renamed OS X and macOS. It combines Darwin's UNIX foundation, NeXT's development frameworks and the Mac desktop experience, spanning PowerPC, Intel and Apple silicon eras. Its lineage cannot be reduced to a kernel upgrade of Classic Mac OS.",
+    "features": [
+      "Darwin",
+      "Cocoa",
+      "Aqua desktop"
+    ],
+    "sources": [
+      {
+        "title": "macOS · project information",
+        "url": "https://www.apple.com/newsroom/2001/01/09Apples-Mac-OS-X-to-Ship-on-March-24/"
+      }
+    ],
+    "parents": [
+      {
+        "id": "darwin",
+        "type": "lineage",
+        "note": "Uses Darwin as its underlying system foundation"
+      },
+      {
+        "id": "osxserver",
+        "type": "lineage",
+        "note": "Continues the NeXT technology line of the earlier server system; consumer interfaces and frameworks evolved separately"
+      },
+      {
+        "id": "macos9",
+        "type": "influence",
+        "note": "Inherits classic Mac interaction traditions and supports older applications through Classic"
+      }
+    ]
+  },
+  "ios": {
+    "kind": "Mobile operating system",
+    "developer": "Apple",
+    "license": "Proprietary and open-source components",
+    "websiteLabel": "Official website",
+    "origin": "United States",
+    "summary": "Reshaping personal computing for multitouch",
+    "description": "iOS launched with the original iPhone in 2007. Initially called iPhone OS, it adopted its current name in 2010. It inherits Apple's Darwin and OS X foundations while redesigning the experience for multitouch, mobile applications and power management. The App Store later established a mobile software distribution platform, and the system spawned several device-specific branches.",
+    "features": [
+      "Multitouch",
+      "Application sandboxing",
+      "Mobile development frameworks"
+    ],
+    "sources": [
+      {
+        "title": "iOS · project information",
+        "url": "https://www.apple.com/newsroom/2007/01/09Apple-Reinvents-the-Phone-with-iPhone/"
+      }
+    ],
+    "parents": [
+      {
+        "id": "macos",
+        "type": "lineage",
+        "note": "Developed into a mobile system from the OS X technology foundation"
+      }
+    ]
+  },
+  "ipados": {
+    "kind": "Tablet operating system",
+    "developer": "Apple",
+    "license": "Proprietary and open-source components",
+    "websiteLabel": "Official website",
+    "origin": "United States",
+    "summary": "A large-screen branch of a mobile system",
+    "description": "iPadOS gained a separate product name from iOS in 2019. It continues to share underlying technology while developing for the iPad's larger screen, stylus, keyboard and multitasking needs. Tablet support did not begin in 2019: this marks the point when the existing iPad version of iOS gained its own product identity.",
+    "features": [
+      "Multitasking windows",
+      "Apple Pencil",
+      "Tablet applications"
+    ],
+    "sources": [
+      {
+        "title": "iPadOS · project information",
+        "url": "https://www.apple.com/newsroom/2019/06/the-new-ipados-powers-unique-experiences-designed-for-ipad/"
+      }
+    ],
+    "parents": [
+      {
+        "id": "ios",
+        "type": "lineage",
+        "note": "Separately named and developed from the iPad version of iOS"
+      }
+    ]
+  },
+  "watchos": {
+    "kind": "Wearable operating system",
+    "developer": "Apple",
+    "license": "Proprietary and open-source components",
+    "websiteLabel": "Official website",
+    "origin": "United States",
+    "summary": "An operating system for a glance at the wrist",
+    "description": "watchOS launched with Apple Watch in 2015, using Apple's mobile system foundation and focusing on wrist interaction, notifications, activity and low power use. It developed independent applications and watch-face complications while working with the phone ecosystem, showing how operating systems adapt to different screens and rhythms of use.",
+    "features": [
+      "Wrist interaction",
+      "Fitness and sensors",
+      "Low-power design"
+    ],
+    "sources": [
+      {
+        "title": "watchOS · project information",
+        "url": "https://support.apple.com/en-ca/103813"
+      }
+    ],
+    "parents": [
+      {
+        "id": "ios",
+        "type": "lineage",
+        "note": "Developed from Apple's mobile system technology"
+      }
+    ]
+  },
+  "tvos": {
+    "kind": "TV operating system",
+    "developer": "Apple",
+    "license": "Proprietary and open-source components",
+    "websiteLabel": "Official website",
+    "origin": "United States",
+    "summary": "An application platform for the living room",
+    "description": "tvOS launched with a new generation of Apple TV in 2015, adapting iOS technology for television viewing distances and remote-control input. It introduced a TV app store and development tools, reusing frameworks such as UIKit and Metal while replacing direct touch with focus-based navigation to create a living-room experience.",
+    "features": [
+      "Focus navigation",
+      "TV applications",
+      "Remote-control interaction"
+    ],
+    "sources": [
+      {
+        "title": "tvOS · project information",
+        "url": "https://developer.apple.com/news/?id=09092015a"
+      }
+    ],
+    "parents": [
+      {
+        "id": "ios",
+        "type": "lineage",
+        "note": "Adapts iOS code and frameworks for television"
+      }
+    ]
+  },
+  "visionos": {
+    "kind": "Spatial computing system",
+    "developer": "Apple",
+    "license": "Proprietary and open-source components",
+    "websiteLabel": "Official website",
+    "origin": "United States",
+    "summary": "Taking windows beyond a flat screen",
+    "description": "visionOS was announced in 2023 and shipped with Apple Vision Pro in 2024. Building on macOS, iOS and iPadOS technologies, it organizes spatial interfaces around eyes, gestures and voice. Applications can appear as windows, three-dimensional content or immersive environments while connecting to existing Apple frameworks.",
+    "features": [
+      "Spatial windows",
+      "Eye and hand interaction",
+      "Immersive environments"
+    ],
+    "sources": [
+      {
+        "title": "visionOS · project information",
+        "url": "https://www.apple.com/newsroom/2024/01/apple-vision-pro-available-in-the-us-on-february-2/"
+      }
+    ],
+    "parents": [
+      {
+        "id": "ipados",
+        "type": "influence",
+        "note": "Shares frameworks and an application foundation"
+      },
+      {
+        "id": "darwin",
+        "type": "kernel",
+        "note": "Shares Apple's underlying system technology"
+      }
+    ]
+  },
+  "android": {
+    "kind": "Mobile operating system",
+    "developer": "Google, the Open Handset Alliance and the community",
+    "license": "AOSP: mostly Apache-2.0; Linux kernel: GPL-2.0",
+    "websiteLabel": "Official website",
+    "origin": "United States / global community",
+    "summary": "A mobile ecosystem built on open source",
+    "description": "Android was announced in 2007, with its first commercial version shipping on a phone in 2008. It uses the Linux kernel alongside its own runtime, application framework and user space. AOSP supplies the open-source foundation, while vendors, stores and services may add proprietary parts. Android therefore does not denote one fixed software combination.",
+    "features": [
+      "Linux kernel",
+      "Android Runtime",
+      "AOSP"
+    ],
+    "sources": [
+      {
+        "title": "Android · project information",
+        "url": "https://source.android.com/docs/core/architecture"
+      }
+    ],
+    "parents": [
+      {
+        "id": "linux",
+        "type": "kernel",
+        "note": "Uses the Linux kernel; its user space is not a typical GNU/Linux environment"
+      }
+    ]
+  },
+  "lineageos": {
+    "kind": "Android distribution",
+    "developer": "LineageOS community",
+    "license": "Apache-2.0, GPL and others",
+    "websiteLabel": "Official website",
+    "origin": "global community",
+    "summary": "Continuing the community Android customization tradition",
+    "description": "LineageOS emerged from the CyanogenMod community in late 2016, building device systems on Android's open source. Community-maintained device ports, interfaces and privacy controls offer supported devices another software option. Features and maintenance depend on each device's drivers and maintainers.",
+    "features": [
+      "AOSP foundation",
+      "Community device ports",
+      "System customization"
+    ],
+    "sources": [
+      {
+        "title": "LineageOS · project information",
+        "url": "https://lineageos.org/Yes-this-is-us/"
+      }
+    ],
+    "parents": [
+      {
+        "id": "cyanogenmod",
+        "type": "lineage",
+        "note": "Continues the CyanogenMod community and code from 2016"
+      }
+    ]
+  },
+  "gmnaa": {
+    "kind": "Operating system",
+    "developer": "General Motors Research and North American Aviation",
+    "license": "Historically proprietary software",
+    "websiteLabel": "Computer History Museum",
+    "origin": "United States",
+    "summary": "A batch-processing pioneer that kept jobs running in sequence.",
+    "description": "Developed for the IBM 704, this input/output and batch-processing system automated starting the next program after one finished, reducing idle time on expensive computers. It is an important early operating system. Whether it was the first depends on how monitor programs and operating systems are defined.",
+    "features": [
+      "Batch processing",
+      "Job scheduling",
+      "IBM 704"
+    ],
+    "sources": [
+      {
+        "title": "Oral history of developer Robert Patrick",
+        "url": "https://archive.computerhistory.org/resources/access/text/2013/05/102657941-05-01-acc.pdf"
+      }
+    ],
+    "parents": []
+  },
+  "ctss": {
+    "kind": "Operating system",
+    "developer": "MIT Computation Center",
+    "license": "Historical research system",
+    "websiteLabel": "Historical archive",
+    "origin": "United States",
+    "summary": "One computer, multiple interactive users.",
+    "description": "The Compatible Time-Sharing System was developed by Fernando Corbató's team at MIT and first demonstrated in 1961. Multiple terminal users shared a mainframe while feeling they were using the computer directly, advancing interactive computing. Experience with CTSS influenced Multics, but the two were not simply successive versions.",
+    "features": [
+      "Time sharing",
+      "Interactive terminals",
+      "User isolation"
+    ],
+    "sources": [
+      {
+        "title": "CTSS and Multics history",
+        "url": "https://www.multicians.org/history.html"
+      }
+    ],
+    "parents": []
+  },
+  "os360": {
+    "kind": "Operating system",
+    "developer": "IBM",
+    "license": "Proprietary",
+    "websiteLabel": "Official website",
+    "origin": "United States",
+    "summary": "A software foundation for an entire computer family.",
+    "description": "IBM developed OS/360 for its System/360 family, announcing it in 1964 and delivering initial releases in 1966. A unified architecture and software compatibility goals transformed the mainframe industry. Its configurations gradually supported more complex multiprogramming, and its evolutionary line ultimately led to MVS, OS/390 and z/OS.",
+    "features": [
+      "Mainframes",
+      "Multiprogramming",
+      "Family-wide compatibility"
+    ],
+    "sources": [
+      {
+        "title": "IBM System/360 history",
+        "url": "https://www.ibm.com/history/system-360"
+      }
+    ],
+    "parents": []
+  },
+  "mvs": {
+    "kind": "Operating system",
+    "developer": "IBM",
+    "license": "Proprietary",
+    "websiteLabel": "Official website",
+    "origin": "United States",
+    "summary": "Expanding mainframes with multiple virtual address spaces.",
+    "description": "Multiple Virtual Storage was a major stage in IBM mainframe operating systems, initially released as OS/VS2 Release 2. It continued the OS/360 family while restructuring memory management to give different tasks independent virtual address spaces. The MVS name still appears in z/OS interfaces, documentation and administration terminology.",
+    "features": [
+      "Virtual storage",
+      "Batch jobs",
+      "Transaction processing"
+    ],
+    "sources": [
+      {
+        "title": "IBM mainframe system concepts",
+        "url": "https://www.ibm.com/docs/en/zosbasics/com.ibm.zos.znetwork/znetwork_book.pdf"
+      }
+    ],
+    "parents": [
+      {
+        "id": "osvs2",
+        "type": "lineage",
+        "note": "OS/VS2 Release 2, introducing multiple virtual address spaces"
+      }
+    ]
+  },
+  "zos": {
+    "kind": "Operating system",
+    "developer": "IBM",
+    "license": "Proprietary",
+    "websiteLabel": "Official website",
+    "origin": "United States",
+    "summary": "Mainframe lineage continues into modern enterprise computing.",
+    "description": "z/OS was announced in 2000 and shipped in 2001, inheriting the enterprise-computing traditions of OS/390 and MVS. Designed for IBM Z mainframes, it prioritizes transactions, batch processing, reliability and compatibility. It includes UNIX System Services, but the operating system as a whole is not a UNIX-derived branch.",
+    "features": [
+      "IBM Z",
+      "Enterprise transactions",
+      "UNIX System Services"
+    ],
+    "sources": [
+      {
+        "title": "IBM z/OS and virtual storage",
+        "url": "https://www.ibm.com/docs/en/zos-basic-skills?topic=storage-brief-history-virtual-64-bit-addressability"
+      }
+    ],
+    "parents": [
+      {
+        "id": "os390",
+        "type": "lineage",
+        "note": "Continues OS/390 on the z/Architecture platform"
+      }
+    ]
+  },
+  "vm": {
+    "kind": "Operating system",
+    "developer": "IBM",
+    "license": "Proprietary",
+    "websiteLabel": "Official website",
+    "origin": "United States",
+    "summary": "Turning one mainframe into many virtual computers.",
+    "description": "IBM introduced VM/370 in 1972, building on earlier CP/CMS virtual-machine research. Its control program supplied each user with virtual hardware, while CMS provided an interactive environment. It shows that virtualization predates cloud computing and established a foundation for the later VM family and z/VM.",
+    "features": [
+      "Hardware virtualization",
+      "CMS environment",
+      "Multiple users"
+    ],
+    "sources": [
+      {
+        "title": "IBM VM 50th anniversary history",
+        "url": "https://www.ibm.com/support/pages/zvm/history/50th/"
+      }
+    ],
+    "parents": []
+  },
+  "vms": {
+    "kind": "Operating system",
+    "developer": "Digital Equipment Corporation",
+    "license": "Proprietary",
+    "websiteLabel": "Maintainer historical material",
+    "origin": "United States",
+    "summary": "Reliable multiuser computing in the minicomputer era.",
+    "description": "VAX/VMS arrived with DEC's VAX platform, emphasizing virtual memory, multiple users and reliability. It developed a distinctive command environment, permissions model and file-versioning system, later evolving into OpenVMS. Some designers joined the Windows NT team, but that does not make NT a code branch of VMS.",
+    "features": [
+      "Virtual memory",
+      "DCL commands",
+      "File versions"
+    ],
+    "sources": [
+      {
+        "title": "VAX/VMS project information",
+        "url": "https://wiki.vmssoftware.com/OpenVMS"
+      }
+    ],
+    "parents": []
+  },
+  "openvms": {
+    "kind": "Operating system",
+    "developer": "DEC; now maintained by VMS Software",
+    "license": "Proprietary",
+    "websiteLabel": "Official website",
+    "origin": "United States",
+    "summary": "Bringing VMS reliability to new hardware.",
+    "description": "OpenVMS became the continuing name of the VMS family as open interfaces and Alpha support developed. It preserved strengths in clustering, transaction processing and long-term compatibility, later expanding to Itanium and x86-64. Open in its name refers to open standards, not to an open-source license for the entire operating system.",
+    "features": [
+      "Clustering",
+      "Long-term compatibility",
+      "Multiple architectures"
+    ],
+    "sources": [
+      {
+        "title": "VSI OpenVMS history",
+        "url": "https://wiki.vmssoftware.com/OpenVMS"
+      }
+    ],
+    "parents": [
+      {
+        "id": "vms",
+        "type": "lineage",
+        "note": "Continuation and renaming of the VMS product line"
+      }
+    ]
+  },
+  "cpm": {
+    "kind": "Operating system",
+    "developer": "Gary Kildall and Digital Research",
+    "license": "Historically proprietary; some source released under open licenses",
+    "websiteLabel": "Historical source archive",
+    "origin": "United States",
+    "summary": "A common software language for microcomputers.",
+    "description": "Gary Kildall demonstrated CP/M in 1974, giving early microcomputers a common interface for disks and applications. Its BIOS layer helped adapt the system to different hardware and fostered an early personal-computer software ecosystem. 86-DOS borrowed interface ideas to ease program migration; their relationship is therefore one of compatibility-design influence.",
+    "features": [
+      "Disk operating system",
+      "BIOS layering",
+      "8080 / Z80"
+    ],
+    "sources": [
+      {
+        "title": "CP/M project information",
+        "url": "https://computerhistory.org/blog/early-digital-research-cpm-source-code/"
+      }
+    ],
+    "parents": []
+  },
+  "86dos": {
+    "kind": "Operating system",
+    "developer": "Tim Paterson and Seattle Computer Products",
+    "license": "Historically proprietary; public archives have separate licenses",
+    "websiteLabel": "Microsoft historical archive",
+    "origin": "United States",
+    "summary": "From 8086 machines to the IBM PC.",
+    "description": "Originally called QDOS, it was written by Tim Paterson for Seattle Computer Products' 8086 hardware. Its interfaces accommodated migration from CP/M, but it was an independent implementation. Microsoft later obtained usage rights and acquired related rights, adapting it into DOS for the IBM PC and beginning the history of MS-DOS and PC DOS.",
+    "features": [
+      "8086",
+      "Command line",
+      "DOS origins"
+    ],
+    "sources": [
+      {
+        "title": "86-DOS project information",
+        "url": "https://opensource.microsoft.com/blog/2026/04/28/continuing-the-story-of-early-dos-development/"
+      }
+    ],
+    "parents": [
+      {
+        "id": "cpm",
+        "type": "influence",
+        "note": "Borrows interface ideas to ease source-code migration"
+      }
+    ]
+  },
+  "msdos": {
+    "kind": "Operating system",
+    "developer": "Microsoft",
+    "license": "Proprietary; some historical versions released under MIT",
+    "websiteLabel": "Official website",
+    "origin": "United States",
+    "summary": "The command-line gateway to personal computing.",
+    "description": "Microsoft developed its acquired 86-DOS into a disk operating system for the IBM PC and compatible machines. Its command line, drive letters and executable-file conventions deeply influenced personal computers. Early Windows relied on DOS, and Windows 9x retained that foundation; modern Windows instead comes from the independently developed NT family.",
+    "features": [
+      "Command line",
+      "IBM PC compatibility",
+      "Real mode"
+    ],
+    "sources": [
+      {
+        "title": "Microsoft history of early MS-DOS source code",
+        "url": "https://computerhistory.org/blog/microsoft-ms-dos-early-source-code/"
+      }
+    ],
+    "parents": [
+      {
+        "id": "86dos",
+        "type": "lineage",
+        "note": "Acquired and adapted 86-DOS"
+      }
+    ]
+  },
+  "pcdos": {
+    "kind": "Operating system",
+    "developer": "IBM and Microsoft",
+    "license": "Proprietary",
+    "websiteLabel": "Official website",
+    "origin": "United States",
+    "summary": "The DOS that accompanied the IBM PC into the office.",
+    "description": "PC DOS was IBM's DOS product for personal computers, initially sharing closely related code and development history with Microsoft's MS-DOS. The two later evolved more independently. Its interface design has historical links to CP/M, but its direct code source was adapted 86-DOS; it was not a CP/M distribution.",
+    "features": [
+      "IBM PC",
+      "DOS applications",
+      "Batch scripts"
+    ],
+    "sources": [
+      {
+        "title": "Origins of the IBM PC and DOS",
+        "url": "https://computerhistory.org/blog/microsoft-ms-dos-early-source-code/"
+      }
+    ],
+    "parents": [
+      {
+        "id": "86dos",
+        "type": "lineage",
+        "note": "DOS adapted by Microsoft for the IBM PC"
+      }
+    ]
+  },
+  "freedos": {
+    "kind": "Operating system",
+    "developer": "Jim Hall and the FreeDOS community",
+    "license": "GPL and other free-software licenses",
+    "websiteLabel": "Official website",
+    "origin": "United States / international community",
+    "summary": "Keeping DOS software running on a free system.",
+    "description": "Jim Hall started FreeDOS in 1994 to provide a free operating system compatible with DOS. Its kernel, command interpreter and tools were independently developed by the community for legacy applications, retro games and old hardware. It is not a branch of Microsoft's DOS source; the connection here represents compatibility goals and historical influence.",
+    "features": [
+      "DOS compatibility",
+      "Free software",
+      "Retro computing"
+    ],
+    "sources": [
+      {
+        "title": "FreeDOS project history",
+        "url": "https://www.freedos.org/about/"
+      }
+    ],
+    "parents": [
+      {
+        "id": "msdos",
+        "type": "influence",
+        "note": "Independent implementation of a DOS-compatible environment"
+      }
+    ]
+  },
+  "windows1": {
+    "kind": "Operating system",
+    "developer": "Microsoft",
+    "license": "Proprietary",
+    "websiteLabel": "Official website",
+    "origin": "United States",
+    "summary": "Opening graphical windows above DOS.",
+    "description": "Windows 1.0 gave MS-DOS users a mouse-driven graphical environment with tiled windows and desktop applications. It still depended on DOS and lacked the kernel architecture of the later NT family. This modest beginning launched the Windows graphical product line, gradually changing how mainstream personal computers were used.",
+    "features": [
+      "Graphical interface",
+      "Mouse interaction",
+      "DOS environment"
+    ],
+    "sources": [
+      {
+        "title": "Microsoft Windows version history",
+        "url": "https://en.wikipedia.org/wiki/Microsoft_Windows_version_history"
+      }
+    ],
+    "parents": [
+      {
+        "id": "msdos",
+        "type": "lineage",
+        "note": "Graphical environment running on MS-DOS"
+      }
+    ]
+  },
+  "windows95": {
+    "kind": "Operating system",
+    "developer": "Microsoft",
+    "license": "Proprietary",
+    "websiteLabel": "Official website",
+    "origin": "United States",
+    "summary": "The Start menu and taskbar become desktop landmarks.",
+    "description": "Windows 95 combined a graphical desktop, Start menu and taskbar into a familiar mainstream experience while advancing 32-bit applications and Plug and Play hardware. It belongs to the Windows 9x line and retains a DOS foundation, unlike the contemporary NT architecture. Compatibility with older applications was a major design constraint.",
+    "features": [
+      "Start menu",
+      "Taskbar",
+      "Plug and Play"
+    ],
+    "sources": [
+      {
+        "title": "Windows 95 history",
+        "url": "https://en.wikipedia.org/wiki/Windows_95"
+      }
+    ],
+    "parents": [
+      {
+        "id": "windows31",
+        "type": "lineage",
+        "note": "Consumer desktop line evolved through Windows 3.x"
+      },
+      {
+        "id": "msdos",
+        "type": "lineage",
+        "note": "Windows 9x retains a DOS foundation"
+      }
+    ]
+  },
+  "windows98": {
+    "kind": "Operating system",
+    "developer": "Microsoft",
+    "license": "Proprietary",
+    "websiteLabel": "Official website",
+    "origin": "United States",
+    "summary": "Taking PCs toward the Internet and USB devices.",
+    "description": "Windows 98 continued the Windows 95 architecture, improving hardware support, networking and desktop integration. It strengthened USB and multiple-monitor support while retaining extensive compatibility with DOS and older Windows programs. Microsoft's consumer and enterprise desktops still followed the separate 9x and NT lines.",
+    "features": [
+      "Windows 9x",
+      "USB support",
+      "Internet desktop"
+    ],
+    "sources": [
+      {
+        "title": "Windows 98 history",
+        "url": "https://en.wikipedia.org/wiki/Windows_98"
+      }
+    ],
+    "parents": [
+      {
+        "id": "windows95",
+        "type": "lineage",
+        "note": "Later release in the Windows 9x family"
+      }
+    ]
+  },
+  "windowsme": {
+    "kind": "Operating system",
+    "developer": "Microsoft",
+    "license": "Proprietary",
+    "websiteLabel": "Official website",
+    "origin": "United States",
+    "summary": "The final stop for DOS-based consumer Windows.",
+    "description": "Windows Millennium Edition targeted home users with System Restore and multimedia features, while restricting direct access to real-mode DOS. It was the final major Windows 9x release. Windows XP subsequently moved consumer desktops to the NT kernel, ending this period of parallel architectures.",
+    "features": [
+      "System Restore",
+      "Home multimedia",
+      "Final Windows 9x release"
+    ],
+    "sources": [
+      {
+        "title": "Windows Me history",
+        "url": "https://en.wikipedia.org/wiki/Windows_Me"
+      }
+    ],
+    "parents": [
+      {
+        "id": "windows98",
+        "type": "lineage",
+        "note": "Final major Windows 9x release"
+      }
+    ]
+  },
+  "windowsnt": {
+    "kind": "Operating system",
+    "developer": "Microsoft",
+    "license": "Proprietary",
+    "websiteLabel": "Official website",
+    "origin": "United States",
+    "summary": "A redesigned kernel leading to modern Windows.",
+    "description": "Windows NT 3.1 launched in 1993, bringing preemptive multitasking, memory protection and a multiplatform design to workstations and servers. Its kernel line is distinct from DOS and Windows 9x. The team drew on earlier system experience and served existing software through compatibility subsystems, ultimately creating the foundation of modern Windows.",
+    "features": [
+      "Memory protection",
+      "Preemptive multitasking",
+      "NT kernel"
+    ],
+    "sources": [
+      {
+        "title": "Microsoft history: 1993",
+        "url": "https://learn.microsoft.com/en-us/shows/history/history-of-microsoft-1993"
+      }
+    ],
+    "parents": [
+      {
+        "id": "vms",
+        "type": "influence",
+        "note": "Influenced by some team members and their operating-system design experience"
+      },
+      {
+        "id": "os2",
+        "type": "influence",
+        "note": "Related through early project positioning and compatibility subsystems"
+      }
+    ]
+  },
+  "windows2000": {
+    "kind": "Operating system",
+    "developer": "Microsoft",
+    "license": "Proprietary",
+    "websiteLabel": "Official website",
+    "origin": "United States",
+    "summary": "NT becomes a mature enterprise desktop.",
+    "description": "Windows 2000 continued Windows NT for professional desktops and servers. It improved Plug and Play, power management and hardware support; server editions introduced directory services such as Active Directory. It was an NT product evolving alongside consumer Windows, rather than a kernel successor to Windows 98.",
+    "features": [
+      "NT architecture",
+      "Enterprise management",
+      "Active Directory"
+    ],
+    "sources": [
+      {
+        "title": "Windows 2000 project information",
+        "url": "https://learn.microsoft.com/lifecycle/products/windows-2000-professional"
+      }
+    ],
+    "parents": [
+      {
+        "id": "windowsnt4",
+        "type": "lineage",
+        "note": "Evolved from NT 4.0 to NT 5.0, renamed Windows 2000"
+      }
+    ]
+  },
+  "windowsxp": {
+    "kind": "Operating system",
+    "developer": "Microsoft",
+    "license": "Proprietary",
+    "websiteLabel": "Official website",
+    "origin": "United States",
+    "summary": "Home and professional desktops converge on NT.",
+    "description": "Windows XP used the NT architecture for both home and professional users, replacing the main division between consumer 9x and enterprise NT. It is remembered for the Luna appearance, Fast User Switching and compatibility features. Its kernel continued the Windows 2000 line rather than being adapted from Windows Me.",
+    "features": [
+      "NT unification",
+      "Luna interface",
+      "Home and Professional editions"
+    ],
+    "sources": [
+      {
+        "title": "Windows XP project information",
+        "url": "https://learn.microsoft.com/lifecycle/products/windows-xp"
+      }
+    ],
+    "parents": [
+      {
+        "id": "windows2000",
+        "type": "lineage",
+        "note": "Continuation of NT 5.x technology"
+      },
+      {
+        "id": "windowsme",
+        "type": "influence",
+        "note": "Took over the consumer market and its compatibility requirements"
+      }
+    ]
+  },
+  "windowsvista": {
+    "kind": "Operating system",
+    "developer": "Microsoft",
+    "license": "Proprietary",
+    "websiteLabel": "Official website",
+    "origin": "United States",
+    "summary": "Reworking graphics, drivers and permissions.",
+    "description": "Windows Vista reached enterprises in 2006 and general retail in 2007, introducing Aero desktop compositing, a new display-driver model and User Account Control. It continued the NT architecture with significant changes to underlying security and hardware interfaces. This timeline uses the consumer launch year.",
+    "features": [
+      "Aero",
+      "UAC",
+      "New driver model"
+    ],
+    "sources": [
+      {
+        "title": "Windows Vista project information",
+        "url": "https://learn.microsoft.com/lifecycle/products/windows-vista"
+      }
+    ],
+    "parents": [
+      {
+        "id": "windowsxp",
+        "type": "lineage",
+        "note": "Later release in the NT product line"
+      }
+    ]
+  },
+  "windows7": {
+    "kind": "Operating system",
+    "developer": "Microsoft",
+    "license": "Proprietary",
+    "websiteLabel": "Official website",
+    "origin": "United States",
+    "summary": "Refining the desktop on Vista's foundation.",
+    "description": "Windows 7 retained NT and built on Vista to improve performance, compatibility and usability. Its redesigned taskbar, window-management gestures and device-management interface became prominent features. It shows how accumulated underlying technology and careful interface refinements can together influence acceptance within the same system lineage.",
+    "features": [
+      "Improved taskbar",
+      "Window snapping",
+      "Compatibility improvements"
+    ],
+    "sources": [
+      {
+        "title": "Windows 7 project information",
+        "url": "https://learn.microsoft.com/lifecycle/products/windows-7"
+      }
+    ],
+    "parents": [
+      {
+        "id": "windowsvista",
+        "type": "lineage",
+        "note": "Based on Vista's NT technology foundation"
+      }
+    ]
+  },
+  "windows8": {
+    "kind": "Operating system",
+    "developer": "Microsoft",
+    "license": "Proprietary",
+    "websiteLabel": "Official website",
+    "origin": "United States",
+    "summary": "The desktop attempts to embrace touchscreens.",
+    "description": "Windows 8 explored touch interaction through its Start screen and store applications while retaining the traditional desktop and NT kernel. Different interaction models coexisted in one product as the boundary between PCs and tablets shifted. Windows 8.1 adjusted the approach, and Windows 10 later reorganized the Start menu and desktop experience.",
+    "features": [
+      "Touch interface",
+      "Start screen",
+      "App store"
+    ],
+    "sources": [
+      {
+        "title": "Windows 8 project information",
+        "url": "https://learn.microsoft.com/lifecycle/products/windows-8"
+      }
+    ],
+    "parents": [
+      {
+        "id": "windows7",
+        "type": "lineage",
+        "note": "Continuation of the NT product line"
+      }
+    ]
+  },
+  "windows10": {
+    "kind": "Operating system",
+    "developer": "Microsoft",
+    "license": "Proprietary",
+    "websiteLabel": "Official website",
+    "origin": "United States",
+    "summary": "Continuous updates set the Windows product rhythm.",
+    "description": "Windows 10 continued NT while using ongoing feature updates to change the traditional major-upgrade cycle. The Start menu returned, alongside features such as virtual desktops. WSL later enabled developers to use Linux environments within Windows. Its arrival did not mean that Windows itself had switched to the Linux kernel.",
+    "features": [
+      "Continuous updates",
+      "Virtual desktops",
+      "WSL ecosystem"
+    ],
+    "sources": [
+      {
+        "title": "Windows 10 lifecycle",
+        "url": "https://learn.microsoft.com/lifecycle/products/windows-10-home-and-pro"
+      }
+    ],
+    "parents": [
+      {
+        "id": "windows8",
+        "type": "lineage",
+        "note": "Continues the NT family through Windows 8.1"
+      }
+    ]
+  },
+  "windows11": {
+    "kind": "Operating system",
+    "developer": "Microsoft",
+    "license": "Proprietary",
+    "websiteLabel": "Official website",
+    "origin": "United States",
+    "summary": "A new desktop phase for modern Windows.",
+    "description": "Windows 11 continues Windows 10's NT line, updating the Start menu, taskbar, window layouts and visual design while raising supported-hardware requirements. It remains grounded in the traditional Windows application ecosystem alongside store apps and developer environments. A new product name does not imply an entirely new kernel lineage.",
+    "features": [
+      "Window layouts",
+      "Modern interface",
+      "NT architecture"
+    ],
+    "sources": [
+      {
+        "title": "Microsoft introduces Windows 11",
+        "url": "https://blogs.windows.com/windowsexperience/2021/10/04/windows-11-a-new-era-for-the-pc-begins-today/"
+      }
+    ],
+    "parents": [
+      {
+        "id": "windows10",
+        "type": "lineage",
+        "note": "Continuation of the Windows NT product line"
+      }
+    ]
+  },
+  "windowsserver": {
+    "kind": "Operating system",
+    "developer": "Microsoft",
+    "license": "Proprietary",
+    "websiteLabel": "Official website",
+    "origin": "United States",
+    "summary": "The server branch of NT.",
+    "description": "Windows server products trace back to Windows NT Advanced Server in 1993; the Windows Server product name was established in 2003. They provide directory and file services, virtualization and enterprise administration. They share NT foundations with desktop Windows but target different operational settings.",
+    "features": [
+      "Directory services",
+      "Hyper-V",
+      "Enterprise networking"
+    ],
+    "sources": [
+      {
+        "title": "Microsoft history: 1993",
+        "url": "https://learn.microsoft.com/en-us/shows/history/history-of-microsoft-1993"
+      }
+    ],
+    "parents": [
+      {
+        "id": "windowsnt",
+        "type": "lineage",
+        "note": "Server family originating in NT Advanced Server"
+      }
+    ]
+  },
+  "windowsce": {
+    "kind": "Operating system",
+    "developer": "Microsoft",
+    "license": "Proprietary",
+    "websiteLabel": "Official website",
+    "origin": "United States",
+    "summary": "A Windows family designed separately for small devices.",
+    "description": "Windows CE targeted handheld computers and embedded devices with a smaller footprint and real-time capabilities. Despite the Windows name and related development interfaces, it was not a stripped-down Windows NT: it had a separate kernel line. Windows Mobile and early Windows Phone were built on this foundation.",
+    "features": [
+      "Embedded devices",
+      "Real-time capabilities",
+      "Independent kernel"
+    ],
+    "sources": [
+      {
+        "title": "Windows CE history",
+        "url": "https://en.wikipedia.org/wiki/Windows_CE"
+      }
+    ],
+    "parents": [
+      {
+        "id": "windows1",
+        "type": "influence",
+        "note": "Shares Windows interface and API traditions"
+      }
+    ]
+  },
+  "windowsphone": {
+    "kind": "Operating system",
+    "developer": "Microsoft",
+    "license": "Proprietary",
+    "websiteLabel": "Official website",
+    "origin": "United States",
+    "summary": "Two kernel generations behind the live tiles.",
+    "description": "Windows Phone explored smartphone interaction through live tiles and content hubs. Windows Phone 7 in 2010 used a CE foundation, while Windows Phone 8 in 2012 moved to NT technology. Treating the entire series as one kernel branch would miss this significant migration.",
+    "features": [
+      "Live tiles",
+      "Mobile interaction",
+      "CE-to-NT migration"
+    ],
+    "sources": [
+      {
+        "title": "Windows Phone project information",
+        "url": "https://learn.microsoft.com/lifecycle/products/windows-phone-8"
+      }
+    ],
+    "parents": [
+      {
+        "id": "windowsmobile",
+        "type": "influence",
+        "note": "Continues Microsoft's mobile product direction with redesigned interfaces and application frameworks"
+      },
+      {
+        "id": "windowsce",
+        "type": "kernel",
+        "note": "The first-generation Windows Phone 7 uses CE; see the version node for Phone 8's NT origins"
+      }
+    ]
+  },
+  "os2": {
+    "kind": "Operating system",
+    "developer": "IBM and Microsoft; later developed by IBM",
+    "license": "Proprietary",
+    "websiteLabel": "IBM historical material",
+    "origin": "United States",
+    "summary": "Another path for the PC after DOS.",
+    "description": "IBM and Microsoft initially developed OS/2 together for protected-mode and multitasking requirements on a new generation of personal computers. After their separation, IBM continued OS/2 and Workplace Shell. It influenced early NT project positioning, but that does not make the released Windows NT a code branch of OS/2.",
+    "features": [
+      "Protected mode",
+      "Multitasking",
+      "Workplace Shell"
+    ],
+    "sources": [
+      {
+        "title": "OS/2 history",
+        "url": "https://en.wikipedia.org/wiki/OS/2"
+      }
+    ],
+    "parents": [
+      {
+        "id": "msdos",
+        "type": "influence",
+        "note": "Continues DOS application compatibility and the PC ecosystem"
+      }
+    ]
+  },
+  "reactos": {
+    "kind": "Operating system",
+    "developer": "ReactOS Project",
+    "license": "GPL, LGPL and others",
+    "websiteLabel": "Official website",
+    "origin": "international community",
+    "summary": "An independent Windows-compatible operating system.",
+    "description": "ReactOS traces its origins to FreeWin95 in 1996, restarting under its new name in 1998 with an NT compatibility goal. It independently implements a kernel and system components in an effort to run Windows applications and drivers. It is neither derived from Microsoft source nor based on Linux, and remains an experimental system under active development.",
+    "features": [
+      "NT compatibility goal",
+      "Independent implementation",
+      "Open-source experiment"
+    ],
+    "sources": [
+      {
+        "title": "ReactOS official 30-year retrospective",
+        "url": "https://reactos.org/blogs/30yrs-of-ros/"
+      }
+    ],
+    "parents": [
+      {
+        "id": "windowsnt",
+        "type": "influence",
+        "note": "Independently reproduces NT interfaces and behavior"
+      }
+    ]
+  },
+  "beos": {
+    "kind": "Operating system",
+    "developer": "Be Inc.",
+    "license": "Proprietary; some components later open-sourced",
+    "websiteLabel": "Haiku historical material",
+    "origin": "United States",
+    "summary": "A desktop experiment built for multimedia.",
+    "description": "BeOS debuted with the BeBox, emphasizing threads, multiple processors and low-latency multimedia before being ported to other hardware. Its simple desktop and responsiveness earned a distinctive reputation, but it never became a mainstream platform. Changes at Be led the community to start OpenBeOS, later becoming the BeOS-compatible Haiku.",
+    "features": [
+      "Multimedia",
+      "Multithreading",
+      "BFS filesystem"
+    ],
+    "sources": [
+      {
+        "title": "BeOS history",
+        "url": "https://en.wikipedia.org/wiki/BeOS"
+      }
+    ],
+    "parents": []
+  },
+  "haiku": {
+    "kind": "Operating system",
+    "developer": "Haiku Project",
+    "license": "MIT and others",
+    "websiteLabel": "Official website",
+    "origin": "international community",
+    "summary": "A free desktop continuing the ideas of BeOS.",
+    "description": "Started as OpenBeOS in 2001, renamed Haiku in 2004 and first released as an alpha in 2009, Haiku targets desktop usability, multimedia and BeOS compatibility. Its kernel developed mainly from NewOS, with a few components inheriting open BeOS code. The entire system therefore should not be described as a direct fork of BeOS source.",
+    "features": [
+      "Responsive desktop",
+      "BeOS compatibility",
+      "Integrated system"
+    ],
+    "sources": [
+      {
+        "title": "Haiku first alpha announcement",
+        "url": "https://www.haiku-os.org/files/news/2009-09-14_R1-Alpha1-press-release.pdf"
+      }
+    ],
+    "parents": [
+      {
+        "id": "beos",
+        "type": "influence",
+        "note": "Reimplements the BeOS experience and compatibility goals"
+      }
+    ]
+  },
+  "amigaos": {
+    "kind": "Operating system",
+    "developer": "Commodore; later developed by various rights holders",
+    "license": "Proprietary",
+    "websiteLabel": "Official website",
+    "origin": "United States / Europe",
+    "summary": "An early PC pioneer in multitasking and multimedia.",
+    "description": "AmigaOS launched with the Amiga 1000, combining a preemptive multitasking kernel, a graphical desktop and multimedia hardware. Workbench became its signature desktop. Hardware and business organizations changed repeatedly, but the ecosystem continued. AROS and MorphOS pursued Amiga compatibility through different technologies and licensing models.",
+    "features": [
+      "Preemptive multitasking",
+      "Workbench",
+      "Multimedia hardware"
+    ],
+    "sources": [
+      {
+        "title": "AmigaOS history",
+        "url": "https://en.wikipedia.org/wiki/AmigaOS"
+      }
+    ],
+    "parents": []
+  },
+  "aros": {
+    "kind": "Operating system",
+    "developer": "AROS Development Team",
+    "license": "AROS Public License and others",
+    "websiteLabel": "Official website",
+    "origin": "international community",
+    "summary": "Recreating the Amiga experience across hardware.",
+    "description": "AROS is a free operating-system project aimed at AmigaOS compatibility, originally named the Amiga Research Operating System. Developers implemented compatible interfaces from scratch and ported the system to multiple processor architectures. Its connection to AmigaOS mainly represents reimplementation and compatibility goals, rather than a direct fork of licensed proprietary code.",
+    "features": [
+      "Amiga compatibility",
+      "Multiple architectures",
+      "Free software"
+    ],
+    "sources": [
+      {
+        "title": "AROS project overview",
+        "url": "https://aros.sourceforge.io/introduction/index.php"
+      }
+    ],
+    "parents": [
+      {
+        "id": "amigaos",
+        "type": "influence",
+        "note": "Independently implements AmigaOS-compatible interfaces"
+      }
+    ]
+  },
+  "morphos": {
+    "kind": "Operating system",
+    "developer": "MorphOS Team",
+    "license": "Mixed proprietary and open-source components",
+    "websiteLabel": "Official website",
+    "origin": "Europe / international team",
+    "summary": "Continuing Amiga software on PowerPC.",
+    "description": "MorphOS is a lightweight desktop system for PowerPC machines, known for the Ambient graphical environment and Amiga application compatibility. It combines proprietary and open-source components and uses just-in-time emulation to run some traditional 68k software. Its architecture developed independently; its AmigaOS relationship concerns compatibility and design tradition.",
+    "features": [
+      "PowerPC",
+      "Ambient desktop",
+      "68k compatibility"
+    ],
+    "sources": [
+      {
+        "title": "MorphOS official overview",
+        "url": "https://www.morphos-team.net/intro"
+      }
+    ],
+    "parents": [
+      {
+        "id": "amigaos",
+        "type": "influence",
+        "note": "Compatibility with Amiga software and APIs"
+      }
+    ]
+  },
+  "riscos": {
+    "kind": "Operating system",
+    "developer": "Acorn; RISC OS Open and others",
+    "license": "Apache 2.0 and others; historical versions proprietary",
+    "websiteLabel": "Official website",
+    "origin": "United Kingdom",
+    "summary": "A desktop system born alongside ARM.",
+    "description": "This line first appeared as Arthur with the Acorn Archimedes in 1987, adopting the RISC OS name in 1989. Known for compact design, an icon bar and distinctive mouse interaction, it developed around ARM over the long term. Later source releases and community maintenance kept this independent desktop lineage alive.",
+    "features": [
+      "ARM desktop",
+      "Icon bar",
+      "Compact design"
+    ],
+    "sources": [
+      {
+        "title": "RISC OS historical overview",
+        "url": "https://www.riscos.com/the_archive/rol/productsdb/admin/riscos.htm"
+      }
+    ],
+    "parents": [
+      {
+        "id": "acornmos",
+        "type": "influence",
+        "note": "Inherits Acorn interface and interaction traditions while moving to ARM"
+      }
+    ]
+  },
+  "menuetos": {
+    "kind": "Operating system",
+    "developer": "Ville Turjanmaa and the MenuetOS team",
+    "license": "32-bit: GPL; 64-bit: proprietary",
+    "websiteLabel": "Official website",
+    "origin": "Finland",
+    "summary": "A compact graphical system written in assembly.",
+    "description": "MenuetOS is independently designed, with assembly-language kernel and core applications, emphasizing a small footprint and direct system interfaces. The 32-bit line released in 2000 uses the GPL; the 64-bit line begun in 2005 uses a different license. It is not derived from UNIX. KolibriOS later branched from its open 32-bit code.",
+    "features": [
+      "Assembly language",
+      "Compact graphical interface",
+      "Independent architecture"
+    ],
+    "sources": [
+      {
+        "title": "MenuetOS project information",
+        "url": "https://menuetos.net/"
+      }
+    ],
+    "parents": []
+  },
+  "kolibrios": {
+    "kind": "Operating system",
+    "developer": "KolibriOS Team",
+    "license": "GPL and others",
+    "websiteLabel": "Official website",
+    "origin": "international community",
+    "summary": "A desktop world in just a few megabytes.",
+    "description": "KolibriOS branched from MenuetOS's 32-bit code in 2004 and developed independently. With an assembly-language core, it offers x86 computers a graphical desktop, networking, applications and games while pursuing extremely low resource use. It shows that small independent operating systems can still support explorable software ecosystems alongside modern general-purpose platforms.",
+    "features": [
+      "x86",
+      "Assembly kernel",
+      "Low resource use"
+    ],
+    "sources": [
+      {
+        "title": "KolibriOS project information",
+        "url": "https://kolibrios.org/en/"
+      }
+    ],
+    "parents": [
+      {
+        "id": "menuetos",
+        "type": "lineage",
+        "note": "Branched from the 32-bit MenuetOS code"
+      }
+    ]
+  },
+  "redox": {
+    "kind": "Operating system",
+    "developer": "Jeremy Soller and the Redox community",
+    "license": "MIT",
+    "websiteLabel": "Official website",
+    "origin": "United States / international community",
+    "summary": "Rethinking Unix-like systems with Rust.",
+    "description": "Redox began in 2015 to explore systems programming in Rust and later developed into a microkernel operating system. It seeks reliability, modularity and some POSIX compatibility, drawing design ideas from systems such as MINIX and Plan 9. It is neither a Linux distribution nor a branch directly copied from those kernels.",
+    "features": [
+      "Rust",
+      "Microkernel",
+      "Resource namespaces"
+    ],
+    "sources": [
+      {
+        "title": "Redox official project overview",
+        "url": "https://github.com/redox-os/book/blob/master/src/introduction.md"
+      }
+    ],
+    "parents": [
+      {
+        "id": "minix",
+        "type": "influence",
+        "note": "Inspired by microkernel design"
+      },
+      {
+        "id": "plan9",
+        "type": "influence",
+        "note": "Inspired by unified resource interfaces"
+      }
+    ]
+  },
+  "serenity": {
+    "kind": "Operating system",
+    "developer": "Andreas Kling and the SerenityOS community",
+    "license": "BSD-2-Clause",
+    "websiteLabel": "Official website",
+    "origin": "Sweden / international community",
+    "summary": "Building a new system with a 1990s desktop aesthetic.",
+    "description": "SerenityOS builds a Unix-like kernel, graphical desktop, tools and applications from scratch, combining a retro appearance with modern systems programming. Started in 2018, it values learning and experimentation across a complete software stack. Drawing interface and design ideas from several systems, it is an independent implementation rather than a custom theme for a Linux distribution.",
+    "features": [
+      "In-house software stack",
+      "Unix-like design",
+      "Retro desktop"
+    ],
+    "sources": [
+      {
+        "title": "SerenityOS official overview",
+        "url": "https://serenityos.org/"
+      }
+    ],
+    "parents": [
+      {
+        "id": "unix",
+        "type": "influence",
+        "note": "Uses Unix-like interfaces and design traditions"
+      }
+    ]
+  },
+  "helenos": {
+    "kind": "Operating system",
+    "developer": "Developers associated with Charles University and the HelenOS community",
+    "license": "BSD and others",
+    "websiteLabel": "Official website",
+    "origin": "Czech Republic / international community",
+    "summary": "Exploring modular systems with a multiservice microkernel.",
+    "description": "HelenOS is built from scratch with a microkernel and user-space services, separating filesystems, networking, drivers and graphics into communicating modules. It supports multiple hardware architectures and emphasizes clear design and research, rather than cloning an existing operating system. Its date marks an early public phase of the project.",
+    "features": [
+      "Microkernel",
+      "Multiservice architecture",
+      "Multiplatform research"
+    ],
+    "sources": [
+      {
+        "title": "HelenOS project information",
+        "url": "https://www.helenos.org/"
+      }
+    ],
+    "parents": []
+  },
+  "templeos": {
+    "kind": "Operating system",
+    "developer": "Terry A. Davis",
+    "license": "Public domain",
+    "websiteLabel": "Official website",
+    "origin": "United States",
+    "summary": "A distinctive computing world created by one person.",
+    "description": "TempleOS was independently developed over many years by Terry A. Davis and released under that name in 2013, following earlier predecessor projects. It tightly integrates the HolyC language, editor, compiler and graphical environment with deliberately simplified hardware and display assumptions. It is best understood through personal system design and computer art.",
+    "features": [
+      "HolyC",
+      "Integrated development",
+      "Personal system"
+    ],
+    "sources": [
+      {
+        "title": "TempleOS project archive",
+        "url": "https://templeos.org/"
+      }
+    ],
+    "parents": []
+  },
+  "qnx": {
+    "kind": "Operating system",
+    "developer": "QNX Software Systems",
+    "license": "Proprietary; some development programs have separate terms",
+    "websiteLabel": "Official website",
+    "origin": "Canada",
+    "summary": "Building real-time systems through message passing.",
+    "description": "The QNX founding team formed in 1980, with early commercial systems arriving in the early 1980s; this entry uses the common 1982 date for the first release. Its microkernel, message passing and real-time capabilities serve industrial, automotive and other settings. POSIX compatibility does not mean QNX uses a UNIX or Linux kernel.",
+    "features": [
+      "Real-time scheduling",
+      "Microkernel",
+      "Message passing"
+    ],
+    "sources": [
+      {
+        "title": "QNX official brief history",
+        "url": "https://get.qnx.com/developers/docs/7.0.0/com.qnx.doc.neutrino.getting_started/topic/preface_History.html"
+      }
+    ],
+    "parents": [
+      {
+        "id": "unix",
+        "type": "influence",
+        "note": "Later versions support POSIX interfaces"
+      }
+    ]
+  },
+  "vxworks": {
+    "kind": "Operating system",
+    "developer": "Wind River",
+    "license": "Proprietary",
+    "websiteLabel": "Official website",
+    "origin": "United States",
+    "summary": "Completing critical tasks within time constraints.",
+    "description": "VxWorks is Wind River's real-time operating system for industrial equipment, aerospace and other embedded applications. Its design emphasizes deterministic responses, task scheduling and development tools, expanding over time to multicore systems, networking and isolation. Unlike general desktop systems' focus on interaction, its priority is completing tasks by their deadlines.",
+    "features": [
+      "Real-time behavior",
+      "Embedded systems",
+      "Multicore support"
+    ],
+    "sources": [
+      {
+        "title": "Wind River VxWorks product overview",
+        "url": "https://www.windriver.com/products/embedded/vxworks"
+      }
+    ],
+    "parents": []
+  },
+  "freertos": {
+    "kind": "Real-time kernel",
+    "developer": "Richard Barry; maintained by AWS and the community",
+    "license": "MIT",
+    "websiteLabel": "Official website",
+    "origin": "United Kingdom / international community",
+    "summary": "Bringing multitasking to microcontrollers.",
+    "description": "Richard Barry started FreeRTOS in 2003 to provide a small real-time kernel suitable for microcontrollers. Tasks, queues, synchronization and timers help developers organize embedded programs, while surrounding libraries support networking and connectivity. It is an important foundation for embedded software, rather than a general-purpose system with a desktop environment.",
+    "features": [
+      "Microcontrollers",
+      "Real-time kernel",
+      "Tasks and queues"
+    ],
+    "sources": [
+      {
+        "title": "FreeRTOS project information",
+        "url": "https://www.freertos.org/"
+      }
+    ],
+    "parents": []
+  },
+  "zephyr": {
+    "kind": "Operating system",
+    "developer": "Linux Foundation and the Zephyr community",
+    "license": "Apache 2.0",
+    "websiteLabel": "Official website",
+    "origin": "international community",
+    "summary": "An open real-time platform for connected devices.",
+    "description": "Zephyr launched publicly in 2016 as a Linux Foundation-hosted project, offering a real-time operating system for resource-constrained devices. It combines a kernel, drivers, networking protocols and a unified build environment across multiple processor architectures. Being hosted by the Linux Foundation does not mean it uses the Linux kernel.",
+    "features": [
+      "RTOS",
+      "Multiple architectures",
+      "Device and network stacks"
+    ],
+    "sources": [
+      {
+        "title": "Zephyr project launch announcement",
+        "url": "https://www.linuxfoundation.org/press/press-release/the-linux-foundation-announces-project-to-build-real-time-operating-system-for-internet-of-things-devices"
+      }
+    ],
+    "parents": []
+  },
+  "rtthread": {
+    "kind": "Operating system",
+    "developer": "RT-Thread team and community",
+    "license": "Apache 2.0",
+    "websiteLabel": "Official website",
+    "origin": "China",
+    "summary": "From a real-time kernel to an IoT software platform.",
+    "description": "RT-Thread began in 2006, gradually extending its real-time kernel with device frameworks, packages and Internet-of-Things capabilities. It supports limited microcontrollers as well as more complex embedded applications. Its open community and commercial support jointly develop the ecosystem of this real-time project, initiated in China for developers worldwide.",
+    "features": [
+      "Real-time kernel",
+      "Component framework",
+      "Package ecosystem"
+    ],
+    "sources": [
+      {
+        "title": "RT-Thread open-source repository",
+        "url": "https://github.com/RT-Thread/rt-thread"
+      }
+    ],
+    "parents": []
+  },
+  "riot": {
+    "kind": "Operating system",
+    "developer": "RIOT community",
+    "license": "LGPL-2.1",
+    "websiteLabel": "Official website",
+    "origin": "Germany / France / international community",
+    "summary": "Connecting small devices to the open Internet.",
+    "description": "RIOT targets low-power IoT devices with real-time multithreading, low memory overhead and open networking standards. Its research background traces to earlier embedded projects, and it began public development as RIOT in 2013. It supports multiple microcontrollers, with community work advancing protocol stacks, drivers and development tools.",
+    "features": [
+      "Low power use",
+      "IPv6 / 6LoWPAN",
+      "Real-time multithreading"
+    ],
+    "sources": [
+      {
+        "title": "RIOT project information",
+        "url": "https://www.riot-os.org/"
+      }
+    ],
+    "parents": []
+  },
+  "nuttx": {
+    "kind": "Operating system",
+    "developer": "Gregory Nutt and the Apache NuttX community",
+    "license": "Apache 2.0",
+    "websiteLabel": "Official website",
+    "origin": "United States / international community",
+    "summary": "Keeping familiar system interfaces on small devices.",
+    "description": "NuttX is a real-time operating system emphasizing standards compatibility and a small footprint, with public releases beginning in 2007. It adapts POSIX-style task, file and device interfaces to microcontrollers and later joined the Apache Software Foundation. UNIX-style APIs are an interface choice, not evidence of using original UNIX kernel code.",
+    "features": [
+      "POSIX-style interfaces",
+      "Small footprint",
+      "RTOS"
+    ],
+    "sources": [
+      {
+        "title": "NuttX official documentation",
+        "url": "https://nuttx.apache.org/docs/latest/"
+      }
+    ],
+    "parents": [
+      {
+        "id": "unix",
+        "type": "influence",
+        "note": "POSIX and UNIX-style APIs"
+      }
+    ]
+  },
+  "contiki": {
+    "kind": "Operating system",
+    "developer": "Adam Dunkels and the Contiki community",
+    "license": "BSD",
+    "websiteLabel": "Project source code",
+    "origin": "Sweden",
+    "summary": "Connecting even tiny devices to networks.",
+    "description": "Contiki originated in 2002 for devices with limited memory, organizing execution through events and lightweight threading mechanisms. It influenced wireless-sensor and low-power IP networking research and includes the Cooja simulator. Its successor Contiki-NG continues the work with a renewed focus on modern IoT protocol stacks.",
+    "features": [
+      "Low-power networking",
+      "Event-driven design",
+      "Cooja simulation"
+    ],
+    "sources": [
+      {
+        "title": "Contiki official repository",
+        "url": "https://github.com/contiki-os/contiki"
+      }
+    ],
+    "parents": []
+  },
+  "sel4": {
+    "kind": "Microkernel",
+    "developer": "Trustworthy Systems and the seL4 Foundation",
+    "license": "GPLv2; user-library licenses vary",
+    "websiteLabel": "Official website",
+    "origin": "Australia / international community",
+    "summary": "Machine-checked proofs of kernel correctness.",
+    "description": "seL4 is a capability-based microkernel in the L4 family. A key functional-correctness proof was completed in 2009, and the project became open source in 2014. Its small kernel and explicit permission management support high-assurance systems. The formal proofs cover specified configurations and assumptions, not automatic guarantees for every complete product built on seL4.",
+    "features": [
+      "Formal verification",
+      "Capability-based permissions",
+      "Microkernel"
+    ],
+    "sources": [
+      {
+        "title": "seL4 official history",
+        "url": "https://sel4.systems/About/history.html"
+      }
+    ],
+    "parents": []
+  },
+  "epoc": {
+    "kind": "Operating system",
+    "developer": "Psion",
+    "license": "Proprietary",
+    "websiteLabel": "Historical material",
+    "origin": "United Kingdom",
+    "summary": "From handheld organizers to smartphones.",
+    "description": "Psion developed EPOC for handheld devices. Early 16-bit versions served portable organizers before EPOC32 addressed more powerful hardware. It emphasized running applications within limited power and memory. EPOC32 became an important foundation of Symbian OS, forming a distinct mobile-computing lineage.",
+    "features": [
+      "Handheld devices",
+      "Low power use",
+      "Portable applications"
+    ],
+    "sources": [
+      {
+        "title": "EPOC project information",
+        "url": "https://en.wikipedia.org/wiki/EPOC_(operating_system)"
+      }
+    ],
+    "parents": []
+  },
+  "symbian": {
+    "kind": "Operating system",
+    "developer": "Symbian Ltd., Nokia and others",
+    "license": "Historically proprietary; EPL used during part of its history",
+    "websiteLabel": "Historical material",
+    "origin": "United Kingdom / international industry consortium",
+    "summary": "The smartphone platform before the touchscreen era.",
+    "description": "Symbian OS developed from Psion's EPOC32 technology with support from multiple mobile-device companies. Designed for telephony, low power use and constrained resources, it was paired with interfaces such as S60 and UIQ. Its market role changed as smartphones moved toward large touchscreens, but its mobile-system experience had a lasting influence.",
+    "features": [
+      "Phone platform",
+      "EPOC lineage",
+      "S60 / UIQ"
+    ],
+    "sources": [
+      {
+        "title": "Symbian OS project information",
+        "url": "https://en.wikipedia.org/wiki/Symbian"
+      }
+    ],
+    "parents": [
+      {
+        "id": "epoc",
+        "type": "lineage",
+        "note": "Evolved from EPOC32 technology"
+      }
+    ]
+  },
+  "palmos": {
+    "kind": "Operating system",
+    "developer": "Palm, PalmSource and ACCESS",
+    "license": "Proprietary",
+    "websiteLabel": "Computing history material",
+    "origin": "United States",
+    "summary": "Schedules, contacts and handwriting in your pocket.",
+    "description": "Palm OS entered the market with Pilot handhelds, combining a stylus, Graffiti input and desktop synchronization into a simple mobile workflow. It prioritized the limited processors and memory of its era and developed a large third-party handheld application ecosystem. Later webOS inherited Palm's product background but used a different Linux-based foundation.",
+    "features": [
+      "PDA",
+      "Stylus",
+      "Desktop synchronization"
+    ],
+    "sources": [
+      {
+        "title": "Palm OS history",
+        "url": "https://en.wikipedia.org/wiki/Palm_OS"
+      }
+    ],
+    "parents": []
+  },
+  "webos": {
+    "kind": "Operating system",
+    "developer": "Palm, HP and LG",
+    "license": "Proprietary product with open-source components; OSE has separate licenses",
+    "websiteLabel": "Official website",
+    "origin": "United States; later developed in South Korea",
+    "summary": "Card-based multitasking, from phones to televisions.",
+    "description": "webOS debuted with the Palm Pre, building a mobile experience around card-based multitasking and applications using Web technologies. It uses the Linux kernel rather than being a code upgrade of Palm OS. Following business changes at HP and LG, it moved into televisions and other devices; LG launched a separate webOS Open Source Edition in 2018.",
+    "features": [
+      "Card-based multitasking",
+      "Web applications",
+      "Linux kernel"
+    ],
+    "sources": [
+      {
+        "title": "webOS OSE official overview",
+        "url": "https://www.webosose.org/about/overview/introduction/"
+      }
+    ],
+    "parents": [
+      {
+        "id": "linux",
+        "type": "kernel",
+        "note": "Uses the Linux kernel"
+      },
+      {
+        "id": "palmos",
+        "type": "influence",
+        "note": "Inherits Palm's mobile-product background"
+      }
+    ]
+  },
+  "tizen": {
+    "kind": "Operating system",
+    "developer": "Samsung, Intel and the Tizen community",
+    "license": "Multiple open-source licenses; some proprietary components",
+    "websiteLabel": "Official website",
+    "origin": "South Korea / United States / international community",
+    "summary": "Spanning phones, televisions and wearables.",
+    "description": "Tizen was announced in 2011 and released version 1.0 in 2012, building a cross-device software platform around the Linux kernel. Drawing on experience from projects including LiMo, it supports Web and native applications and developed in areas such as Samsung televisions and wearables. Like Android it uses Linux, but has a different user space and application system.",
+    "features": [
+      "Cross-device platform",
+      "Web and native applications",
+      "Linux kernel"
+    ],
+    "sources": [
+      {
+        "title": "Samsung Tizen ten-year retrospective",
+        "url": "https://research.samsung.com/blog/Tizen-10-Years-Now-and-the-Future"
+      }
+    ],
+    "parents": [
+      {
+        "id": "linux",
+        "type": "kernel",
+        "note": "Uses the Linux kernel"
+      }
+    ]
+  },
+  "harmonyos": {
+    "kind": "Operating system",
+    "developer": "Huawei",
+    "license": "Commercial product including open-source components",
+    "websiteLabel": "Official website",
+    "origin": "China",
+    "summary": "A system family built around collaboration across devices.",
+    "description": "Huawei released HarmonyOS 1.0 in 2019, first using it on smart screens before expanding to more devices. Its technical composition differs across devices and generations; early phone versions should also be distinguished from later native HarmonyOS. HarmonyOS is a commercial product name and should not be equated with the OpenHarmony open-source project.",
+    "features": [
+      "Cross-device collaboration",
+      "Smart devices",
+      "Generational development"
+    ],
+    "sources": [
+      {
+        "title": "Huawei HarmonyOS 1.0 release notes",
+        "url": "https://developer.huawei.com/consumer/cn/doc/harmonyos-releases-V2/harmonyos_release_1-0000001059337885-V2/"
+      }
+    ],
+    "parents": []
+  },
+  "openharmony": {
+    "kind": "Operating system",
+    "developer": "OpenAtom Foundation and the OpenHarmony community",
+    "license": "Apache 2.0 and others; kernel component licenses vary",
+    "websiteLabel": "Official website",
+    "origin": "China / open community",
+    "summary": "An open foundation for multi-device systems.",
+    "description": "OpenHarmony became public in 2020 as an open-source project under the OpenAtom Foundation. It provides system capabilities for devices with different resource levels, and releases or device configurations may use different kernels. It has technical ties to Huawei's commercial HarmonyOS, but differs in governance, releases and product scope; it is not a complete source mirror of the commercial product.",
+    "features": [
+      "Open governance",
+      "Multiple devices",
+      "Configurable framework"
+    ],
+    "sources": [
+      {
+        "title": "OpenHarmony official documentation",
+        "url": "https://gitee.com/openharmony/docs"
+      }
+    ],
+    "parents": [
+      {
+        "id": "harmonyos",
+        "type": "influence",
+        "note": "Shares technical origins and multi-device ideas; it is not the same product"
+      }
+    ]
+  },
+  "uos": {
+    "kind": "Operating system",
+    "developer": "UnionTech",
+    "license": "Commercial distribution; open-source components retain their respective licenses",
+    "websiteLabel": "Official website",
+    "origin": "China",
+    "summary": "Linux products for desktops and industry deployments.",
+    "description": "UnionTech UOS is UnionTech's commercial operating-system product line, with desktop, server and other editions. Its desktop products are closely related to the deepin ecosystem and emphasize hardware adaptation, application compatibility and enterprise services. Bases and release strategies vary between editions, so the entire UOS brand should not be treated as a fixed branch of one upstream project.",
+    "features": [
+      "Desktop and server editions",
+      "Multiple architectures",
+      "Commercial support"
+    ],
+    "sources": [
+      {
+        "title": "UnionTech official website",
+        "url": "https://www.chinauos.com/"
+      }
+    ],
+    "parents": [
+      {
+        "id": "deepin",
+        "type": "lineage",
+        "note": "Desktop products share a technical foundation with deepin"
+      },
+      {
+        "id": "linux",
+        "type": "kernel",
+        "note": "Uses the Linux kernel"
+      }
+    ],
+    "name": "UnionTech UOS"
+  },
+  "ubuntukylin": {
+    "kind": "Operating system",
+    "developer": "Ubuntu Kylin community",
+    "license": "GPL and other free-software licenses",
+    "websiteLabel": "Official website",
+    "origin": "China / international community",
+    "summary": "An Ubuntu flavor for Chinese-speaking users.",
+    "description": "Ubuntu Kylin is an official Ubuntu flavor, first released in 2013, developed around the desktop needs of Chinese-speaking users. It inherits Ubuntu's packaging and release foundation and later developed the UKUI desktop and related application ecosystem. Ubuntu Kylin, openKylin and commercial Kylin products are related but belong to different projects and distribution systems.",
+    "features": [
+      "Ubuntu flavor",
+      "UKUI",
+      "Chinese-language desktop"
+    ],
+    "sources": [
+      {
+        "title": "Ubuntu Kylin project information",
+        "url": "https://www.ubuntukylin.com/"
+      }
+    ],
+    "parents": [
+      {
+        "id": "ubuntu",
+        "type": "lineage",
+        "note": "Official Ubuntu flavor"
+      }
+    ]
+  },
+  "fuchsia": {
+    "kind": "Operating system",
+    "developer": "Google and the Fuchsia community",
+    "license": "BSD, MIT, Apache 2.0 and others",
+    "websiteLabel": "Official website",
+    "origin": "United States",
+    "summary": "Rebuilding a system platform around Zircon.",
+    "description": "Fuchsia's source became public in 2016. Its core is Zircon rather than the Linux kernel. Designed around components, capability-based permissions and updatability, it seeks clear boundaries between system software and device products. Fuchsia and Android are both projects involving Google, but Fuchsia is not an Android distribution branch.",
+    "features": [
+      "Zircon",
+      "Capability-based permissions",
+      "Components"
+    ],
+    "sources": [
+      {
+        "title": "Fuchsia official design principles",
+        "url": "https://fuchsia.dev/fuchsia-src/concepts"
+      }
+    ],
+    "parents": []
+  },
+  "ubuntutouch": {
+    "kind": "Mobile operating system",
+    "developer": "Canonical; later maintained by the UBports community",
+    "license": "GPL and other open-source licenses",
+    "websiteLabel": "Official website",
+    "origin": "United Kingdom / Germany / global community",
+    "summary": "Bringing phones and desktops into one vision",
+    "description": "Ubuntu Touch was unveiled in 2013, aiming to share software and adaptive interfaces across phones, tablets and desktops. After Canonical withdrew in 2017, the UBports community continued maintenance. Based on Ubuntu, device ports can use Android hardware components, while its application environment differs from typical Android systems.",
+    "features": [
+      "Lomiri interface",
+      "Desktop convergence",
+      "Community device ports"
+    ],
+    "sources": [
+      {
+        "title": "UBports · project FAQ",
+        "url": "https://ubports.com/faq"
+      }
+    ],
+    "parents": [
+      {
+        "id": "ubuntu",
+        "type": "lineage",
+        "note": "Ubuntu's mobile operating-system line"
+      }
+    ]
+  },
+  "aosp": {
+    "kind": "Open-source platform",
+    "developer": "Google, the Open Handset Alliance and contributors",
+    "license": "Apache-2.0, GPL and other licenses",
+    "websiteLabel": "Official website",
+    "origin": "United States / global community",
+    "summary": "The shared open code foundation of the Android ecosystem",
+    "description": "AOSP was established when Android source code became public in 2008, providing platform frameworks, runtimes, system applications and build tools. It underpins vendor systems and community Android distributions, but does not automatically include Google Mobile Services or equal the complete software and driver package on any particular phone.",
+    "features": [
+      "Open platform code",
+      "System build tools",
+      "Android frameworks"
+    ],
+    "sources": [
+      {
+        "title": "Android · open-source announcement",
+        "url": "https://android-developers.googleblog.com/2008/10/android-is-now-open-source.html"
+      },
+      {
+        "title": "OHA · AOSP release announcement",
+        "url": "https://www.openhandsetalliance.com/press_102108.html"
+      }
+    ],
+    "parents": [
+      {
+        "id": "android",
+        "type": "lineage",
+        "note": "The open-source code foundation of the Android platform"
+      }
+    ]
+  },
+  "cyanogenmod": {
+    "kind": "Android distribution",
+    "developer": "CyanogenMod community",
+    "license": "Apache-2.0, GPL and others",
+    "websiteLabel": "Project code archive",
+    "origin": "global community",
+    "summary": "A major trunk of community Android customization",
+    "description": "CyanogenMod appeared in 2009, using Android open source to provide community systems and additional settings for many phones. It combined device ports, interface customization and system tools into complete images. When related infrastructure stopped in late 2016, the community continued this open development line under the LineageOS name.",
+    "features": [
+      "Community device ports",
+      "AOSP foundation",
+      "System customization"
+    ],
+    "sources": [
+      {
+        "title": "CyanogenMod · project code archive",
+        "url": "https://github.com/CyanogenMod"
+      },
+      {
+        "title": "LineageOS · project continuation announcement",
+        "url": "https://lineageos.org/Yes-this-is-us/"
+      },
+      {
+        "title": "CyanogenMod · history",
+        "url": "https://en.wikipedia.org/wiki/CyanogenMod"
+      }
+    ],
+    "parents": [
+      {
+        "id": "aosp",
+        "type": "lineage",
+        "note": "Developed on Android's open-source foundation"
+      }
+    ]
+  },
+  "grapheneos": {
+    "kind": "Android distribution",
+    "developer": "Daniel Micay and the GrapheneOS community",
+    "license": "MIT, Apache-2.0, GPL and others",
+    "websiteLabel": "Official website",
+    "origin": "Canada / global community",
+    "summary": "Adding privacy and security protections to Android",
+    "description": "GrapheneOS published source in 2014 and entered Alpha in 2015. It previously used the CopperheadOS name and adopted its current name in 2019. It later moved entirely to an AOSP base, strengthening memory protections, permissions and application isolation. Its history should be distinguished from the commercial system that subsequently continued using the Copperhead brand.",
+    "features": [
+      "AOSP foundation",
+      "Hardened application isolation",
+      "Privacy controls"
+    ],
+    "sources": [
+      {
+        "title": "GrapheneOS · official history",
+        "url": "https://grapheneos.org/history/"
+      },
+      {
+        "title": "GrapheneOS · historical release notes",
+        "url": "https://grapheneos.org/history/legacy-changelog"
+      }
+    ],
+    "parents": [
+      {
+        "id": "aosp",
+        "type": "lineage",
+        "note": "Moved entirely to a direct AOSP implementation from 2016; earlier CyanogenMod origins are listed separately",
+        "since": 2016
+      },
+      {
+        "id": "cyanogenmod",
+        "type": "lineage",
+        "note": "Some early devices used CyanogenMod code; this dependency ended with the 2016 Beta",
+        "since": 2014,
+        "until": 2016
+      }
+    ]
+  },
+  "maemo": {
+    "kind": "Mobile Linux platform",
+    "developer": "Nokia and the Maemo community",
+    "license": "Open-source software combined with proprietary device components",
+    "websiteLabel": "Project community website",
+    "origin": "Finland",
+    "summary": "Bringing Debian and GNOME to handheld devices",
+    "description": "Maemo reached the public with Nokia Internet Tablets in 2005, combining Linux, Debian software management and GNOME technologies into a mobile platform. It used the Hildon interface and gradually supported phone use, later merging with Moblin into MeeGo. Successor communities continued exploring some devices and code.",
+    "features": [
+      "Debian software foundation",
+      "Hildon",
+      "Internet tablets"
+    ],
+    "sources": [
+      {
+        "title": "Debian · Maemo derivative project listing",
+        "url": "https://wiki.debian.org/Derivatives/Census/Maemo"
+      },
+      {
+        "title": "Maemo · history",
+        "url": "https://en.wikipedia.org/wiki/Maemo"
+      }
+    ],
+    "parents": [
+      {
+        "id": "debian",
+        "type": "lineage",
+        "note": "Uses Debian's software foundation and package-management ecosystem"
+      }
+    ]
+  },
+  "moblin": {
+    "kind": "Mobile Linux platform",
+    "developer": "Intel; later hosted by the Linux Foundation",
+    "license": "GPL and other open-source licenses",
+    "websiteLabel": "Official historical material",
+    "origin": "United States",
+    "summary": "A Linux experiment for mobile computers and Atom devices",
+    "description": "Moblin began in 2007 to develop a Linux platform for mobile Internet devices and netbooks. Its build foundation gradually shifted from earlier approaches toward Fedora-related technology, emphasizing fast startup and small-screen interaction. In 2010, Intel and Nokia announced the merger of Moblin and Maemo into MeeGo.",
+    "features": [
+      "Netbook interface",
+      "Mobile devices",
+      "Fast startup"
+    ],
+    "sources": [
+      {
+        "title": "Linux Foundation · MeeGo merger announcement",
+        "url": "https://www.linuxfoundation.org/press/press-release/linux-foundation-to-host-meego-project"
+      },
+      {
+        "title": "Moblin · historical information",
+        "url": "https://en.wikipedia.org/wiki/Moblin"
+      }
+    ],
+    "parents": [
+      {
+        "id": "fedora",
+        "type": "lineage",
+        "note": "Moblin 2 uses a Fedora-related distribution foundation"
+      },
+      {
+        "id": "linux",
+        "type": "kernel",
+        "note": "Uses the Linux kernel"
+      }
+    ]
+  },
+  "meego": {
+    "kind": "Mobile Linux platform",
+    "developer": "Nokia, Intel and the Linux Foundation",
+    "license": "GPL and other open-source licenses",
+    "websiteLabel": "Official historical material",
+    "origin": "Finland / United States",
+    "summary": "Where two mobile Linux lines converge",
+    "description": "MeeGo formed in 2010 through the merger of Nokia's Maemo and Intel's Moblin, targeting phones, netbooks, vehicles and other devices. It used an open Linux software foundation and cross-device application technologies. After the project's direction changed, portions of its code, people and experience continued in Mer, Sailfish and other mobile platforms.",
+    "features": [
+      "Maemo and Moblin merger",
+      "Cross-device platform",
+      "Linux platform"
+    ],
+    "sources": [
+      {
+        "title": "Linux Foundation · MeeGo launch announcement",
+        "url": "https://www.linuxfoundation.org/press/press-release/linux-foundation-to-host-meego-project"
+      }
+    ],
+    "parents": [
+      {
+        "id": "maemo",
+        "type": "lineage",
+        "note": "Merged with Moblin to form MeeGo"
+      },
+      {
+        "id": "moblin",
+        "type": "lineage",
+        "note": "Merged with Maemo to form MeeGo"
+      }
+    ]
+  },
+  "mer": {
+    "kind": "Core system platform",
+    "developer": "Mer Project community",
+    "license": "GPL and other open-source licenses",
+    "websiteLabel": "Successor project documentation",
+    "origin": "international community",
+    "summary": "Preserving the open core of MeeGo",
+    "description": "Mer Core here refers to the system-core line reorganized around MeeGo in 2011; the earlier Mer project dates to Maemo community work in 2009. It supplied reusable mobile Linux middleware for different devices and interfaces, later becoming increasingly integrated with Sailfish OS's open development foundation.",
+    "features": [
+      "Mobile Linux core",
+      "Reusable middleware",
+      "Sailfish foundation"
+    ],
+    "sources": [
+      {
+        "title": "Mer · project history",
+        "url": "https://en.wikipedia.org/wiki/Mer_(software_distribution)"
+      },
+      {
+        "title": "Sailfish OS · platform history",
+        "url": "https://sailfishos.org/info/"
+      }
+    ],
+    "parents": [
+      {
+        "id": "meego",
+        "type": "lineage",
+        "note": "Continues MeeGo's open core from 2011"
+      },
+      {
+        "id": "maemo",
+        "type": "influence",
+        "note": "Its name and community trace back to earlier Mer work"
+      }
+    ]
+  },
+  "sailfish": {
+    "kind": "Mobile operating system",
+    "developer": "Jolla and the Sailfish community",
+    "license": "Open-source core combined with proprietary components",
+    "websiteLabel": "Official website",
+    "origin": "Finland",
+    "summary": "A gesture-driven mobile system extending the MeeGo line",
+    "description": "Sailfish OS shipped on Jolla phones in 2013, building on MeeGo and Mer with Jolla's interface and commercial components. It creates its experience with Qt, QML and gestures. Certain editions offer Android application compatibility, but Sailfish itself is not an Android distribution.",
+    "features": [
+      "Gesture interface",
+      "Qt / QML",
+      "Mer heritage"
+    ],
+    "sources": [
+      {
+        "title": "Sailfish OS · official history and architecture",
+        "url": "https://sailfishos.org/info/"
+      }
+    ],
+    "parents": [
+      {
+        "id": "mer",
+        "type": "lineage",
+        "note": "Uses the Mer Core mobile Linux foundation"
+      },
+      {
+        "id": "meego",
+        "type": "influence",
+        "note": "Continues MeeGo's technological and developer-team traditions"
+      }
+    ]
+  },
+  "postmarketos": {
+    "kind": "Mobile Linux distribution",
+    "developer": "postmarketOS / Nura community",
+    "license": "GPL and other open-source licenses",
+    "websiteLabel": "Official website",
+    "origin": "international community",
+    "summary": "Giving phones a longer Linux lifespan",
+    "description": "postmarketOS became public in 2017, using Alpine Linux to bring conventional Linux maintenance practices to phones and reduce duplicated work in device-specific systems. It supports multiple mobile interfaces and community ports. Renamed Nura in 2026, it continues the same code line and goal of extending device life.",
+    "features": [
+      "Alpine foundation",
+      "Mainline Linux support",
+      "Multiple mobile interfaces"
+    ],
+    "sources": [
+      {
+        "title": "postmarketOS · initial project announcement",
+        "url": "https://nura.eco/blog/2017/05/26/intro/"
+      },
+      {
+        "title": "Nura · official renaming announcement",
+        "url": "https://nura.eco/blog/2026/09/27/nura-rename/"
+      }
+    ],
+    "parents": [
+      {
+        "id": "alpine",
+        "type": "lineage",
+        "note": "Uses Alpine Linux as its system foundation"
+      }
+    ]
+  },
+  "openstep": {
+    "kind": "Workstation OS release",
+    "developer": "NeXT",
+    "license": "Proprietary and open components",
+    "websiteLabel": "Apple development history documentation",
+    "origin": "United States",
+    "summary": "A bridge from NeXTSTEP to Apple",
+    "description": "OPENSTEP 4 arrived in 1996, continuing NeXTSTEP's Mach and BSD foundation while adopting the OpenStep interface specification. This entry refers to NeXT's complete operating-system product, distinct from the similarly named API that could be implemented across systems. After Apple acquired NeXT, the technology continued into Rhapsody.",
+    "features": [
+      "OpenStep frameworks",
+      "Mach and BSD",
+      "Object-oriented development"
+    ],
+    "sources": [
+      {
+        "title": "OPENSTEP · historical and technical information",
+        "url": "https://en.wikipedia.org/wiki/OPENSTEP"
+      }
+    ],
+    "parents": [
+      {
+        "id": "nextstep",
+        "type": "lineage",
+        "note": "Successor operating-system product to the NeXTSTEP 3 series"
+      }
+    ]
+  },
+  "rhapsody": {
+    "kind": "Developer preview system",
+    "developer": "Apple",
+    "license": "Proprietary and open components",
+    "websiteLabel": "Apple developer archive",
+    "origin": "United States",
+    "summary": "The transition where Mac and NeXT technologies met",
+    "description": "Rhapsody's developer preview appeared in 1997, bringing OPENSTEP technology into Apple's system plans. Yellow Box continued the object frameworks, while Blue Box accommodated traditional Mac applications. It was not an Aqua-based consumer system, but it led directly to early Mac OS X Server.",
+    "features": [
+      "Yellow Box",
+      "Blue Box",
+      "PowerPC and Intel previews"
+    ],
+    "sources": [
+      {
+        "title": "Rhapsody · historical and technical information",
+        "url": "https://en.wikipedia.org/wiki/Rhapsody_(operating_system)"
+      }
+    ],
+    "parents": [
+      {
+        "id": "openstep",
+        "type": "lineage",
+        "note": "Developed from OPENSTEP system technology"
+      },
+      {
+        "id": "classicmac",
+        "type": "influence",
+        "note": "Added a Mac-style appearance and compatibility goals for traditional applications"
+      }
+    ]
+  },
+  "macsystem7": {
+    "kind": "Classic Mac OS release",
+    "developer": "Apple",
+    "license": "Proprietary",
+    "websiteLabel": "Vendor website",
+    "origin": "United States",
+    "summary": "The classic Mac desktop comes of age",
+    "description": "Released in 1991, System 7 made cooperative multitasking standard and developed virtual memory, aliases and interapplication collaboration. It continued the classic Macintosh architecture and later supported the move to PowerPC. Despite its lasting interface influence, it belongs to a different technical line from the UNIX kernel of modern macOS.",
+    "features": [
+      "Cooperative multitasking",
+      "Virtual memory",
+      "File aliases"
+    ],
+    "sources": [
+      {
+        "title": "System 7 · historical and technical information",
+        "url": "https://en.wikipedia.org/wiki/System_7"
+      }
+    ],
+    "parents": [
+      {
+        "id": "classicmac",
+        "type": "lineage",
+        "note": "Continues the earlier System Software releases"
+      }
+    ]
+  },
+  "macos8": {
+    "kind": "Classic Mac OS release",
+    "developer": "Apple",
+    "license": "Proprietary",
+    "websiteLabel": "Vendor website",
+    "origin": "United States",
+    "summary": "A new look and file-management updates for the classic system",
+    "description": "Mac OS 8 arrived in 1997, updating Finder, appearance and networking within the classic Mac OS line; version 8.1 later introduced HFS+. It incorporated results from earlier research projects, but was not the new-kernel Copland system originally envisioned. The architectural transition was completed through the separate NeXT technology line.",
+    "features": [
+      "Platinum appearance",
+      "Finder improvements",
+      "Later HFS+ support"
+    ],
+    "sources": [
+      {
+        "title": "Mac OS 8 · historical and technical information",
+        "url": "https://en.wikipedia.org/wiki/Mac_OS_8"
+      }
+    ],
+    "parents": [
+      {
+        "id": "macsystem7",
+        "type": "lineage",
+        "note": "Continues the classic Mac system line from System 7.6"
+      }
+    ]
+  },
+  "macos9": {
+    "kind": "Classic Mac OS release",
+    "developer": "Apple",
+    "license": "Proprietary",
+    "websiteLabel": "Vendor website",
+    "origin": "United States",
+    "summary": "The final major release of Classic Mac OS",
+    "description": "Mac OS 9 launched in 1999, refining networking, search and the multiuser experience of the classic system. It retained the existing architecture and later ran older applications inside Mac OS X's Classic environment. That compatibility relationship does not mean the Mac OS 9 kernel directly evolved into Darwin or XNU.",
+    "features": [
+      "Sherlock 2",
+      "Multiuser experience",
+      "Classic compatibility environment"
+    ],
+    "sources": [
+      {
+        "title": "Mac OS 9 · historical and technical information",
+        "url": "https://www.mactech.com/1999/10/23/md1-apples-mac-os-9-to-hit-store-shelves-this-weekend/"
+      }
+    ],
+    "parents": [
+      {
+        "id": "macos8",
+        "type": "lineage",
+        "note": "Successor to the Mac OS 8 series"
+      }
+    ]
+  },
+  "osxserver": {
+    "kind": "Server OS release",
+    "developer": "Apple",
+    "license": "Proprietary and open-source components",
+    "websiteLabel": "Vendor website",
+    "origin": "United States",
+    "summary": "Rhapsody becomes a commercial product",
+    "description": "Mac OS X Server 1.0, released in 1999, followed the Rhapsody line and was an early commercial Apple system after the NeXT acquisition. It offered network services, WebObjects and NetBoot, retaining an interface distinct from Aqua. It preceded the consumer version of Mac OS X released in 2001.",
+    "features": [
+      "Rhapsody foundation",
+      "NetBoot",
+      "WebObjects"
+    ],
+    "sources": [
+      {
+        "title": "Mac OS X Server 1.0 · historical and technical information",
+        "url": "https://en.wikipedia.org/wiki/Mac_OS_X_Server_1.0"
+      }
+    ],
+    "parents": [
+      {
+        "id": "rhapsody",
+        "type": "lineage",
+        "note": "Turns the Rhapsody developer system into a commercial server product"
+      }
+    ]
+  },
+  "osxtiger": {
+    "kind": "Representative macOS release",
+    "developer": "Apple",
+    "license": "Proprietary and open-source components",
+    "websiteLabel": "Vendor website",
+    "origin": "United States",
+    "summary": "Search and automation at the heart of the desktop",
+    "description": "Tiger 10.4 launched in 2005 with Spotlight, Dashboard and Automator. It continued the Darwin and Cocoa technology stack, with later updates also participating in the transition from PowerPC to Intel. This node highlights an important release rather than a separate kernel branch.",
+    "features": [
+      "Spotlight",
+      "Automator",
+      "Intel transition"
+    ],
+    "sources": [
+      {
+        "title": "Mac OS X Tiger · historical and technical information",
+        "url": "https://arstechnica.com/uncategorized/2005/04/4802-2/"
+      }
+    ],
+    "parents": [
+      {
+        "id": "macos",
+        "type": "lineage",
+        "note": "Continues through 10.1, Jaguar and Panther to 10.4"
+      }
+    ]
+  },
+  "osxleopard": {
+    "kind": "Representative macOS release",
+    "developer": "Apple",
+    "license": "Proprietary and open-source components",
+    "websiteLabel": "Project / official historical material",
+    "origin": "United States",
+    "summary": "The Mac generation of Time Machine and multiple workspaces",
+    "description": "Leopard 10.5 arrived in 2007, introducing Time Machine, Quick Look and Spaces to improve backup, previews and workspaces. Supporting both PowerPC and Intel Macs, it straddled two hardware generations while continuing along the Darwin technology line.",
+    "features": [
+      "Time Machine",
+      "Quick Look",
+      "Spaces"
+    ],
+    "sources": [
+      {
+        "title": "Mac OS X Leopard · historical and technical information",
+        "url": "https://www.apple.com/newsroom/2007/10/16Apple-to-Ship-Mac-OS-X-Leopard-on-October-26/"
+      }
+    ],
+    "parents": [
+      {
+        "id": "osxtiger",
+        "type": "lineage",
+        "note": "Successor to Mac OS X 10.4"
+      }
+    ]
+  },
+  "osxsnowleopard": {
+    "kind": "Representative macOS release",
+    "developer": "Apple",
+    "license": "Proprietary and open-source components",
+    "websiteLabel": "Vendor website",
+    "origin": "United States",
+    "summary": "A refinement focused on performance and concurrency",
+    "description": "Snow Leopard 10.6 launched in 2009, emphasizing efficiency, 64-bit technology and multicore computing through Grand Central Dispatch and OpenCL. It supported only Intel Macs, ending consumer-system support for PowerPC hardware and marking an important architectural transition.",
+    "features": [
+      "Grand Central Dispatch",
+      "OpenCL",
+      "Intel only"
+    ],
+    "sources": [
+      {
+        "title": "Mac OS X Snow Leopard · historical and technical information",
+        "url": "https://en.wikipedia.org/wiki/Mac_OS_X_Snow_Leopard"
+      }
+    ],
+    "parents": [
+      {
+        "id": "osxleopard",
+        "type": "lineage",
+        "note": "Successor to Mac OS X 10.5"
+      }
+    ]
+  },
+  "macosbigsur": {
+    "kind": "Representative macOS release",
+    "developer": "Apple",
+    "license": "Proprietary and open-source components",
+    "websiteLabel": "Project / official historical material",
+    "origin": "United States",
+    "summary": "From version 10 into the Apple silicon era",
+    "description": "macOS 11 Big Sur launched in 2020 with a refreshed desktop and support for the first M1 Macs, while retaining support for some Intel machines. It marked the formal start of the Mac's move to Apple silicon. Although the major version changed from 10 to 11, it continued to build on Darwin, XNU and existing application frameworks.",
+    "features": [
+      "Apple M1",
+      "Universal applications",
+      "Visual refresh"
+    ],
+    "sources": [
+      {
+        "title": "macOS Big Sur · historical and technical information",
+        "url": "https://www.apple.com/newsroom/2020/11/macos-big-sur-is-here/"
+      }
+    ],
+    "parents": [
+      {
+        "id": "osxsnowleopard",
+        "type": "lineage",
+        "note": "Continues through releases from Lion to Catalina and on to macOS 11"
+      }
+    ]
+  },
+  "aux": {
+    "kind": "Commercial UNIX",
+    "developer": "Apple and UniSoft",
+    "license": "Proprietary",
+    "websiteLabel": "Vendor website",
+    "origin": "United States",
+    "summary": "Apple UNIX before Mac OS X",
+    "description": "A/UX launched in 1988, bringing SVR2 and BSD networking to selected Macintosh models alongside a traditional Mac application environment. It was Apple's earlier, separate UNIX product line and was later discontinued. Modern macOS derives its core primarily through NeXT, rather than directly from A/UX.",
+    "features": [
+      "System V",
+      "BSD networking",
+      "Macintosh applications"
+    ],
+    "sources": [
+      {
+        "title": "A/UX · historical and technical information",
+        "url": "https://en.wikipedia.org/wiki/A/UX"
+      }
+    ],
+    "parents": [
+      {
+        "id": "systemv",
+        "type": "lineage",
+        "note": "Primarily based on System V Release 2"
+      },
+      {
+        "id": "bsd42",
+        "type": "lineage",
+        "note": "Incorporates BSD networking and system interfaces"
+      },
+      {
+        "id": "classicmac",
+        "type": "influence",
+        "note": "Provides Macintosh application and interface compatibility"
+      }
+    ]
+  },
+  "windows2": {
+    "kind": "Major release",
+    "developer": "Microsoft",
+    "license": "Proprietary",
+    "websiteLabel": "Microsoft historical archive",
+    "origin": "United States",
+    "summary": "Overlapping windows bring early Windows closer to the modern desktop.",
+    "description": "Windows 2.0 added overlapping windows and better keyboard operation to the DOS graphical environment, with editions for different processors. Still dependent on MS-DOS, it helped establish the later Windows 3.x application ecosystem. This relationship concerns early Windows product and code evolution, not the NT kernel.",
+    "features": [
+      "Overlapping windows",
+      "Keyboard shortcuts",
+      "DOS graphical environment"
+    ],
+    "sources": [
+      {
+        "title": "Windows 2.0 official information",
+        "url": "https://learn.microsoft.com/en-us/shows/history/history-of-microsoft-1987"
+      }
+    ],
+    "parents": [
+      {
+        "id": "windows1",
+        "type": "lineage",
+        "note": "Second generation of the early DOS graphical environment"
+      }
+    ]
+  },
+  "windows3": {
+    "kind": "Major release",
+    "developer": "Microsoft",
+    "license": "Proprietary",
+    "websiteLabel": "Microsoft historical archive",
+    "origin": "United States",
+    "summary": "Protected mode and Program Manager mark a turning point.",
+    "description": "Windows 3.0 launched in 1990, improving the desktop through Program Manager, File Manager and better memory use. Different operating modes accommodated different hardware, making graphical applications on DOS more practical. This line continued into Windows 3.1 and Windows 9x, remaining architecturally distinct from NT.",
+    "features": [
+      "Program Manager",
+      "Protected mode",
+      "DOS compatibility"
+    ],
+    "sources": [
+      {
+        "title": "Version history in the Windows 3.1 SDK",
+        "url": "https://www.bitsavers.org/pdf/microsoft/windows_3.1/Microsoft_Windows_3.1_SDK_1992/30214_Windows_3.1_SDK_Win32_API_Overview_1992.pdf"
+      }
+    ],
+    "parents": [
+      {
+        "id": "windows2",
+        "type": "lineage",
+        "note": "Continues the Windows 2.x graphical environment"
+      }
+    ]
+  },
+  "windows31": {
+    "kind": "Major release",
+    "developer": "Microsoft",
+    "license": "Proprietary",
+    "websiteLabel": "Microsoft historical archive",
+    "origin": "United States",
+    "summary": "TrueType and desktop applications popularize the graphical environment.",
+    "description": "Windows 3.1 arrived in 1992, improving stability, fonts and application cooperation over Windows 3.0. TrueType and object-linking features made desktop publishing and office work more practical. It still rested on DOS; the networking workgroup editions and Windows 95 continued along this product line.",
+    "features": [
+      "TrueType",
+      "Object linking",
+      "Desktop office applications"
+    ],
+    "sources": [
+      {
+        "title": "Windows 3.1 official information",
+        "url": "https://learn.microsoft.com/en-us/shows/history/history-of-microsoft-1992"
+      }
+    ],
+    "parents": [
+      {
+        "id": "windows3",
+        "type": "lineage",
+        "note": "Successor to Windows 3.0"
+      }
+    ]
+  },
+  "wfw311": {
+    "kind": "Networking release",
+    "developer": "Microsoft",
+    "license": "Proprietary",
+    "websiteLabel": "Microsoft historical archive",
+    "origin": "United States",
+    "summary": "Making workgroup networking part of the desktop.",
+    "description": "Windows for Workgroups 3.11 targeted networked offices, integrating file and printer sharing into the Windows 3.1 family and improving related I/O mechanisms. It belonged to Windows on DOS, not NT despite its business-workgroup focus. Its design connected standalone desktops with local-network collaboration.",
+    "features": [
+      "Workgroup networking",
+      "File sharing",
+      "Printer sharing"
+    ],
+    "sources": [
+      {
+        "title": "Windows for Workgroups 3.11 official information",
+        "url": "https://learn.microsoft.com/en-us/shows/history/history-of-microsoft-1993"
+      }
+    ],
+    "parents": [
+      {
+        "id": "windows31",
+        "type": "lineage",
+        "note": "Networking branch evolved through Workgroups 3.1"
+      }
+    ]
+  },
+  "windowsnt35": {
+    "kind": "Major release",
+    "developer": "Microsoft",
+    "license": "Proprietary",
+    "websiteLabel": "Microsoft historical archive",
+    "origin": "United States",
+    "summary": "Improving early NT performance and networking.",
+    "description": "Windows NT 3.5 advanced the independent NT architecture, improving performance, resource use and network interoperability over its first release. It separated Workstation and Server products while continuing a design for multiple processor platforms. Version 3.51 further accommodated application needs before NT 4.0 adopted the new desktop appearance.",
+    "features": [
+      "NT architecture",
+      "Workstation and Server",
+      "Network interoperability"
+    ],
+    "sources": [
+      {
+        "title": "Windows NT release table",
+        "url": "https://en.wikipedia.org/wiki/Windows_NT"
+      }
+    ],
+    "parents": [
+      {
+        "id": "windowsnt",
+        "type": "lineage",
+        "note": "The 3.5 generation following Windows NT 3.1"
+      }
+    ]
+  },
+  "windowsnt4": {
+    "kind": "Major release",
+    "developer": "Microsoft",
+    "license": "Proprietary",
+    "websiteLabel": "Microsoft product archive",
+    "origin": "United States",
+    "summary": "The NT kernel adopts the Windows 95 desktop.",
+    "description": "Windows NT 4.0 integrated a Windows 95-style Start menu and desktop while changing its graphics-system implementation. The familiar appearance helped enterprise users migrate, but the underlying system remained NT rather than Windows 9x. Windows 2000 continued this line with broader hardware support and enterprise management.",
+    "features": [
+      "NT kernel",
+      "Start menu",
+      "Enterprise desktop"
+    ],
+    "sources": [
+      {
+        "title": "Microsoft on the evolution from NT 4.0 to Windows 2000",
+        "url": "https://news.microsoft.com/source/1998/10/27/microsoft-renames-windows-nt-5-0-product-line-to-windows-2000-signals-evolution-of-windows-nt-technology-into-mainstream/"
+      }
+    ],
+    "parents": [
+      {
+        "id": "windowsnt35",
+        "type": "lineage",
+        "note": "Evolved through NT 3.51"
+      },
+      {
+        "id": "windows95",
+        "type": "influence",
+        "note": "Adopts a Windows 95-style user interface"
+      }
+    ]
+  },
+  "server2003": {
+    "kind": "Server release",
+    "developer": "Microsoft",
+    "license": "Proprietary",
+    "websiteLabel": "Microsoft product archive",
+    "origin": "United States",
+    "summary": "Windows Server establishes its own release identity.",
+    "description": "Windows Server 2003 used NT 5.2, continuing Windows 2000's server foundation and further integrating directory services, networking and application deployment. It established the Windows Server brand, although the server lineage had begun with NT Advanced Server in 1993.",
+    "features": [
+      "NT 5.2",
+      "Directory services",
+      "Server roles"
+    ],
+    "sources": [
+      {
+        "title": "Windows Server 2003 official information",
+        "url": "https://learn.microsoft.com/lifecycle/products/windows-server-2003"
+      }
+    ],
+    "parents": [
+      {
+        "id": "windowsserver",
+        "type": "lineage",
+        "note": "The 2003 product in the NT server family"
+      },
+      {
+        "id": "windows2000",
+        "type": "lineage",
+        "note": "Inherits the Windows 2000 Server technology foundation"
+      }
+    ]
+  },
+  "windowsmobile": {
+    "kind": "Operating system",
+    "developer": "Microsoft",
+    "license": "Proprietary",
+    "websiteLabel": "Microsoft release archive",
+    "origin": "United States",
+    "summary": "From Pocket PC to connected handheld devices.",
+    "description": "The Windows Mobile brand launched in 2003, continuing earlier handheld and phone products using the Windows CE kernel. Its application environment focused on stylus input, mobile office work, personal information management and synchronization. Windows Phone later introduced new interaction and application frameworks, so it was not an ordinary fully compatible upgrade.",
+    "features": [
+      "CE kernel",
+      "Mobile office applications",
+      "Pocket PC lineage"
+    ],
+    "sources": [
+      {
+        "title": "Windows Mobile official information",
+        "url": "https://news.microsoft.com/source/2003/06/23/microsoft-unveils-windows-mobile-2003-software-for-pocket-pcs/"
+      }
+    ],
+    "parents": [
+      {
+        "id": "windowsce",
+        "type": "kernel",
+        "note": "Based on Windows CE; the 2003 edition uses CE 4.2"
+      }
+    ]
+  },
+  "windowsphone7": {
+    "kind": "Mobile release",
+    "developer": "Microsoft",
+    "license": "Proprietary",
+    "websiteLabel": "Microsoft release archive",
+    "origin": "United States",
+    "summary": "Live tiles launch a new Windows phone interface.",
+    "description": "Windows Phone 7 launched in 2010 on CE technology while reorganizing the interface, application development and service integration. Live tiles and content hubs became defining features. It was the first Windows Phone generation; Phone 8 later switched to NT, combining product continuity with a technical migration.",
+    "features": [
+      "Live tiles",
+      "CE foundation",
+      "New application framework"
+    ],
+    "sources": [
+      {
+        "title": "Windows Phone 7 official information",
+        "url": "https://news.microsoft.com/source/2010/02/15/microsoft-unveils-windows-phone-7-series/"
+      }
+    ],
+    "parents": [
+      {
+        "id": "windowsphone",
+        "type": "lineage",
+        "note": "First-generation product in the Windows Phone family"
+      },
+      {
+        "id": "windowsce",
+        "type": "kernel",
+        "note": "Uses a CE technology foundation"
+      }
+    ]
+  },
+  "windowsphone8": {
+    "kind": "Mobile release",
+    "developer": "Microsoft",
+    "license": "Proprietary",
+    "websiteLabel": "Microsoft product archive",
+    "origin": "United States",
+    "summary": "The product continues, but the kernel switches to NT.",
+    "description": "Windows Phone 8 launched in 2012, moving the phone system onto NT technology related to desktop Windows. It continued Phone 7's interface traditions while adding new hardware and development capabilities. Its lineage should separately show product-experience continuity and changing kernel origins, rather than depicting CE as gradually becoming NT.",
+    "features": [
+      "NT kernel",
+      "Phone platform",
+      "Kernel migration"
+    ],
+    "sources": [
+      {
+        "title": "Microsoft on the evolution of the Windows Phone kernel",
+        "url": "https://download.microsoft.com/download/d/2/b/d2b18586-8c4f-4f40-828d-99d96489152a/microsoft_press_ebook_introducing_windows_10_preview_pdf.pdf"
+      }
+    ],
+    "parents": [
+      {
+        "id": "windowsphone7",
+        "type": "influence",
+        "note": "Continues the Phone product experience while changing the kernel line"
+      },
+      {
+        "id": "windowsnt",
+        "type": "kernel",
+        "note": "Switches to NT kernel technology"
+      }
+    ]
+  },
+  "windowsrt": {
+    "kind": "Operating system",
+    "developer": "Microsoft",
+    "license": "Proprietary",
+    "websiteLabel": "Microsoft product archive",
+    "origin": "United States",
+    "summary": "The ARM tablet branch of the Windows 8 era.",
+    "description": "Windows RT brought Windows 8 technology to ARM, reaching the market on devices such as the first Surface. It retained some desktop components but imposed specific application-installation and compatibility limits, preventing conventional x86 desktop programs from running directly. It belongs to NT and is unrelated to similarly named real-time systems or Windows CE.",
+    "features": [
+      "ARM tablets",
+      "NT architecture",
+      "Restricted application model"
+    ],
+    "sources": [
+      {
+        "title": "Windows RT official information",
+        "url": "https://learn.microsoft.com/en-us/lifecycle/products/windows-rt"
+      }
+    ],
+    "parents": [
+      {
+        "id": "windows8",
+        "type": "lineage",
+        "note": "ARM product branch of Windows 8 technology"
+      }
+    ]
+  },
+  "cpm86": {
+    "kind": "Operating system",
+    "developer": "Digital Research",
+    "license": "Historically proprietary; archived source has separate authorization",
+    "websiteLabel": "Historical archive",
+    "origin": "United States",
+    "summary": "Bringing CP/M interface traditions to the 8086.",
+    "description": "CP/M-86 reimplemented the CP/M software environment for the 8086, retaining familiar commands and system-call ideas, although old 8-bit binaries could not run directly. It competed with IBM PC DOS on the same hardware market, and its technology also contributed to concurrent systems such as Concurrent CP/M.",
+    "features": [
+      "8086",
+      "CP/M interfaces",
+      "Command line"
+    ],
+    "sources": [
+      {
+        "title": "CP/M-86 version history",
+        "url": "https://en.wikipedia.org/wiki/CP/M-86"
+      },
+      {
+        "title": "Digital Research original material",
+        "url": "https://www.cpm.z80.de/source.html"
+      }
+    ],
+    "parents": [
+      {
+        "id": "cpm",
+        "type": "lineage",
+        "note": "Porting and restructuring the CP/M family for the 8086"
+      }
+    ]
+  },
+  "mpm": {
+    "kind": "Operating system",
+    "developer": "Digital Research",
+    "license": "Historically proprietary; archived source has separate authorization",
+    "websiteLabel": "Historical archive",
+    "origin": "United States",
+    "summary": "Extending CP/M to multiple users and tasks.",
+    "description": "MP/M added concurrent tasks and multiple users to the CP/M tradition, allowing several terminals to share a microcomputer. It later developed into MP/M-86 for the 8086. Combining its concurrent kernel with CP/M-86 technology laid the foundation for Concurrent CP/M, Concurrent DOS and related successors.",
+    "features": [
+      "Multiple users",
+      "Multitasking",
+      "Shared terminal access"
+    ],
+    "sources": [
+      {
+        "title": "MP/M history and branches",
+        "url": "https://en.wikipedia.org/wiki/MP/M"
+      }
+    ],
+    "parents": [
+      {
+        "id": "cpm",
+        "type": "lineage",
+        "note": "Multiuser, multitasking extension of the CP/M family"
+      }
+    ]
+  },
+  "concurrentcpm": {
+    "kind": "Operating system",
+    "developer": "Digital Research",
+    "license": "Historically proprietary",
+    "websiteLabel": "Historical archive",
+    "origin": "United States",
+    "summary": "Letting one user run several CP/M tasks at once.",
+    "description": "Concurrent CP/M-86 combined the concurrent kernel of MP/M-86 with CP/M-86 technology for personal computers with local display hardware. Virtual screens let users switch between tasks. As DOS application compatibility became important, this line expanded into successors whose names and capabilities increasingly focused on DOS.",
+    "features": [
+      "Concurrent tasks",
+      "Virtual screens",
+      "8086"
+    ],
+    "sources": [
+      {
+        "title": "Digital Research: CP/M and derivative systems",
+        "url": "https://archive.computerhistory.org/resources/access/text/2016/12/102762477-05-01-acc.pdf"
+      },
+      {
+        "title": "History of concurrent system evolution",
+        "url": "https://en.wikipedia.org/wiki/Multiuser_DOS"
+      }
+    ],
+    "parents": [
+      {
+        "id": "mpm",
+        "type": "lineage",
+        "note": "Inherits the MP/M-86 concurrent kernel"
+      },
+      {
+        "id": "cpm86",
+        "type": "lineage",
+        "note": "Combines CP/M-86 interfaces and capabilities"
+      }
+    ]
+  },
+  "concurrentdos": {
+    "kind": "Operating system",
+    "developer": "Digital Research",
+    "license": "Historically proprietary",
+    "websiteLabel": "Historical archive",
+    "origin": "United States / United Kingdom",
+    "summary": "Running DOS applications in a concurrent system.",
+    "description": "Concurrent DOS evolved from Concurrent CP/M, broadening compatibility with DOS applications and file environments. It retained concurrency and multiuser technology and produced versions for later processors. DOS Plus, DR DOS and Multiuser DOS subsequently took the lineage in different directions.",
+    "features": [
+      "DOS compatibility",
+      "Concurrent execution",
+      "Multiuser lineage"
+    ],
+    "sources": [
+      {
+        "title": "Concurrent DOS and successor system history",
+        "url": "https://en.wikipedia.org/wiki/Multiuser_DOS"
+      }
+    ],
+    "parents": [
+      {
+        "id": "concurrentcpm",
+        "type": "lineage",
+        "note": "Successor line extending DOS application compatibility"
+      },
+      {
+        "id": "msdos",
+        "type": "influence",
+        "note": "Targets DOS application compatibility"
+      }
+    ]
+  },
+  "drdos": {
+    "kind": "Operating system",
+    "developer": "Digital Research; later developed by multiple companies",
+    "license": "Historically proprietary; licenses vary by version",
+    "websiteLabel": "Historical material",
+    "origin": "United Kingdom / United States",
+    "summary": "An independent competitor in the DOS market.",
+    "description": "DR DOS launched in 1988, with technology evolved through Concurrent DOS and DOS Plus for a single-user DOS-compatible environment. It competed with MS-DOS and developed its own tools and memory management. The brand later changed hands several times; recent reimplementations using the name should be distinguished from the historical code line.",
+    "features": [
+      "DOS compatibility",
+      "Memory management",
+      "Independent product line"
+    ],
+    "sources": [
+      {
+        "title": "DR DOS history",
+        "url": "https://en.wikipedia.org/wiki/DR-DOS"
+      }
+    ],
+    "parents": [
+      {
+        "id": "concurrentdos",
+        "type": "lineage",
+        "note": "Evolved through products including DOS Plus"
+      },
+      {
+        "id": "msdos",
+        "type": "influence",
+        "note": "Targets MS-DOS application compatibility"
+      }
+    ]
+  },
+  "os2warp": {
+    "kind": "Product generation",
+    "developer": "IBM",
+    "license": "Proprietary",
+    "websiteLabel": "IBM historical material",
+    "origin": "United States",
+    "summary": "OS/2's mature desktop and networking era.",
+    "description": "OS/2 Warp became the product name in 1994, covering the third and fourth generations and maintenance releases. It combined preemptive multitasking, an object-oriented desktop and legacy application compatibility while improving networking and multimedia. Later eComStation and ArcaOS developed on late OS/2 Warp technology.",
+    "features": [
+      "Workplace Shell",
+      "Multitasking",
+      "Legacy application compatibility"
+    ],
+    "sources": [
+      {
+        "title": "OS/2 Museum release timeline",
+        "url": "https://www.os2museum.com/wp/os2-history/os2-timeline/"
+      }
+    ],
+    "parents": [
+      {
+        "id": "os2",
+        "type": "lineage",
+        "note": "The Warp product name begins with OS/2 3.0"
+      }
+    ]
+  },
+  "ecomstation": {
+    "kind": "Operating system",
+    "developer": "Serenity Systems and Mensys",
+    "license": "Commercial distribution including open-source components",
+    "websiteLabel": "Official website",
+    "origin": "United States / Netherlands",
+    "summary": "Continuing the OS/2 desktop through a new distribution.",
+    "description": "eComStation combined licensed IBM OS/2 technology with updated installers, drivers and applications as a commercial system. The initial 2001 release was based on a later Convenience Package for OS/2 Warp 4. It continued OS/2 binary compatibility and desktop traditions rather than reimplementing a compatible kernel from scratch.",
+    "features": [
+      "OS/2 compatibility",
+      "Updated installer",
+      "Integrated desktop software"
+    ],
+    "sources": [
+      {
+        "title": "eComStation versions and technical origins",
+        "url": "https://en.wikipedia.org/wiki/EComStation"
+      }
+    ],
+    "parents": [
+      {
+        "id": "os2warp",
+        "type": "lineage",
+        "note": "Based on a licensed Convenience Package following Warp 4"
+      }
+    ]
+  },
+  "arcaos": {
+    "kind": "Operating system",
+    "developer": "Arca Noae",
+    "license": "Commercial distribution including open-source components",
+    "websiteLabel": "Official website",
+    "origin": "United States",
+    "summary": "Adapting OS/2 technology to newer hardware.",
+    "description": "ArcaOS first shipped in 2017, adding drivers, installation support and system tools to licensed IBM OS/2 Warp technology. It mainly serves existing applications and compatibility needs while improving hardware support. It shares OS/2 roots with eComStation, but each should be shown as its own product developed from IBM's system.",
+    "features": [
+      "OS/2 lineage",
+      "Hardware support",
+      "Legacy applications"
+    ],
+    "sources": [
+      {
+        "title": "ArcaOS official release history",
+        "url": "https://www.arcanoae.com/wiki/arcaos/change-history-arcaos-5-0/"
+      },
+      {
+        "title": "ArcaOS product overview",
+        "url": "https://www.arcanoae.com/arcaos/"
+      }
+    ],
+    "parents": [
+      {
+        "id": "os2warp",
+        "type": "lineage",
+        "note": "Based on IBM OS/2 Warp 4.52 technology"
+      }
+    ]
+  },
+  "amigaos4": {
+    "kind": "Major release",
+    "developer": "Hyperion Entertainment",
+    "license": "Proprietary",
+    "websiteLabel": "Official website",
+    "origin": "Belgium / international team",
+    "summary": "The PowerPC continuation of AmigaOS.",
+    "description": "AmigaOS 4 developed for PowerPC from licensed AmigaOS 3.x source. Developer prereleases appeared in 2004, followed by a full public release in 2006. It updates system components while preserving compatibility mechanisms for traditional Amiga applications, combining code inheritance with a processor-platform migration.",
+    "features": [
+      "PowerPC",
+      "Amiga compatibility",
+      "New system components"
+    ],
+    "sources": [
+      {
+        "title": "AmigaOS official history",
+        "url": "https://www.amigaos.net/content/10/history-amigaos"
+      },
+      {
+        "title": "Hyperion release records from 2006",
+        "url": "https://www.hyperion-entertainment.com/index.php/news/36-amigaos-4x/68-amigaos-40-the-final-update-available"
+      }
+    ],
+    "parents": [
+      {
+        "id": "amigaos",
+        "type": "lineage",
+        "note": "Ported and developed from AmigaOS 3.x source"
+      }
+    ]
+  },
+  "tron": {
+    "kind": "Specification and system family",
+    "developer": "Ken Sakamura and the TRON Project",
+    "license": "Open specification; implementations have their own licenses",
+    "websiteLabel": "Official website",
+    "origin": "Japan",
+    "summary": "A family of system specifications for ubiquitous computing.",
+    "description": "The TRON Project began in Japan in 1984 to research real-time systems and distributed computing environments, developing directions such as ITRON, BTRON and CTRON. TRON is not a single installable operating system; it encompasses specifications, implementations and collaborative projects. Its lineage links mainly express project and specification inheritance.",
+    "features": [
+      "Real-time system specifications",
+      "Embedded systems",
+      "Open architecture"
+    ],
+    "sources": [
+      {
+        "title": "TRON official IEEE milestone account",
+        "url": "https://www.tron.org/ieee-milestones/rtos/"
+      }
+    ],
+    "parents": []
+  },
+  "itron": {
+    "kind": "Real-time system specification",
+    "developer": "TRON Project and implementation vendors",
+    "license": "Open specification; implementation licenses vary",
+    "websiteLabel": "Official website",
+    "origin": "Japan",
+    "summary": "Common interfaces for embedded real-time kernels.",
+    "description": "ITRON is the TRON Project's real-time system specification for industrial and embedded devices, with the formal ITRON1 specification published in 1987. Later specifications such as μITRON accommodated different resource levels. Vendors can implement the specifications independently, so ITRON conformance does not imply a shared kernel codebase.",
+    "features": [
+      "Real-time tasks",
+      "Standardized interfaces",
+      "Multiple implementations"
+    ],
+    "sources": [
+      {
+        "title": "ITRON official information",
+        "url": "https://www.tron.org/tron-project/itron/"
+      }
+    ],
+    "parents": [
+      {
+        "id": "tron",
+        "type": "lineage",
+        "note": "Embedded real-time specification branch of the TRON Project"
+      }
+    ]
+  },
+  "tkernel": {
+    "kind": "Real-time kernel",
+    "developer": "T-Engine Forum; now TRON Forum",
+    "license": "T-License, T-Engine Public License and others",
+    "websiteLabel": "Official website",
+    "origin": "Japan",
+    "summary": "Building on ITRON toward a unified real-time platform.",
+    "description": "T-Kernel developed with the T-Engine initiative begun in 2002, drawing on ITRON's real-time experience while emphasizing middleware reuse and platform consistency. Source licensing and release mechanisms became further established in 2004. Standard extensions, multiprocessor and small-device versions formed a family for different device tiers.",
+    "features": [
+      "Real-time kernel",
+      "Platform standardization",
+      "Middleware reuse"
+    ],
+    "sources": [
+      {
+        "title": "T-Kernel official history and scope",
+        "url": "https://www.tron.org/ja/tron-project/what-is-t-kernel/"
+      },
+      {
+        "title": "T-Kernel English overview",
+        "url": "https://www.tron.org/tron-project/what-is-t-kernel/"
+      }
+    ],
+    "parents": [
+      {
+        "id": "itron",
+        "type": "influence",
+        "note": "Inherits ITRON specification experience and real-time design"
+      },
+      {
+        "id": "tron",
+        "type": "lineage",
+        "note": "The TRON Project's T-Engine system line"
+      }
+    ]
+  },
+  "utkernel": {
+    "kind": "Real-time kernel",
+    "developer": "TRON Forum",
+    "license": "T-License and others; newer versions include permissive licenses",
+    "websiteLabel": "Official website",
+    "origin": "Japan",
+    "summary": "Scaling T-Kernel down to microcontrollers.",
+    "description": "The first μT-Kernel release appeared in 2007, starting from T-Kernel's basic capabilities for more constrained embedded devices. It retains real-time tasks and synchronization while considering migration from μITRON applications. Later versions continued adjusting microcontroller support and open licensing, sustaining this small-kernel line.",
+    "features": [
+      "Microcontrollers",
+      "Real-time tasks",
+      "Small kernel"
+    ],
+    "sources": [
+      {
+        "title": "μT-Kernel official information",
+        "url": "https://www.tron.org/rtos/rtos01/"
+      }
+    ],
+    "parents": [
+      {
+        "id": "tkernel",
+        "type": "lineage",
+        "note": "A reduced-size branch of T-Kernel's basic functionality"
+      },
+      {
+        "id": "itron",
+        "type": "influence",
+        "note": "Considers migration of μITRON applications"
+      }
+    ]
+  },
+  "toppers": {
+    "kind": "Real-time kernel family",
+    "developer": "TOPPERS Project",
+    "license": "TOPPERS License",
+    "websiteLabel": "Official website",
+    "origin": "Japan",
+    "summary": "Turning ITRON experience into open implementations.",
+    "description": "TOPPERS began with the JSP kernel released in 2000, developing open embedded infrastructure from ITRON technical achievements. It later produced kernels such as ASP and various development tools for industry and education. It is an open implementation of specifications and an ongoing research project, not a real-time Linux distribution.",
+    "features": [
+      "ITRON heritage",
+      "Open kernels",
+      "Embedded education"
+    ],
+    "sources": [
+      {
+        "title": "TOPPERS official information",
+        "url": "https://toppers.jp/en/project.html"
+      }
+    ],
+    "parents": [
+      {
+        "id": "itron",
+        "type": "influence",
+        "note": "Implements and develops ITRON-family specifications"
+      }
+    ]
+  },
+  "rtems": {
+    "kind": "Operating system",
+    "developer": "RTEMS Project",
+    "license": "BSD-2-Clause and others; historical versions included a GPL exception",
+    "websiteLabel": "Official website",
+    "origin": "United States / international community",
+    "summary": "An open real-time executive across architectures.",
+    "description": "RTEMS began in 1988, serving embedded applications with deterministic scheduling and portability. It offers classic interfaces and POSIX support alongside networking, filesystems and multiprocessing. It uses open-source toolchains and some BSD-derived networking components, but its core is neither a Linux distribution nor a port of a complete BSD system.",
+    "features": [
+      "Real-time scheduling",
+      "POSIX support",
+      "Multiple architectures"
+    ],
+    "sources": [
+      {
+        "title": "RTEMS project and history",
+        "url": "https://www.rtems.org/about/"
+      }
+    ],
+    "parents": [
+      {
+        "id": "unix",
+        "type": "influence",
+        "note": "Uses POSIX-style interfaces"
+      }
+    ]
+  },
+  "ecos": {
+    "kind": "Operating system",
+    "developer": "Cygnus; the eCos community and eCosCentric",
+    "license": "GPL with a linking exception, and others",
+    "websiteLabel": "Official website",
+    "origin": "United States / United Kingdom / international community",
+    "summary": "Configuring the real-time system you need at build time.",
+    "description": "Cygnus initiated eCos and released its first version in 1998, combining configurable components, a hardware abstraction layer and a real-time kernel. Developers select capabilities at build time to match device resources. It also offers compatibility interfaces such as μITRON, but these interface layers are not direct forks of the corresponding kernel source.",
+    "features": [
+      "Component configuration",
+      "Hardware abstraction",
+      "Real-time kernel"
+    ],
+    "sources": [
+      {
+        "title": "eCos official ecosystem history",
+        "url": "https://www.ecoscentric.com/ecos/timeline.shtml"
+      }
+    ],
+    "parents": [
+      {
+        "id": "itron",
+        "type": "influence",
+        "note": "Provides a μITRON-compatible interface layer"
+      }
+    ]
+  },
+  "threadx": {
+    "kind": "Operating system",
+    "developer": "Express Logic; Microsoft; Eclipse Foundation",
+    "license": "Currently MIT; historical versions commercially licensed",
+    "websiteLabel": "Official website",
+    "origin": "United States / international community",
+    "summary": "From a commercial real-time kernel to an open foundation.",
+    "description": "Express Logic introduced ThreadX in 1997, serving embedded devices with a small footprint and scheduling mechanisms such as preemption thresholds. Microsoft acquired the business and incorporated it into Azure RTOS, later contributing the technology to the Eclipse Foundation. Current versions continue the code line with open governance and permissive licensing.",
+    "features": [
+      "Real-time scheduling",
+      "Preemption thresholds",
+      "Open governance"
+    ],
+    "sources": [
+      {
+        "title": "ThreadX developer initial announcement",
+        "url": "https://groups.google.com/g/comp.realtime/c/KBssYZZttv8/m/c6EABvP0zoIJ"
+      },
+      {
+        "title": "Eclipse ThreadX official overview",
+        "url": "https://threadx.io/"
+      }
+    ],
+    "parents": []
+  },
+  "nucleus": {
+    "kind": "Operating system",
+    "developer": "Accelerated Technology; Mentor Graphics / Siemens",
+    "license": "Proprietary",
+    "websiteLabel": "Vendor website",
+    "origin": "United States",
+    "summary": "A real-time platform for commercial embedded devices.",
+    "description": "Nucleus launched in 1993 and developed through the businesses of ATI, Mentor and Siemens. Centered on a real-time kernel, it expanded with networking, filesystems and graphics components across different embedded hardware. The kernel reference in its name does not indicate code inheritance from Linux or UNIX.",
+    "features": [
+      "Real-time kernel",
+      "Embedded components",
+      "Commercial toolchain"
+    ],
+    "sources": [
+      {
+        "title": "Nucleus RTOS history and product information",
+        "url": "https://en.wikipedia.org/wiki/Nucleus_RTOS"
+      }
+    ],
+    "parents": []
+  },
+  "ucos": {
+    "kind": "Real-time kernel family",
+    "developer": "Jean J. Labrosse and Micrium",
+    "license": "Historically commercial; open releases have different licenses across generations",
+    "websiteLabel": "Official website",
+    "origin": "United States",
+    "summary": "Readable source brings real-time kernels into classrooms and products.",
+    "description": "μC/OS was publicly introduced through articles and books in 1992, using clear source and portable design to explain real-time scheduling. μC/OS-II and μC/OS-III later expanded synchronization, task management and supported hardware. This entry marks the family's beginning; individual versions' features and licenses must be considered separately.",
+    "features": [
+      "Readable kernel",
+      "Preemptive scheduling",
+      "Education and industry"
+    ],
+    "sources": [
+      {
+        "title": "Micrium official historical timeline",
+        "url": "https://www.silabs.com/documents/public/presentations/introduction-to-real-time-operating-systems.pdf"
+      },
+      {
+        "title": "μC/OS-III official manual",
+        "url": "https://www.analog.com/media/en/dsp-documentation/software-manuals/Micrium-uCOS-III-UsersManual.pdf"
+      }
+    ],
+    "parents": []
+  },
+  "liteos": {
+    "kind": "Operating system",
+    "developer": "Huawei and the LiteOS community",
+    "license": "BSD-3-Clause and others",
+    "websiteLabel": "Official source code",
+    "origin": "China",
+    "summary": "A lightweight real-time foundation for IoT devices.",
+    "description": "Huawei announced LiteOS in 2015 for low-power, resource-constrained IoT devices, providing task, memory and synchronization capabilities alongside connectivity components. Its technology later contributed to various devices and open-source projects. LiteOS, OpenHarmony and commercial HarmonyOS have different names and product scopes and are not interchangeable.",
+    "features": [
+      "Lightweight kernel",
+      "Low power use",
+      "Internet of Things"
+    ],
+    "sources": [
+      {
+        "title": "Huawei LiteOS launch announcement",
+        "url": "https://www.huawei.com/en/news/2015/05/hw_433506"
+      },
+      {
+        "title": "LiteOS official repository",
+        "url": "https://github.com/LiteOS/LiteOS"
+      }
+    ],
+    "parents": []
+  },
+  "rtthreadnano": {
+    "kind": "Lightweight kernel branch",
+    "developer": "RT-Thread team",
+    "license": "Apache 2.0",
+    "websiteLabel": "Official website",
+    "origin": "China",
+    "summary": "A tiny kernel trimmed from the full RT-Thread system.",
+    "description": "RT-Thread Nano officially launched in July 2017, extracting a microcontroller-oriented real-time kernel from standard RT-Thread. It retains task management, synchronization and basic execution capabilities while reducing the resource demands of the full component ecosystem. Nano and the standard edition share technical origins but suit different resource and feature trade-offs.",
+    "features": [
+      "Configurable footprint",
+      "Microcontrollers",
+      "Real-time tasks"
+    ],
+    "sources": [
+      {
+        "title": "RT-Thread Nano official information",
+        "url": "https://www.rt-thread.io/download.html?download=Nano"
+      }
+    ],
+    "parents": [
+      {
+        "id": "rtthread",
+        "type": "lineage",
+        "note": "Trimmed from the standard RT-Thread edition"
+      }
+    ]
+  },
+  "ataritos": {
+    "kind": "Operating system",
+    "developer": "Atari and Digital Research",
+    "license": "Historically proprietary",
+    "websiteLabel": "Atari historical archive",
+    "origin": "United States",
+    "summary": "Bringing the GEM desktop to Atari ST.",
+    "description": "TOS appeared with Atari ST computers, combining BIOS, XBIOS, GEMDOS and the GEM graphical environment. GEMDOS provides file- and process-related interfaces, but TOS should not be described simply as a direct branch of CP/M-68K. MiNT later added more Unix-like capabilities to this environment.",
+    "features": [
+      "Atari ST",
+      "GEM desktop",
+      "GEMDOS"
+    ],
+    "sources": [
+      {
+        "title": "Atari ST original system architecture material",
+        "url": "https://www.atarimania.com/documents/AnatomyOfTheAtariSt.pdf"
+      }
+    ],
+    "parents": []
+  },
+  "freemint": {
+    "kind": "Operating system",
+    "developer": "Eric Smith, Atari and the FreeMiNT community",
+    "license": "GPL and others",
+    "websiteLabel": "Official website",
+    "origin": "Canada / international community",
+    "summary": "Adding Unix-like multitasking to the Atari world.",
+    "description": "Eric Smith released MiNT in 1990 to add mechanisms needed for UNIX software in the Atari TOS environment. It later became part of MultiTOS and continued under community development as FreeMiNT. The connections represent compatibility and extension, not a proprietary TOS kernel becoming UNIX.",
+    "features": [
+      "Multitasking",
+      "TOS compatibility",
+      "Unix-like interfaces"
+    ],
+    "sources": [
+      {
+        "title": "FreeMiNT official project origins",
+        "url": "https://github.com/freemint/freemint/wiki/The_origins_of_FreeMiNT"
+      }
+    ],
+    "parents": [
+      {
+        "id": "ataritos",
+        "type": "influence",
+        "note": "Extends the TOS software environment with multitasking and system services"
+      },
+      {
+        "id": "unix",
+        "type": "influence",
+        "note": "Borrows UNIX interfaces to ease program porting"
+      }
+    ]
+  },
+  "acornmos": {
+    "kind": "Operating system",
+    "developer": "Acorn Computers",
+    "license": "Historically proprietary",
+    "websiteLabel": "Acorn historical archive",
+    "origin": "United Kingdom",
+    "summary": "The BBC Micro's ROM operating system.",
+    "description": "Acorn MOS developed with the BBC Micro family, providing I/O, filesystem abstraction and hardware services in ROM. Together with BBC BASIC, it formed a classic computing environment and later served more Acorn 8-bit machines. RISC OS inherited some interface and interaction traditions while running on the new ARM architecture line.",
+    "features": [
+      "ROM system",
+      "BBC Micro",
+      "Hardware services"
+    ],
+    "sources": [
+      {
+        "title": "Acorn MOS history",
+        "url": "https://en.wikipedia.org/wiki/Acorn_MOS"
+      }
+    ],
+    "parents": []
+  },
+  "dos360": {
+    "kind": "Operating system",
+    "developer": "IBM",
+    "license": "Historically proprietary",
+    "websiteLabel": "IBM successor product documentation",
+    "origin": "United States",
+    "summary": "A separate mainframe path for smaller System/360 machines.",
+    "description": "DOS/360 targeted less-resourced System/360 configurations and developed alongside the more complex OS/360. It used its own job control and programming interfaces, later evolving into DOS/VS and VSE. DOS here means a mainframe disk operating system and has no code-lineage relationship to the later PC-based MS-DOS.",
+    "features": [
+      "Mainframes",
+      "Batch processing",
+      "Origins of VSE"
+    ],
+    "sources": [
+      {
+        "title": "DOS/360 and successor system history",
+        "url": "https://en.wikipedia.org/wiki/DOS/360"
+      }
+    ],
+    "parents": []
+  },
+  "osvs2": {
+    "kind": "Operating system",
+    "developer": "IBM",
+    "license": "Historically proprietary",
+    "websiteLabel": "IBM mainframe documentation",
+    "origin": "United States",
+    "summary": "Taking the OS/360 line into virtual storage.",
+    "description": "OS/VS2 continued the OS/360 MVT line in the IBM System/370 era. Its first release in 1972 is commonly called SVS. Release 2 introduced multiple virtual address spaces and became what is usually known as MVS. This node connects early multiprogramming systems to the long-running MVS family.",
+    "features": [
+      "Virtual storage",
+      "System/370",
+      "From SVS to MVS"
+    ],
+    "sources": [
+      {
+        "title": "OS/360 successor system release history",
+        "url": "https://en.wikipedia.org/wiki/OS/360_and_successors"
+      }
+    ],
+    "parents": [
+      {
+        "id": "os360",
+        "type": "lineage",
+        "note": "Developed from OS/360 MVT"
+      }
+    ]
+  },
+  "mvsxa": {
+    "kind": "Mainframe generation",
+    "developer": "IBM",
+    "license": "Proprietary",
+    "websiteLabel": "IBM technical history",
+    "origin": "United States",
+    "summary": "Extended addressing opens up more mainframe memory.",
+    "description": "MVS/XA brought Extended Architecture support to the MVS line, with related products announced in 1981 and delivered in 1983. Its 31-bit addressing and I/O architecture changes helped overcome earlier limits while retaining compatibility with older programs. It was a stage in MVS's development, not a new independent operating-system family.",
+    "features": [
+      "31-bit addressing",
+      "Extended Architecture",
+      "Legacy program compatibility"
+    ],
+    "sources": [
+      {
+        "title": "MVS/XA official addressing history",
+        "url": "https://www.ibm.com/docs/en/zos-basic-skills?topic=storage-brief-history-virtual-64-bit-addressability"
+      },
+      {
+        "title": "MVS/XA delivery timeline",
+        "url": "https://en.wikipedia.org/wiki/OS/360_and_successors"
+      }
+    ],
+    "parents": [
+      {
+        "id": "mvs",
+        "type": "lineage",
+        "note": "The Extended Architecture generation of MVS"
+      }
+    ]
+  },
+  "mvsesa": {
+    "kind": "Mainframe generation",
+    "developer": "IBM",
+    "license": "Proprietary",
+    "websiteLabel": "IBM mainframe documentation",
+    "origin": "United States",
+    "summary": "Enterprise Systems Architecture extends MVS further.",
+    "description": "MVS/ESA entered the MVS product line in 1988, expanding capabilities alongside Enterprise Systems Architecture. It built on MVS/XA in address spaces, data management and enterprise workload support. OS/390 later assembled these components into a more unified product package, followed by z/OS.",
+    "features": [
+      "Enterprise Systems Architecture",
+      "Mainframe compatibility",
+      "Expanded system components"
+    ],
+    "sources": [
+      {
+        "title": "MVS/ESA release records",
+        "url": "https://en.wikipedia.org/wiki/OS/360_and_successors"
+      }
+    ],
+    "parents": [
+      {
+        "id": "mvsxa",
+        "type": "lineage",
+        "note": "The ESA successor generation to MVS/XA"
+      }
+    ]
+  },
+  "os390": {
+    "kind": "Operating system",
+    "developer": "IBM",
+    "license": "Proprietary",
+    "websiteLabel": "IBM mainframe documentation",
+    "origin": "United States",
+    "summary": "Packaging MVS and enterprise components into one product.",
+    "description": "Announced in 1995 and delivered from 1996, OS/390 combined an MVS/ESA foundation with important components including networking and UNIX services to simplify enterprise procurement and deployment. It continued a tradition of long-term binary compatibility before z/OS succeeded it. This node uses the announcement year, distinguishing it from first delivery.",
+    "features": [
+      "MVS inheritance",
+      "Component integration",
+      "UNIX services"
+    ],
+    "sources": [
+      {
+        "title": "OS/390 product history",
+        "url": "https://en.wikipedia.org/wiki/OS/390"
+      }
+    ],
+    "parents": [
+      {
+        "id": "mvsesa",
+        "type": "lineage",
+        "note": "Integrates system components around an MVS/ESA core"
+      }
+    ]
+  }
+}

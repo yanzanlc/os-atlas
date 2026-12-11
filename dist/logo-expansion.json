@@ -1,0 +1,1775 @@
+{
+  "windowsvista": {
+    "file": "logos/windows.31b93541.svg",
+    "source": "https://www.microsoft.com/windows",
+    "assetSource": "https://cdn.jsdelivr.net/npm/simple-icons@11/icons/windows.svg",
+    "credit": "Windows 品牌标识，经 Simple Icons v11；商标归 Microsoft 所有。 Windows series identifier: the current Windows brand is shared, not a historical version-specific logo.",
+    "color": "0078D4",
+    "fullColor": true,
+    "needsLightPlate": false,
+    "colorSource": "https://cdn.jsdelivr.net/npm/simple-icons@11/_data/simple-icons.json",
+    "guidelines": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/mscle/documents/presentations/Windows_trademark_guidelines_2025.pdf"
+  },
+  "windows8": {
+    "file": "logos/windows.31b93541.svg",
+    "source": "https://www.microsoft.com/windows",
+    "assetSource": "https://cdn.jsdelivr.net/npm/simple-icons@11/icons/windows.svg",
+    "credit": "Windows 品牌标识，经 Simple Icons v11；商标归 Microsoft 所有。 Windows series identifier: the current Windows brand is shared, not a historical version-specific logo.",
+    "color": "0078D4",
+    "fullColor": true,
+    "needsLightPlate": false,
+    "colorSource": "https://cdn.jsdelivr.net/npm/simple-icons@11/_data/simple-icons.json",
+    "guidelines": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/mscle/documents/presentations/Windows_trademark_guidelines_2025.pdf"
+  },
+  "cat-windows-10-mobile-microsoft-b91f876": {
+    "file": "logos/windows.31b93541.svg",
+    "source": "https://www.microsoft.com/windows",
+    "assetSource": "https://cdn.jsdelivr.net/npm/simple-icons@11/icons/windows.svg",
+    "credit": "Windows 品牌标识，经 Simple Icons v11；商标归 Microsoft 所有。 Windows series identifier: the current Windows brand is shared, not a historical version-specific logo.",
+    "color": "0078D4",
+    "fullColor": true,
+    "needsLightPlate": false,
+    "colorSource": "https://cdn.jsdelivr.net/npm/simple-icons@11/_data/simple-icons.json",
+    "guidelines": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/mscle/documents/presentations/Windows_trademark_guidelines_2025.pdf"
+  },
+  "cat-windows-server-2000-microsoft-dba7dca": {
+    "file": "logos/windows.31b93541.svg",
+    "source": "https://www.microsoft.com/windows",
+    "assetSource": "https://cdn.jsdelivr.net/npm/simple-icons@11/icons/windows.svg",
+    "credit": "Windows 品牌标识，经 Simple Icons v11；商标归 Microsoft 所有。 Windows series identifier: the current Windows brand is shared, not a historical version-specific logo.",
+    "color": "0078D4",
+    "fullColor": true,
+    "needsLightPlate": false,
+    "colorSource": "https://cdn.jsdelivr.net/npm/simple-icons@11/_data/simple-icons.json",
+    "guidelines": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/mscle/documents/presentations/Windows_trademark_guidelines_2025.pdf"
+  },
+  "rhapsody": {
+    "file": "logos/apple.cbc36e6e.svg",
+    "source": "https://www.apple.com",
+    "assetSource": "https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/apple.svg",
+    "credit": "Apple 品牌标识，经 Simple Icons；商标归相应权利人所有。 Apple-developed system: the Apple company brand is used for identification, not a historical release-specific logo.",
+    "license": {},
+    "guidelines": null,
+    "color": "000000",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "cat-audioos-apple-89e42b4": {
+    "file": "logos/apple.cbc36e6e.svg",
+    "source": "https://www.apple.com",
+    "assetSource": "https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/apple.svg",
+    "credit": "Apple 品牌标识，经 Simple Icons；商标归相应权利人所有。 Apple-developed system: the Apple company brand is used for identification, not a historical release-specific logo.",
+    "license": {},
+    "guidelines": null,
+    "color": "000000",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "cat-bridgeos-apple-4dad9fc": {
+    "file": "logos/apple.cbc36e6e.svg",
+    "source": "https://www.apple.com",
+    "assetSource": "https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/apple.svg",
+    "credit": "Apple 品牌标识，经 Simple Icons；商标归相应权利人所有。 Apple-developed system: the Apple company brand is used for identification, not a historical release-specific logo.",
+    "license": {},
+    "guidelines": null,
+    "color": "000000",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "cat-mac-os-x-server-10-apple-60f68eb": {
+    "file": "logos/apple.cbc36e6e.svg",
+    "source": "https://www.apple.com",
+    "assetSource": "https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/apple.svg",
+    "credit": "Apple 品牌标识，经 Simple Icons；商标归相应权利人所有。 Apple-developed system: the Apple company brand is used for identification, not a historical release-specific logo.",
+    "license": {},
+    "guidelines": null,
+    "color": "000000",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "cat-apple-dos-apple-f2ebeda": {
+    "file": "logos/apple.cbc36e6e.svg",
+    "source": "https://www.apple.com",
+    "assetSource": "https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/apple.svg",
+    "credit": "Apple 品牌标识，经 Simple Icons；商标归相应权利人所有。 Apple-developed system: the Apple company brand is used for identification, not a historical release-specific logo.",
+    "license": {},
+    "guidelines": null,
+    "color": "000000",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "cat-apple-sos-apple-d2cb8f6": {
+    "file": "logos/apple.cbc36e6e.svg",
+    "source": "https://www.apple.com",
+    "assetSource": "https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/apple.svg",
+    "credit": "Apple 品牌标识，经 Simple Icons；商标归相应权利人所有。 Apple-developed system: the Apple company brand is used for identification, not a historical release-specific logo.",
+    "license": {},
+    "guidelines": null,
+    "color": "000000",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "cat-gs-os-apple-6f2b732": {
+    "file": "logos/apple.cbc36e6e.svg",
+    "source": "https://www.apple.com",
+    "assetSource": "https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/apple.svg",
+    "credit": "Apple 品牌标识，经 Simple Icons；商标归相应权利人所有。 Apple-developed system: the Apple company brand is used for identification, not a historical release-specific logo.",
+    "license": {},
+    "guidelines": null,
+    "color": "000000",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "cat-prodos-apple-5643139": {
+    "file": "logos/apple.cbc36e6e.svg",
+    "source": "https://www.apple.com",
+    "assetSource": "https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/apple.svg",
+    "credit": "Apple 品牌标识，经 Simple Icons；商标归相应权利人所有。 Apple-developed system: the Apple company brand is used for identification, not a historical release-specific logo.",
+    "license": {},
+    "guidelines": null,
+    "color": "000000",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "cat-a-rose-apple-3dd8128": {
+    "file": "logos/apple.cbc36e6e.svg",
+    "source": "https://www.apple.com",
+    "assetSource": "https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/apple.svg",
+    "credit": "Apple 品牌标识，经 Simple Icons；商标归相应权利人所有。 Apple-developed system: the Apple company brand is used for identification, not a historical release-specific logo.",
+    "license": {},
+    "guidelines": null,
+    "color": "000000",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "cat-apple-ii-pascal-apple-f16a1c4": {
+    "file": "logos/apple.cbc36e6e.svg",
+    "source": "https://www.apple.com",
+    "assetSource": "https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/apple.svg",
+    "credit": "Apple 品牌标识，经 Simple Icons；商标归相应权利人所有。 Apple-developed system: the Apple company brand is used for identification, not a historical release-specific logo.",
+    "license": {},
+    "guidelines": null,
+    "color": "000000",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "cat-copland-apple-c33de77": {
+    "file": "logos/apple.cbc36e6e.svg",
+    "source": "https://www.apple.com",
+    "assetSource": "https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/apple.svg",
+    "credit": "Apple 品牌标识，经 Simple Icons；商标归相应权利人所有。 Apple-developed system: the Apple company brand is used for identification, not a historical release-specific logo.",
+    "license": {},
+    "guidelines": null,
+    "color": "000000",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "cat-embeddedos-apple-7ba7a7d": {
+    "file": "logos/apple.cbc36e6e.svg",
+    "source": "https://www.apple.com",
+    "assetSource": "https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/apple.svg",
+    "credit": "Apple 品牌标识，经 Simple Icons；商标归相应权利人所有。 Apple-developed system: the Apple company brand is used for identification, not a historical release-specific logo.",
+    "license": {},
+    "guidelines": null,
+    "color": "000000",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "cat-lisa-os-apple-4330c62": {
+    "file": "logos/apple.cbc36e6e.svg",
+    "source": "https://www.apple.com",
+    "assetSource": "https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/apple.svg",
+    "credit": "Apple 品牌标识，经 Simple Icons；商标归相应权利人所有。 Apple-developed system: the Apple company brand is used for identification, not a historical release-specific logo.",
+    "license": {},
+    "guidelines": null,
+    "color": "000000",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "cat-newton-os-apple-4aff4f8": {
+    "file": "logos/apple.cbc36e6e.svg",
+    "source": "https://www.apple.com",
+    "assetSource": "https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/apple.svg",
+    "credit": "Apple 品牌标识，经 Simple Icons；商标归相应权利人所有。 Apple-developed system: the Apple company brand is used for identification, not a historical release-specific logo.",
+    "license": {},
+    "guidelines": null,
+    "color": "000000",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "cat-sepos-secure-enclave-processor-apple-a7b7a1a": {
+    "file": "logos/apple.cbc36e6e.svg",
+    "source": "https://www.apple.com",
+    "assetSource": "https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/apple.svg",
+    "credit": "Apple 品牌标识，经 Simple Icons；商标归相应权利人所有。 Apple-developed system: the Apple company brand is used for identification, not a historical release-specific logo.",
+    "license": {},
+    "guidelines": null,
+    "color": "000000",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "cat-suse-linux-enterprise-suse-10ec6e2": {
+    "file": "logos/suse.3b24734f.svg",
+    "source": "https://brand.suse.com",
+    "assetSource": "https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/suse.svg",
+    "credit": "SUSE 品牌标识，经 Simple Icons；商标归相应权利人所有。 SUSE Linux Enterprise shares the SUSE product-family brand.",
+    "license": {},
+    "guidelines": "https://brand.suse.com",
+    "color": "0C322C",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "cat-gnu-hurd-ppc-b27e2d0": {
+    "file": "logos/gnu.7a439e0d.svg",
+    "source": "https://gnu.org",
+    "assetSource": "https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/gnu.svg",
+    "credit": "GNU 头像标识，原作 Étienne Suvasa；经 Simple Icons，CC BY-SA 2.0。 GNU Hurd PPC uses the GNU project brand; this is not a distinct PPC edition logo.",
+    "license": {
+      "type": "CC-BY-SA-2.0",
+      "url": "https://creativecommons.org/licenses/by-sa/2.0/"
+    },
+    "guidelines": null,
+    "color": "A42E2B",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "cat-harmonyos-next-huawei-64280a1": {
+    "file": "logos/harmonyos.bc537ac8.svg",
+    "source": "https://www.harmonyos.com",
+    "assetSource": "https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/harmonyos.svg",
+    "credit": "HarmonyOS 品牌标识，经 Simple Icons；商标归相应权利人所有。 HarmonyOS NEXT shares the HarmonyOS commercial product-family brand.",
+    "license": {},
+    "guidelines": null,
+    "color": "000000",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "endeavour": {
+    "file": "logos/exp-endeavour-1f79ce92.svg",
+    "source": "https://github.com/endeavouros-team/endeavouros-theming/blob/135f642c980ed8d8fc212783eb478f96226f6c72/endeavouros-logo-text.svg",
+    "assetSource": "https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/endeavouros.svg",
+    "credit": "EndeavourOS brand mark; Simple Icons vector, CC0 package. Brand and trademark rights remain with their owners. Official brand color applied from Simple Icons metadata.",
+    "fullColor": true,
+    "color": "7F7FFF",
+    "license": {
+      "type": "CC0-1.0",
+      "url": "https://github.com/simple-icons/simple-icons/blob/develop/LICENSE.md"
+    }
+  },
+  "lineageos": {
+    "file": "logos/exp-lineageos-b1e9b4bd.svg",
+    "source": "https://www.lineageos.org",
+    "assetSource": "https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/lineageos.svg",
+    "credit": "LineageOS brand mark; Simple Icons vector, CC0 package. Brand and trademark rights remain with their owners. Official brand color applied from Simple Icons metadata.",
+    "fullColor": true,
+    "color": "167C80",
+    "license": {
+      "type": "CC0-1.0",
+      "url": "https://github.com/simple-icons/simple-icons/blob/develop/LICENSE.md"
+    }
+  },
+  "redox": {
+    "file": "logos/exp-redox-c828eb5d.svg",
+    "source": "https://github.com/redox-os/assets/blob/4935a777cd7aa44323d3c263b1e0bb4ae864a027/logos/redox/vectorized_logo.svg",
+    "assetSource": "https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/redox.svg",
+    "credit": "Redox brand mark; Simple Icons vector, CC0 package. Brand and trademark rights remain with their owners. Official brand color applied from Simple Icons metadata.",
+    "fullColor": true,
+    "needsLightPlate": true,
+    "color": "000000",
+    "license": {
+      "type": "CC0-1.0",
+      "url": "https://github.com/simple-icons/simple-icons/blob/develop/LICENSE.md"
+    }
+  },
+  "pfsense": {
+    "file": "logos/exp-pfsense-04cc2418.svg",
+    "source": "https://www.pfsense.org",
+    "assetSource": "https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/pfsense.svg",
+    "credit": "pfSense brand mark; Simple Icons vector, CC0 package. Brand and trademark rights remain with their owners. Official brand color applied from Simple Icons metadata.",
+    "fullColor": true,
+    "needsLightPlate": true,
+    "color": "212121",
+    "license": {
+      "type": "CC0-1.0",
+      "url": "https://github.com/simple-icons/simple-icons/blob/develop/LICENSE.md"
+    }
+  },
+  "opnsense": {
+    "file": "logos/exp-opnsense-de3c104e.svg",
+    "source": "https://opnsense.org/about/legal-notices/",
+    "assetSource": "https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/opnsense.svg",
+    "credit": "OPNSense brand mark; Simple Icons vector, CC0 package. Brand and trademark rights remain with their owners. Official brand color applied from Simple Icons metadata.",
+    "fullColor": true,
+    "color": "D94F00",
+    "license": {
+      "type": "CC0-1.0",
+      "url": "https://github.com/simple-icons/simple-icons/blob/develop/LICENSE.md"
+    }
+  },
+  "freenas": {
+    "file": "logos/exp-freenas-7679eef1.svg",
+    "source": "https://github.com/freenas/webui/blob/fd668f4c5920fe864fd98fa98e20fd333336c609/src/assets/images/logo.svg",
+    "assetSource": "https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/freenas.svg",
+    "credit": "FreeNAS brand mark; Simple Icons vector, CC0 package. Brand and trademark rights remain with their owners. Official brand color applied from Simple Icons metadata.",
+    "fullColor": true,
+    "needsLightPlate": true,
+    "color": "343434",
+    "license": {
+      "type": "CC0-1.0",
+      "url": "https://github.com/simple-icons/simple-icons/blob/develop/LICENSE.md"
+    }
+  },
+  "truenascore": {
+    "file": "logos/exp-truenas-ba112d20.svg",
+    "source": "https://www.truenas.com",
+    "assetSource": "https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/truenas.svg",
+    "credit": "TrueNAS brand mark; Simple Icons vector, CC0 package. Brand and trademark rights remain with their owners. Official brand color applied from Simple Icons metadata.",
+    "fullColor": true,
+    "color": "0095D5",
+    "license": {
+      "type": "CC0-1.0",
+      "url": "https://github.com/simple-icons/simple-icons/blob/develop/LICENSE.md"
+    }
+  },
+  "zorin": {
+    "file": "logos/exp-zorin-c08d061b.svg",
+    "source": "https://zorin.com/press",
+    "assetSource": "https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/zorin.svg",
+    "credit": "Zorin brand mark; Simple Icons vector, CC0 package. Brand and trademark rights remain with their owners. Official brand color applied from Simple Icons metadata.",
+    "fullColor": true,
+    "color": "15A6F0",
+    "license": {
+      "type": "CC0-1.0",
+      "url": "https://github.com/simple-icons/simple-icons/blob/develop/LICENSE.md"
+    }
+  },
+  "hpux": {
+    "file": "logos/exp-hp-cbd2b75c.svg",
+    "source": "https://brandcentral.hp.com/us/en/elements/hp-logo.html",
+    "assetSource": "https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/hp.svg",
+    "credit": "HP brand mark; Simple Icons vector, CC0 package. Brand and trademark rights remain with their owners. Official brand color applied from Simple Icons metadata. This HP company mark identifies the historical HP-UX developer; it is not a current HPE product logo.",
+    "fullColor": true,
+    "color": "0096D6",
+    "license": {
+      "type": "CC0-1.0",
+      "url": "https://github.com/simple-icons/simple-icons/blob/develop/LICENSE.md"
+    }
+  },
+  "cat-kaios-kaios-technologies-51a745f": {
+    "file": "logos/exp-kaios-98dab3d0.svg",
+    "source": "https://www.kaiostech.com/company/press-room",
+    "assetSource": "https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/kaios.svg",
+    "credit": "KaiOS brand mark; Simple Icons vector, CC0 package. Brand and trademark rights remain with their owners. Official brand color applied from Simple Icons metadata.",
+    "fullColor": true,
+    "needsLightPlate": true,
+    "color": "6F02B5",
+    "license": {
+      "type": "CC0-1.0",
+      "url": "https://github.com/simple-icons/simple-icons/blob/develop/LICENSE.md"
+    }
+  },
+  "cat-openwrt-b43cd25": {
+    "file": "logos/exp-openwrt-4f530ba1.svg",
+    "source": "https://openwrt.org/docs/guide-graphic-designer/openwrt-logo",
+    "assetSource": "https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/openwrt.svg",
+    "credit": "OpenWrt brand mark; Simple Icons vector, CC0 package. Brand and trademark rights remain with their owners. Official brand color applied from Simple Icons metadata.",
+    "fullColor": true,
+    "color": "00B5E2",
+    "license": {
+      "type": "CC0-1.0",
+      "url": "https://github.com/simple-icons/simple-icons/blob/develop/LICENSE.md"
+    }
+  },
+  "cat-wearos-google-30855cc": {
+    "file": "logos/exp-wearos-3b5e0eac.svg",
+    "source": "https://partnermarketinghub.withgoogle.com/#/brands/",
+    "assetSource": "https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/wearos.svg",
+    "credit": "Wear OS brand mark; Simple Icons vector, CC0 package. Brand and trademark rights remain with their owners. Official brand color applied from Simple Icons metadata.",
+    "fullColor": true,
+    "color": "4285F4",
+    "license": {
+      "type": "CC0-1.0",
+      "url": "https://github.com/simple-icons/simple-icons/blob/develop/LICENSE.md"
+    }
+  },
+  "cat-qubes-os-f6a9299": {
+    "file": "logos/exp-qubes-793a9faa.svg",
+    "source": "https://github.com/QubesOS/qubes-attachment/blob/ed7e552eb8a5fca4e099361d137793d3551b3968/icons/qubes-logo-home.svg",
+    "assetSource": "https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/qubesos.svg",
+    "credit": "Qubes OS brand mark; Simple Icons vector, CC0 package. Brand and trademark rights remain with their owners. Official brand color applied from Simple Icons metadata.",
+    "fullColor": true,
+    "color": "3874D8",
+    "license": {
+      "type": "CC0-1.0",
+      "url": "https://github.com/simple-icons/simple-icons/blob/develop/LICENSE.md"
+    }
+  },
+  "rtthread": {
+    "file": "logos/exp-rtthread-2749ba63.png",
+    "source": "https://github.com/RT-Thread/rt-thread",
+    "assetSource": "https://raw.githubusercontent.com/RT-Thread/rt-thread/master/documentation/figures/logo.png",
+    "credit": "RT-Thread project logo from the official repository. Copyright and trademark remain with RT-Thread; used to identify RT-Thread and its Nano edition.",
+    "fullColor": true
+  },
+  "rtthreadnano": {
+    "file": "logos/exp-rtthread-2749ba63.png",
+    "source": "https://github.com/RT-Thread/rt-thread",
+    "assetSource": "https://raw.githubusercontent.com/RT-Thread/rt-thread/master/documentation/figures/logo.png",
+    "credit": "RT-Thread project logo from the official repository. Copyright and trademark remain with RT-Thread; used to identify RT-Thread and its Nano edition.",
+    "fullColor": true
+  },
+  "openkylin": {
+    "file": "logos/exp-openkylin-7ab38eca.svg",
+    "source": "https://www.openkylin.top/about/brand-cn.html",
+    "assetSource": "https://www.openkylin.top/public/images/openkylin/openkylin_logo1_03.svg",
+    "credit": "openKylin® official brand artwork. openKylin® is a registered trademark in which the OpenAtom Foundation holds rights. Unmodified artwork for factual project identification; see the official brand guidelines.",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "ubuntukylin": {
+    "file": "logos/exp-ubuntukylin-6a1b1d10.svg",
+    "source": "https://ubuntukylin.com/about/brand-en.html",
+    "assetSource": "https://www.ubuntukylin.com/public/images/cckylin/kylin_logo1_1.svg",
+    "credit": "Ubuntu Kylin official brand artwork. UKylin community trademark; official terms allow personal, educational and non-commercial identification.",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "nuttx": {
+    "file": "logos/exp-nuttx-f99a2346.png",
+    "source": "https://nuttx.apache.org/",
+    "assetSource": "https://nuttx.apache.org/assets/themes/apache/img/logo.png",
+    "credit": "Apache NuttX project logo from the official website. Apache NuttX and the project logo are trademarks of the Apache Software Foundation.",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "riot": {
+    "file": "logos/exp-riot-97aab2dc.svg",
+    "source": "https://www.riot-os.org/branding.html",
+    "assetSource": "https://www.riot-os.org/assets/img/riot-logo.svg",
+    "credit": "RIOT project logo from its official branding page. Used unmodified for project identification; RIOT trademark rules apply.",
+    "fullColor": true
+  },
+  "guix": {
+    "file": "logos/exp-guix-8ffb8fd0.svg",
+    "source": "https://guix.gnu.org/en/graphics/",
+    "assetSource": "https://guix.gnu.org/themes/initial/img/icon.svg",
+    "credit": "GNU Guix logotype by Luis Felipe López Acevedo, 2016. Original official SVG, unchanged; licensed CC BY-SA 4.0. Author, license and rights metadata are retained inside the SVG.",
+    "fullColor": true,
+    "license": {
+      "type": "CC-BY-SA-4.0",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  },
+  "illumos": {
+    "file": "logos/exp-illumos-8f353ac5.svg",
+    "source": "https://illumos.org/",
+    "assetSource": "https://illumos.org/n/images/logo2.svg",
+    "credit": "illumos project logo from the official website, used unmodified for project identification. Trademark rights remain with their owner.",
+    "fullColor": true
+  },
+  "dragonfly": {
+    "file": "logos/exp-dragonfly-849fe7c3.png",
+    "source": "https://www.dragonflybsd.org/",
+    "assetSource": "https://www.dragonflybsd.org/images/small_logo.png",
+    "credit": "DragonFly BSD official project logo; original artwork from the project website. Copyright and trademark rights remain with their owners.",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "plan9": {
+    "file": "logos/exp-plan9-41cfa388.jpg",
+    "source": "https://9p.io/plan9/glenda.html",
+    "assetSource": "https://9p.io/plan9/img/plan9bunnysmwhite.jpg",
+    "credit": "Glenda, the Plan 9 bunny, drawn by Renée French. Original image from the Plan 9 project site, which permits reuse. The original white background is preserved.",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "nextstep": {
+    "file": "logos/exp-next-36bd53ac.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:NeXT_logo.svg",
+    "assetSource": "https://upload.wikimedia.org/wikipedia/commons/3/30/NeXT_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+    "credit": "NeXT company logo, designed by Paul Rand; SVG based on original NeXT EPS artwork. Wikimedia Commons marks it PD-textlogo; trademark rights remain. Shared only by NeXTSTEP and OPENSTEP.",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "openstep": {
+    "file": "logos/exp-next-36bd53ac.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:NeXT_logo.svg",
+    "assetSource": "https://upload.wikimedia.org/wikipedia/commons/3/30/NeXT_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+    "credit": "NeXT company logo, designed by Paul Rand; SVG based on original NeXT EPS artwork. Wikimedia Commons marks it PD-textlogo; trademark rights remain. Shared only by NeXTSTEP and OPENSTEP.",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "beos": {
+    "file": "logos/exp-beos-d62c992d.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:BeOS_logo.svg",
+    "assetSource": "https://upload.wikimedia.org/wikipedia/commons/5/51/BeOS_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+    "credit": "BeOS logo, Access Systems Americas; vector by VulcanSphere. Wikimedia Commons marks it PD-textlogo; trademark rights remain.",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "msdos": {
+    "file": "logos/exp-msdos-87f30829.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:MS-DOS_logo_2.svg",
+    "assetSource": "https://upload.wikimedia.org/wikipedia/commons/c/c9/MS-DOS_logo_2.svg",
+    "credit": "MS-DOS historical product logo; Wikimedia Commons reproduction of the official mark. Trademark rights remain with Microsoft.",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "qnx": {
+    "file": "logos/exp-qnx-c3c6e654.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:QNX_201x_logo.svg",
+    "assetSource": "https://upload.wikimedia.org/wikipedia/commons/7/73/QNX_201x_logo.svg",
+    "credit": "QNX product/company logo from the 2010s; Wikimedia Commons reproduction. Trademark rights remain with QNX. Shared by QNX and QNX Neutrino, not a claim about every historical version.",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "cat-qnx-neutrino-qnx-software-a918b7a": {
+    "file": "logos/exp-qnx-c3c6e654.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:QNX_201x_logo.svg",
+    "assetSource": "https://upload.wikimedia.org/wikipedia/commons/7/73/QNX_201x_logo.svg",
+    "credit": "QNX product/company logo from the 2010s; Wikimedia Commons reproduction. Trademark rights remain with QNX. Shared by QNX and QNX Neutrino, not a claim about every historical version.",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "multics": {
+    "file": "logos/exp-multics-284a95b7.gif",
+    "source": "https://www.multicians.org/",
+    "assetSource": "https://www.multicians.org/mulimg/multics-redblack50x50.gif",
+    "credit": "Multics emblem from the Multicians historical project website; original 50-pixel website asset preserved. Used solely to identify Multics; rights remain with their owners.",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "aix": {
+    "file": "logos/exp-aix-37553285.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:AIX_logo_old.svg",
+    "assetSource": "https://upload.wikimedia.org/wikipedia/commons/4/45/AIX_logo_old.svg",
+    "credit": "IBM AIX product logo used in the 1990s, extracted from archival documentation; Wikimedia Commons PD-textlogo. Historical logo, not current IBM brand artwork.",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "irix": {
+    "file": "logos/exp-sgi-c0ad0566.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Silicon_Graphics_%28sgi%29_tricolour_logo.svg",
+    "assetSource": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Silicon_Graphics_(sgi)_tricolour_logo.svg",
+    "credit": "Silicon Graphics historical brand, from original SGI documentation, vectorized by VulcanSphere. Wikimedia Commons PD-textlogo; used as the IRIX developer brand.",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "serenity": {
+    "file": "logos/exp-serenity-07efba28.png",
+    "source": "https://github.com/SerenityOS",
+    "assetSource": "https://github.com/SerenityOS.png?size=256",
+    "credit": "SerenityOS official project organization mark. Ladyball design by Katalin Kult, identified in the official SerenityOS About documentation. Original project image preserved; copyright remains with its owners.",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "tizen": {
+    "file": "logos/exp-tizen-5a946736.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Tizen_Logo.png",
+    "assetSource": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Tizen_Logo.png",
+    "credit": "Tizen pinwheel/logo artwork by Simo99, Wikimedia Commons, licensed CC BY-SA 3.0; unmodified. Brand/trademark rights remain with their owners. https://creativecommons.org/licenses/by-sa/3.0/",
+    "fullColor": true,
+    "license": {
+      "type": "CC-BY-SA-3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+    }
+  },
+  "openindiana": {
+    "file": "logos/exp-openindiana-09f3d9b8.svg",
+    "source": "https://www.openindiana.org/",
+    "assetSource": "https://www.openindiana.org/oi_small.svg",
+    "credit": "openindiana project/site brand artwork, downloaded unchanged from the official website. Copyright and trademark rights remain with the respective owners; used for factual identification.",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "amigaos": {
+    "file": "logos/exp-amigaos-2c36c1a2.png",
+    "source": "https://www.amigaos.net/",
+    "assetSource": "https://www.amigaos.net/sites/default/files/favicon.png",
+    "credit": "AmigaOS project/site brand artwork, downloaded unchanged from the official website. Copyright and trademark rights remain with the respective owners; used for factual identification. The current AmigaOS product-family icon is shared by AmigaOS and AmigaOS 4.",
+    "fullColor": true
+  },
+  "amigaos4": {
+    "file": "logos/exp-amigaos-2c36c1a2.png",
+    "source": "https://www.amigaos.net/",
+    "assetSource": "https://www.amigaos.net/sites/default/files/favicon.png",
+    "credit": "AmigaOS project/site brand artwork, downloaded unchanged from the official website. Copyright and trademark rights remain with the respective owners; used for factual identification. The current AmigaOS product-family icon is shared by AmigaOS and AmigaOS 4.",
+    "fullColor": true
+  },
+  "helenos": {
+    "file": "logos/exp-helenos-102d1f90.ico",
+    "source": "https://www.helenos.org/",
+    "assetSource": "https://www.helenos.org/favicon.ico",
+    "credit": "helenos project/site brand artwork, downloaded unchanged from the official website. Copyright and trademark rights remain with the respective owners; used for factual identification.",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "fuchsia": {
+    "file": "logos/exp-fuchsia-7691efa3.png",
+    "source": "https://fuchsia.dev/",
+    "assetSource": "https://www.gstatic.com/devrel-devsite/prod/vb4b03099cc75a4c275280b885e0c433ed42d1b2bf24a1b5034f63b17a1c1c826/fuchsia/images/touchicon-180.png",
+    "credit": "Fuchsia project/site brand artwork, downloaded unchanged from the official website. Copyright and trademark rights remain with the respective owners; used for factual identification.",
+    "fullColor": true
+  },
+  "puppy": {
+    "file": "logos/exp-puppy-dccb5cba.png",
+    "source": "https://puppylinux-woof-ce.github.io/",
+    "assetSource": "https://puppylinux-woof-ce.github.io/c/puppylogo96.png",
+    "credit": "Puppy Linux project/site brand artwork, downloaded unchanged from the official website. Copyright and trademark rights remain with the respective owners; used for factual identification. The official page states CC0 for its content.",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "antix": {
+    "file": "logos/exp-antix-59576db8.png",
+    "source": "https://antixlinux.com/",
+    "assetSource": "https://antixlinux.com/wp-content/uploads/2017/03/logo_antiX.png",
+    "credit": "antix project/site brand artwork, downloaded unchanged from the official website. Copyright and trademark rights remain with the respective owners; used for factual identification.",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "sel4": {
+    "file": "logos/exp-sel4-132e23f8.svg",
+    "source": "https://sel4.systems/",
+    "assetSource": "https://sel4.systems/images/seL4-short.svg",
+    "credit": "seL4 project/site brand artwork, downloaded unchanged from the official website. Copyright and trademark rights remain with the respective owners; used for factual identification. seL4 trademark owner: LF Projects, LLC; see https://sel4.systems/Legal/ .",
+    "fullColor": true
+  },
+  "blackarch": {
+    "file": "logos/exp-blackarch-7509fb37.png",
+    "source": "https://www.blackarch.org/",
+    "assetSource": "https://www.blackarch.org/images/logo/ba-logo.png",
+    "credit": "blackarch project/site brand artwork, downloaded unchanged from the official website. Copyright and trademark rights remain with the respective owners; used for factual identification.",
+    "fullColor": true
+  },
+  "ghostbsd": {
+    "file": "logos/exp-ghostbsd-82f5856c.ico",
+    "source": "https://www.ghostbsd.org/",
+    "assetSource": "https://www.ghostbsd.org/sites/default/files/glogo.ico",
+    "credit": "ghostbsd project/site brand artwork, downloaded unchanged from the official website. Copyright and trademark rights remain with the respective owners; used for factual identification.",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "toppers": {
+    "file": "logos/exp-toppers-e0bc1f32.gif",
+    "source": "https://toppers.jp/en/project.html",
+    "assetSource": "https://toppers.jp/en/imgs/logo.gif",
+    "credit": "toppers project/site brand artwork, downloaded unchanged from the official website. Copyright and trademark rights remain with the respective owners; used for factual identification.",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "scientificlinux": {
+    "file": "logos/exp-scientificlinux-8ef178e0.png",
+    "source": "https://scientificlinux.org/",
+    "assetSource": "https://scientificlinux.org/wp-content/themes/masterblog-scientificlinuxorg/masterblog-scientificlinuxorg/img/sl-logo-mobile.png",
+    "credit": "scientificlinux project/site brand artwork, downloaded unchanged from the official website. Copyright and trademark rights remain with the respective owners; used for factual identification.",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "templeos": {
+    "file": "logos/exp-templeos-563df9d1.jpg",
+    "source": "https://templeos.org/",
+    "assetSource": "https://templeos.org/Logo128x152.jpg",
+    "credit": "templeos project/site brand artwork, downloaded unchanged from the official website. Copyright and trademark rights remain with the respective owners; used for factual identification.",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "vxworks": {
+    "file": "logos/exp-vxworks-dfb52360.png",
+    "source": "https://www.windriver.com/products/embedded/vxworks",
+    "assetSource": "https://www.windriver.com/sites/default/files/wr-icon_3.png",
+    "credit": "Wind River (VxWorks developer) project/site brand artwork, downloaded unchanged from the official website. Copyright and trademark rights remain with the respective owners; used for factual identification. This is the Wind River developer brand, not a VxWorks release-specific logo.",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "cat-vxworks-ae-wind-river-systems-40c9bc1": {
+    "file": "logos/exp-vxworks-dfb52360.png",
+    "source": "https://www.windriver.com/products/embedded/vxworks",
+    "assetSource": "https://www.windriver.com/sites/default/files/wr-icon_3.png",
+    "credit": "Wind River (VxWorks developer) project/site brand artwork, downloaded unchanged from the official website. Copyright and trademark rights remain with the respective owners; used for factual identification. This is the Wind River developer brand, not a VxWorks release-specific logo.",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "rtems": {
+    "file": "logos/exp-rtems-4c0c2e3b.webp",
+    "source": "https://www.rtems.org/",
+    "assetSource": "https://www.rtems.org/rtems.webp",
+    "credit": "rtems project/site brand artwork, downloaded unchanged from the official website. Copyright and trademark rights remain with the respective owners; used for factual identification.",
+    "fullColor": true
+  },
+  "threadx": {
+    "file": "logos/exp-threadx-89ab73cd.png",
+    "source": "https://threadx.io/",
+    "assetSource": "https://threadx.io/images/threadx.png",
+    "credit": "threadx project/site brand artwork, downloaded unchanged from the official website. Copyright and trademark rights remain with the respective owners; used for factual identification. Current Eclipse ThreadX brand; Eclipse Foundation trademark rights apply.",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "minix": {
+    "file": "logos/exp-minix-03a0f8a3.png",
+    "source": "https://www.minix3.org/",
+    "assetSource": "https://www.minix3.org/images/logo.png",
+    "credit": "MINIX 3 project logo from the official website. Used as the current MINIX project-family identifier, not an original 1987 release logo.",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "kolibrios": {
+    "file": "logos/exp-kolibrios-961f4f25.png",
+    "source": "https://kolibrios.org/en/",
+    "assetSource": "https://kolibrios.org/static/img/logo.png",
+    "credit": "kolibrios project/site brand artwork, downloaded unchanged from the official website. Copyright and trademark rights remain with the respective owners; used for factual identification.",
+    "fullColor": true
+  },
+  "morphos": {
+    "file": "logos/exp-morphos-b8437fb1.png",
+    "source": "https://www.morphos-team.net/",
+    "assetSource": "https://www.morphos-team.net/images/navigation_logo.png",
+    "credit": "morphos project/site brand artwork, downloaded unchanged from the official website. Copyright and trademark rights remain with the respective owners; used for factual identification.",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "webos": {
+    "file": "logos/exp-webos-c8f98f5f.png",
+    "source": "https://www.webosose.org/",
+    "assetSource": "https://www.webosose.org/favicons/android-192x192.png",
+    "credit": "webOS Open Source Edition project/site brand artwork, downloaded unchanged from the official website. Copyright and trademark rights remain with the respective owners; used for factual identification. The current webOS Open Source Edition project icon identifies the webOS family, not the original Palm release.",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "aros": {
+    "file": "logos/exp-aros-a0d9862a.png",
+    "source": "https://github.com/aros-development-team",
+    "assetSource": "https://github.com/aros-development-team.png?size=256",
+    "credit": "AROS Development Team official organization mark, preserved from the project GitHub account. Copyright and trademark rights remain with their owners.",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "riscos": {
+    "file": "logos/exp-riscos-062e5e16.png",
+    "source": "https://www.riscosopen.org/content/",
+    "assetSource": "https://www.riscosopen.org/images/risc_os_open/rool_header_cog_2x.png",
+    "credit": "RISC OS Open project logo from its official website. Identifies the current RISC OS Open project, not the original Acorn release; rights remain with the owner.",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "liteos": {
+    "file": "logos/exp-liteos-ff4e265e.png",
+    "source": "https://github.com/LiteOS",
+    "assetSource": "https://github.com/LiteOS.png?size=256",
+    "credit": "Huawei LiteOS official organization mark from the project GitHub account; copyright and trademark rights remain with Huawei and the project.",
+    "fullColor": true
+  },
+  "ecos": {
+    "file": "logos/exp-ecos-9af8affa.gif",
+    "source": "https://ecos.sourceware.org/",
+    "assetSource": "https://ecos.sourceware.org/ecos/ecos.gif",
+    "credit": "eCos project/site brand artwork, downloaded unchanged from the official website. Copyright and trademark rights remain with the respective owners; used for factual identification.",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "cyanogenmod": {
+    "file": "logos/exp-cyanogenmod-d80027f9.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Logo-cyanogen-new.png",
+    "assetSource": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Logo-cyanogen-new.png",
+    "credit": "CyanogenMod historical project logo, preserved from cyanogenmod.org via Wikimedia Commons; PD-textlogo according to the file page. This is the project mark, not a default GitHub avatar.",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "os360": {
+    "file": "logos/exp-ibm-e8cf7528.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:IBM_logo.svg",
+    "assetSource": "https://upload.wikimedia.org/wikipedia/commons/5/51/IBM_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+    "credit": "IBM company brand, designed by Paul Rand. Wikimedia Commons marks it PD-textlogo; trademark rights remain. Used as the developer brand for IBM operating-system series, not as a claim about the logo used by each historical release.",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "mvs": {
+    "file": "logos/exp-ibm-e8cf7528.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:IBM_logo.svg",
+    "assetSource": "https://upload.wikimedia.org/wikipedia/commons/5/51/IBM_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+    "credit": "IBM company brand, designed by Paul Rand. Wikimedia Commons marks it PD-textlogo; trademark rights remain. Used as the developer brand for IBM operating-system series, not as a claim about the logo used by each historical release.",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "zos": {
+    "file": "logos/exp-ibm-e8cf7528.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:IBM_logo.svg",
+    "assetSource": "https://upload.wikimedia.org/wikipedia/commons/5/51/IBM_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+    "credit": "IBM company brand, designed by Paul Rand. Wikimedia Commons marks it PD-textlogo; trademark rights remain. Used as the developer brand for IBM operating-system series, not as a claim about the logo used by each historical release.",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "vm": {
+    "file": "logos/exp-ibm-e8cf7528.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:IBM_logo.svg",
+    "assetSource": "https://upload.wikimedia.org/wikipedia/commons/5/51/IBM_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+    "credit": "IBM company brand, designed by Paul Rand. Wikimedia Commons marks it PD-textlogo; trademark rights remain. Used as the developer brand for IBM operating-system series, not as a claim about the logo used by each historical release.",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "pcdos": {
+    "file": "logos/exp-ibm-e8cf7528.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:IBM_logo.svg",
+    "assetSource": "https://upload.wikimedia.org/wikipedia/commons/5/51/IBM_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+    "credit": "IBM company brand, designed by Paul Rand. Wikimedia Commons marks it PD-textlogo; trademark rights remain. Used as the developer brand for IBM operating-system series, not as a claim about the logo used by each historical release.",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "os2": {
+    "file": "logos/exp-ibm-e8cf7528.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:IBM_logo.svg",
+    "assetSource": "https://upload.wikimedia.org/wikipedia/commons/5/51/IBM_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+    "credit": "IBM company brand, designed by Paul Rand. Wikimedia Commons marks it PD-textlogo; trademark rights remain. Used as the developer brand for IBM operating-system series, not as a claim about the logo used by each historical release.",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "os2warp": {
+    "file": "logos/exp-ibm-e8cf7528.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:IBM_logo.svg",
+    "assetSource": "https://upload.wikimedia.org/wikipedia/commons/5/51/IBM_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+    "credit": "IBM company brand, designed by Paul Rand. Wikimedia Commons marks it PD-textlogo; trademark rights remain. Used as the developer brand for IBM operating-system series, not as a claim about the logo used by each historical release.",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "dos360": {
+    "file": "logos/exp-ibm-e8cf7528.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:IBM_logo.svg",
+    "assetSource": "https://upload.wikimedia.org/wikipedia/commons/5/51/IBM_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+    "credit": "IBM company brand, designed by Paul Rand. Wikimedia Commons marks it PD-textlogo; trademark rights remain. Used as the developer brand for IBM operating-system series, not as a claim about the logo used by each historical release.",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "osvs2": {
+    "file": "logos/exp-ibm-e8cf7528.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:IBM_logo.svg",
+    "assetSource": "https://upload.wikimedia.org/wikipedia/commons/5/51/IBM_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+    "credit": "IBM company brand, designed by Paul Rand. Wikimedia Commons marks it PD-textlogo; trademark rights remain. Used as the developer brand for IBM operating-system series, not as a claim about the logo used by each historical release.",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "mvsxa": {
+    "file": "logos/exp-ibm-e8cf7528.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:IBM_logo.svg",
+    "assetSource": "https://upload.wikimedia.org/wikipedia/commons/5/51/IBM_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+    "credit": "IBM company brand, designed by Paul Rand. Wikimedia Commons marks it PD-textlogo; trademark rights remain. Used as the developer brand for IBM operating-system series, not as a claim about the logo used by each historical release.",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "mvsesa": {
+    "file": "logos/exp-ibm-e8cf7528.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:IBM_logo.svg",
+    "assetSource": "https://upload.wikimedia.org/wikipedia/commons/5/51/IBM_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+    "credit": "IBM company brand, designed by Paul Rand. Wikimedia Commons marks it PD-textlogo; trademark rights remain. Used as the developer brand for IBM operating-system series, not as a claim about the logo used by each historical release.",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "os390": {
+    "file": "logos/exp-ibm-e8cf7528.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:IBM_logo.svg",
+    "assetSource": "https://upload.wikimedia.org/wikipedia/commons/5/51/IBM_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+    "credit": "IBM company brand, designed by Paul Rand. Wikimedia Commons marks it PD-textlogo; trademark rights remain. Used as the developer brand for IBM operating-system series, not as a claim about the logo used by each historical release.",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "vms": {
+    "file": "logos/exp-digital-ef84b715.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Digital_Equipment_Corporation_1987_logo.svg",
+    "assetSource": "https://upload.wikimedia.org/wikipedia/commons/0/09/Digital_Equipment_Corporation_1987_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+    "credit": "Digital Equipment Corporation 1987 company brand. Wikimedia Commons marks it PD-textlogo; trademark rights remain. Used as the developer brand for DEC operating systems, not a version-specific system logo. Historical DEC developer brand; current ownership/maintenance of OpenVMS has changed, as described in the system entry.",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "openvms": {
+    "file": "logos/exp-digital-ef84b715.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Digital_Equipment_Corporation_1987_logo.svg",
+    "assetSource": "https://upload.wikimedia.org/wikipedia/commons/0/09/Digital_Equipment_Corporation_1987_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+    "credit": "Digital Equipment Corporation 1987 company brand. Wikimedia Commons marks it PD-textlogo; trademark rights remain. Used as the developer brand for DEC operating systems, not a version-specific system logo. Historical DEC developer brand; current ownership/maintenance of OpenVMS has changed, as described in the system entry.",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "tru64": {
+    "file": "logos/exp-digital-ef84b715.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Digital_Equipment_Corporation_1987_logo.svg",
+    "assetSource": "https://upload.wikimedia.org/wikipedia/commons/0/09/Digital_Equipment_Corporation_1987_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+    "credit": "Digital Equipment Corporation 1987 company brand. Wikimedia Commons marks it PD-textlogo; trademark rights remain. Used as the developer brand for DEC operating systems, not a version-specific system logo. Historical DEC developer brand; current ownership/maintenance of OpenVMS has changed, as described in the system entry.",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "ultrix": {
+    "file": "logos/exp-digital-ef84b715.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Digital_Equipment_Corporation_1987_logo.svg",
+    "assetSource": "https://upload.wikimedia.org/wikipedia/commons/0/09/Digital_Equipment_Corporation_1987_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+    "credit": "Digital Equipment Corporation 1987 company brand. Wikimedia Commons marks it PD-textlogo; trademark rights remain. Used as the developer brand for DEC operating systems, not a version-specific system logo. Historical DEC developer brand; current ownership/maintenance of OpenVMS has changed, as described in the system entry.",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "sunos": {
+    "file": "logos/exp-sun-6854c926.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Sun-Logo.svg",
+    "assetSource": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Sun-Logo.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+    "credit": "Sun Microsystems company logo, extracted from original Sun/Oracle documentation. Wikimedia Commons marks it PD-textlogo; trademark rights remain. Used as the developer brand for the SunOS/Solaris series. Sun developer/product-family brand, not a current Oracle or release-specific logo.",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "solaris": {
+    "file": "logos/exp-sun-6854c926.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Sun-Logo.svg",
+    "assetSource": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Sun-Logo.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+    "credit": "Sun Microsystems company logo, extracted from original Sun/Oracle documentation. Wikimedia Commons marks it PD-textlogo; trademark rights remain. Used as the developer brand for the SunOS/Solaris series. Sun developer/product-family brand, not a current Oracle or release-specific logo.",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "opensolaris": {
+    "file": "logos/exp-sun-6854c926.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Sun-Logo.svg",
+    "assetSource": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Sun-Logo.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+    "credit": "Sun Microsystems company logo, extracted from original Sun/Oracle documentation. Wikimedia Commons marks it PD-textlogo; trademark rights remain. Used as the developer brand for the SunOS/Solaris series. Sun developer/product-family brand, not a current Oracle or release-specific logo.",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "cat-trusted-solaris-sun-2fb7467": {
+    "file": "logos/exp-sun-6854c926.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Sun-Logo.svg",
+    "assetSource": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Sun-Logo.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+    "credit": "Sun Microsystems company logo, extracted from original Sun/Oracle documentation. Wikimedia Commons marks it PD-textlogo; trademark rights remain. Used as the developer brand for the SunOS/Solaris series. Sun developer/product-family brand, not a current Oracle or release-specific logo.",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "bsd": {
+    "file": "logos/exp-bsd-daemon-1eff556a.png",
+    "source": "https://www.mckusick.com/beastie/mainpage/copyright.html",
+    "assetSource": "https://www.freebsd.org/gifs/daemon-phk.png",
+    "credit": "BSD Daemon Copyright 1988 by Marshall Kirk McKusick. All Rights Reserved. Rendering by Poul-Henning Kamp, under the Beer-Ware License. Used as the BSD family mascot in this personal educational preview, not as a version-specific release logo. Personal use is allowed by the rights holder; original license notice retained in the research attribution record.",
+    "fullColor": true,
+    "needsLightPlate": true,
+    "license": {
+      "type": "Beerware rendering; BSD Daemon personal-use permission",
+      "url": "https://www.mckusick.com/beastie/mainpage/copyright.html",
+      "notice": "----------------------------------------------------------------------------\n\"THE BEER-WARE LICENSE\" (Revision 42):\n<phk@FreeBSD.ORG> wrote this file.  As long as you retain this notice you\ncan do whatever you want with this stuff. If we meet some day, and you think\nthis stuff is worth it, you can buy me a beer in return.   Poul-Henning Kamp\n----------------------------------------------------------------------------"
+    }
+  },
+  "386bsd": {
+    "file": "logos/exp-bsd-daemon-1eff556a.png",
+    "source": "https://www.mckusick.com/beastie/mainpage/copyright.html",
+    "assetSource": "https://www.freebsd.org/gifs/daemon-phk.png",
+    "credit": "BSD Daemon Copyright 1988 by Marshall Kirk McKusick. All Rights Reserved. Rendering by Poul-Henning Kamp, under the Beer-Ware License. Used as the BSD family mascot in this personal educational preview, not as a version-specific release logo. Personal use is allowed by the rights holder; original license notice retained in the research attribution record.",
+    "fullColor": true,
+    "needsLightPlate": true,
+    "license": {
+      "type": "Beerware rendering; BSD Daemon personal-use permission",
+      "url": "https://www.mckusick.com/beastie/mainpage/copyright.html",
+      "notice": "----------------------------------------------------------------------------\n\"THE BEER-WARE LICENSE\" (Revision 42):\n<phk@FreeBSD.ORG> wrote this file.  As long as you retain this notice you\ncan do whatever you want with this stuff. If we meet some day, and you think\nthis stuff is worth it, you can buy me a beer in return.   Poul-Henning Kamp\n----------------------------------------------------------------------------"
+    }
+  },
+  "bsd2": {
+    "file": "logos/exp-bsd-daemon-1eff556a.png",
+    "source": "https://www.mckusick.com/beastie/mainpage/copyright.html",
+    "assetSource": "https://www.freebsd.org/gifs/daemon-phk.png",
+    "credit": "BSD Daemon Copyright 1988 by Marshall Kirk McKusick. All Rights Reserved. Rendering by Poul-Henning Kamp, under the Beer-Ware License. Used as the BSD family mascot in this personal educational preview, not as a version-specific release logo. Personal use is allowed by the rights holder; original license notice retained in the research attribution record.",
+    "fullColor": true,
+    "needsLightPlate": true,
+    "license": {
+      "type": "Beerware rendering; BSD Daemon personal-use permission",
+      "url": "https://www.mckusick.com/beastie/mainpage/copyright.html",
+      "notice": "----------------------------------------------------------------------------\n\"THE BEER-WARE LICENSE\" (Revision 42):\n<phk@FreeBSD.ORG> wrote this file.  As long as you retain this notice you\ncan do whatever you want with this stuff. If we meet some day, and you think\nthis stuff is worth it, you can buy me a beer in return.   Poul-Henning Kamp\n----------------------------------------------------------------------------"
+    }
+  },
+  "bsd3": {
+    "file": "logos/exp-bsd-daemon-1eff556a.png",
+    "source": "https://www.mckusick.com/beastie/mainpage/copyright.html",
+    "assetSource": "https://www.freebsd.org/gifs/daemon-phk.png",
+    "credit": "BSD Daemon Copyright 1988 by Marshall Kirk McKusick. All Rights Reserved. Rendering by Poul-Henning Kamp, under the Beer-Ware License. Used as the BSD family mascot in this personal educational preview, not as a version-specific release logo. Personal use is allowed by the rights holder; original license notice retained in the research attribution record.",
+    "fullColor": true,
+    "needsLightPlate": true,
+    "license": {
+      "type": "Beerware rendering; BSD Daemon personal-use permission",
+      "url": "https://www.mckusick.com/beastie/mainpage/copyright.html",
+      "notice": "----------------------------------------------------------------------------\n\"THE BEER-WARE LICENSE\" (Revision 42):\n<phk@FreeBSD.ORG> wrote this file.  As long as you retain this notice you\ncan do whatever you want with this stuff. If we meet some day, and you think\nthis stuff is worth it, you can buy me a beer in return.   Poul-Henning Kamp\n----------------------------------------------------------------------------"
+    }
+  },
+  "bsd4": {
+    "file": "logos/exp-bsd-daemon-1eff556a.png",
+    "source": "https://www.mckusick.com/beastie/mainpage/copyright.html",
+    "assetSource": "https://www.freebsd.org/gifs/daemon-phk.png",
+    "credit": "BSD Daemon Copyright 1988 by Marshall Kirk McKusick. All Rights Reserved. Rendering by Poul-Henning Kamp, under the Beer-Ware License. Used as the BSD family mascot in this personal educational preview, not as a version-specific release logo. Personal use is allowed by the rights holder; original license notice retained in the research attribution record.",
+    "fullColor": true,
+    "needsLightPlate": true,
+    "license": {
+      "type": "Beerware rendering; BSD Daemon personal-use permission",
+      "url": "https://www.mckusick.com/beastie/mainpage/copyright.html",
+      "notice": "----------------------------------------------------------------------------\n\"THE BEER-WARE LICENSE\" (Revision 42):\n<phk@FreeBSD.ORG> wrote this file.  As long as you retain this notice you\ncan do whatever you want with this stuff. If we meet some day, and you think\nthis stuff is worth it, you can buy me a beer in return.   Poul-Henning Kamp\n----------------------------------------------------------------------------"
+    }
+  },
+  "bsd42": {
+    "file": "logos/exp-bsd-daemon-1eff556a.png",
+    "source": "https://www.mckusick.com/beastie/mainpage/copyright.html",
+    "assetSource": "https://www.freebsd.org/gifs/daemon-phk.png",
+    "credit": "BSD Daemon Copyright 1988 by Marshall Kirk McKusick. All Rights Reserved. Rendering by Poul-Henning Kamp, under the Beer-Ware License. Used as the BSD family mascot in this personal educational preview, not as a version-specific release logo. Personal use is allowed by the rights holder; original license notice retained in the research attribution record.",
+    "fullColor": true,
+    "needsLightPlate": true,
+    "license": {
+      "type": "Beerware rendering; BSD Daemon personal-use permission",
+      "url": "https://www.mckusick.com/beastie/mainpage/copyright.html",
+      "notice": "----------------------------------------------------------------------------\n\"THE BEER-WARE LICENSE\" (Revision 42):\n<phk@FreeBSD.ORG> wrote this file.  As long as you retain this notice you\ncan do whatever you want with this stuff. If we meet some day, and you think\nthis stuff is worth it, you can buy me a beer in return.   Poul-Henning Kamp\n----------------------------------------------------------------------------"
+    }
+  },
+  "bsd43": {
+    "file": "logos/exp-bsd-daemon-1eff556a.png",
+    "source": "https://www.mckusick.com/beastie/mainpage/copyright.html",
+    "assetSource": "https://www.freebsd.org/gifs/daemon-phk.png",
+    "credit": "BSD Daemon Copyright 1988 by Marshall Kirk McKusick. All Rights Reserved. Rendering by Poul-Henning Kamp, under the Beer-Ware License. Used as the BSD family mascot in this personal educational preview, not as a version-specific release logo. Personal use is allowed by the rights holder; original license notice retained in the research attribution record.",
+    "fullColor": true,
+    "needsLightPlate": true,
+    "license": {
+      "type": "Beerware rendering; BSD Daemon personal-use permission",
+      "url": "https://www.mckusick.com/beastie/mainpage/copyright.html",
+      "notice": "----------------------------------------------------------------------------\n\"THE BEER-WARE LICENSE\" (Revision 42):\n<phk@FreeBSD.ORG> wrote this file.  As long as you retain this notice you\ncan do whatever you want with this stuff. If we meet some day, and you think\nthis stuff is worth it, you can buy me a beer in return.   Poul-Henning Kamp\n----------------------------------------------------------------------------"
+    }
+  },
+  "bsdnet2": {
+    "file": "logos/exp-bsd-daemon-1eff556a.png",
+    "source": "https://www.mckusick.com/beastie/mainpage/copyright.html",
+    "assetSource": "https://www.freebsd.org/gifs/daemon-phk.png",
+    "credit": "BSD Daemon Copyright 1988 by Marshall Kirk McKusick. All Rights Reserved. Rendering by Poul-Henning Kamp, under the Beer-Ware License. Used as the BSD family mascot in this personal educational preview, not as a version-specific release logo. Personal use is allowed by the rights holder; original license notice retained in the research attribution record.",
+    "fullColor": true,
+    "needsLightPlate": true,
+    "license": {
+      "type": "Beerware rendering; BSD Daemon personal-use permission",
+      "url": "https://www.mckusick.com/beastie/mainpage/copyright.html",
+      "notice": "----------------------------------------------------------------------------\n\"THE BEER-WARE LICENSE\" (Revision 42):\n<phk@FreeBSD.ORG> wrote this file.  As long as you retain this notice you\ncan do whatever you want with this stuff. If we meet some day, and you think\nthis stuff is worth it, you can buy me a beer in return.   Poul-Henning Kamp\n----------------------------------------------------------------------------"
+    }
+  },
+  "bsd44": {
+    "file": "logos/exp-bsd-daemon-1eff556a.png",
+    "source": "https://www.mckusick.com/beastie/mainpage/copyright.html",
+    "assetSource": "https://www.freebsd.org/gifs/daemon-phk.png",
+    "credit": "BSD Daemon Copyright 1988 by Marshall Kirk McKusick. All Rights Reserved. Rendering by Poul-Henning Kamp, under the Beer-Ware License. Used as the BSD family mascot in this personal educational preview, not as a version-specific release logo. Personal use is allowed by the rights holder; original license notice retained in the research attribution record.",
+    "fullColor": true,
+    "needsLightPlate": true,
+    "license": {
+      "type": "Beerware rendering; BSD Daemon personal-use permission",
+      "url": "https://www.mckusick.com/beastie/mainpage/copyright.html",
+      "notice": "----------------------------------------------------------------------------\n\"THE BEER-WARE LICENSE\" (Revision 42):\n<phk@FreeBSD.ORG> wrote this file.  As long as you retain this notice you\ncan do whatever you want with this stuff. If we meet some day, and you think\nthis stuff is worth it, you can buy me a beer in return.   Poul-Henning Kamp\n----------------------------------------------------------------------------"
+    }
+  },
+  "bsd44lite": {
+    "file": "logos/exp-bsd-daemon-1eff556a.png",
+    "source": "https://www.mckusick.com/beastie/mainpage/copyright.html",
+    "assetSource": "https://www.freebsd.org/gifs/daemon-phk.png",
+    "credit": "BSD Daemon Copyright 1988 by Marshall Kirk McKusick. All Rights Reserved. Rendering by Poul-Henning Kamp, under the Beer-Ware License. Used as the BSD family mascot in this personal educational preview, not as a version-specific release logo. Personal use is allowed by the rights holder; original license notice retained in the research attribution record.",
+    "fullColor": true,
+    "needsLightPlate": true,
+    "license": {
+      "type": "Beerware rendering; BSD Daemon personal-use permission",
+      "url": "https://www.mckusick.com/beastie/mainpage/copyright.html",
+      "notice": "----------------------------------------------------------------------------\n\"THE BEER-WARE LICENSE\" (Revision 42):\n<phk@FreeBSD.ORG> wrote this file.  As long as you retain this notice you\ncan do whatever you want with this stuff. If we meet some day, and you think\nthis stuff is worth it, you can buy me a beer in return.   Poul-Henning Kamp\n----------------------------------------------------------------------------"
+    }
+  },
+  "cpm": {
+    "file": "logos/exp-digitalresearch-bde80640.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Digital_Research_logo-only_1990.svg",
+    "assetSource": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Digital_Research_logo-only_1990.svg",
+    "credit": "Digital Research company mark introduced in 1990. Original vendor artwork reproduced by Wikimedia Commons, PD-textlogo. Shared as a developer-family mark for CP/M and Digital Research DOS systems, not as an assertion that the 1990 logo existed at each system launch.",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "cpm86": {
+    "file": "logos/exp-digitalresearch-bde80640.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Digital_Research_logo-only_1990.svg",
+    "assetSource": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Digital_Research_logo-only_1990.svg",
+    "credit": "Digital Research company mark introduced in 1990. Original vendor artwork reproduced by Wikimedia Commons, PD-textlogo. Shared as a developer-family mark for CP/M and Digital Research DOS systems, not as an assertion that the 1990 logo existed at each system launch.",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "mpm": {
+    "file": "logos/exp-digitalresearch-bde80640.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Digital_Research_logo-only_1990.svg",
+    "assetSource": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Digital_Research_logo-only_1990.svg",
+    "credit": "Digital Research company mark introduced in 1990. Original vendor artwork reproduced by Wikimedia Commons, PD-textlogo. Shared as a developer-family mark for CP/M and Digital Research DOS systems, not as an assertion that the 1990 logo existed at each system launch.",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "concurrentcpm": {
+    "file": "logos/exp-digitalresearch-bde80640.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Digital_Research_logo-only_1990.svg",
+    "assetSource": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Digital_Research_logo-only_1990.svg",
+    "credit": "Digital Research company mark introduced in 1990. Original vendor artwork reproduced by Wikimedia Commons, PD-textlogo. Shared as a developer-family mark for CP/M and Digital Research DOS systems, not as an assertion that the 1990 logo existed at each system launch.",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "concurrentdos": {
+    "file": "logos/exp-digitalresearch-bde80640.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Digital_Research_logo-only_1990.svg",
+    "assetSource": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Digital_Research_logo-only_1990.svg",
+    "credit": "Digital Research company mark introduced in 1990. Original vendor artwork reproduced by Wikimedia Commons, PD-textlogo. Shared as a developer-family mark for CP/M and Digital Research DOS systems, not as an assertion that the 1990 logo existed at each system launch.",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "drdos": {
+    "file": "logos/exp-digitalresearch-bde80640.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Digital_Research_logo-only_1990.svg",
+    "assetSource": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Digital_Research_logo-only_1990.svg",
+    "credit": "Digital Research company mark introduced in 1990. Original vendor artwork reproduced by Wikimedia Commons, PD-textlogo. Shared as a developer-family mark for CP/M and Digital Research DOS systems, not as an assertion that the 1990 logo existed at each system launch.",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "ataritos": {
+    "file": "logos/exp-atari-d4cfe97c.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Atari_logo.svg",
+    "assetSource": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Atari_logo.svg",
+    "credit": "Atari company brand, Wikimedia Commons reproduction. Used to identify Atari-developed TOS and DOS systems; not used for independent compatible operating systems.",
+    "fullColor": true
+  },
+  "cat-atari-unix-atari-f0f871c": {
+    "file": "logos/exp-atari-d4cfe97c.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Atari_logo.svg",
+    "assetSource": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Atari_logo.svg",
+    "credit": "Atari company brand, Wikimedia Commons reproduction. Used to identify Atari-developed TOS and DOS systems; not used for independent compatible operating systems.",
+    "fullColor": true
+  },
+  "cat-dip-dos-atari-a480a91": {
+    "file": "logos/exp-atari-d4cfe97c.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Atari_logo.svg",
+    "assetSource": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Atari_logo.svg",
+    "credit": "Atari company brand, Wikimedia Commons reproduction. Used to identify Atari-developed TOS and DOS systems; not used for independent compatible operating systems.",
+    "fullColor": true
+  },
+  "cat-atari-dos-atari-1dafe88": {
+    "file": "logos/exp-atari-d4cfe97c.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Atari_logo.svg",
+    "assetSource": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Atari_logo.svg",
+    "credit": "Atari company brand, Wikimedia Commons reproduction. Used to identify Atari-developed TOS and DOS systems; not used for independent compatible operating systems.",
+    "fullColor": true
+  },
+  "cat-genode-922aa32": {
+    "file": "logos/exp-genode-9ab814df.ico",
+    "source": "https://genode.org/",
+    "assetSource": "https://genode.org/css/genodeicon.ico",
+    "credit": "Genode project icon from the official website. Copyright and trademark rights remain with Genode Labs and the project.",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "cat-toaruos-1556dbb": {
+    "file": "logos/exp-toaruos-fc89a387.png",
+    "source": "https://toaruos.org/",
+    "assetSource": "https://toaruos.org/theme/images/logo_login.png",
+    "credit": "ToaruOS project logo from the official website, unchanged. Copyright remains with the ToaruOS project.",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "cat-v7m-dec-fe13b7d": {
+    "file": "logos/exp-digital-ef84b715.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Digital_Equipment_Corporation_1987_logo.svg",
+    "assetSource": "https://upload.wikimedia.org/wikipedia/commons/0/09/Digital_Equipment_Corporation_1987_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+    "credit": "Digital Equipment Corporation 1987 company brand. Wikimedia Commons marks it PD-textlogo; trademark rights remain. Used as the developer brand for DEC operating systems, not a version-specific system logo.",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "cat-aos-ibm-3552207": {
+    "file": "logos/exp-ibm-e8cf7528.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:IBM_logo.svg",
+    "assetSource": "https://upload.wikimedia.org/wikipedia/commons/5/51/IBM_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+    "credit": "IBM company brand, designed by Paul Rand. Wikimedia Commons marks it PD-textlogo; trademark rights remain. Used as the developer brand for IBM operating-system series, not as a claim about the logo used by each historical release.",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "cat-rt-pc-aos-ibm-cec61d3": {
+    "file": "logos/exp-ibm-e8cf7528.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:IBM_logo.svg",
+    "assetSource": "https://upload.wikimedia.org/wikipedia/commons/5/51/IBM_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+    "credit": "IBM company brand, designed by Paul Rand. Wikimedia Commons marks it PD-textlogo; trademark rights remain. Used as the developer brand for IBM operating-system series, not as a claim about the logo used by each historical release.",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "cat-dec-osf-1-axp-51c1367": {
+    "file": "logos/exp-digital-ef84b715.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Digital_Equipment_Corporation_1987_logo.svg",
+    "assetSource": "https://upload.wikimedia.org/wikipedia/commons/0/09/Digital_Equipment_Corporation_1987_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+    "credit": "Digital Equipment Corporation 1987 company brand. Wikimedia Commons marks it PD-textlogo; trademark rights remain. Used as the developer brand for DEC operating systems, not a version-specific system logo.",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "cat-cpix-ibm-c03976e": {
+    "file": "logos/exp-ibm-e8cf7528.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:IBM_logo.svg",
+    "assetSource": "https://upload.wikimedia.org/wikipedia/commons/5/51/IBM_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+    "credit": "IBM company brand, designed by Paul Rand. Wikimedia Commons marks it PD-textlogo; trademark rights remain. Used as the developer brand for IBM operating-system series, not as a claim about the logo used by each historical release.",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "cat-4680-os-ibm-a679099": {
+    "file": "logos/exp-ibm-e8cf7528.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:IBM_logo.svg",
+    "assetSource": "https://upload.wikimedia.org/wikipedia/commons/5/51/IBM_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+    "credit": "IBM company brand, designed by Paul Rand. Wikimedia Commons marks it PD-textlogo; trademark rights remain. Used as the developer brand for IBM operating-system series, not as a claim about the logo used by each historical release.",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "cat-concurrent-cp-m-68k-digital-research-b654574": {
+    "file": "logos/exp-digitalresearch-bde80640.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Digital_Research_logo-only_1990.svg",
+    "assetSource": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Digital_Research_logo-only_1990.svg",
+    "credit": "Digital Research company mark introduced in 1990. Original vendor artwork reproduced by Wikimedia Commons, PD-textlogo. Shared as a developer-family mark for CP/M and Digital Research DOS systems, not as an assertion that the 1990 logo existed at each system launch.",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "cat-concurrent-cpm-80-digital-research-2f8e0a1": {
+    "file": "logos/exp-digitalresearch-bde80640.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Digital_Research_logo-only_1990.svg",
+    "assetSource": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Digital_Research_logo-only_1990.svg",
+    "credit": "Digital Research company mark introduced in 1990. Original vendor artwork reproduced by Wikimedia Commons, PD-textlogo. Shared as a developer-family mark for CP/M and Digital Research DOS systems, not as an assertion that the 1990 logo existed at each system launch.",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "cat-cp-m-80-digital-research-19079c2": {
+    "file": "logos/exp-digitalresearch-bde80640.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Digital_Research_logo-only_1990.svg",
+    "assetSource": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Digital_Research_logo-only_1990.svg",
+    "credit": "Digital Research company mark introduced in 1990. Original vendor artwork reproduced by Wikimedia Commons, PD-textlogo. Shared as a developer-family mark for CP/M and Digital Research DOS systems, not as an assertion that the 1990 logo existed at each system launch.",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "cat-dos-plus-digital-research-285dd5c": {
+    "file": "logos/exp-digitalresearch-bde80640.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Digital_Research_logo-only_1990.svg",
+    "assetSource": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Digital_Research_logo-only_1990.svg",
+    "credit": "Digital Research company mark introduced in 1990. Original vendor artwork reproduced by Wikimedia Commons, PD-textlogo. Shared as a developer-family mark for CP/M and Digital Research DOS systems, not as an assertion that the 1990 logo existed at each system launch.",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "cat-dr-palmdos-digital-research-774ee73": {
+    "file": "logos/exp-digitalresearch-bde80640.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Digital_Research_logo-only_1990.svg",
+    "assetSource": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Digital_Research_logo-only_1990.svg",
+    "credit": "Digital Research company mark introduced in 1990. Original vendor artwork reproduced by Wikimedia Commons, PD-textlogo. Shared as a developer-family mark for CP/M and Digital Research DOS systems, not as an assertion that the 1990 logo existed at each system launch.",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "cat-flexos-digital-research-7bceb93": {
+    "file": "logos/exp-digitalresearch-bde80640.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Digital_Research_logo-only_1990.svg",
+    "assetSource": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Digital_Research_logo-only_1990.svg",
+    "credit": "Digital Research company mark introduced in 1990. Original vendor artwork reproduced by Wikimedia Commons, PD-textlogo. Shared as a developer-family mark for CP/M and Digital Research DOS systems, not as an assertion that the 1990 logo existed at each system launch.",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "cat-mp-m-80-digital-research-3fd840a": {
+    "file": "logos/exp-digitalresearch-bde80640.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Digital_Research_logo-only_1990.svg",
+    "assetSource": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Digital_Research_logo-only_1990.svg",
+    "credit": "Digital Research company mark introduced in 1990. Original vendor artwork reproduced by Wikimedia Commons, PD-textlogo. Shared as a developer-family mark for CP/M and Digital Research DOS systems, not as an assertion that the 1990 logo existed at each system launch.",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "cat-mp-m-86-digital-research-5abf6ce": {
+    "file": "logos/exp-digitalresearch-bde80640.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Digital_Research_logo-only_1990.svg",
+    "assetSource": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Digital_Research_logo-only_1990.svg",
+    "credit": "Digital Research company mark introduced in 1990. Original vendor artwork reproduced by Wikimedia Commons, PD-textlogo. Shared as a developer-family mark for CP/M and Digital Research DOS systems, not as an assertion that the 1990 logo existed at each system launch.",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "cat-batch-11-dos-11-dec-77ba03e": {
+    "file": "logos/exp-digital-ef84b715.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Digital_Equipment_Corporation_1987_logo.svg",
+    "assetSource": "https://upload.wikimedia.org/wikipedia/commons/0/09/Digital_Equipment_Corporation_1987_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+    "credit": "Digital Equipment Corporation 1987 company brand. Wikimedia Commons marks it PD-textlogo; trademark rights remain. Used as the developer brand for DEC operating systems, not a version-specific system logo.",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "cat-rsx-11m-dec-ed84739": {
+    "file": "logos/exp-digital-ef84b715.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Digital_Equipment_Corporation_1987_logo.svg",
+    "assetSource": "https://upload.wikimedia.org/wikipedia/commons/0/09/Digital_Equipment_Corporation_1987_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+    "credit": "Digital Equipment Corporation 1987 company brand. Wikimedia Commons marks it PD-textlogo; trademark rights remain. Used as the developer brand for DEC operating systems, not a version-specific system logo.",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "cat-rsx-11m-dec-8f8ed6c": {
+    "file": "logos/exp-digital-ef84b715.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Digital_Equipment_Corporation_1987_logo.svg",
+    "assetSource": "https://upload.wikimedia.org/wikipedia/commons/0/09/Digital_Equipment_Corporation_1987_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+    "credit": "Digital Equipment Corporation 1987 company brand. Wikimedia Commons marks it PD-textlogo; trademark rights remain. Used as the developer brand for DEC operating systems, not a version-specific system logo.",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "cat-rsx-11s-dec-af5abcc": {
+    "file": "logos/exp-digital-ef84b715.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Digital_Equipment_Corporation_1987_logo.svg",
+    "assetSource": "https://upload.wikimedia.org/wikipedia/commons/0/09/Digital_Equipment_Corporation_1987_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+    "credit": "Digital Equipment Corporation 1987 company brand. Wikimedia Commons marks it PD-textlogo; trademark rights remain. Used as the developer brand for DEC operating systems, not a version-specific system logo.",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "cat-rsx-15-dec-d85bf6d": {
+    "file": "logos/exp-digital-ef84b715.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Digital_Equipment_Corporation_1987_logo.svg",
+    "assetSource": "https://upload.wikimedia.org/wikipedia/commons/0/09/Digital_Equipment_Corporation_1987_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+    "credit": "Digital Equipment Corporation 1987 company brand. Wikimedia Commons marks it PD-textlogo; trademark rights remain. Used as the developer brand for DEC operating systems, not a version-specific system logo.",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "cat-ias-dec-6a66524": {
+    "file": "logos/exp-digital-ef84b715.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Digital_Equipment_Corporation_1987_logo.svg",
+    "assetSource": "https://upload.wikimedia.org/wikipedia/commons/0/09/Digital_Equipment_Corporation_1987_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+    "credit": "Digital Equipment Corporation 1987 company brand. Wikimedia Commons marks it PD-textlogo; trademark rights remain. Used as the developer brand for DEC operating systems, not a version-specific system logo.",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "cat-micro-rsx-dec-b69a10c": {
+    "file": "logos/exp-digital-ef84b715.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Digital_Equipment_Corporation_1987_logo.svg",
+    "assetSource": "https://upload.wikimedia.org/wikipedia/commons/0/09/Digital_Equipment_Corporation_1987_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+    "credit": "Digital Equipment Corporation 1987 company brand. Wikimedia Commons marks it PD-textlogo; trademark rights remain. Used as the developer brand for DEC operating systems, not a version-specific system logo.",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "cat-rsx-20f-dec-d136c09": {
+    "file": "logos/exp-digital-ef84b715.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Digital_Equipment_Corporation_1987_logo.svg",
+    "assetSource": "https://upload.wikimedia.org/wikipedia/commons/0/09/Digital_Equipment_Corporation_1987_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+    "credit": "Digital Equipment Corporation 1987 company brand. Wikimedia Commons marks it PD-textlogo; trademark rights remain. Used as the developer brand for DEC operating systems, not a version-specific system logo.",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "cat-vaxeln-dec-564fbf7": {
+    "file": "logos/exp-digital-ef84b715.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Digital_Equipment_Corporation_1987_logo.svg",
+    "assetSource": "https://upload.wikimedia.org/wikipedia/commons/0/09/Digital_Equipment_Corporation_1987_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+    "credit": "Digital Equipment Corporation 1987 company brand. Wikimedia Commons marks it PD-textlogo; trademark rights remain. Used as the developer brand for DEC operating systems, not a version-specific system logo.",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "cat-desktop-vms-2b212b5": {
+    "file": "logos/exp-digital-ef84b715.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Digital_Equipment_Corporation_1987_logo.svg",
+    "assetSource": "https://upload.wikimedia.org/wikipedia/commons/0/09/Digital_Equipment_Corporation_1987_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+    "credit": "Digital Equipment Corporation 1987 company brand. Wikimedia Commons marks it PD-textlogo; trademark rights remain. Used as the developer brand for DEC operating systems, not a version-specific system logo.",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "cat-microvms-dec-031b82c": {
+    "file": "logos/exp-digital-ef84b715.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Digital_Equipment_Corporation_1987_logo.svg",
+    "assetSource": "https://upload.wikimedia.org/wikipedia/commons/0/09/Digital_Equipment_Corporation_1987_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+    "credit": "Digital Equipment Corporation 1987 company brand. Wikimedia Commons marks it PD-textlogo; trademark rights remain. Used as the developer brand for DEC operating systems, not a version-specific system logo.",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "cat-bsepp-vm-bse-ibm-c652024": {
+    "file": "logos/exp-ibm-e8cf7528.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:IBM_logo.svg",
+    "assetSource": "https://upload.wikimedia.org/wikipedia/commons/5/51/IBM_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+    "credit": "IBM company brand, designed by Paul Rand. Wikimedia Commons marks it PD-textlogo; trademark rights remain. Used as the developer brand for IBM operating-system series, not as a claim about the logo used by each historical release.",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "cat-cp-cms-ibm-e1e8108": {
+    "file": "logos/exp-ibm-e8cf7528.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:IBM_logo.svg",
+    "assetSource": "https://upload.wikimedia.org/wikipedia/commons/5/51/IBM_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+    "credit": "IBM company brand, designed by Paul Rand. Wikimedia Commons marks it PD-textlogo; trademark rights remain. Used as the developer brand for IBM operating-system series, not as a claim about the logo used by each historical release.",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "cat-im-370-ibm-29530f7": {
+    "file": "logos/exp-ibm-e8cf7528.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:IBM_logo.svg",
+    "assetSource": "https://upload.wikimedia.org/wikipedia/commons/5/51/IBM_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+    "credit": "IBM company brand, designed by Paul Rand. Wikimedia Commons marks it PD-textlogo; trademark rights remain. Used as the developer brand for IBM operating-system series, not as a claim about the logo used by each historical release.",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "cat-sepp-vm-se-ibm-b1c170b": {
+    "file": "logos/exp-ibm-e8cf7528.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:IBM_logo.svg",
+    "assetSource": "https://upload.wikimedia.org/wikipedia/commons/5/51/IBM_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+    "credit": "IBM company brand, designed by Paul Rand. Wikimedia Commons marks it PD-textlogo; trademark rights remain. Used as the developer brand for IBM operating-system series, not as a claim about the logo used by each historical release.",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "cat-tos-360-ibm-fa36551": {
+    "file": "logos/exp-ibm-e8cf7528.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:IBM_logo.svg",
+    "assetSource": "https://upload.wikimedia.org/wikipedia/commons/5/51/IBM_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+    "credit": "IBM company brand, designed by Paul Rand. Wikimedia Commons marks it PD-textlogo; trademark rights remain. Used as the developer brand for IBM operating-system series, not as a claim about the logo used by each historical release.",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "cat-ibsys-ibm-4f6ad93": {
+    "file": "logos/exp-ibm-e8cf7528.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:IBM_logo.svg",
+    "assetSource": "https://upload.wikimedia.org/wikipedia/commons/5/51/IBM_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+    "credit": "IBM company brand, designed by Paul Rand. Wikimedia Commons marks it PD-textlogo; trademark rights remain. Used as the developer brand for IBM operating-system series, not as a claim about the logo used by each historical release.",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "cat-os-mvt-ibm-ed8a830": {
+    "file": "logos/exp-ibm-e8cf7528.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:IBM_logo.svg",
+    "assetSource": "https://upload.wikimedia.org/wikipedia/commons/5/51/IBM_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+    "credit": "IBM company brand, designed by Paul Rand. Wikimedia Commons marks it PD-textlogo; trademark rights remain. Used as the developer brand for IBM operating-system series, not as a claim about the logo used by each historical release.",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "cat-os-pcp-ibm-77babc5": {
+    "file": "logos/exp-ibm-e8cf7528.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:IBM_logo.svg",
+    "assetSource": "https://upload.wikimedia.org/wikipedia/commons/5/51/IBM_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+    "credit": "IBM company brand, designed by Paul Rand. Wikimedia Commons marks it PD-textlogo; trademark rights remain. Used as the developer brand for IBM operating-system series, not as a claim about the logo used by each historical release.",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "cat-srtos-ibm-dbcbd1d": {
+    "file": "logos/exp-ibm-e8cf7528.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:IBM_logo.svg",
+    "assetSource": "https://upload.wikimedia.org/wikipedia/commons/5/51/IBM_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+    "credit": "IBM company brand, designed by Paul Rand. Wikimedia Commons marks it PD-textlogo; trademark rights remain. Used as the developer brand for IBM operating-system series, not as a claim about the logo used by each historical release.",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "cat-cpf-ibm-e4716b3": {
+    "file": "logos/exp-ibm-e8cf7528.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:IBM_logo.svg",
+    "assetSource": "https://upload.wikimedia.org/wikipedia/commons/5/51/IBM_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+    "credit": "IBM company brand, designed by Paul Rand. Wikimedia Commons marks it PD-textlogo; trademark rights remain. Used as the developer brand for IBM operating-system series, not as a claim about the logo used by each historical release.",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "cat-os-400-ibm-dba555e": {
+    "file": "logos/exp-ibm-e8cf7528.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:IBM_logo.svg",
+    "assetSource": "https://upload.wikimedia.org/wikipedia/commons/5/51/IBM_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+    "credit": "IBM company brand, designed by Paul Rand. Wikimedia Commons marks it PD-textlogo; trademark rights remain. Used as the developer brand for IBM operating-system series, not as a claim about the logo used by each historical release.",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "cat-bos-360-ibm-241be68": {
+    "file": "logos/exp-ibm-e8cf7528.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:IBM_logo.svg",
+    "assetSource": "https://upload.wikimedia.org/wikipedia/commons/5/51/IBM_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+    "credit": "IBM company brand, designed by Paul Rand. Wikimedia Commons marks it PD-textlogo; trademark rights remain. Used as the developer brand for IBM operating-system series, not as a claim about the logo used by each historical release.",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "cat-cp-40-cp-67-ibm-56460ae": {
+    "file": "logos/exp-ibm-e8cf7528.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:IBM_logo.svg",
+    "assetSource": "https://upload.wikimedia.org/wikipedia/commons/5/51/IBM_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+    "credit": "IBM company brand, designed by Paul Rand. Wikimedia Commons marks it PD-textlogo; trademark rights remain. Used as the developer brand for IBM operating-system series, not as a claim about the logo used by each historical release.",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "cat-fortran-monitor-system-fms-ibm-68be9db": {
+    "file": "logos/exp-ibm-e8cf7528.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:IBM_logo.svg",
+    "assetSource": "https://upload.wikimedia.org/wikipedia/commons/5/51/IBM_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+    "credit": "IBM company brand, designed by Paul Rand. Wikimedia Commons marks it PD-textlogo; trademark rights remain. Used as the developer brand for IBM operating-system series, not as a claim about the logo used by each historical release.",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "cat-ibm-1410-7010-os-ibm-3dca6e0": {
+    "file": "logos/exp-ibm-e8cf7528.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:IBM_logo.svg",
+    "assetSource": "https://upload.wikimedia.org/wikipedia/commons/5/51/IBM_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+    "credit": "IBM company brand, designed by Paul Rand. Wikimedia Commons marks it PD-textlogo; trademark rights remain. Used as the developer brand for IBM operating-system series, not as a claim about the logo used by each historical release.",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "cat-ssp-ibm-c272185": {
+    "file": "logos/exp-ibm-e8cf7528.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:IBM_logo.svg",
+    "assetSource": "https://upload.wikimedia.org/wikipedia/commons/5/51/IBM_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+    "credit": "IBM company brand, designed by Paul Rand. Wikimedia Commons marks it PD-textlogo; trademark rights remain. Used as the developer brand for IBM operating-system series, not as a claim about the logo used by each historical release.",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "cat-system-3-ibm-58da139": {
+    "file": "logos/exp-ibm-e8cf7528.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:IBM_logo.svg",
+    "assetSource": "https://upload.wikimedia.org/wikipedia/commons/5/51/IBM_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+    "credit": "IBM company brand, designed by Paul Rand. Wikimedia Commons marks it PD-textlogo; trademark rights remain. Used as the developer brand for IBM operating-system series, not as a claim about the logo used by each historical release.",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "cat-system-32-ibm-171c75f": {
+    "file": "logos/exp-ibm-e8cf7528.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:IBM_logo.svg",
+    "assetSource": "https://upload.wikimedia.org/wikipedia/commons/5/51/IBM_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+    "credit": "IBM company brand, designed by Paul Rand. Wikimedia Commons marks it PD-textlogo; trademark rights remain. Used as the developer brand for IBM operating-system series, not as a claim about the logo used by each historical release.",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "cat-tss-360-ibm-a1e9cb4": {
+    "file": "logos/exp-ibm-e8cf7528.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:IBM_logo.svg",
+    "assetSource": "https://upload.wikimedia.org/wikipedia/commons/5/51/IBM_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+    "credit": "IBM company brand, designed by Paul Rand. Wikimedia Commons marks it PD-textlogo; trademark rights remain. Used as the developer brand for IBM operating-system series, not as a claim about the logo used by each historical release.",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "cat-rt-11-dec-5a54ee5": {
+    "file": "logos/exp-digital-ef84b715.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Digital_Equipment_Corporation_1987_logo.svg",
+    "assetSource": "https://upload.wikimedia.org/wikipedia/commons/0/09/Digital_Equipment_Corporation_1987_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+    "credit": "Digital Equipment Corporation 1987 company brand. Wikimedia Commons marks it PD-textlogo; trademark rights remain. Used as the developer brand for DEC operating systems, not a version-specific system logo.",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "cat-gamma-11-dec-f41b766": {
+    "file": "logos/exp-digital-ef84b715.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Digital_Equipment_Corporation_1987_logo.svg",
+    "assetSource": "https://upload.wikimedia.org/wikipedia/commons/0/09/Digital_Equipment_Corporation_1987_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+    "credit": "Digital Equipment Corporation 1987 company brand. Wikimedia Commons marks it PD-textlogo; trademark rights remain. Used as the developer brand for DEC operating systems, not a version-specific system logo.",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "cat-ms-8-dec-52dd364": {
+    "file": "logos/exp-digital-ef84b715.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Digital_Equipment_Corporation_1987_logo.svg",
+    "assetSource": "https://upload.wikimedia.org/wikipedia/commons/0/09/Digital_Equipment_Corporation_1987_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+    "credit": "Digital Equipment Corporation 1987 company brand. Wikimedia Commons marks it PD-textlogo; trademark rights remain. Used as the developer brand for DEC operating systems, not a version-specific system logo.",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "cat-multi-8-dec-9cde1b6": {
+    "file": "logos/exp-digital-ef84b715.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Digital_Equipment_Corporation_1987_logo.svg",
+    "assetSource": "https://upload.wikimedia.org/wikipedia/commons/0/09/Digital_Equipment_Corporation_1987_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+    "credit": "Digital Equipment Corporation 1987 company brand. Wikimedia Commons marks it PD-textlogo; trademark rights remain. Used as the developer brand for DEC operating systems, not a version-specific system logo.",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "cat-multos-dec-02ca7b4": {
+    "file": "logos/exp-digital-ef84b715.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Digital_Equipment_Corporation_1987_logo.svg",
+    "assetSource": "https://upload.wikimedia.org/wikipedia/commons/0/09/Digital_Equipment_Corporation_1987_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+    "credit": "Digital Equipment Corporation 1987 company brand. Wikimedia Commons marks it PD-textlogo; trademark rights remain. Used as the developer brand for DEC operating systems, not a version-specific system logo.",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "cat-multos-8-dec-b4bfacb": {
+    "file": "logos/exp-digital-ef84b715.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Digital_Equipment_Corporation_1987_logo.svg",
+    "assetSource": "https://upload.wikimedia.org/wikipedia/commons/0/09/Digital_Equipment_Corporation_1987_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+    "credit": "Digital Equipment Corporation 1987 company brand. Wikimedia Commons marks it PD-textlogo; trademark rights remain. Used as the developer brand for DEC operating systems, not a version-specific system logo.",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "cat-ps-8-dec-cccbde0": {
+    "file": "logos/exp-digital-ef84b715.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Digital_Equipment_Corporation_1987_logo.svg",
+    "assetSource": "https://upload.wikimedia.org/wikipedia/commons/0/09/Digital_Equipment_Corporation_1987_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+    "credit": "Digital Equipment Corporation 1987 company brand. Wikimedia Commons marks it PD-textlogo; trademark rights remain. Used as the developer brand for DEC operating systems, not a version-specific system logo.",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "cat-os-78-dec-0221f97": {
+    "file": "logos/exp-digital-ef84b715.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Digital_Equipment_Corporation_1987_logo.svg",
+    "assetSource": "https://upload.wikimedia.org/wikipedia/commons/0/09/Digital_Equipment_Corporation_1987_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+    "credit": "Digital Equipment Corporation 1987 company brand. Wikimedia Commons marks it PD-textlogo; trademark rights remain. Used as the developer brand for DEC operating systems, not a version-specific system logo.",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "cat-k42-ibm-31f5c35": {
+    "file": "logos/exp-ibm-e8cf7528.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:IBM_logo.svg",
+    "assetSource": "https://upload.wikimedia.org/wikipedia/commons/5/51/IBM_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+    "credit": "IBM company brand, designed by Paul Rand. Wikimedia Commons marks it PD-textlogo; trademark rights remain. Used as the developer brand for IBM operating-system series, not as a claim about the logo used by each historical release.",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "cat-caps-11-dec-6c56654": {
+    "file": "logos/exp-digital-ef84b715.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Digital_Equipment_Corporation_1987_logo.svg",
+    "assetSource": "https://upload.wikimedia.org/wikipedia/commons/0/09/Digital_Equipment_Corporation_1987_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+    "credit": "Digital Equipment Corporation 1987 company brand. Wikimedia Commons marks it PD-textlogo; trademark rights remain. Used as the developer brand for DEC operating systems, not a version-specific system logo.",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "cat-caps-8-dec-c7b1a94": {
+    "file": "logos/exp-digital-ef84b715.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Digital_Equipment_Corporation_1987_logo.svg",
+    "assetSource": "https://upload.wikimedia.org/wikipedia/commons/0/09/Digital_Equipment_Corporation_1987_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+    "credit": "Digital Equipment Corporation 1987 company brand. Wikimedia Commons marks it PD-textlogo; trademark rights remain. Used as the developer brand for DEC operating systems, not a version-specific system logo.",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "cat-cnk-os-ibm-590f4c7": {
+    "file": "logos/exp-ibm-e8cf7528.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:IBM_logo.svg",
+    "assetSource": "https://upload.wikimedia.org/wikipedia/commons/5/51/IBM_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+    "credit": "IBM company brand, designed by Paul Rand. Wikimedia Commons marks it PD-textlogo; trademark rights remain. Used as the developer brand for IBM operating-system series, not as a claim about the logo used by each historical release.",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "cat-cos-310-350-dec-8665eae": {
+    "file": "logos/exp-digital-ef84b715.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Digital_Equipment_Corporation_1987_logo.svg",
+    "assetSource": "https://upload.wikimedia.org/wikipedia/commons/0/09/Digital_Equipment_Corporation_1987_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+    "credit": "Digital Equipment Corporation 1987 company brand. Wikimedia Commons marks it PD-textlogo; trademark rights remain. Used as the developer brand for DEC operating systems, not a version-specific system logo.",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "cat-cps-ibm-series-1-ibm-aa12673": {
+    "file": "logos/exp-ibm-e8cf7528.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:IBM_logo.svg",
+    "assetSource": "https://upload.wikimedia.org/wikipedia/commons/5/51/IBM_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+    "credit": "IBM company brand, designed by Paul Rand. Wikimedia Commons marks it PD-textlogo; trademark rights remain. Used as the developer brand for IBM operating-system series, not as a claim about the logo used by each historical release.",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "cat-dectape-library-system-dec-6f74906": {
+    "file": "logos/exp-digital-ef84b715.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Digital_Equipment_Corporation_1987_logo.svg",
+    "assetSource": "https://upload.wikimedia.org/wikipedia/commons/0/09/Digital_Equipment_Corporation_1987_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+    "credit": "Digital Equipment Corporation 1987 company brand. Wikimedia Commons marks it PD-textlogo; trademark rights remain. Used as the developer brand for DEC operating systems, not a version-specific system logo.",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "cat-dms-ibm-1130-ibm-aba275f": {
+    "file": "logos/exp-ibm-e8cf7528.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:IBM_logo.svg",
+    "assetSource": "https://upload.wikimedia.org/wikipedia/commons/5/51/IBM_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+    "credit": "IBM company brand, designed by Paul Rand. Wikimedia Commons marks it PD-textlogo; trademark rights remain. Used as the developer brand for IBM operating-system series, not as a claim about the logo used by each historical release.",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "cat-dms-ibm-series-3-ibm-fd68adc": {
+    "file": "logos/exp-ibm-e8cf7528.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:IBM_logo.svg",
+    "assetSource": "https://upload.wikimedia.org/wikipedia/commons/5/51/IBM_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+    "credit": "IBM company brand, designed by Paul Rand. Wikimedia Commons marks it PD-textlogo; trademark rights remain. Used as the developer brand for IBM operating-system series, not as a claim about the logo used by each historical release.",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "cat-dpcx-ibm-8100-ibm-09105b5": {
+    "file": "logos/exp-ibm-e8cf7528.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:IBM_logo.svg",
+    "assetSource": "https://upload.wikimedia.org/wikipedia/commons/5/51/IBM_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+    "credit": "IBM company brand, designed by Paul Rand. Wikimedia Commons marks it PD-textlogo; trademark rights remain. Used as the developer brand for IBM operating-system series, not as a claim about the logo used by each historical release.",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "cat-dppx-ibm-8100-ibm-66fc39e": {
+    "file": "logos/exp-ibm-e8cf7528.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:IBM_logo.svg",
+    "assetSource": "https://upload.wikimedia.org/wikipedia/commons/5/51/IBM_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+    "credit": "IBM company brand, designed by Paul Rand. Wikimedia Commons marks it PD-textlogo; trademark rights remain. Used as the developer brand for IBM operating-system series, not as a claim about the logo used by each historical release.",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "cat-edx-ibm-series-1-ibm-31252fd": {
+    "file": "logos/exp-ibm-e8cf7528.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:IBM_logo.svg",
+    "assetSource": "https://upload.wikimedia.org/wikipedia/commons/5/51/IBM_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+    "credit": "IBM company brand, designed by Paul Rand. Wikimedia Commons marks it PD-textlogo; trademark rights remain. Used as the developer brand for IBM operating-system series, not as a claim about the logo used by each historical release.",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "cat-ijmon-ibm-0e17ec4": {
+    "file": "logos/exp-ibm-e8cf7528.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:IBM_logo.svg",
+    "assetSource": "https://upload.wikimedia.org/wikipedia/commons/5/51/IBM_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+    "credit": "IBM company brand, designed by Paul Rand. Wikimedia Commons marks it PD-textlogo; trademark rights remain. Used as the developer brand for IBM operating-system series, not as a claim about the logo used by each historical release.",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "cat-mica-dec-1a781c4": {
+    "file": "logos/exp-digital-ef84b715.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Digital_Equipment_Corporation_1987_logo.svg",
+    "assetSource": "https://upload.wikimedia.org/wikipedia/commons/0/09/Digital_Equipment_Corporation_1987_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+    "credit": "Digital Equipment Corporation 1987 company brand. Wikimedia Commons marks it PD-textlogo; trademark rights remain. Used as the developer brand for DEC operating systems, not a version-specific system logo.",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "cat-micro-rsts-dec-bea4c07": {
+    "file": "logos/exp-digital-ef84b715.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Digital_Equipment_Corporation_1987_logo.svg",
+    "assetSource": "https://upload.wikimedia.org/wikipedia/commons/0/09/Digital_Equipment_Corporation_1987_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+    "credit": "Digital Equipment Corporation 1987 company brand. Wikimedia Commons marks it PD-textlogo; trademark rights remain. Used as the developer brand for DEC operating systems, not a version-specific system logo.",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "cat-mpx-ibm-1800-ibm-8c8b447": {
+    "file": "logos/exp-ibm-e8cf7528.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:IBM_logo.svg",
+    "assetSource": "https://upload.wikimedia.org/wikipedia/commons/5/51/IBM_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+    "credit": "IBM company brand, designed by Paul Rand. Wikimedia Commons marks it PD-textlogo; trademark rights remain. Used as the developer brand for IBM operating-system series, not as a claim about the logo used by each historical release.",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "cat-pdp-1-os-dec-3ce3ad4": {
+    "file": "logos/exp-digital-ef84b715.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Digital_Equipment_Corporation_1987_logo.svg",
+    "assetSource": "https://upload.wikimedia.org/wikipedia/commons/0/09/Digital_Equipment_Corporation_1987_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+    "credit": "Digital Equipment Corporation 1987 company brand. Wikimedia Commons marks it PD-textlogo; trademark rights remain. Used as the developer brand for DEC operating systems, not a version-specific system logo.",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "cat-pdp-6-monitor-dec-5f68aa1": {
+    "file": "logos/exp-digital-ef84b715.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Digital_Equipment_Corporation_1987_logo.svg",
+    "assetSource": "https://upload.wikimedia.org/wikipedia/commons/0/09/Digital_Equipment_Corporation_1987_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+    "credit": "Digital Equipment Corporation 1987 company brand. Wikimedia Commons marks it PD-textlogo; trademark rights remain. Used as the developer brand for DEC operating systems, not a version-specific system logo.",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "cat-rps-ibm-series-1-ibm-48aec9a": {
+    "file": "logos/exp-ibm-e8cf7528.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:IBM_logo.svg",
+    "assetSource": "https://upload.wikimedia.org/wikipedia/commons/5/51/IBM_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+    "credit": "IBM company brand, designed by Paul Rand. Wikimedia Commons marks it PD-textlogo; trademark rights remain. Used as the developer brand for IBM operating-system series, not as a claim about the logo used by each historical release.",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "cat-rsts-11-dec-3548351": {
+    "file": "logos/exp-digital-ef84b715.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Digital_Equipment_Corporation_1987_logo.svg",
+    "assetSource": "https://upload.wikimedia.org/wikipedia/commons/0/09/Digital_Equipment_Corporation_1987_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+    "credit": "Digital Equipment Corporation 1987 company brand. Wikimedia Commons marks it PD-textlogo; trademark rights remain. Used as the developer brand for DEC operating systems, not a version-specific system logo.",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "cat-serix-ibm-series-1-ibm-358ae1f": {
+    "file": "logos/exp-ibm-e8cf7528.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:IBM_logo.svg",
+    "assetSource": "https://upload.wikimedia.org/wikipedia/commons/5/51/IBM_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+    "credit": "IBM company brand, designed by Paul Rand. Wikimedia Commons marks it PD-textlogo; trademark rights remain. Used as the developer brand for IBM operating-system series, not as a claim about the logo used by each historical release.",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "cat-srt8-dec-88ee622": {
+    "file": "logos/exp-digital-ef84b715.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Digital_Equipment_Corporation_1987_logo.svg",
+    "assetSource": "https://upload.wikimedia.org/wikipedia/commons/0/09/Digital_Equipment_Corporation_1987_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+    "credit": "Digital Equipment Corporation 1987 company brand. Wikimedia Commons marks it PD-textlogo; trademark rights remain. Used as the developer brand for DEC operating systems, not a version-specific system logo.",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "cat-tops-20-dec-9b2674c": {
+    "file": "logos/exp-digital-ef84b715.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Digital_Equipment_Corporation_1987_logo.svg",
+    "assetSource": "https://upload.wikimedia.org/wikipedia/commons/0/09/Digital_Equipment_Corporation_1987_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+    "credit": "Digital Equipment Corporation 1987 company brand. Wikimedia Commons marks it PD-textlogo; trademark rights remain. Used as the developer brand for DEC operating systems, not a version-specific system logo.",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "cat-tss-8-dec-0eed894": {
+    "file": "logos/exp-digital-ef84b715.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Digital_Equipment_Corporation_1987_logo.svg",
+    "assetSource": "https://upload.wikimedia.org/wikipedia/commons/0/09/Digital_Equipment_Corporation_1987_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+    "credit": "Digital Equipment Corporation 1987 company brand. Wikimedia Commons marks it PD-textlogo; trademark rights remain. Used as the developer brand for DEC operating systems, not a version-specific system logo.",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "cat-tsx-ibm-1800-ibm-14bfe22": {
+    "file": "logos/exp-ibm-e8cf7528.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:IBM_logo.svg",
+    "assetSource": "https://upload.wikimedia.org/wikipedia/commons/5/51/IBM_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+    "credit": "IBM company brand, designed by Paul Rand. Wikimedia Commons marks it PD-textlogo; trademark rights remain. Used as the developer brand for IBM operating-system series, not as a claim about the logo used by each historical release.",
+    "fullColor": true,
+    "needsLightPlate": true
+  }
+}

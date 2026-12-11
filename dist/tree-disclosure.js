@@ -93,26 +93,47 @@ export function applyDisclosure(systems, baseNodes, {
  * Any visible reachable descendants enable -.
  * Reachability uses the same year, influence, scope and cycle rules as collapse.
  */
-export function disclosureInfo(id, systemsIndex, visibleIds = new Set(), options = {}) {
+export function createDisclosureReader(systemsIndex, visibleIds = new Set(), options = {}) {
   const graph = activeGraph(systemsIndex, options);
-  const directIds = new Set(graph.children.get(id) || []);
-  const descendantIds = descendants(id, graph);
-  const visibleDirectIds = new Set([...directIds].filter(childId => visibleIds.has(childId)));
-  const blockedByOthers = new Set();
-  for (const collapsedId of options.collapsed || []) {
-    if (collapsedId === id) continue;
-    for (const childId of descendants(collapsedId, graph)) blockedByOthers.add(childId);
-  }
-  const hiddenDirectIds = new Set([...directIds].filter(childId => !visibleIds.has(childId) && !blockedByOthers.has(childId)));
-  const visibleDescendantIds = new Set([...descendantIds].filter(childId => visibleIds.has(childId)));
-  return {
-    directIds, descendantIds, visibleDirectIds, hiddenDirectIds, visibleDescendantIds,
-    directCount: directIds.size,
-    descendantCount: descendantIds.size,
-    visibleDirectCount: visibleDirectIds.size,
-    hiddenDirectCount: hiddenDirectIds.size,
-    visibleDescendantCount: visibleDescendantIds.size,
-    canExpand: hiddenDirectIds.size > 0,
-    canCollapse: visibleDescendantIds.size > 0
+  // This reader belongs to one render. Snapshot its inputs and keep all caches
+  // inside the closure so later years, language changes and views cannot go stale.
+  const visible = new Set(visibleIds), collapsed = new Set(options.collapsed || []);
+  const descendantCache = new Map(), blockerCounts = new Map();
+  const readDescendants = id => {
+    if (!descendantCache.has(id)) descendantCache.set(id, descendants(id, graph));
+    return descendantCache.get(id);
   };
+  for (const collapsedId of collapsed) for (const childId of readDescendants(collapsedId)) {
+    blockerCounts.set(childId, (blockerCounts.get(childId) || 0) + 1);
+  }
+
+  return id => {
+    const directIds = new Set(graph.children.get(id) || []);
+    // Returned Sets are independent: a consumer cannot mutate cached ancestry.
+    const descendantIds = new Set(readDescendants(id));
+    const visibleDirectIds = new Set(), hiddenDirectIds = new Set(), visibleDescendantIds = new Set();
+    for (const childId of directIds) {
+      if (visible.has(childId)) visibleDirectIds.add(childId);
+      else {
+        const ownBlocker = collapsed.has(id) && descendantIds.has(childId) ? 1 : 0;
+        if ((blockerCounts.get(childId) || 0) <= ownBlocker) hiddenDirectIds.add(childId);
+      }
+    }
+    for (const childId of descendantIds) if (visible.has(childId)) visibleDescendantIds.add(childId);
+    return {
+      directIds, descendantIds, visibleDirectIds, hiddenDirectIds, visibleDescendantIds,
+      directCount: directIds.size,
+      descendantCount: descendantIds.size,
+      visibleDirectCount: visibleDirectIds.size,
+      hiddenDirectCount: hiddenDirectIds.size,
+      visibleDescendantCount: visibleDescendantIds.size,
+      canExpand: hiddenDirectIds.size > 0,
+      canCollapse: visibleDescendantIds.size > 0
+    };
+  };
+}
+
+// Preserve the one-off API; renderers should share one reader across their nodes.
+export function disclosureInfo(id, systemsIndex, visibleIds = new Set(), options = {}) {
+  return createDisclosureReader(systemsIndex, visibleIds, options)(id);
 }
