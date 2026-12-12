@@ -29,6 +29,23 @@ Each operating system's own license, where known, is recorded separately in its 
 本目录改编自 Eylenburg 及贡献者的操作系统时间轴与谱系。改动包括双语整理、去重、稳定标识、分类、来源保留、日期与关系修正，以及有独立出处的历史说明和事件。
 本目录改编与原创说明以 CC BY-SA 4.0 共享；不表示原作者认可本网站，也不改变操作系统、商标、标志、链接网站或无关应用代码各自的权利。
 
+---
+
+Optional Linux Distribution Panorama (dist/linux-timeline.json):
+可选 Linux 发行版全景数据（dist/linux-timeline.json）：
+
+Adapted from GNU/Linux Distributions Timeline (FabioLolix/LinuxTimeline).
+Authors: Andreas Lundqvist, Donjan Rodic, Mohammed A. Mustafa, Muhammad Herdiansyah, Fabio Loli, and contributors.
+Repository: https://github.com/FabioLolix/LinuxTimeline
+Pinned commit: d6c319ac9602fc0bbe8396ba97fdcce4403c8f0e
+Source CSV: https://github.com/FabioLolix/LinuxTimeline/blob/d6c319ac9602fc0bbe8396ba97fdcce4403c8f0e/ldt.csv
+Source CSV Git blob: ff5b7d6df972e152ca677969cb89751dc72909d1
+License: GNU Free Documentation License, Version 1.3 or any later version (GFDL-1.3-or-later), with no Invariant Sections, no Front-Cover Texts, and no Back-Cover Texts.
+https://www.gnu.org/licenses/fdl-1.3.html
+Full upstream license text is archived at research/linuxtimeline-LICENSE.txt.
+
+---
+
 Complete license text supplied with the upstream repository follows.
 以下为来源仓库附带的完整许可证文本。
 

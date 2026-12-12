@@ -34,10 +34,26 @@
 .family-icon--embedded { --p-family-ink: #ceb27e; }
 .family-icon--independent { --p-family-ink: #cba0c0; }
 .family-icon--china { --p-family-ink: #d5a18c; }
-.family-icon--linux,
+.family-icon--linux {
+  background: color-mix(in srgb, #f5e6c8 14%, var(--p-sidebar, #141c1e));
+  border-color: color-mix(in srgb, var(--p-family-ink) 26%, transparent);
+}
+.family-icon--linux image {
+  filter: drop-shadow(0 0 .85px rgba(255, 246, 228, .68));
+}
+.family-icon--bsd image {
+  filter: brightness(1.32) saturate(1.12);
+}
 .family-icon--apple {
-  background: var(--p-family-logo-plate, #f1f4f1);
-  border-color: #ffffff12;
+  --p-family-ink: #e8e6f0;
+}
+html[data-theme="light"] .family-icon--linux {
+  background: #f1f4f1;
+  border-color: var(--p-border, #254a3412);
+}
+html[data-theme="light"] .family-icon--linux image,
+html[data-theme="light"] .family-icon--bsd image {
+  filter: none;
 }
 
 /* Readable names and counts fit the 240px / 220px family shelf. */
@@ -66,9 +82,9 @@ html[data-theme] .family-button[data-family] small {
   line-height: 1.5;
   font-variant-numeric: tabular-nums;
 }
-.family-button.active .family-icon:not(.family-icon--linux):not(.family-icon--apple) {
-  border-color: color-mix(in srgb, var(--p-family-ink) 30%, transparent);
-  background: color-mix(in srgb, var(--p-family-ink) 12%, var(--p-selected, #273b31));
+.family-button.active .family-icon {
+  border-color: color-mix(in srgb, var(--p-family-ink) 38%, transparent);
+  background: color-mix(in srgb, var(--p-family-ink) 14%, var(--p-selected, #273b31));
 }
 
 html[data-theme="light"] .family-icon--all { --p-family-ink: #497b60; }
@@ -76,13 +92,13 @@ html[data-theme="light"] .family-icon--early { --p-family-ink: #5c768b; }
 html[data-theme="light"] .family-icon--unix { --p-family-ink: #94703c; }
 html[data-theme="light"] .family-icon--bsd { --p-family-ink: #b36e58; }
 html[data-theme="light"] .family-icon--linux { --p-family-ink: #9d7a23; }
-html[data-theme="light"] .family-icon--apple { --p-family-ink: #8773a8; }
+html[data-theme="light"] .family-icon--apple { --p-family-ink: #1e2028; }
 html[data-theme="light"] .family-icon--windows { --p-family-ink: #3978a8; }
 html[data-theme="light"] .family-icon--mobile { --p-family-ink: #3e8873; }
 html[data-theme="light"] .family-icon--embedded { --p-family-ink: #8f733d; }
 html[data-theme="light"] .family-icon--independent { --p-family-ink: #9e6c94; }
 html[data-theme="light"] .family-icon--china { --p-family-ink: #ad6e57; }
-html[data-theme="light"] :is(.family-icon--linux, .family-icon--apple) { border-color: var(--p-border, #254a3412); }
+html[data-theme="light"] .family-icon--linux { border-color: var(--p-border, #254a3412); }
 
 @media (min-width: 761px) and (max-width: 1250px) {
   html[data-theme] .map-shell { grid-template-columns: 220px minmax(0, 1fr); }

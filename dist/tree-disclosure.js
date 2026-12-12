@@ -12,20 +12,22 @@ function createIndex(systems) {
   return { byId, children };
 }
 
-function activeGraph(index, { year = 2026, influence = false, scopeIds } = {}) {
+export function createDisclosureGraph(index, { year = 2026, influence = false, scopeIds } = {}) {
   const parsedYear = Number(year), asOf = Number.isNaN(parsedYear) ? 2026 : parsedYear;
   const byId = index?.byId instanceof Map ? index.byId : new Map();
-  const ids = new Set([...byId].filter(([id, system]) =>
-    Number.isFinite(system.year) && system.year <= asOf && (!scopeIds || scopeIds.has(id))
-  ).map(([id]) => id));
-  const children = new Map([...ids].map(id => [id, new Set()]));
-  const parents = new Map([...ids].map(id => [id, new Set()]));
+  const ids = new Set(), children = new Map(), parents = new Map();
+  for (const [id, system] of byId) {
+    if (Number.isFinite(system.year) && system.year <= asOf && (!scopeIds || scopeIds.has(id))) ids.add(id);
+  }
   for (const parentId of ids) for (const { system, edge } of index?.children?.get(parentId) || []) {
     const typeAllowed = edge.type === 'lineage' || edge.type === 'kernel' || (influence && edge.type === 'influence');
     // Historical relationships remain part of ancestry after an optional `until`.
     if (!typeAllowed || !ids.has(system.id) || parentId === system.id || (edge.since ?? system.year) > asOf) continue;
-    children.get(parentId).add(system.id);
-    parents.get(system.id).add(parentId);
+    let down = children.get(parentId), up = parents.get(system.id);
+    if (!down) children.set(parentId, down = new Set());
+    if (!up) parents.set(system.id, up = new Set());
+    down.add(system.id);
+    up.add(parentId);
   }
   return { ids, children, parents };
 }
@@ -40,7 +42,7 @@ function reachable(start, links, blocked = new Set()) {
 }
 
 function descendants(id, graph) {
-  if (!graph.ids.has(id)) return new Set();
+  if (!graph.children.has(id)) return new Set();
   // A malformed cycle must not fold an upstream/source node or traverse through
   // that source into an unrelated branch. Ordinary acyclic data is unaffected.
   const protectedAncestors = reachable(id, graph.parents);
@@ -62,9 +64,9 @@ function descendants(id, graph) {
  * the input systems' order. Unknown IDs, future nodes and self-edges are ignored.
  */
 export function applyDisclosure(systems, baseNodes, {
-  expanded = new Set(), collapsed = new Set(), year = 2026, influence = false, scopeIds, index: prebuiltIndex
+  expanded = new Set(), collapsed = new Set(), year = 2026, influence = false, scopeIds, index: prebuiltIndex, graph: prebuiltGraph
 } = {}) {
-  const index = prebuiltIndex || createIndex(systems), graph = activeGraph(index, { year, influence, scopeIds });
+  const index = prebuiltIndex || createIndex(systems), graph = prebuiltGraph || createDisclosureGraph(index, { year, influence, scopeIds });
   const hidden = new Set();
   for (const id of collapsed) for (const childId of descendants(id, graph)) hidden.add(childId);
 
@@ -94,7 +96,7 @@ export function applyDisclosure(systems, baseNodes, {
  * Reachability uses the same year, influence, scope and cycle rules as collapse.
  */
 export function createDisclosureReader(systemsIndex, visibleIds = new Set(), options = {}) {
-  const graph = activeGraph(systemsIndex, options);
+  const graph = options.graph || createDisclosureGraph(systemsIndex, options);
   // This reader belongs to one render. Snapshot its inputs and keep all caches
   // inside the closure so later years, language changes and views cannot go stale.
   const visible = new Set(visibleIds), collapsed = new Set(options.collapsed || []);

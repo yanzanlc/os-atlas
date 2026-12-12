@@ -775,12 +775,16 @@ html[data-eva] .family-icon {
   border-color: var(--eu-border-soft);
   background: var(--eu-surface-2);
 }
-html[data-eva] .family-icon--linux,
-html[data-eva] .family-icon--apple {
-  background: #ece5db;
+html[data-eva] .family-icon--linux {
+  background: #1b1310;
   border-color: var(--eu-border);
 }
-html[data-eva] .family-button.active .family-icon:not(.family-icon--linux):not(.family-icon--apple) {
+html[data-eva] .family-icon--apple {
+  color: var(--eu-ink);
+  background: var(--eu-surface-2);
+  border-color: var(--eu-border-soft);
+}
+html[data-eva] .family-button.active .family-icon {
   border-color: var(--eu-accent);
   background: var(--eu-surface-3);
 }
@@ -970,14 +974,33 @@ html[data-eva] .fullscreen-toggle[aria-pressed="true"] {
   color: var(--eu-accent-ink);
   border-color: var(--eu-accent);
 }
+html[data-eva][data-theme] .panorama-toggle::before {
+  border-radius: 0;
+  background: var(--eu-dim);
+}
+html[data-eva][data-theme] .panorama-toggle[aria-pressed="true"] {
+  background: rgba(94, 227, 155, 0.14);
+  border-color: var(--eu-mint);
+  color: var(--eu-mint);
+  box-shadow: var(--eu-mint-glow);
+}
+html[data-eva][data-theme] .panorama-toggle[aria-pressed="true"]::before {
+  background: var(--eu-mint);
+  box-shadow: var(--eu-mint-glow);
+}
 
 /* Branch Toolbar */
 html[data-eva][data-theme] .branch-toolbar {
   min-height: 48px;
   padding: 8px 16px;
-  gap: 12px;
+  gap: 8px 12px;
   background: var(--eu-surface);
   border-bottom: 1px solid var(--eu-border-soft);
+  flex-wrap: wrap;
+}
+html[data-eva] .branch-shortcuts {
+  flex: 1 1 220px;
+  min-width: 0;
 }
 html[data-eva] .branch-search-box {
   min-height: 32px;
@@ -1223,6 +1246,7 @@ html[data-eva][data-eva-theme="mono"] .eva-grid-cross { stroke: rgba(255, 255, 2
 /* Bottom-Left Viewport Live Telemetry Strip */
 .eva-hud-telemetry {
   position: absolute;
+  contain: layout paint;
   left: 16px;
   bottom: 14px;
   z-index: 4;
@@ -1397,9 +1421,20 @@ html[data-eva] .edges.has-trace .edge.traced {
   stroke-width: 2.5;
   filter: drop-shadow(0 0 5px var(--edge-color));
 }
+html[data-eva] .edges.has-trace.heavy-trace .edge.traced,
 html[data-eva][data-eva-fx="off"] .edges.has-trace .edge.traced,
 html[data-eva][data-eva-theme="modern"] .edges.has-trace .edge.traced,
 html[data-eva][data-eva-theme="mono"] .edges.has-trace .edge.traced {
+  filter: none;
+}
+
+/* Keep highlighted routes visible while panning without rasterizing their glow each frame. */
+html[data-eva] .graph-viewport.dragging .edges.has-trace .edge.traced {
+  filter: none;
+  animation-play-state: paused;
+}
+html[data-eva][data-theme] .graph-viewport.dragging .node.selected .node-bg,
+html[data-eva] .graph-viewport.dragging .chrono-event-node.traced-node .chrono-event-rect {
   filter: none;
 }
 
@@ -2316,12 +2351,18 @@ html[data-eva][data-atlas-fullscreen] .eva-footer {
 /* ==========================================================================
    Responsive Breakpoints
    ========================================================================== */
-@media (max-width: 1320px) {
-  .eva-cmd-metrics { display: none; }
-  .eva-search-btn span,
-  .eva-search-btn kbd { display: none; }
-  .eva-search-btn { width: 32px; padding: 0; justify-content: center; }
+@media (max-width: 1480px) {
+  html[data-eva="true"] .topbar { padding: 0 16px; gap: 10px; }
+  html[data-eva="true"] .main-nav button { padding: 0 12px; font-size: 13px; }
+  html[data-eva="true"] .eva-search-btn span,
+  html[data-eva="true"] .eva-search-btn kbd { display: none; }
+  html[data-eva="true"] .eva-search-btn { width: 32px; padding: 0; justify-content: center; }
   html[data-eva="true"] .theme-switcher button:not([data-theme-choice="eva"]) .theme-choice-label { display: none; }
+  .eva-cmd-meta { display: none; }
+  .eva-mini-kpi { padding: 4px 8px; }
+}
+@media (max-width: 1160px) {
+  .eva-cmd-metrics { display: none; }
 }
 @media (max-width: 1180px) {
   html[data-eva="true"] .topbar { gap: 10px; padding: 0 16px; }

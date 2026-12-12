@@ -6084,5 +6084,96 @@
     "credit": "Real-time & embedded OS emblem (OS-Folio).",
     "fullColor": true,
     "needsLightPlate": false
+  },
+  "cat-calyxos-ce9c169": {
+    "file": "logos/exp-calyxos-ee4cd5ca.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Icon_CalyxOS.png",
+    "credit": "CalyxOS logo from Wikimedia Commons via Wikidata.",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "cat-bada-samsung-b7df109": {
+    "file": "logos/exp-bada-6c5d1330.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Bada_logo_1.png",
+    "credit": "Bada logo from Wikimedia Commons via Wikidata.",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "cat-copperheados-eb33bf4": {
+    "file": "logos/exp-copperheados-74650e2d.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Copperhead_logo.svg",
+    "credit": "CopperheadOS logo from Wikimedia Commons via Wikidata.",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "cat-eelo-6e7703f": {
+    "file": "logos/exp-eelo-1fb56dc8.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:E_Foundation_logo.svg",
+    "credit": "/e/OS logo from Wikimedia Commons via Wikidata.",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "cat-firefox-os-mozilla-e0c16b1": {
+    "file": "logos/exp-firefoxos-bb9de189.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Firefox_OS_Horizontal_SVG_Logo.svg",
+    "credit": "Firefox OS logo from Wikimedia Commons via Wikidata.",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "cat-barrelfish-microsoft-8de19b7": {
+    "file": "logos/exp-barrelfish-61bbf63d.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Barrelfish_logo.png",
+    "credit": "Barrelfish logo from Wikimedia Commons via Wikidata.",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "cat-chibios-rt-9d200c0": {
+    "file": "logos/exp-chibiosrt-656550d0.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:ChibiOS_Embeddedware_Official_Logo.jpg",
+    "credit": "ChibiOS/RT logo from Wikimedia Commons via Wikidata.",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "cat-geos-berkeley-softworks-99ee6fb": {
+    "file": "logos/exp-geos-76498d68.png",
+    "source": "https://commons.wikimedia.org/wiki/File:GEOS_logo.svg",
+    "credit": "GEOS logo from Wikimedia Commons via Wikidata.",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "cat-kasperskyos-kaspersky-228ecdb": {
+    "file": "logos/exp-kasperskyos-c460d7fd.png",
+    "source": "https://commons.wikimedia.org/wiki/File:KasperskyOS_logo.png",
+    "credit": "Kaspersky OS logo from Wikimedia Commons via Wikidata.",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "cat-phantom-os-3397652": {
+    "file": "logos/exp-phantomos-3513d94b.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Phantom_OS.png",
+    "credit": "Phantom OS logo from Wikimedia Commons via Wikidata.",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "cat-rockbox-074976e": {
+    "file": "logos/exp-rockbox-91438696.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Rockbox_Logo.svg",
+    "credit": "Rockbox logo from Wikimedia Commons via Wikidata.",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "cat-skyos-94fa865": {
+    "file": "logos/exp-skyos-a2b39e7a.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Skyos_logo.svg",
+    "credit": "SkyOS logo from Wikimedia Commons via Wikidata.",
+    "fullColor": true,
+    "needsLightPlate": true
+  },
+  "cat-visopsys-51a8cd9": {
+    "file": "logos/exp-visopsys-e71c27a0.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Visopsys-logo.png",
+    "credit": "Visopsys logo from Wikimedia Commons via Wikidata.",
+    "fullColor": true,
+    "needsLightPlate": true
   }
 }

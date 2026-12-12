@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with gEdit (Ubuntu) -->
+<svg xmlns="http://www.w3.org/2000/svg" 
+	xml:space="preserve" 
+	xmlns:svg="http://www.w3.org/2000/svg" 
+	xmlns:xlink="http://www.w3.org/1999/xlink" 
+	xmlns:dc="http://purl.org/dc/elements/1.1/" 
+	xmlns:dct="http://purl.org/dc/terms/" 
+	xmlns:cc="http://creativecommons.org/ns#" 
+	xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" 
+	width="100" height="180" 
+	version="1.1" id="root">
+
+	<title>Guadalinex Logo</title>
+	<desc>
+		Logotipo de la distribución Linux, Guadalinex, promovida por la Junta de Andalucía.
+	</desc>
+
+	<!-- Metadatos -->
+	<metadata>
+		<rdf:RDF>
+			<cc:Work rdf:about="">
+				<dc:format>image/svg+xml</dc:format>
+				<dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+				<dc:title rel="dct:type">Guadalinex Logo</dc:title>
+				<dc:description>
+					Logotipo de la distribución Linux, Guadalinex, promovida por la Junta de Andalucía.
+				</dc:description>
+				<dc:date>2011-01-29</dc:date>
+				<dc:language>es-ES</dc:language>
+				<dc:source rdf:resource="http://www.guadalinex.org/mas-programas/descargas/graficos/logos/guadalinex_logo.svg">http://www.guadalinex.org/mas-programas/descargas/graficos/logos/guadalinex_logo.svg</dc:source>
+				<cc:license rel="license" rdf:resource="http://creativecommons.org/licenses/by-sa/3.0/" />
+				<cc:license rel="license" rdf:resource="http://www.gnu.org/copyleft/fdl.html" />
+				<dc:creator>
+					<cc:Agent>
+						<dc:title>Juan Antonio Cobo Ruz (aka Covi)</dc:title>
+					</cc:Agent>
+					<cc:Agent>
+						<dc:title>Guadalinex, Junta de Andalucía</dc:title>
+					</cc:Agent>
+				</dc:creator>
+
+				<dc:publisher>
+					<cc:Agent>
+						<dc:title>Juan Antonio Cobo Ruz (aka Covi)</dc:title>
+					</cc:Agent>
+					<cc:Agent>
+						<dc:title>Wikimedia Commons</dc:title>
+				  </cc:Agent>
+				</dc:publisher>
+
+				<dc:rights>
+					<cc:Agent>
+						<dc:title>Juan Antonio Cobo Ruz (aka Covi)</dc:title>
+					</cc:Agent>
+					<cc:Agent>
+						<dc:title>Wikimedia Commons</dc:title>
+					</cc:Agent>
+					<cc:Agent>
+						<dc:title>Guadalinex, Junta de Andalucía</dc:title>
+					</cc:Agent>
+				</dc:rights>
+			</cc:Work>
+
+			<cc:License rel="license" rdf:about="http://creativecommons.org/licenses/by-sa/3.0/">
+				<cc:attributionName>Juan Antonio Cobo Ruz (aka Covi)</cc:attributionName>
+				<cc:attributionName>Wikimedia Commons</cc:attributionName>
+				<cc:attributionName>Guadalinex, Junta de Andalucía</cc:attributionName>
+
+				<cc:permits rdf:resource="http://creativecommons.org/ns#DerivativeWorks"/>
+				<cc:permits rdf:resource="http://creativecommons.org/ns#Distribution"/>
+				<cc:permits rdf:resource="http://creativecommons.org/ns#Reproduction"/>
+				<cc:requires rdf:resource="http://creativecommons.org/ns#Attribution"/>
+				<cc:requires rdf:resource="http://creativecommons.org/ns#Notice"/>
+				<cc:requires rdf:resource="http://creativecommons.org/ns#ShareAlike"/>
+				<cc:morePermissions rdf:resource="http://www.gnu.org/copyleft/fdl.html" />
+			</cc:License>
+
+		</rdf:RDF>
+	</metadata>
+	<!-- /Metadatos -->
+
+	<!-- Defs -->
+	<defs>
+		<!-- Letra G -->
+		<path id="letraG" d="M 88.417,139.451 L 102.773,139.451 C 102.621,138.91 102.386,138.453 102.067,138.083 C 101.458,137.375 100.701,136.858 99.795,136.532 C 98.889,136.207 97.912,136.022 96.864,135.98 C 95.816,135.937 94.839,135.895 93.933,135.852 C 93.027,135.81 92.269,135.71 91.661,135.555 C 91.052,135.399 90.747,135.066 90.747,134.556 C 90.747,134.273 90.839,134.039 91.023,133.855 C 91.207,133.671 91.426,133.55 91.681,133.494 L 93.21,133.494 C 94.428,133.494 95.49,133.346 96.396,133.048 C 97.302,132.751 98.053,132.241 98.647,131.519 C 99.241,130.797 99.688,129.855 99.985,128.694 C 100.282,127.533 100.431,126.074 100.431,124.318 C 100.431,123.837 100.389,123.263 100.304,122.598 C 100.219,121.933 100.092,121.303 99.922,120.708 L 100.002,120.643 L 99.134,118.73 L 101.849,118.73 L 101.849,113.079 L 96.556,113.079 L 96.556,116.611 C 95.705,116.256 94.787,116.078 93.805,116.078 C 92.474,116.078 91.341,116.22 90.407,116.503 C 89.473,116.786 88.708,117.26 88.113,117.926 C 87.518,118.591 87.087,119.462 86.818,120.538 C 86.549,121.614 86.414,122.931 86.414,124.488 C 86.414,125.819 86.464,126.917 86.563,127.78 C 86.662,128.643 86.825,129.373 87.051,129.968 C 87.278,130.563 87.589,131.058 87.986,131.454 C 88.383,131.85 88.878,132.262 89.473,132.686 C 89.161,132.856 88.836,133.076 88.496,133.345 C 88.156,133.614 87.845,133.904 87.561,134.216 C 87.277,134.528 87.044,134.867 86.86,135.236 C 86.676,135.605 86.584,135.986 86.584,136.383 C 86.584,137.119 86.782,137.721 87.179,138.189 C 87.575,138.656 88.099,139.017 88.751,139.272 L 88.751,139.357 C 88.637,139.385 88.526,139.416 88.417,139.451 z M 91.065,122.408 C 91.164,121.785 91.319,121.296 91.532,120.942 C 91.744,120.588 91.992,120.34 92.276,120.199 C 92.56,120.058 92.899,119.987 93.296,119.987 C 93.749,119.987 94.131,120.058 94.443,120.199 C 94.755,120.34 95.002,120.589 95.186,120.942 C 95.37,121.296 95.498,121.785 95.568,122.408 C 95.638,123.031 95.674,123.824 95.674,124.787 C 95.674,125.75 95.638,126.543 95.568,127.166 C 95.497,127.789 95.37,128.277 95.186,128.631 C 95.002,128.985 94.754,129.233 94.443,129.374 C 94.132,129.515 93.749,129.586 93.296,129.586 C 92.9,129.586 92.56,129.515 92.276,129.374 C 91.992,129.233 91.745,128.985 91.532,128.631 C 91.319,128.277 91.164,127.788 91.065,127.166 C 90.965,126.543 90.916,125.75 90.916,124.787 C 90.916,123.824 90.965,123.031 91.065,122.408 z" />
+		<!-- /Letra G -->
+		<rect height="3" width="3" y="110.229" x="93.519997" id="cuadro" />
+	</defs>
+	<!-- /Defs -->
+
+	<!-- Root -->
+	<g id="mainGroup" transform="scale(5) translate(-85,-107)" fill="#CCCCCF">
+		<use y="0" x="0" xlink:href="#letraG"/>
+		<use id="cuadroIzqSup" y="0" x="0" xlink:href="#cuadro" />
+		<use id="cuadroDerSup" y="-2" x="7.8" xlink:href="#cuadro" />
+	</g>
+</svg>

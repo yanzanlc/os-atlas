@@ -13,8 +13,8 @@ export function buildIndex(systems) {
   return { byId, children };
 }
 
-export function selectBranch(systems, rootId, { depth = 3, influence = false, year = 2026 } = {}) {
-  const { byId, children } = buildIndex(systems);
+export function selectBranch(systems, rootId, { depth = 3, influence = false, year = 2026, index } = {}) {
+  const { byId, children } = index || buildIndex(systems);
   const root = byId.get(rootId);
   if (!root || root.year > year) return { nodes: [], generation: new Map(), ancestors: new Set(), total: 0 };
   const generation = new Map([[rootId, 0]]);
@@ -38,30 +38,59 @@ export function selectBranch(systems, rootId, { depth = 3, influence = false, ye
   return { nodes: systems.filter(s => shown.has(s.id)), generation, ancestors, total: allDescendants.size - 1 };
 }
 
-export function layoutTree(nodes, rootId = null, generations = new Map()) {
-  const byId = new Map(nodes.map(s => [s.id, s]));
-  const order = (a, b) => a.year - b.year || a.name.localeCompare(b.name);
-  const primary = new Map();
-  const priority = { lineage: 0, kernel: 1, influence: 2 };
-  for (const s of nodes) {
-    const choices = (s.parents || []).filter(p => byId.has(p.id) && p.id !== s.id)
-      .sort((a, b) => (priority[a.type] - priority[b.type]) || (byId.get(b.id).year - byId.get(a.id).year));
-    const suitable = rootId ? choices.filter(p => (generations.get(p.id) ?? 0) < (generations.get(s.id) ?? 0)) : choices.filter(p => p.type !== 'influence' || byId.get(p.id).year <= s.year);
-    for (const p of suitable) {
-      const seen = new Set([s.id]); let cursor = p.id; let cycle = false;
-      while (cursor) { if (seen.has(cursor)) { cycle = true; break; } seen.add(cursor); cursor = primary.get(cursor); }
-      if (!cycle) { primary.set(s.id, p.id); break; }
+const order = (a, b) => a.year - b.year || a.name.localeCompare(b.name);
+const priority = { lineage: 0, kernel: 1, influence: 2 };
+
+function layoutForest(nodes, rootId, generations) {
+  const byId = new Map();
+  for (const node of nodes) byId.set(node.id, node);
+  const primary = new Map(), childMap = new Map(), component = new Map();
+  function rootOf(id) {
+    let root = id;
+    while (component.has(root)) root = component.get(root);
+    while (id !== root) {
+      const parent = component.get(id);
+      component.set(id, root);
+      id = parent;
+    }
+    return root;
+  }
+  for (const node of nodes) {
+    let choices = node.parents;
+    if (!choices?.length) continue;
+    if (choices.length > 1) {
+      choices = choices.filter(p => byId.has(p.id)).sort((a, b) =>
+        priority[a.type] - priority[b.type] || byId.get(b.id).year - byId.get(a.id).year);
+    }
+    for (const edge of choices) {
+      const parent = byId.get(edge.id);
+      if (!parent || parent === node) continue;
+      const allowed = rootId ? (generations.get(edge.id) ?? 0) < (generations.get(node.id) ?? 0)
+        : edge.type !== 'influence' || parent.year <= node.year;
+      if (!allowed) continue;
+      // Each node chooses a parent once. An edge back into its component would close a cycle.
+      const root = rootOf(edge.id);
+      if (root === node.id) continue;
+      component.set(node.id, root);
+      primary.set(node.id, edge.id);
+      let kids = childMap.get(edge.id);
+      if (!kids) childMap.set(edge.id, kids = []);
+      kids.push(node);
+      break;
     }
   }
-  const childMap = new Map(nodes.map(s => [s.id, []]));
-  for (const [child, parent] of primary) childMap.get(parent).push(byId.get(child));
-  for (const children of childMap.values()) children.sort(order);
+  for (const kids of childMap.values()) if (kids.length > 1) kids.sort(order);
+  return { primary, childMap };
+}
+
+export function layoutTree(nodes, rootId = null, generations = new Map()) {
+  const { primary, childMap } = layoutForest(nodes, rootId, generations);
   const roots = nodes.filter(s => !primary.has(s.id)).sort(order);
   const positions = {}; const ranks = new Map(); let row = 0;
   function place(s, rank) {
     ranks.set(s.id, rank);
     const kids = childMap.get(s.id);
-    if (!kids.length) { positions[s.id] = { x: 115 + rank * 240, y: 90 + row * 88 }; row++; return; }
+    if (!kids?.length) { positions[s.id] = { x: 115 + rank * 240, y: 90 + row * 88 }; row++; return; }
     for (const child of kids) place(child, rank + 1);
     positions[s.id] = { x: 115 + rank * 240, y: (positions[kids[0].id].y + positions[kids.at(-1).id].y) / 2 };
   }
@@ -72,26 +101,7 @@ export function layoutTree(nodes, rootId = null, generations = new Map()) {
 }
 
 export function layoutChronoTree(nodes, { rootId = null, generations = new Map(), events = [], showEvents = true, maxYear = 2026 } = {}) {
-  const byId = new Map(nodes.map(s => [s.id, s]));
-  const order = (a, b) => a.year - b.year || a.name.localeCompare(b.name);
-  const primary = new Map();
-  const priority = { lineage: 0, kernel: 1, influence: 2 };
-  for (const s of nodes) {
-    const choices = (s.parents || []).filter(p => byId.has(p.id) && p.id !== s.id)
-      .sort((a, b) => (priority[a.type] - priority[b.type]) || (byId.get(b.id).year - byId.get(a.id).year));
-    const suitable = rootId
-      ? choices.filter(p => (generations.get(p.id) ?? 0) < (generations.get(s.id) ?? 0))
-      : choices.filter(p => p.type !== 'influence' || byId.get(p.id).year <= s.year);
-    for (const p of suitable) {
-      const seen = new Set([s.id]); let cursor = p.id; let cycle = false;
-      while (cursor) { if (seen.has(cursor)) { cycle = true; break; } seen.add(cursor); cursor = primary.get(cursor); }
-      if (!cycle) { primary.set(s.id, p.id); break; }
-    }
-  }
-  const childMap = new Map(nodes.map(s => [s.id, []]));
-  for (const [child, parent] of primary) childMap.get(parent).push(byId.get(child));
-  for (const kids of childMap.values()) kids.sort(order);
-
+  const { primary, childMap } = layoutForest(nodes, rootId, generations);
   const familyOrder = ['early', 'unix', 'bsd', 'linux', 'apple', 'windows', 'mobile', 'embedded', 'independent', 'china'];
   const famRank = s => { const i = familyOrder.indexOf(s.family); return i < 0 ? 99 : i; };
   const roots = nodes.filter(s => !primary.has(s.id)).sort((a, b) => famRank(a) - famRank(b) || order(a, b));
@@ -115,25 +125,22 @@ export function layoutChronoTree(nodes, { rootId = null, generations = new Map()
   for (const e of [...visibleEvents].sort((a, b) => a.year - b.year || a.title.localeCompare(b.title))) {
     const x = yearToX(e.year);
     const x1 = x, x2 = x + evWidth;
-    let r = eventRows.findIndex(intervals => intervals.every(([a, b]) => x2 + evGap <= a || x1 >= b + evGap));
-    if (r < 0) { r = eventRows.length; eventRows.push([]); }
-    eventRows[r].push([x1, x2]);
+    let r = eventRows.findIndex(lastEnd => x1 >= lastEnd + evGap);
+    if (r < 0) r = eventRows.length;
+    eventRows[r] = x2;
     eventPositions[e.id] = { x, y: evTop + r * evStep, width: evWidth };
   }
   const eventBandHeight = eventRows.length ? evTop + eventRows.length * evStep + 18 : 44;
 
   // Compute subtree sizes so major continuations can be preferred on a parent's row.
   const subSize = new Map();
-  function calcSize(id, seen = new Set()) {
-    if (subSize.has(id)) return subSize.get(id);
-    if (seen.has(id)) return 1;
-    seen.add(id);
+  function calcSize(id) {
     let total = 1;
-    for (const c of childMap.get(id) || []) total += calcSize(c.id, seen);
+    for (const child of childMap.get(id) || []) total += calcSize(child.id);
     subSize.set(id, total);
     return total;
   }
-  for (const s of nodes) calcSize(s.id);
+  for (const root of roots) calcSize(root.id);
 
   // Edge-safe compact horizontal tracks:
   // Each node reserves `[edgeStartX, nodeRightX]` on its row so NO orthogonal bus edge ever crosses

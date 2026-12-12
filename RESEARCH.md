@@ -102,3 +102,14 @@ python research/check-catalog.py
 The validation covers duplicate IDs, unresolved/self parent edges, graph cycles including influence edges, parent chronology, real calendar dates, event references, complete English visible fields, absence of CJK in `.en`, empty-website labeling, and separation of source endpoints from verified termination. The application should merge `enrichment` without changing curated `parents` or `year`.
 
 Additional final review: the imported Android-based HarmonyOS row is merged into the existing HarmonyOS record without overriding its parents. HarmonyOS NEXT remains a separately labeled 2023 developer preview; HongMeng Kernel is explicitly a kernel and NEXT uses a kernel relation. DR-DOS/OpenDOS is identified as Udo Kuhnt’s 2002 Enhancement Project, not the original DR DOS product. Remaining independent records before 1965 are grouped under Early/Mainframe solely for navigation, not as an ancestry assertion.
+
+## Optional Linux Distribution Panorama (`dist/linux-timeline.json`)
+
+To keep the default global OS overview balanced while allowing deep exploration of the GNU/Linux distribution ecosystem, OS-Folio includes an on-demand dataset generated from **FabioLolix/LinuxTimeline** (`ldt.csv`):
+
+- Repository: https://github.com/FabioLolix/LinuxTimeline
+- Pinned commit: `d6c319ac9602fc0bbe8396ba97fdcce4403c8f0e`
+- CSV Git blob: `ff5b7d6df972e152ca677969cb89751dc72909d1`
+- License: GNU Free Documentation License, Version 1.3 or later (`GFDL-1.3-or-later`, archived in `research/linuxtimeline-LICENSE.txt`).
+- Builder: `python3 research/build-linux-timeline.py` → outputs compact `dist/linux-timeline.json` (~84 KB), deduplicating 79 existing canonical nodes (e.g., Debian, Ubuntu, Red Hat, Slackware, Arch, Gentoo, SUSE, Fedora, Knoppix, postmarketOS) and adding **464** additional distributions with start/EOL dates, parent chains, rebased lineages, aliases, and archive references.
+- Loaded lazily when the user enables **Linux 全景 +464** (`Linux Panorama +464`) in the map toolbar, via a Linux system's detail drawer, or via `?linux=full`.

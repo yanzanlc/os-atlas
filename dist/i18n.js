@@ -18,7 +18,8 @@ const copy = {
 '起始年份可能对应项目启动、首次演示、公开宣布、发布或交付。谱系时间轴按年份排列系统与历史事件。':'Starting years may mark the start of development, the first demonstration, a public announcement, a release or delivery. The lineage timeline places systems and historical events by year.',
 '点击地图上的系统节点可高亮关联线路。将鼠标悬停在节点上，选择预览中的“完整介绍”即可查看背景和来源。也可以在系统索引中点选条目，直接打开详情。':'Select a system on the map to highlight its connections. Hover over the node and choose “Read the story” in the preview for background and sources. You can also select an entry in the directory to open its details.',
 '图谱结合项目原始资料与开放历史数据。系统名称、图标与商标属于各自权利人。':'OS-Folio brings together primary project sources and open historical data. Project names, logos and trademarks belong to their respective owners.',
-'全球操作系统的起源、分支与历史事件。':'Origins, branches and defining moments in operating system history.'
+'全球操作系统的起源、分支与历史事件。':'Origins, branches and defining moments in operating system history.',
+'Linux 全景 · 已开启':'Linux Panorama · ON','正在载入…':'Loading…','Linux 全景数据载入失败，请稍后重试。':'Unable to load Linux Panorama data. Please try again.','已收起 Linux 发行版全景，恢复主图精简视图':'Linux Panorama hidden; restored concise overview','按需载入 FabioLolix/LinuxTimeline 完整 Linux 衍生发行版谱系':'Load the full FabioLolix/LinuxTimeline Linux distribution tree on demand','GFDL 1.3+ · 可选「Linux 全景 +464」按需展开':'GFDL 1.3+ · Optional “Linux Panorama +464” expansion'
 };
 const patterns = [
  [/^(.+) · (\d+) 个谱系分支$/,(_,name,n)=>`${name} · ${n} lineage branches`],
@@ -51,65 +52,92 @@ const patterns = [
  [/^(\d+)—(\d+) · 按时间尺度并列浏览操作系统与关键历史事件。$/,(_,a,b)=>`${a}–${b} · Browse operating systems and key historical events on one timeline.`],
  [/^(\d+)—(\d+) · 同一条时间轴，读懂系统演进与历史变革。$/,(_,a,b)=>`${a}–${b} · One timeline for systems and the ideas that shaped them.`],
  [/^已显示 (\d+) \/ (\d+)$/,(_,a,b)=>`Showing ${a} of ${b}`],
- [/^收录 (\d+) 个系统与项目、(\d+) 个历史事件，跨越 (\d+)—(\d+) 年。$/,(_,n,e,a,b)=>`${n} systems and projects, ${e} historical events, spanning ${a}–${b}.`]
+ [/^收录 (\d+) 个系统与项目、(\d+) 个历史事件，跨越 (\d+)—(\d+) 年。$/,(_,n,e,a,b)=>`${n} systems and projects, ${e} historical events, spanning ${a}–${b}.`],
+ [/^Linux 全景 \+(\d+)$/,(_,n)=>`Linux Panorama +${n}`],
+ [/^展开 Linux 全景 \(\+(\d+)\)$/,(_,n)=>`Expand Linux Panorama (+${n})`],
+ [/^已载入 Linux 发行版全景（\+(\d+) 个发行版）$/,(_,n)=>`Loaded Linux Panorama (+${n} distributions)`]
 ];
 let language='zh';
 try {const requested=new URL(location.href).searchParams.get('lang'); const saved=localStorage.getItem('os-folio-language')||localStorage.getItem('os-atlas-language'); language=requested==='en'||(!requested&&saved==='en')?'en':'zh';}catch{}
 export const getLanguage=()=>language;
-export function t(text){if(language!=='en'||!text)return text;const clean=String(text).trim();if(copy[clean])return String(text).replace(clean,copy[clean]);for(const [pattern,replace] of patterns)if(pattern.test(clean))return String(text).replace(clean,clean.replace(pattern,replace));return text;}
+export function t(text){if(language!=='en'||!text)return text;const clean=String(text).trim();if(copy[clean])return String(text).replace(clean,copy[clean]);if(!/[\u3400-\u9fff]/.test(clean))return text;for(const [pattern,replace] of patterns)if(pattern.test(clean))return String(text).replace(clean,clean.replace(pattern,replace));return text;}
 const originals=new WeakMap();
 const attrOriginals=new WeakMap();
 const attrs=['aria-label','title','placeholder','alt','label'];
 let observer=null;
-let observing=false;
-const skipTag=/^(SCRIPT|STYLE|CODE|TEXTAREA)$/;
-function translateNode(node){
- if(node.nodeType===3){
-  if(language==='zh'&&!originals.has(node))return;
-  if(node.parentElement?.closest('script,style,code,textarea,[data-no-i18n]'))return;
-  let record=originals.get(node);
-  if(!record||node.nodeValue!==record.output)record={source:node.nodeValue};
-  const value=t(record.source);
-  if(node.nodeValue!==value)node.nodeValue=value;
-  record.output=value;
-  originals.set(node,record);
-  return;
+const excluded='script,style,code,textarea,[data-no-i18n],#world,#minimap';
+function translateText(node){
+ const current=node.nodeValue,record=originals.get(node);
+ if(!record&&language==='zh')return;
+ if(record&&current===record.output&&language==='en')return;
+ const source=current===record?.output?record.source:current;
+ const value=t(source);
+ if(value!==current)node.nodeValue=value;
+ if(source!==value)originals.set(node,{source,output:value});
+ else if(record)originals.delete(node);
+}
+function translateAttribute(el,key){
+ const records=attrOriginals.get(el),record=records?.[key],current=el.getAttribute(key);
+ if(current===null||(!record&&language==='zh'))return;
+ if(record&&current===record.output&&language==='en')return;
+ const source=current===record?.output?record.source:current;
+ const value=t(source);
+ if(current!==value)el.setAttribute(key,value);
+ if(value!==source){
+  const remembered=records||{};
+  remembered[key]={source,output:value};
+  if(!records)attrOriginals.set(el,remembered);
+ }else if(record)delete records[key];
+}
+function translateTree(node){
+ if(node.nodeType===3){translateText(node);return;}
+ if(node.nodeType!==1||node.matches(excluded))return;
+ if(node.hasAttributes()&&(language==='en'||attrOriginals.has(node))){
+  for(const key of attrs)if(node.hasAttribute(key))translateAttribute(node,key);
  }
- if(node.nodeType!==1&&node.nodeType!==9)return;
- if(node.nodeType===1){
-  if(skipTag.test(node.tagName)||node.hasAttribute('data-no-i18n'))return;
-  if(language==='en'||attrOriginals.has(node)){
-   let records=attrOriginals.get(node)||null;
-   for(const key of attrs){
-    const current=node.getAttribute(key);
-    if(current==null)continue;
-    if(!records)records={};
-    let record=records[key];
-    if(!record||current!==record.output)record={source:current};
-    const value=t(record.source);
-    if(value!==current)node.setAttribute(key,value);
-    records[key]={...record,output:value};
-   }
-   if(records)attrOriginals.set(node,records);
-  }
- }
- for(const child of node.childNodes)translateNode(child);
+ for(let child=node.firstChild;child;child=child.nextSibling)translateTree(child);
+}
+function insideExcluded(node){
+ const el=node.nodeType===1?node:node.parentElement;
+ return !el||el.closest(excluded);
 }
 function observeBody(){
- if(!observer||observing||language!=='en')return;
- observer.observe(document.body,{childList:true,subtree:true,characterData:true,attributes:true,attributeFilter:attrs});
- observing=true;
-}
-function pauseObserver(){
- if(!observer||!observing)return;
- observer.disconnect();
- observing=false;
+ if(language==='en')observer?.observe(document.body,{childList:true,subtree:true,characterData:true,attributes:true,attributeFilter:attrs});
 }
 export function localizeUI(root=document.body){
- const wasObserving=observing;
- if(wasObserving)pauseObserver();
- try{translateNode(root);}finally{if(wasObserving)observeBody();}
+ if(language==='en'&&root&&!insideExcluded(root))translateTree(root);
 }
-export function setLanguage(next){language=next==='en'?'en':'zh';document.documentElement.lang=language==='en'?'en':'zh-CN';try{localStorage.setItem('os-folio-language',language);}catch{}const url=new URL(location.href);url.searchParams.set('lang',language);history.replaceState(null,'',url.pathname+url.search+url.hash);pauseObserver();document.dispatchEvent(new CustomEvent('atlas:languagechange',{detail:{language}}));localizeUI();updateButton();observeBody();}
+export function setLanguage(next){
+ const selected=next==='en'?'en':'zh';
+ if(language===selected)return;
+ language=selected;
+ document.documentElement.lang=language==='en'?'en':'zh-CN';
+ try{localStorage.setItem('os-folio-language',language);}catch{}
+ const url=new URL(location.href);url.searchParams.set('lang',language);history.replaceState(null,'',url.pathname+url.search+url.hash);
+ observer?.disconnect();
+ document.dispatchEvent(new CustomEvent('atlas:languagechange',{detail:{language}}));
+ translateTree(document.body);
+ updateButton();observeBody();
+}
 function updateButton(){const button=document.querySelector('#language-toggle');if(button){button.textContent=language==='en'?'中文':'EN';button.setAttribute('aria-label',language==='en'?'切换到中文':'Switch to English');button.setAttribute('lang',language==='en'?'zh-CN':'en');}document.title=language==='en'?'OS-Folio · Operating System Folio':'OS-Folio · 操作系统图志';const meta=document.querySelector('meta[name="description"]');if(meta)meta.content=language==='en'?'Explore operating system origins, branches and defining historical events.':'探索操作系统的起源、分支与改变计算历史的重要事件。';}
-export function startLocalization(){const url=new URL(location.href);url.searchParams.set('lang',language);history.replaceState(null,'',url.pathname+url.search+url.hash);document.documentElement.lang=language==='en'?'en':'zh-CN';localizeUI();updateButton();document.querySelector('#language-toggle')?.addEventListener('click',()=>setLanguage(language==='en'?'zh':'en'));observer=new MutationObserver(records=>{if(language!=='en')return;pauseObserver();try{for(const record of records){if(record.type==='childList')record.addedNodes.forEach(translateNode);else translateNode(record.target);}}finally{observeBody();}});observeBody();}
+export function startLocalization(prepareLanguage){
+ const url=new URL(location.href);url.searchParams.set('lang',language);history.replaceState(null,'',url.pathname+url.search+url.hash);
+ document.documentElement.lang=language==='en'?'en':'zh-CN';
+ localizeUI();updateButton();
+ const button=document.querySelector('#language-toggle');
+ button?.addEventListener('click',async()=>{
+  const next=language==='en'?'zh':'en';
+  button.disabled=true;
+  try{if(!prepareLanguage||await prepareLanguage(next))setLanguage(next);}
+  finally{button.disabled=false;}
+ });
+ observer=new MutationObserver(records=>{
+  for(const record of records){
+   if(!record.target.isConnected||insideExcluded(record.target))continue;
+   if(record.type==='attributes')translateAttribute(record.target,record.attributeName);
+   else if(record.type==='characterData')translateText(record.target);
+   else for(const added of record.addedNodes)if(added.isConnected)translateTree(added);
+  }
+ });
+ observeBody();
+}

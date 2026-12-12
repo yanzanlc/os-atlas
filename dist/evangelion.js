@@ -1,6 +1,5 @@
 // OS-Folio // EVANGELION UI Telemetry & Interactive HUD Controller
-// Attaches non-invasively alongside app.js to drive EVA theme variants,
-// CRT post-processing FX, live HUD coordinates, and the MAGI Consensus modal.
+// Read the graph's own telemetry events without scanning the SVG.
 
 (function () {
   'use strict';
@@ -17,6 +16,8 @@
     modern: '#09090b',
     mono: '#050505',
   };
+
+  let lastGraphDetail = null;
 
   function evaToast(msg) {
     const el = $('#toast');
@@ -96,105 +97,93 @@
   }
 
   /* ------------------------------------------------------------------
-     4. Live Telemetry Sync (Catalog, Links, Active Ratio, Mode, Coords)
+     4. Event-Driven Telemetry Sync (Zero DOM polling / Zero SVG scans)
      ------------------------------------------------------------------ */
-  function syncMetrics() {
+  const modeNames = {
+    tree: 'TREE MATRIX',
+    timeline: 'CHRONO TIMELINE',
+    directory: 'SYSTEM CATALOG',
+  };
+  const meterBars = $$('#eva-meter-bars i');
+  let lastMeterRatio;
+
+  function setReadout(id, value) {
+    const el = document.getElementById(id);
+    if (el && el.textContent !== value) el.textContent = value;
+  }
+
+  function renderMetrics() {
+    if (!isEvaActive()) return;
+    const d = lastGraphDetail;
+    if (d) {
+      if (d.total != null) setReadout('eva-kpi-systems', String(d.total));
+      if (d.edges != null) setReadout('eva-kpi-edges', String(d.edges));
+      setReadout('eva-mode-readout', modeNames[d.view] || 'TREE MATRIX');
+
+      const focusName = d.selectedName || d.branchName;
+      const familyName = String(d.activeFamily || 'all').toUpperCase();
+      const focus = focusName ? focusName.toUpperCase() : familyName === 'ALL' ? 'OVERVIEW' : familyName;
+      setReadout('eva-kpi-focus', focus.length > 14 ? focus.slice(0, 13) + '…' : focus);
+      const focusEl = document.getElementById('eva-kpi-focus');
+      if (focusEl) {
+        focusEl.classList.toggle('tone-amber', Boolean(focusName));
+        focusEl.classList.toggle('tone-white', !focusName);
+      }
+
+      const sector = focusName
+        ? `${d.selectedName ? 'LOCK' : 'BRANCH'}:${focus}`
+        : familyName === 'ALL' ? 'ALL-FAMILIES' : `FAM:${familyName}`;
+      setReadout('eva-hud-sector', sector);
+
+      const known = (d.activeCount || 0) + (d.inactiveCount || 0);
+      const ratio = known ? Math.round((d.activeCount || 0) / known * 1000) / 10 : null;
+      if (ratio !== lastMeterRatio) {
+        setReadout('eva-kpi-ratio', ratio === null ? '--.-%' : `${ratio.toFixed(1)}%`);
+        setReadout('eva-meter-pct', ratio === null ? '--%' : `${Math.round(ratio)}%`);
+        const litCount = Math.round((ratio || 0) / 100 * meterBars.length);
+        const litClass = ratio >= 55 ? 'lit-mint' : ratio >= 30 ? 'lit-amber' : 'lit-alert';
+        meterBars.forEach((bar, i) => {
+          const next = i < litCount ? litClass : '';
+          if (bar.className !== next) bar.className = next;
+        });
+        lastMeterRatio = ratio;
+      }
+      return;
+    }
+
+    // Fallback before first atlas:graphchange event arrives
     const sysText = $('#system-count')?.textContent?.trim();
     const edgeText = $('#edge-count')?.textContent?.trim();
-    if (sysText && sysText !== '—') $('#eva-kpi-systems').textContent = sysText;
-    if (edgeText && edgeText !== '—') $('#eva-kpi-edges').textContent = edgeText;
-
-    // Active view mode
-    const activeTab = $('.main-nav button.active')?.dataset?.view || 'tree';
-    const modeMap = {
-      tree: 'TREE MATRIX',
-      timeline: 'CHRONO TIMELINE',
-      directory: 'SYSTEM CATALOG',
-    };
-    const modeEl = $('#eva-mode-readout');
-    if (modeEl) modeEl.textContent = modeMap[activeTab] || 'TREE MATRIX';
-
-    // Current focus / sector (includes clicked/pinned graph node)
-    const activeFamBtn = $('#families .family-button.active');
-    const famId = activeFamBtn?.dataset?.family || 'all';
-    const selectedNode = $('#world .node.selected');
-    const selectedLabel = selectedNode?.querySelector('.node-label')?.textContent?.trim() || '';
-    const branchHeading = !$('#branch-context')?.hidden ? $('#branch-heading')?.textContent?.trim() : '';
-    const focusLabel = selectedLabel
-      ? selectedLabel.toUpperCase()
-      : branchHeading
-        ? branchHeading.toUpperCase()
-        : famId === 'all'
-          ? 'OVERVIEW'
-          : famId.toUpperCase();
-
-    const focusEl = $('#eva-kpi-focus');
-    if (focusEl) {
-      focusEl.textContent = focusLabel.length > 14 ? focusLabel.slice(0, 13) + '…' : focusLabel;
-      focusEl.classList.toggle('tone-amber', !!selectedLabel);
-      focusEl.classList.toggle('tone-white', !selectedLabel);
-    }
-
-    const sectorEl = $('#eva-hud-sector');
-    if (sectorEl) {
-      sectorEl.textContent = selectedLabel
-        ? `LOCK:${selectedLabel.toUpperCase()}`
-        : branchHeading
-          ? `BRANCH:${branchHeading.toUpperCase()}`
-          : famId === 'all'
-            ? 'ALL-FAMILIES'
-            : `FAM:${famId.toUpperCase()}`;
-    }
-
-    // Compute visible active/inactive ratio from rendered SVG nodes
-    const activeDots = $$('#world .node-activity.active').length;
-    const inactiveDots = $$('#world .node-activity.inactive').length;
-    const known = activeDots + inactiveDots;
-    const ratio = known > 0 ? Math.round((activeDots / known) * 1000) / 10 : null;
-    const ratioEl = $('#eva-kpi-ratio');
-    const meterPct = $('#eva-meter-pct');
-    const bars = $$('#eva-meter-bars i');
-
-    if (ratio !== null) {
-      if (ratioEl) ratioEl.textContent = `${ratio.toFixed(1)}%`;
-      if (meterPct) meterPct.textContent = `${Math.round(ratio)}%`;
-      const litCount = Math.round((ratio / 100) * bars.length);
-      bars.forEach((bar, i) => {
-        bar.className = '';
-        if (i < litCount) {
-          bar.className = ratio >= 55 ? 'lit-mint' : ratio >= 30 ? 'lit-amber' : 'lit-alert';
-        }
-      });
-    }
+    if (sysText && sysText !== '—') setReadout('eva-kpi-systems', sysText);
+    if (edgeText && edgeText !== '—') setReadout('eva-kpi-edges', edgeText);
   }
 
-  let coordRaf = null;
-  function syncWorldCoords() {
-    if (coordRaf) return;
-    coordRaf = requestAnimationFrame(() => {
-      coordRaf = null;
-      const tAttr = $('#world')?.getAttribute('transform') || '';
-      const m = tAttr.match(/translate\(([-\d.]+)[,\s]+([-\d.]+)\)/);
-      const el = $('#eva-hud-coords');
-      if (el && m) {
-        const x = Math.round(parseFloat(m[1]));
-        const y = Math.round(parseFloat(m[2]));
-        const fmt = (n) => `${n < 0 ? '-' : '+'}${String(Math.abs(n)).padStart(4, '0')}`;
-        el.textContent = `POS ${fmt(x)}:${fmt(y)}`;
-      }
-    });
-  }
+  document.addEventListener('atlas:graphchange', (e) => {
+    lastGraphDetail = e.detail;
+    renderMetrics();
+  });
 
-  const metricObserver = new MutationObserver(() => syncMetrics());
-  for (const sel of ['#system-count', '#edge-count', '#visible-count', '#families', '#world', '.main-nav', '#branch-context']) {
-    const target = $(sel);
-    if (target) metricObserver.observe(target, { childList: true, subtree: true, characterData: true, attributes: true, attributeFilter: ['class', 'hidden'] });
-  }
+  const compact = matchMedia('(max-width: 760px)');
+  const coords = $('#eva-hud-coords')?.firstChild;
+  const formatCoord = (n) => `${n < 0 ? '-' : '+'}${String(Math.abs(n)).padStart(4, '0')}`;
+  let camera;
+  let displayedX;
+  let displayedY;
 
-  const worldEl = $('#world');
-  if (worldEl) {
-    new MutationObserver(syncWorldCoords).observe(worldEl, { attributes: true, attributeFilter: ['transform'] });
+  function renderCoords() {
+    if (!camera || !coords || compact.matches || !isEvaActive()) return;
+    const x = Math.round(camera.x);
+    const y = Math.round(camera.y);
+    if (x === displayedX && y === displayedY) return;
+    coords.data = `POS ${formatCoord(x)}:${formatCoord(y)}`;
+    displayedX = x;
+    displayedY = y;
   }
+  document.addEventListener('atlas:camchange', (e) => {
+    camera = e.detail;
+    renderCoords();
+  });
+  compact.addEventListener('change', renderCoords);
 
   /* ------------------------------------------------------------------
      5. MAGI Consensus Diagnostic Modal (#eva-magi-dialog)
@@ -230,13 +219,9 @@
     const { total, stats } = readFamilyStats();
     const sum = (ids) => ids.reduce((acc, id) => acc + (stats[id]?.count || 0), 0);
 
-    const openUnix = sum(['unix', 'bsd', 'linux']);
-    const proprietary = sum(['windows', 'apple', 'early']);
-    const edgeExp = sum(['mobile', 'embedded', 'independent']);
-
-    $('#eva-magi-unix').textContent = `${openUnix} SYSTEMS`;
-    $('#eva-magi-prop').textContent = `${proprietary} SYSTEMS`;
-    $('#eva-magi-edge').textContent = `${edgeExp} SYSTEMS`;
+    $('#eva-magi-unix').textContent = `${sum(['unix', 'bsd', 'linux'])} SYSTEMS`;
+    $('#eva-magi-prop').textContent = `${sum(['windows', 'apple', 'early'])} SYSTEMS`;
+    $('#eva-magi-edge').textContent = `${sum(['mobile', 'embedded', 'independent'])} SYSTEMS`;
 
     const tbody = $('#eva-magi-tbody');
     if (tbody) {
@@ -263,8 +248,7 @@
     if (!tr) return;
     const id = tr.dataset.magiJump;
     magiDialog?.close();
-    const famBtn = $(`#families .family-button[data-family="${id}"]`);
-    famBtn?.click();
+    $(`#families .family-button[data-family="${id}"]`)?.click();
   });
 
   // Keyboard shortcuts: P toggles FX, M toggles MAGI Consensus (active only in EVA theme)
@@ -290,15 +274,13 @@
       applyEvaTheme(root.getAttribute('data-eva-theme') || 'original', false);
       applyFx(root.getAttribute('data-eva-fx') !== 'off', false);
       applyAlert(root.getAttribute('data-eva-alert') || 'nominal');
-      syncMetrics();
-      syncWorldCoords();
+      renderMetrics();
+      renderCoords();
     } else if (magiDialog?.open) {
       magiDialog.close();
     }
     requestAnimationFrame(() => window.dispatchEvent(new Event('resize')));
   });
 
-  // Initial sync after app.js finishes hydrating
-  setTimeout(syncMetrics, 250);
-  setTimeout(syncMetrics, 900);
+  renderMetrics();
 }());
