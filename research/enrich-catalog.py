@@ -122,8 +122,10 @@ enrich('cat-l4-original',kind='微内核',en_kind='Microkernel',origin='德国',
  website=L4,websiteLabel='L4 家族项目网站',en_websiteLabel='L4 family project site',sources=[src('seL4 官方历史：L4 的 1993 年突破',L4HIST),src('L4 二十年研究回顾',L4PAPER)],en_sources=[src('seL4 history: the 1993 L4 breakthrough',L4HIST),src('Twenty years of L4 research',L4PAPER)])
 by['cat-l4-original']['dateBasis']='1993 research demonstration; later L4 ABI names and releases have different dates'
 relation('cat-l4-original','cat-l2-eumel-9401da1','influence','L4 从 Liedtke 的 EUMEL/L3 研究传统发展；不把整个长条视为同一代码版本','L4 emerged from Liedtke’s EUMEL/L3 research tradition; the combined timeline is not a single code version')
-for id in ['cat-l4-alpha-0ddb2d7','cat-l4-mips-bdf6973']:
-    relation(id,'cat-l4-original','influence','L4 接口的独立架构实现；研究回顾明确记载为从头编写','An independent architecture implementation of the L4 interface, explicitly described as written from scratch')
+for id,arch in [('cat-l4-alpha-0ddb2d7','Alpha'),('cat-l4-mips-bdf6973','MIPS')]:
+    relation(id,'cat-l4-original','influence',
+             f'据 L4 研究回顾，开发者为 {arch} 架构从头实现了 L4 微内核接口',
+             f'The L4 retrospective describes an independent implementation of the L4 microkernel interface written from scratch for {arch}')
     by[id]['sources'].insert(0,src('L4 二十年研究回顾',L4PAPER));by[id]['en']['sources'].insert(0,src('Twenty years of L4 research',L4PAPER))
 eumel=by['cat-l2-eumel-9401da1'];eumel['aliases']=['EUMEL','L2']
 eumel['name']='EUMEL / L3';eumel['en']['name']='EUMEL / L3'
@@ -141,7 +143,6 @@ for id,zh,en,url in [
     relation(id,'cat-l4-original','influence',zh,en)
     s=by[id];s['kind']='微内核';s['en']['kind']='Microkernel'
     s['sources'].insert(0,src('L4 实现与设计历史',url));s['en']['sources'].insert(0,src('L4 implementation and design history',url))
-    s['description']+=' '+zh+'。';s['en']['description']+=' '+en+'.'
 for id,parent,zh,en in [
  ('cat-fiasco-oc-l4re-f3e914b','cat-fiasco-19d18bc','Fiasco 持续演进到采用能力访问控制的 Fiasco.OC；条目同时包含配套 L4Re 环境','Fiasco evolved into capability-based Fiasco.OC; this source record also includes its L4Re environment'),
  ('cat-nicta-l4-embedded-46a1b70','cat-l4ka-pistachio-x-2-a8e6e16','NICTA 从 Pistachio 延伸出面向资源受限设备的 L4-embedded','NICTA developed L4-embedded from Pistachio for resource-constrained devices'),
@@ -150,8 +151,6 @@ for id,parent,zh,en in [
     by[id]['sources'].insert(0,src('L4 二十年研究回顾',L4PAPER));by[id]['en']['sources'].insert(0,src('Twenty years of L4 research',L4PAPER))
 for id in ['cat-e1-distributed-os-19633d1','cat-gnuppix-gnu-hurd-l4-d21f156']:
     s=by[id];s['parents']=[];s['en']['parents']=[]
-    s['description']=re.sub(r'其主亲本记录为 .*?。','',s['description'])
-    s['en']['description']=re.sub(r'Its recorded primary parent is .*?\. ','',s['en']['description'])
     c['metadata']['unresolvedRelations'].append({'node':s['name'],'parent':'cat-l2-eumel-9401da1',
       'issue':'Composite EUMEL/L3/L4/Hazelnut source bar does not identify a concrete code parent; edge omitted'})
 c['metadata']['l4RelationshipReview']={'date':'2026-12-11','source':L4PAPER,
@@ -263,8 +262,34 @@ if sources_file.is_file():
             if item['url'] not in existing_en:
                 s['en']['sources'].append(item);existing_en.add(item['url'])
 
-# A label belonging to a different canonical node is not an ordinary alias.
 base=json.loads((ROOT/'dist/data.json').read_text())['systems']
+# Write relationship text after the editorial corrections to names and edges.
+systems_by_id={s['id']:s for s in [*base,*c['systems']]}
+for s in c['systems']:
+    for edge,en_edge in zip(s['parents'],s['en']['parents']):
+        if 'note' in edge:
+            zh,en=edge['note'],en_edge['note']
+        else:
+            parent=systems_by_id[edge['id']]
+            name=parent['name']
+            en_name=parent.get('en',{}).get('name',name)
+            if edge['type']=='kernel':
+                zh=f'该系统使用 {name} 内核'
+                en=f'It uses the {en_name} kernel'
+                edge['note']=f'使用 {name} 内核（来源：Eylenburg 时间轴）'
+                en_edge['note']=f'Uses the {en_name} kernel (source: Eylenburg timeline)'
+            elif edge['type']=='lineage':
+                zh=f'该时间轴将 {name} 列为其代码来源'
+                en=f'The timeline traces its code to {en_name}'
+                edge['note']=f'Eylenburg 时间轴将 {name} 列为该系统的代码来源'
+                en_edge['note']=f'The Eylenburg timeline traces this system’s code to {en_name}'
+            else:
+                raise ValueError(f'Unexpected imported relationship: {edge}')
+        if s['description'].startswith('Eylenburg 时间轴将 '):
+            s['description']+=zh+'。'
+            s['en']['description']+=' '+en+'.'
+
+# A label belonging to a different canonical node is not an ordinary alias.
 def normalize(name):return re.sub(r'[^a-z0-9]','',unicodedata.normalize('NFKD',re.sub(r'\[[^\]]*\]','',name)).lower())
 identities=collections.defaultdict(set)
 for s in [*base,*c['systems']]:identities[normalize(s['name'])].add(s['id'])

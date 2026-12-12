@@ -157,8 +157,8 @@ for s,r in links_pending:
         p=node_by_id[parent]
         if p['year']<=s['year']:
             relation='kernel' if parent=='linux' and r['name']!='Linux-libre' else 'lineage'
-            s['parents']=[{'id':parent,'type':relation,'note':'Eylenburg CSV 的主亲本记录；该项目将主亲本定义为代码派生关系'}]
-            s['en']['parents']=[{'id':parent,'type':relation,'note':'Primary parent recorded by Eylenburg; the upstream project defines this field as a code-derived relationship'}]
+            s['parents']=[{'id':parent,'type':relation}]
+            s['en']['parents']=[{'id':parent,'type':relation}]
         else:issues.append({'node':r['name'],'parent':parent,'issue':'parent starts after child in retained dates; edge omitted'})
     elif r['parent'].strip():issues.append({'node':r['name'],'parent':r['parent'],'issue':'unresolved or self parent; edge omitted'})
     label_zh,label_en=groups[s['family']]
@@ -166,8 +166,6 @@ for s,r in links_pending:
     s['en']['summary']=f'{r["year"]} · {label_en[0].upper()+label_en[1:]}'
     zh=f'Eylenburg 时间轴将 {r["name"]} 的起点记在 {r["year"]} 年。'
     en=f'The Eylenburg timeline records {r["name"]} from {r["year"]}. '
-    if s['parents']:
-        pn=node_by_id[s['parents'][0]['id']]['name'];zh+=f'其主亲本记录为 {pn}。';en+=f'Its recorded primary parent is {pn}. '
     if s.get('upstreamEndYear'):
         zh+=f'资料中的时间线延伸至 {s["upstreamEndYear"]} 年。';en+=f'The recorded timeline ends in {s["upstreamEndYear"]}. '
     if s['aliases']:
@@ -200,8 +198,8 @@ payload={'systems':catalog,'events':[],'enrichment':enrichment,
   'scope':'现有人工资料保留；扩展目录导入可用的上游 N 行，以名称和已核对的别名去重。','scopeEn':'The existing curated records are retained; usable upstream N rows are imported with reviewed name and alias matching.',
   'dateNote':'上游部分日期根据网站出现或关闭估计；2100 为绘图占位，不作为结束年。upstreamActive 仅表示来源快照未给出有效结束日期。',
   'dateNoteEn':'Some upstream dates are estimates based on website availability. 2100 is a drawing workaround, not an end year. upstreamActive only describes the source snapshot.',
-  'relationshipNote':'主亲本依据上游对代码派生的定义；C 行混合了技术整合、影响与产品继任，因此仅存档，不自动连成代码继承边。',
-  'relationshipNoteEn':'Primary parents follow the upstream code-derivation definition. C rows mix integrations, influence and product succession, so they are archived rather than automatically treated as code inheritance.',
+  'relationshipNote':'Eylenburg 时间轴记录的代码来源用于整理系统谱系。本目录另行标明内核使用和设计影响。C 行涵盖技术整合、设计影响和产品更替，仅作存档。',
+  'relationshipNoteEn':'The catalog uses the code origins recorded in the Eylenburg timeline to trace system lineages. Kernel use and design influence are labeled separately. C rows cover integrations, influence and product succession and are retained in the archive.',
   'unresolvedRelations':issues,'excludedRows':ignored,'archivedConnectors':connectors,'matchedRenameRecords':renamed_matches}}
 (ROOT/'dist/catalog.json').write_text(json.dumps(payload,ensure_ascii=False,indent=2)+'\n')
 (ROOT/'research/import-map.json').write_text(json.dumps(rows,ensure_ascii=False,indent=2)+'\n')

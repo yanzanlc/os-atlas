@@ -37,24 +37,61 @@ html[data-theme="light"] {
 }
 
 .topbar-actions { display: flex; align-items: center; gap: 10px; flex-shrink: 0; }
-#theme-toggle {
+.theme-switcher {
+  display: inline-flex;
+  align-items: stretch;
+  height: 42px;
+  padding: 4px;
+  gap: 2px;
+  border: 1px solid var(--p-border, var(--line));
+  border-radius: 12px;
+  background: var(--p-subtle, var(--theme-control-bg));
+  flex-shrink: 0;
+}
+.theme-switcher button {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: 8px;
-  min-width: 42px;
-  min-height: 42px;
-  padding: 9px 12px;
-  border: 1px solid var(--line);
-  border-radius: 7px;
-  color: var(--theme-control-text);
-  background: var(--theme-control-bg);
-  font-size: 13px;
+  gap: 5px;
+  height: 100%;
+  padding: 0 10px;
+  border: 0;
+  border-radius: 8px;
+  color: var(--p-muted, var(--theme-control-text));
+  background: transparent;
+  font-size: 12px;
+  font-weight: 500;
   white-space: nowrap;
+  transition: background 180ms ease, color 180ms ease;
+}
+.theme-switcher button svg {
+  width: 14px;
+  height: 14px;
   flex-shrink: 0;
 }
-#theme-toggle:hover { background: var(--theme-control-hover); color: var(--accent); }
-#theme-toggle svg { width: 18px; height: 18px; }
+.theme-switcher button:hover {
+  color: var(--p-text, var(--text));
+  background: var(--p-hover, var(--theme-control-hover));
+}
+.theme-switcher button[aria-checked="true"] {
+  color: var(--p-text, var(--text));
+  background: var(--p-nav-selected, var(--panel));
+  font-weight: 600;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.14);
+}
+.theme-switcher button[data-theme-choice="eva"]:hover {
+  color: #f08724;
+}
+.theme-switcher button[data-theme-choice="eva"] svg {
+  width: 12px;
+  height: 12px;
+}
+html[data-theme="light"] .theme-switcher button[aria-checked="true"] {
+  box-shadow: 0 1px 3px rgba(24, 26, 31, 0.08);
+}
+html[data-theme="light"] .theme-switcher button[data-theme-choice="eva"]:hover {
+  color: #b85609;
+}
 
 /* Pale family colors remain accents; body text uses a high-contrast green-gray. */
 html[data-theme="light"] button:hover { color: var(--text); }
@@ -194,8 +231,8 @@ html[data-theme="light"] .about-actions a { color: #1f6e58; }
 html[data-theme="light"] #toast { color: #fff; background: #1f6e58; box-shadow: 0 6px 24px rgba(24, 26, 31, 0.16); }
 
 @media (max-width: 1100px) {
-  #theme-toggle { padding: 9px; }
-  .theme-toggle-label { display: none; }
+  .theme-switcher button { padding: 0 8px; }
+  .theme-switcher button:not([data-theme-choice="eva"]) .theme-choice-label { display: none; }
   .topbar-actions { gap: 8px; }
 }
 @media (max-width: 1000px) {
@@ -209,6 +246,7 @@ html[data-theme="light"] #toast { color: #fff; background: #1f6e58; box-shadow: 
   .topbar-actions { justify-self: end; gap: 5px; }
   .topbar .main-nav { grid-column: 1 / -1; grid-row: 2; justify-content: space-between; gap: 12px; height: 40px; width: 100%; margin-left: 0; }
   .topbar .main-nav button { flex: 1; font-size: 13px; }
-  #theme-toggle { min-width: 40px; min-height: 40px; padding: 9px; }
+  .theme-switcher { height: 40px; padding: 3px; }
+  .theme-switcher button { padding: 0 7px; font-size: 11px; }
   .topbar-actions .search-trigger { min-width: 40px; min-height: 40px; }
 }

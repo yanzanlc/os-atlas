@@ -918,7 +918,7 @@
     "origin": "United States / Global community",
     "developer": "CentOS Project",
     "license": "Various open-source licenses including GPL",
-    "summary": "From enterprise rebuild to development upstream",
+    "summary": "CentOS Linux was built from RHEL source code. CentOS Stream is the upstream development branch for RHEL.",
     "description": "CentOS Linux began releasing in 2004 and became known for rebuilding RHEL source code into a compatible community enterprise system. The project later shifted its focus to CentOS Stream, a continuously delivered branch within RHEL's development process. The two products have different roles; understanding that shift is essential to reading their lineage.",
     "features": [
       "Enterprise ecosystem",

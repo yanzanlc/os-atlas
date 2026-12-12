@@ -132,7 +132,7 @@
     "websiteLabel": "Official website",
     "origin": "United States",
     "summary": "Reshaping personal computing for multitouch",
-    "description": "iOS launched with the original iPhone in 2007. Initially called iPhone OS, it adopted its current name in 2010. It inherits Apple's Darwin and OS X foundations while redesigning the experience for multitouch, mobile applications and power management. The App Store later established a mobile software distribution platform, and the system spawned several device-specific branches.",
+    "description": "iOS launched with the original iPhone in 2007. Initially called iPhone OS, it adopted its current name in 2010. It inherits Apple's Darwin and OS X foundations while redesigning the experience for multitouch, mobile applications and power management. The App Store later became a distribution platform for iOS apps. iPadOS and other device-specific operating systems grew out of iOS.",
     "features": [
       "Multitouch",
       "Application sandboxing",
