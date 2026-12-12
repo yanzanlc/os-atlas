@@ -1,12 +1,11 @@
 (function () {
   'use strict';
 
-  var storageKey = 'os-folio-theme';
-  var legacyStorageKey = 'os-atlas-theme';
+  var storageKey = 'os-folio-theme-v2';
   var evaThemeKey = 'os-folio-eva-theme';
   var evaFxKey = 'os-folio-eva-fx';
   var root = document.documentElement;
-  var current = 'dark';
+  var current = 'eva';
   var container;
 
   var EVA_META_COLORS = {
@@ -23,8 +22,8 @@
   };
 
   function normalize(value) {
-    if (value === 'light' || value === 'eva') return value;
-    return 'dark';
+    if (value === 'light' || value === 'dark' || value === 'eva') return value;
+    return 'eva';
   }
 
   function readEvaSubTheme() {
@@ -116,9 +115,9 @@
       }
     } catch (_) {}
     try {
-      return normalize(localStorage.getItem(storageKey) || localStorage.getItem(legacyStorageKey));
+      return normalize(localStorage.getItem(storageKey));
     } catch (_) {
-      return 'dark';
+      return 'eva';
     }
   }
 
@@ -140,7 +139,7 @@
   function ready() {
     container = document.getElementById('theme-switcher');
     if (container) {
-      var order = ['dark', 'light', 'eva'];
+      var order = ['eva', 'dark', 'light'];
       container.innerHTML = order.map(function (id) {
         return '<button type="button" role="radio" data-theme-choice="' + id + '" aria-checked="' + String(id === current) + '">' +
           ICONS[id] + '<span class="theme-choice-label"></span></button>';
